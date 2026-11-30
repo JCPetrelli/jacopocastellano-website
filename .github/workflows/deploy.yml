@@ -24,3 +24,7 @@ jobs:
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_dir: dist
+
+      - name: Tell IndexNow (Bing & co.) about the pages, once Pages is live
+        continue-on-error: true
+        run: sleep 90 && python3 scripts/indexnow.py --host jacopocastellano.com --key 252ddbcbbe6bb69eff8ad8197d906325
