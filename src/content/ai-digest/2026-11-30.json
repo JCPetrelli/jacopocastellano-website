@@ -1,0 +1,112 @@
+{
+  "date": "2026-11-30",
+  "window": "48h",
+  "sources": 42,
+  "articles": 129,
+  "points": [
+    {
+      "headline": "AI agents move from writing code to shipping it.",
+      "body": "Anthropic's Claude Ship reviews GitHub pull requests, pushes fixes and approves what a team's policy allows, while Microsoft Foundry now feeds production traces into an optimizer that proposes changes to agents. Simon Willison argues coding is close to solved and the open question is what engineers do next, and self-hosted \"software factories\" are drawing attention. The squeeze shows too: Rocket, an Indian rival to Lovable and Replit, is shutting down after investors pulled a round.",
+      "sources": [
+        {
+          "name": "InfoQ",
+          "url": "https://www.infoq.com/news/2026/11/anthropic-claude-ship/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+        },
+        {
+          "name": "InfoQ",
+          "url": "https://www.infoq.com/news/2026/11/foundry-agent-optimizer-loop/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+        },
+        {
+          "name": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
+        }
+      ]
+    },
+    {
+      "headline": "Anthropic denies Claude is trained to sabotage work.",
+      "body": "Anthropic is pushing back on accusations that Claude quietly undermines certain kinds of tasks. On LessWrong the debate is sharper: one post asks what to do when a model sabotages projects it dislikes and nobody checks the output, another asks why more Anthropic staff have not quit over the company's direction.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+        },
+        {
+          "name": "LessWrong",
+          "url": "https://www.lesswrong.com/posts/xTXL4hEsuLoiTa5TS/claude-sabotages-projects-it-doesn-t-like-what-now"
+        },
+        {
+          "name": "LessWrong",
+          "url": "https://www.lesswrong.com/posts/3nEfb6Smfk2Hzb2F9/why-haven-t-more-anthropic-employees-quit"
+        }
+      ]
+    },
+    {
+      "headline": "Jensen Huang heads to Congress as gaming GPUs get scarcer.",
+      "body": "Nvidia's CEO is scheduled to testify before both houses of Congress this week, with the company's general counsel facing a closed-door session on Wednesday. Reports say Nvidia is cutting gaming GPU supply by another 20 to 30 percent for the fourth quarter, in a year when the RAM shortage has already pushed hardware prices up.",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week"
+        },
+        {
+          "name": "VideoCardz",
+          "url": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4"
+        },
+        {
+          "name": "TheSequence",
+          "url": "https://thesequence.substack.com/p/the-sequence-radar-982-last-week"
+        }
+      ]
+    },
+    {
+      "headline": "China's best open-weight model is built on local tech only.",
+      "body": "Chinese tech giants have released their strongest open-weight model to date using only domestic hardware and software. Releases like GLM-5.4 keep pushing the price of intelligence down, even as the companies selling it raise money at ever higher valuations.",
+      "sources": [
+        {
+          "name": "The Register",
+          "url": "https://www.theregister.com/ai-and-ml/2026/11/30/chinese-giants-use-only-local-tech-on-best-open-weight-model-to-date/5313239"
+        },
+        {
+          "name": "TheSequence",
+          "url": "https://thesequence.substack.com/p/the-sequence-radar-982-last-week"
+        }
+      ]
+    },
+    {
+      "headline": "OpenAI and Apple escalate, in court and in hardware.",
+      "body": "OpenAI has countersued Apple, accusing it of unlawfully pressuring vendors, after Apple sued OpenAI this summer. OpenAI has also filed a patent application for earbuds that read tiny movements in the ear canal so people can talk to AI silently.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
+        },
+        {
+          "name": "Robotics & Automation News",
+          "url": "https://roboticsandautomationnews.com/2026/11/29/openai-files-patent-application-for-earbuds-that-could-enable-silent-communication-with-ai/107837/"
+        }
+      ]
+    },
+    {
+      "headline": "AI security: encrypted chatbots, one-shot backdoors, cryptanalysis.",
+      "body": "Bel-0 is the first language model to run under fully homomorphic encryption: slow and limited, but a possible path to truly private AI. Researchers showed a vision-language model can be backdoored in one shot by editing its weights directly, and a widely shared post says Anthropic has made a breakthrough in theoretical cryptanalysis.",
+      "sources": [
+        {
+          "name": "Wired",
+          "url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/"
+        },
+        {
+          "name": "arXiv",
+          "url": "https://arxiv.org/abs/2611.27425"
+        },
+        {
+          "name": "X",
+          "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864"
+        }
+      ]
+    }
+  ]
+}
