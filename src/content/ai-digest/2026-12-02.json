@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-02",
+  "window": "48h",
+  "sources": 42,
+  "articles": 256,
+  "points": [
+    {
+      "headline": "Anthropic's crypto paper did not break encryption.",
+      "body": "Rumors said an Anthropic model had cracked 2048-bit RSA, but the paper describes a slow, costly attack on the lattice schemes behind NIST's post-quantum standards. Today's encryption is untouched. It still matters: AI-assisted math is now probing the systems meant to replace RSA.",
+      "sources": [
+        {
+          "name": "MIT Technology Review",
+          "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/"
+        },
+        {
+          "name": "Wired",
+          "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/"
+        },
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/"
+        },
+        {
+          "name": "The Register",
+          "url": "https://www.theregister.com/security/2026/12/01/phew-ai-hasnt-broken-encryption-and-thrown-the-world-into-chaos/5313561"
+        }
+      ]
+    },
+    {
+      "headline": "AI-assisted hacks hit governments on both sides of the Atlantic.",
+      "body": "Canada says AI-assisted attackers breached government systems and may take some services offline, after similar admissions from the UK and the European Commission. UK ministers blamed such hackers for the benefits system outage, and the US agency CISA warned of numerous AI attacks on critical infrastructure.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/01/canada-may-take-some-public-services-offline-following-ai-powered-hacks-on-government-departments/"
+        },
+        {
+          "name": "The Register",
+          "url": "https://www.theregister.com/security/2026/12/01/cisa-warns-of-numerous-ai-attacks-on-us-government-critical-infrastructure-systems/5313752"
+        },
+        {
+          "name": "The Register",
+          "url": "https://www.theregister.com/public-sector/2026/12/01/uk-ministers-blame-ai-assisted-hackers-for-benefits-system-meltdown/5313605"
+        }
+      ]
+    },
+    {
+      "headline": "Amazon releases Ergo, its first open-weight model.",
+      "body": "At re:Invent, AWS launched Ergo, a fast, low-cost open-weight model pitched as a US alternative to Chinese open models that keeps company data away from proprietary labs. AWS also showed Greenlight, which uses automated reasoning to keep agents inside their rules, and widened its OpenAI partnership.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+        },
+        {
+          "name": "Wired",
+          "url": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/"
+        },
+        {
+          "name": "The Register",
+          "url": "https://www.theregister.com/ai-and-ml/2026/12/01/aws-presents-a-new-way-to-rein-in-rogue-agents/5313531"
+        },
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/openai-aws-reinvent-2026"
+        }
+      ]
+    },
+    {
+      "headline": "Jensen Huang faces Congress over China chips.",
+      "body": "In a closed-door deposition, the reinstated Nvidia CEO defended selling AI chips to China, denied breaking export controls and said he does not believe he passed secrets to a suspected Chinese intelligence asset. Nvidia also now requires non-US clouds to track GPU inventory to curb smuggling.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/"
+        },
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/tech-policy/2026/12/jensen-huang-doesnt-think-he-gave-secret-info-to-chinese-spy-he-tells-congress/"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill"
+        },
+        {
+          "name": "The Register",
+          "url": "https://www.theregister.com/public-sector/2026/11/30/nvidia-cracks-down-on-chinese-chip-smuggling-with-new-gpu-tracking-mandate/5313464"
+        }
+      ]
+    },
+    {
+      "headline": "SpaceX and Nvidia detail the Starmind space data center.",
+      "body": "The two companies revealed the chip setup for Starmind, with about $19 billion of chips to be launched into orbit every year. Its power plan, more than 13,000 fuel cells, may clash with air pollution rules, while Congress passed a bill to fast-track power projects for AI data centers.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/"
+        },
+        {
+          "name": "The Register",
+          "url": "https://www.theregister.com/off-prem/2026/12/01/nvidia-signs-on-to-elon-musks-space-datacenter-pipe-dream/5313789"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers"
+        }
+      ]
+    },
+    {
+      "headline": "Google plans Search as a personal agent.",
+      "body": "An internal roadmap reportedly describes Search becoming a personal knowledge agent that knows your interests and acts for you. Google also now lets users block AI training on their activity while keeping their Search history, reversing an earlier policy.",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report"
+        },
+        {
+          "name": "Google",
+          "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
+        }
+      ]
+    }
+  ]
+}
