@@ -1,0 +1,132 @@
+{
+  "date": "2026-12-04",
+  "window": "48h",
+  "sources": 42,
+  "articles": 257,
+  "points": [
+    {
+      "headline": "Tech giants urge a fast move to post-quantum encryption.",
+      "body": "Amazon, Anthropic, Apple, Google, Microsoft, OpenAI and others signed a joint statement backing faster adoption of NIST's post-quantum standards, after the NSA advised an immediate transition. Officials hint at an undisclosed weakness, possibly AI-assisted cryptanalysis, while the UK's cyber agency says there is no immediate threat.",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/joint-statement-post-quantum-cryptography"
+        },
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/"
+        },
+        {
+          "name": "Wired",
+          "url": "https://www.wired.com/story/openai-and-anthropic-among-those-to-sound-big-alarm-over-global-cyber-security/"
+        },
+        {
+          "name": "The Register",
+          "url": "https://www.theregister.com/security/2026/12/03/cto-at-uk-cyber-agency-there-is-an-undisclosed-issue-with-current-cryptography-but-no-immediate-threat/5314346"
+        }
+      ]
+    },
+    {
+      "headline": "Jensen Huang's Senate testimony backfires.",
+      "body": "In about three hours before the Senate Banking Committee, the Nvidia CEO blamed supply chain \"leakages\" for chips smuggled to China and said he resigned because he broke the company's code of conduct. Senators from both parties questioned his credibility, Elizabeth Warren wants him referred for prosecution, and President Trump backed a congressional probe.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/"
+        },
+        {
+          "name": "Wired",
+          "url": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments"
+        }
+      ]
+    },
+    {
+      "headline": "Open models close the gap.",
+      "body": "Qwen 4 arrived with on-device versions and a 35B mixture-of-experts model, and analysts now put Chinese open-weight models about six months behind the frontier labs. Europe answered with the open Prelude 9B from OpenEuroLLM, and Canva says a small custom Qwen model cut some of its AI costs by 85 percent.",
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/blog/qwen4"
+        },
+        {
+          "name": "The Register",
+          "url": "https://www.theregister.com/ai-and-ml/2026/12/04/chinese-open-weight-models-now-about-six-months-behind-the-leaders/5314471"
+        },
+        {
+          "name": "OpenEuroLLM",
+          "url": "https://openeurollm.eu/blog/prelude-announcement"
+        },
+        {
+          "name": "The Register",
+          "url": "https://www.theregister.com/ai-and-ml/2026/12/03/canva-shrinks-some-ai-costs-by-85-percent-by-renting-gpus-by-the-hour-instead-of-paying-for-tokens/5314144"
+        }
+      ]
+    },
+    {
+      "headline": "AI startup valuations keep jumping, but OpenAI's fundraising looks harder.",
+      "body": "Cognition reached a $78B valuation three months after hitting $48B, with a $1.4B revenue run rate, and inference startup Baseten raised $3B at a $30B valuation. Reports say OpenAI is struggling to raise new capital, while GPU rental prices, a closely watched health signal for the market, are holding steady.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/"
+        },
+        {
+          "name": "Futurism",
+          "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/"
+        }
+      ]
+    },
+    {
+      "headline": "AI's physical footprint meets pushback.",
+      "body": "IDC expects AI demand to keep memory prices high through 2027, and European data center builders wait up to six years for grid power. Families are suing over a noisy Microsoft-linked data center in New Jersey, and a UN complaint targets OpenAI's climate impact.",
+      "sources": [
+        {
+          "name": "The Register",
+          "url": "https://www.theregister.com/personal-tech/2026/12/03/pc-and-phone-buyers-face-another-two-years-of-memory-misery/5314342"
+        },
+        {
+          "name": "The Register",
+          "url": "https://www.theregister.com/off-prem/2026/12/03/europes-bit-barn-builders-face-six-year-wait-for-grid-connections/5314274"
+        },
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate"
+        }
+      ]
+    },
+    {
+      "headline": "Robots move into real jobs.",
+      "body": "The US Air Force will test Agility's Digit humanoid in aircraft inspections alongside aerial and four-legged robots, and Siemens is trialling a humanoid on a live production line at its Amberg plant. Boston Dynamics says its Stretch warehouse robots have now unloaded 50 million boxes.",
+      "sources": [
+        {
+          "name": "The Robot Report",
+          "url": "https://www.therobotreport.com/u-s-air-force-to-test-agilitys-digit-humanoid-in-aircraft-inspections/"
+        },
+        {
+          "name": "Robotics & Automation News",
+          "url": "https://roboticsandautomationnews.com/2026/12/03/pia-automation-and-siemens-test-humanoid-robot-on-live-production-line/108003/"
+        },
+        {
+          "name": "Robotics & Automation News",
+          "url": "https://roboticsandautomationnews.com/2026/12/03/boston-dynamics-says-its-stretch-robots-have-autonomously-unloaded-50-million-boxes/107991/"
+        }
+      ]
+    }
+  ]
+}
