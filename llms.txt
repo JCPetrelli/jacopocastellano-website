@@ -108,8 +108,8 @@
 - [The Whisperer](https://jacopocastellano.com/portfolio/the-whisperer/): A wrapper for OpenAI Whisper for video and audio transcription, translation, and subtitle generation.
 - [Video Mapping - MWT](https://jacopocastellano.com/portfolio/video-mapping-mwt/): Video mapping work for the MWT project — architectural surfaces transformed through projected light and motion.
 - [Armentum Squares](https://jacopocastellano.com/portfolio/armentum-squares/): Video projections for Armentum performed by Incolbalet in Cali, Colombia — geometric visual patterns in dialogue with contemporary dance.
-- [Doppelganger](https://jacopocastellano.com/portfolio/doppelganger/): A selection of works from the Doppelganger project — an exploration of doubled forms, mirrored gestures, and the uncanny space between original and reflection.
 - [Gonzalo Galguera](https://jacopocastellano.com/portfolio/gonzalo-galguera/): Trailer for choreographer Gonzalo Galguera's 2015 work — a portrait of movement captured through the lens of video design.
+- [Doppelganger](https://jacopocastellano.com/portfolio/doppelganger/): A selection of works from the Doppelganger project — an exploration of doubled forms, mirrored gestures, and the uncanny space between original and reflection.
 - [Armentum](https://jacopocastellano.com/portfolio/armentum/): Video design and projections for Armentum, a contemporary dance piece performed by Incolbalet in Cali, Colombia.
 - [Diva](https://jacopocastellano.com/portfolio/diva/): Excerpts from Diva — video design for a ballet production by choreographer Gonzalo Galguera with Magdeburg Ballet.
 - [Dornröschen](https://jacopocastellano.com/portfolio/dornroschen/): Teaser for Dornröschen (Sleeping Beauty) — video design and projections breathing new light into the classic fairy tale on stage.
@@ -133,6 +133,7 @@
 
 ## Optional
 - [AI Digest archive](https://jacopocastellano.com/ai-digest/archive/)
+- [AI Digest 2026-12-04](https://jacopocastellano.com/ai-digest/archive/2026-12-04/)
 - [AI Digest 2026-12-02](https://jacopocastellano.com/ai-digest/archive/2026-12-02/)
 - [AI Digest 2026-11-30](https://jacopocastellano.com/ai-digest/archive/2026-11-30/)
 - [AI Digest 2026-11-28](https://jacopocastellano.com/ai-digest/archive/2026-11-28/)
@@ -142,5 +143,4 @@
 - [AI Digest 2026-11-20](https://jacopocastellano.com/ai-digest/archive/2026-11-20/)
 - [AI Digest 2026-11-18](https://jacopocastellano.com/ai-digest/archive/2026-11-18/)
 - [AI Digest 2026-11-16](https://jacopocastellano.com/ai-digest/archive/2026-11-16/)
-- [AI Digest 2026-11-14](https://jacopocastellano.com/ai-digest/archive/2026-11-14/)
 - [Sitemap](https://jacopocastellano.com/sitemap-index.xml)
