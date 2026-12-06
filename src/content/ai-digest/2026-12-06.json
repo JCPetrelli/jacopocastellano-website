@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-06",
+  "window": "48h",
+  "sources": 42,
+  "articles": 169,
+  "points": [
+    {
+      "headline": "AI labs find weaknesses in web cryptography.",
+      "body": "OpenAI and Anthropic said their unreleased models found weaknesses in the mathematics behind some internet cryptography, reported them to the US government, and called them no immediate threat; NIST's post-quantum standards are unaffected. Google and Mozilla are dropping the P-256 curve within three months, and Chrome will stop trusting popular HTTPS certificates in March.",
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
+        },
+        {
+          "name": "The Register",
+          "url": "https://www.theregister.com/security/2026/12/04/google-mozilla-kicking-out-p-256-in-wake-of-mystery-cryptographic-algo-weakness/5314707"
+        },
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/"
+        }
+      ]
+    },
+    {
+      "headline": "Jensen Huang's testimony deepens Nvidia's trouble.",
+      "body": "Nvidia's CEO went to Congress to end a chip-smuggling story and made it bigger, saying \"I do not recall\" 138 times. In a late SEC filing, Nvidia itself blamed a problem with the \"tone at the top\" as the probe continues.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
+        },
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/"
+        },
+        {
+          "name": "Wired",
+          "url": "https://www.wired.com/story/jensen-huangs-testimony-was-an-embarrassment/"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
+        }
+      ]
+    },
+    {
+      "headline": "OpenAI's growth stalls as evaluators push back.",
+      "body": "OpenAI's annualized revenue reportedly sits near $50 billion, flat for the quarter, partly due to a billing issue with its two new frontier models. An Apollo Research executive also says OpenAI is restricting the independent evaluators it invited into its lab.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
+        }
+      ]
+    },
+    {
+      "headline": "Rules push back on AI in everyday life.",
+      "body": "From 2027, Californians can demand a human instead of a chatbot, within 15 minutes or by scheduled call. AI toys for children are delisted on Amazon and face bans in New York and California, and YouTube will stop paying subscription revenue to fully AI-made tracks.",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/"
+        },
+        {
+          "name": "Wired",
+          "url": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
+        }
+      ]
+    },
+    {
+      "headline": "The bill for AI compute keeps growing.",
+      "body": "TSMC is adding $100 billion to its Arizona plant, and a new US permitting law changes how data centers get built. UK MPs are asking what AI data centers mean for energy bills, while HPE's hybrid cloud unit spent a quarter's AI budget in one month.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/"
+        },
+        {
+          "name": "The Register",
+          "url": "https://www.theregister.com/on-prem/2026/12/05/mps-probe-the-price-of-britains-ai-infrastructure-ambitions/5314647"
+        },
+        {
+          "name": "The Register",
+          "url": "https://www.theregister.com/ai-and-ml/2026/12/04/hpe-hybrid-cloud-biz-burns-through-quarterly-ai-budget-in-a-month/5314206"
+        }
+      ]
+    },
+    {
+      "headline": "New tools keep AI agents in check.",
+      "body": "AWS previewed Greenlight, which drafts rules for agents, verifies them with automated reasoning and enforces them outside the agent. Uber's AutoClean used agents, with human review, to remove 16,000 stale feature flags and a million lines of code.",
+      "sources": [
+        {
+          "name": "InfoQ",
+          "url": "https://www.infoq.com/news/2026/12/aws-greenlight-agents/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+        },
+        {
+          "name": "InfoQ",
+          "url": "https://www.infoq.com/news/2026/12/uber-autoclean-flag-cleanup/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+        }
+      ]
+    }
+  ]
+}
