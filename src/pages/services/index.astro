@@ -50,6 +50,26 @@ const performanceMail = mailto(
   ].join('\n'),
 );
 
+const auditMail = mailto(
+  'Inquiry: website audit',
+  [
+    'Hello Jacopo,',
+    '',
+    'I would like an audit of my website and would appreciate a quote.',
+    '',
+    'Website address: ',
+    'Approximate number of pages: ',
+    'Platform the site is built on (if known): ',
+    'What concerns me most (security, speed, Google ranking, AI visibility, accessibility): ',
+    'Preferred timeframe: ',
+    '',
+    'Anything else you should know: ',
+    '',
+    'Kind regards,',
+    '',
+  ].join('\n'),
+);
+
 const generalMail = mailto(
   'Inquiry: website services',
   ['Hello Jacopo,', '', 'I am interested in your website services.', '', 'Website address: ', 'What I would like to achieve: ', '', 'Kind regards,', ''].join('\n'),
@@ -115,11 +135,20 @@ const perfAreas = [
   },
 ];
 
+const auditAreas = [
+  { title: 'Security', text: 'Outdated software and plugins, HTTPS and certificate, security headers, exposed login pages and files that should not be public.' },
+  { title: 'Speed', text: 'Core Web Vitals on mobile and desktop, page weight, images, scripts and fonts, and the slowest pages of the site.' },
+  { title: 'Search engines', text: 'Indexing, titles and descriptions, headings, sitemap, robots.txt, redirects, broken links and structured data.' },
+  { title: 'AI assistants', text: 'Whether ChatGPT, Claude, Perplexity and Gemini can read the content, the policy for AI crawlers, and llms.txt.' },
+  { title: 'Accessibility', text: 'Contrast, text alternatives for images, keyboard navigation and form labels, checked against WCAG 2.2.' },
+  { title: 'Mobile and content', text: 'Layout on phones and tablets, outdated or duplicate pages, missing contact details and privacy information.' },
+];
+
 const steps = [
   { n: '01', title: 'Your message', text: 'You send the pre-filled e-mail with your website address and a few details.' },
   { n: '02', title: 'Review and quote', text: 'I look at the site, measure what can be measured, and reply with a written proposal and a fixed quote.' },
-  { n: '03', title: 'The work', text: 'I carry out the agreed work on a copy of the site. Nothing changes on the live site until you approve it.' },
-  { n: '04', title: 'Handover', text: 'The new version goes live, with a short report of what was changed and the measurements before and after.' },
+  { n: '03', title: 'The work', text: 'I carry out the agreed work. Changes are made on a copy of the site, and nothing changes on the live site until you approve it.' },
+  { n: '04', title: 'Handover', text: 'You receive the audit report, or the new version goes live with a short report of what was changed and the measurements before and after.' },
 ];
 ---
 <SiteLayout
@@ -131,10 +160,11 @@ const steps = [
       <span class="label">Services</span>
       <h1>Faster, safer websites.</h1>
       <div class="pg-intro">
-        <p>Two services for owners of existing websites: moving a site off WordPress, and making a site faster and easier to find on Google and in AI assistants. Every job is quoted individually after a first look at the site.</p>
+        <p>Three services for owners of existing websites: moving a site off WordPress, making a site faster and easier to find on Google and in AI assistants, and a full audit for those who first want to know where their site stands. Every job is quoted individually after a first look at the site.</p>
         <nav class="sv-jump" aria-label="Services">
           <a class="pill" href="#wordpress-migration">WordPress migration</a>
           <a class="pill" href="#performance-seo">Performance, SEO and AI visibility</a>
+          <a class="pill" href="#website-audit">Website audit</a>
         </nav>
       </div>
     </div>
@@ -193,7 +223,31 @@ const steps = [
     </div>
   </section>
 
-  <section>
+  <section class="sv-service sv-gap" id="website-audit">
+    <div class="wrap">
+      <div class="section-head"><h2>Website audit</h2><span class="label">03</span></div>
+      <p class="sv-lead">A complete check of an existing website, delivered as a written report: what works, what is at risk, and what to fix first.</p>
+      <p class="sv-text">The audit changes nothing on the site. Every finding comes with the page where it occurs, why it matters and how to fix it, ranked by urgency, so you can act on it yourself, pass it to your current developer, or ask me to carry out the fixes.</p>
+
+      <div class="sv-grid sv-grid-3">
+        {auditAreas.map((a) => (
+          <div class="sv-cell">
+            <h4>{a.title}</h4>
+            <p>{a.text}</p>
+          </div>
+        ))}
+      </div>
+
+      <p class="sv-text">The report is a PDF in plain language, with a short summary for decision makers and the technical details for whoever does the work. The scope depends on the size of the site, from the home page and a few key pages to a few hundred pages.</p>
+
+      <div class="sv-cta">
+        <a class="pill" href={auditMail}>Ask for a quote &rarr;</a>
+        <span class="label">Opens a pre-written e-mail to {mail}</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="on-dark sv-gap">
     <div class="wrap">
       <div class="section-head"><h2>How it works</h2></div>
       <ol class="sv-steps">
@@ -211,7 +265,7 @@ const steps = [
   <section class="sv-end">
     <div class="wrap">
       <span class="label">Not sure which one you need?</span>
-      <p class="sv-lead">Send me the address of your website and I will tell you what I would change first.</p>
+      <p class="sv-lead">Start with the audit, or send me the address of your website and I will tell you what I would change first.</p>
       <div class="sv-cta">
         <a class="pill" href={generalMail}>{mail}</a>
         <a class="pill" href={`${P}/contact/`}>Contact form</a>
@@ -223,7 +277,9 @@ const steps = [
 <style>
   .sv-jump { margin-top: 36px; display: flex; gap: 12px; flex-wrap: wrap; }
   .sv-service { scroll-margin-top: 80px; }
-  .sv-dark { margin-top: var(--section-gap); }
+  .sv-dark, .sv-gap { margin-top: var(--section-gap); }
+  .on-dark .sv-steps li { border-color: var(--inverse-border); }
+  .on-dark .sv-steps p { color: var(--inverse-muted); }
   .sv-lead { max-width: 30ch; font-size: clamp(24px, 3vw, 34px); font-weight: 300; line-height: 1.25; letter-spacing: -0.01em; }
   .sv-h3 { margin-top: 80px; font-size: 22px; font-weight: 400; }
   .sv-text { margin-top: 24px; max-width: 62ch; font-size: var(--text-body); line-height: 1.55; color: var(--text-soft); }
@@ -250,7 +306,7 @@ const steps = [
   .sv-steps h3 { margin-top: 14px; font-size: 22px; font-weight: 400; }
   .sv-steps p { margin-top: 12px; color: var(--text-soft); font-size: 16px; line-height: 1.5; }
 
-  .sv-end { padding-bottom: var(--section-gap); }
+  .sv-end { padding-top: var(--section-gap); padding-bottom: var(--section-gap); }
   .sv-end .sv-lead { margin-top: 24px; }
 
   @media (max-width: 900px) {
