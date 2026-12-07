@@ -102,7 +102,7 @@ const here = Astro.url.pathname;
       document.querySelectorAll('main a[href^="/"]').forEach(function (a) {
         var h = a.getAttribute('href');
         if (h.indexOf(P + '/') === 0 || /\.(xml|txt|json)$/.test(h)) return;
-        if (/^\/(blog|portfolio|orchestra-instruments|store|about|contact|ai-digest)(\/|$)/.test(h)) a.setAttribute('href', P + h);
+        if (/^\/(blog|portfolio|orchestra-instruments|store|services|about|contact|ai-digest)(\/|$)/.test(h)) a.setAttribute('href', P + h);
       });
     </script>
   )}

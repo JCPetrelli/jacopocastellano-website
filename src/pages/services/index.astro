@@ -1,0 +1,262 @@
+---
+// Services: WordPress migration + performance/SEO/AI visibility.
+// No prices by design: every job is quoted after a look at the site.
+// Each "Ask for a quote" button opens a pre-written e-mail to studio@.
+import SiteLayout from '../../layouts/redesign/SiteLayout.astro';
+import { P } from '../../layouts/redesign/paths';
+
+const mail = 'studio@jacopocastellano.com';
+const mailto = (subject: string, body: string) =>
+  `mailto:${mail}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+
+const migrationMail = mailto(
+  'Inquiry: moving my website off WordPress',
+  [
+    'Hello Jacopo,',
+    '',
+    'I would like to move my website away from WordPress and would appreciate a quote.',
+    '',
+    'Website address: ',
+    'Approximate number of pages or posts: ',
+    'Features in use (blog, shop, contact forms, bookings, several languages, members area): ',
+    'Who updates the content, and how often: ',
+    'Current hosting provider: ',
+    'Preferred timeframe: ',
+    '',
+    'Anything else you should know: ',
+    '',
+    'Kind regards,',
+    '',
+  ].join('\n'),
+);
+
+const performanceMail = mailto(
+  'Inquiry: website performance, SEO and AI visibility',
+  [
+    'Hello Jacopo,',
+    '',
+    'I would like my website to load faster and be easier to find on Google and in AI assistants, and would appreciate a quote.',
+    '',
+    'Website address: ',
+    'Platform the site is built on (if known): ',
+    'Main goal (speed, Google ranking, visibility in ChatGPT / Perplexity / Gemini, all of these): ',
+    'Do you have access to Google Search Console or Google Analytics? ',
+    'Preferred timeframe: ',
+    '',
+    'Anything else you should know: ',
+    '',
+    'Kind regards,',
+    '',
+  ].join('\n'),
+);
+
+const generalMail = mailto(
+  'Inquiry: website services',
+  ['Hello Jacopo,', '', 'I am interested in your website services.', '', 'Website address: ', 'What I would like to achieve: ', '', 'Kind regards,', ''].join('\n'),
+);
+
+const wpReasons = [
+  {
+    title: 'A large attack surface',
+    text: 'Most WordPress sites depend on many third-party plugins, each maintained by a different developer. Patchstack counted 7,966 new security vulnerabilities in the WordPress ecosystem in 2024, 96% of them in plugins, and a third of them were made public before a fix existed.',
+    source: { label: 'Patchstack, State of WordPress Security 2025', href: 'https://patchstack.com/whitepaper/state-of-wordpress-security-in-2025/' },
+  },
+  {
+    title: 'Risk in the supply chain',
+    text: 'In June 2024, attackers took over the accounts of several plugin developers on WordPress.org and pushed updates that silently created administrator accounts on the sites that installed them. Sites that updated promptly, as recommended, were the ones affected.',
+    source: { label: 'Wordfence, June 2024', href: 'https://www.wordfence.com/blog/2024/06/supply-chain-attack-on-wordpress-org-plugins-leads-to-5-maliciously-compromised-wordpress-plugins/' },
+  },
+  {
+    title: 'Continuous maintenance',
+    text: 'A WordPress site runs code on the server for every visit and needs regular updates to the core, the theme, the plugins and PHP. When updates stop, the site becomes exposed. A static site has no database and no admin login to attack.',
+  },
+  {
+    title: 'Uncertain governance',
+    text: 'In 2024 a public dispute between Automattic and the hosting company WP Engine led WordPress.org to block WP Engine from its update servers and to take over a widely used plugin. For many owners it showed how much their site depends on decisions outside their control.',
+  },
+];
+
+const wpIncluded = [
+  'All pages, posts, images and documents moved to the new site',
+  'Same web addresses, or permanent redirects from the old ones, so search rankings and shared links keep working',
+  'A design that matches the current site, or a refreshed one if you prefer',
+  'Contact forms, galleries, video and multiple languages rebuilt without plugins',
+  'A simple way to update content yourself, or updates handled for you',
+  'Hosting on fast, low-cost static hosting with HTTPS, and your domain and e-mail left as they are',
+  'Google Search Console and Analytics checked after the switch',
+];
+
+const perfAreas = [
+  {
+    title: 'Speed',
+    items: [
+      'Core Web Vitals measured on real pages: loading (LCP), responsiveness (INP) and layout stability (CLS)',
+      'Images resized and converted to modern formats, loaded only when needed',
+      'Unused scripts, fonts and trackers removed; caching and compression set correctly',
+    ],
+  },
+  {
+    title: 'Search engines',
+    items: [
+      'Titles, descriptions, headings and canonical addresses reviewed page by page',
+      'Sitemap, robots.txt, redirects and broken links fixed',
+      'Structured data (schema.org) so Google can show rich results',
+      'Google Search Console and Google Analytics set up or repaired',
+    ],
+  },
+  {
+    title: 'AI assistants',
+    items: [
+      'Content that ChatGPT, Claude, Perplexity and Gemini can read without running scripts',
+      'An llms.txt file: a plain-text map of the site for AI tools',
+      'A clear policy for AI crawlers (GPTBot, ClaudeBot, PerplexityBot and others) in robots.txt',
+      'Social share cards so links look right on LinkedIn, WhatsApp and X',
+    ],
+  },
+];
+
+const steps = [
+  { n: '01', title: 'Your message', text: 'You send the pre-filled e-mail with your website address and a few details.' },
+  { n: '02', title: 'Review and quote', text: 'I look at the site, measure what can be measured, and reply with a written proposal and a fixed quote.' },
+  { n: '03', title: 'The work', text: 'I carry out the agreed work on a copy of the site. Nothing changes on the live site until you approve it.' },
+  { n: '04', title: 'Handover', text: 'The new version goes live, with a short report of what was changed and the measurements before and after.' },
+];
+---
+<SiteLayout
+  title="Services"
+  description="Website services by Jacopo Castellano: moving websites off WordPress to a faster, safer platform, and improving speed, SEO and visibility in Google and AI assistants."
+>
+  <section class="pg-hero">
+    <div class="wrap">
+      <span class="label">Services</span>
+      <h1>Faster, safer websites.</h1>
+      <div class="pg-intro">
+        <p>Two services for owners of existing websites: moving a site off WordPress, and making a site faster and easier to find on Google and in AI assistants. Every job is quoted individually after a first look at the site.</p>
+        <nav class="sv-jump" aria-label="Services">
+          <a class="pill" href="#wordpress-migration">WordPress migration</a>
+          <a class="pill" href="#performance-seo">Performance, SEO and AI visibility</a>
+        </nav>
+      </div>
+    </div>
+  </section>
+
+  <section class="sv-service" id="wordpress-migration">
+    <div class="wrap">
+      <div class="section-head"><h2>Moving off WordPress</h2><span class="label">01</span></div>
+      <p class="sv-lead">I rebuild WordPress websites as fast static sites, with the same content and addresses, and without the database, plugins and admin login that need constant updating and protection.</p>
+
+      <h3 class="sv-h3">Why move</h3>
+      <p class="sv-text">WordPress runs a large share of the web, which also makes it the most common target for automated attacks. The WordPress core is well maintained; most of the risk comes from plugins, themes and missed updates.</p>
+      <div class="sv-grid">
+        {wpReasons.map((r) => (
+          <div class="sv-cell">
+            <h4>{r.title}</h4>
+            <p>{r.text}</p>
+            {r.source && <a class="sv-src" href={r.source.href} target="_blank" rel="noopener">Source: {r.source.label}</a>}
+          </div>
+        ))}
+      </div>
+
+      <h3 class="sv-h3">What is included</h3>
+      <ul class="sv-list">
+        {wpIncluded.map((i) => <li>{i}</li>)}
+      </ul>
+
+      <div class="sv-cta">
+        <a class="pill" href={migrationMail}>Ask for a quote &rarr;</a>
+        <span class="label">Opens a pre-written e-mail to {mail}</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="on-dark sv-service sv-dark" id="performance-seo">
+    <div class="wrap">
+      <div class="section-head"><h2>Performance, SEO and AI visibility</h2><span class="label">02</span></div>
+      <p class="sv-lead">A technical review and repair of an existing website, on any platform, so that it loads quickly, ranks properly on Google, and can be read and cited by AI assistants such as ChatGPT, Claude, Perplexity and Gemini.</p>
+      <p class="sv-text">More people now ask an AI assistant instead of searching. Those tools read websites the way search engines do, and they skip pages that are slow, hidden behind scripts or missing basic information.</p>
+
+      <div class="sv-grid sv-grid-3">
+        {perfAreas.map((a) => (
+          <div class="sv-cell">
+            <h4>{a.title}</h4>
+            <ul>{a.items.map((i) => <li>{i}</li>)}</ul>
+          </div>
+        ))}
+      </div>
+
+      <p class="sv-text">You receive a report with the measurements before and after, the list of changes made, and the points that need your decision.</p>
+
+      <div class="sv-cta">
+        <a class="pill" href={performanceMail}>Ask for a quote &rarr;</a>
+        <span class="label">Opens a pre-written e-mail to {mail}</span>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="section-head"><h2>How it works</h2></div>
+      <ol class="sv-steps">
+        {steps.map((s) => (
+          <li>
+            <span class="label">{s.n}</span>
+            <h3>{s.title}</h3>
+            <p>{s.text}</p>
+          </li>
+        ))}
+      </ol>
+    </div>
+  </section>
+
+  <section class="sv-end">
+    <div class="wrap">
+      <span class="label">Not sure which one you need?</span>
+      <p class="sv-lead">Send me the address of your website and I will tell you what I would change first.</p>
+      <div class="sv-cta">
+        <a class="pill" href={generalMail}>{mail}</a>
+        <a class="pill" href={`${P}/contact/`}>Contact form</a>
+      </div>
+    </div>
+  </section>
+</SiteLayout>
+
+<style>
+  .sv-jump { margin-top: 36px; display: flex; gap: 12px; flex-wrap: wrap; }
+  .sv-service { scroll-margin-top: 80px; }
+  .sv-dark { margin-top: var(--section-gap); }
+  .sv-lead { max-width: 30ch; font-size: clamp(24px, 3vw, 34px); font-weight: 300; line-height: 1.25; letter-spacing: -0.01em; }
+  .sv-h3 { margin-top: 80px; font-size: 22px; font-weight: 400; }
+  .sv-text { margin-top: 24px; max-width: 62ch; font-size: var(--text-body); line-height: 1.55; color: var(--text-soft); }
+  .on-dark .sv-text { color: var(--inverse-muted); }
+
+  .sv-grid { margin-top: 48px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 40px 48px; }
+  .sv-grid-3 { grid-template-columns: repeat(3, 1fr); margin-bottom: 48px; }
+  .sv-cell { border-top: 1px solid var(--hairline); padding-top: 24px; }
+  .on-dark .sv-cell { border-color: var(--inverse-border); }
+  .sv-cell h4 { font-size: 20px; font-weight: 400; }
+  .sv-cell p, .sv-cell li { margin-top: 12px; font-size: 16px; line-height: 1.55; color: var(--text-soft); }
+  .on-dark .sv-cell p, .on-dark .sv-cell li { color: var(--inverse-muted); }
+  .sv-cell ul { list-style: none; padding: 0; }
+  .sv-src { display: inline-block; margin-top: 14px; font-size: 13px; color: var(--muted); border-bottom: 1px solid var(--hairline); }
+
+  .sv-list { margin-top: 32px; list-style: none; padding: 0; max-width: 72ch; }
+  .sv-list li { padding: 14px 0; border-top: 1px solid var(--hairline); font-size: 16px; line-height: 1.55; }
+  .sv-list li:last-child { border-bottom: 1px solid var(--hairline); }
+
+  .sv-cta { margin-top: 56px; display: flex; gap: 16px 20px; align-items: center; flex-wrap: wrap; }
+
+  .sv-steps { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; }
+  .sv-steps li { border-top: 1px solid var(--hairline); padding-top: 24px; }
+  .sv-steps h3 { margin-top: 14px; font-size: 22px; font-weight: 400; }
+  .sv-steps p { margin-top: 12px; color: var(--text-soft); font-size: 16px; line-height: 1.5; }
+
+  .sv-end { padding-bottom: var(--section-gap); }
+  .sv-end .sv-lead { margin-top: 24px; }
+
+  @media (max-width: 900px) {
+    .sv-grid-3, .sv-steps { grid-template-columns: 1fr 1fr; }
+  }
+  @media (max-width: 620px) {
+    .sv-grid, .sv-grid-3, .sv-steps { grid-template-columns: 1fr; }
+  }
+</style>

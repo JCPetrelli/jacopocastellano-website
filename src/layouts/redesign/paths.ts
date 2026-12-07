@@ -6,6 +6,7 @@ export const nav = [
   { href: `${P}/portfolio/`, label: 'Work' },
   { href: `${P}/blog/`, label: 'Writing' },
   { href: `${P}/ai-digest/`, label: 'AI Digest' },
+  { href: `${P}/services/`, label: 'Services' },
   { href: `${P}/store/`, label: 'Store' },
   { href: `${P}/about/`, label: 'About' },
   { href: `${P}/contact/`, label: 'Contact' },
