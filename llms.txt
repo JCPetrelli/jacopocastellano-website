@@ -13,6 +13,7 @@
 - [Store](https://jacopocastellano.com/store/): 3D model packs and animation packs.
 
 ## Blog
+- [AI Weekly Digest: The Top 10 Things to Know This Week (Week of November 30, 2026)](https://jacopocastellano.com/blog/ai-weekly-digest-week-of-2026-11-30/): AI-found weaknesses in internet cryptography, Jensen Huang's Senate testimony, AI-assisted hacks on governments, new open models and the rest of the week's biggest AI stories.
 - [AI Weekly Digest: The Top 10 Things to Know This Week (Week of November 23, 2026)](https://jacopocastellano.com/blog/ai-weekly-digest-week-of-2026-11-23/): Jensen Huang's return to Nvidia, AI agents approving code, AI math proofs, orbital data centers and the rest of the week's biggest AI stories.
 - [The two-minute rule needs an update for AI agents](https://jacopocastellano.com/blog/two-minute-rule-ai-agents/): GTD says do anything under two minutes now. With agents most tasks start that fast, so the rule needs a review step and a fixed slot for it.
 - [AI Weekly Digest: The Top 10 Things to Know This Week (Week of November 16, 2026)](https://jacopocastellano.com/blog/ai-weekly-digest-week-of-2026-11-16/): Nvidia's first week without Jensen Huang, Anthropic's record IPO, California suing OpenAI over runaway agents, GPT-6.2 and a Claude-assisted Riemann proof.
