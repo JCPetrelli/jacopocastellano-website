@@ -1,6 +1,7 @@
 ---
-// Services: WordPress migration + performance/SEO/AI visibility.
-// No prices by design: every job is quoted after a look at the site.
+// Services: new websites, care plan, WordPress migration, performance/SEO/AI
+// visibility, website audit (EUR 29 fixed) and video editing.
+// Everything but the audit is quoted after a first look at the project.
 // Each "Ask for a quote" button opens a pre-written e-mail to studio@.
 import SiteLayout from '../../layouts/redesign/SiteLayout.astro';
 import { P } from '../../layouts/redesign/paths';
@@ -8,6 +9,69 @@ import { P } from '../../layouts/redesign/paths';
 const mail = 'studio@jacopocastellano.com';
 const mailto = (subject: string, body: string) =>
   `mailto:${mail}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+
+const newSiteMail = mailto(
+  'Inquiry: a new website',
+  [
+    'Hello Jacopo,',
+    '',
+    'I would like a new website and would appreciate a quote.',
+    '',
+    'Business, project or person the site is for: ',
+    'Pages or sections I have in mind: ',
+    'Languages: ',
+    'Features (gallery, video, events, menu, blog, contact form, bookings): ',
+    'Do you already have a domain or e-mail address? ',
+    'Websites I like (links): ',
+    'Preferred timeframe: ',
+    '',
+    'Anything else you should know: ',
+    '',
+    'Kind regards,',
+    '',
+  ].join('\n'),
+);
+
+const careMail = mailto(
+  'Inquiry: website care plan',
+  [
+    'Hello Jacopo,',
+    '',
+    'I would like a monthly care plan for my website and would appreciate a quote.',
+    '',
+    'Website address: ',
+    'Platform the site is built on (if known): ',
+    'How often the content changes, and what kind of changes: ',
+    'Current hosting provider: ',
+    '',
+    'Anything else you should know: ',
+    '',
+    'Kind regards,',
+    '',
+  ].join('\n'),
+);
+
+const videoMail = mailto(
+  'Inquiry: video editing',
+  [
+    'Hello Jacopo,',
+    '',
+    'I would like a video edited and would appreciate a quote.',
+    '',
+    'What the video is for (Reel, TikTok, Short, YouTube, website, sponsor): ',
+    'Approximate length of the final video: ',
+    'Amount of footage and how it was filmed (phone, camera, drone): ',
+    'Formats needed (9:16, 16:9, 1:1): ',
+    'Subtitles, and in which languages: ',
+    'Examples of videos I like (links): ',
+    'Deadline: ',
+    '',
+    'Anything else you should know: ',
+    '',
+    'Kind regards,',
+    '',
+  ].join('\n'),
+);
 
 const migrationMail = mailto(
   'Inquiry: moving my website off WordPress',
@@ -76,8 +140,82 @@ const auditMail = mailto(
 
 const generalMail = mailto(
   'Inquiry: website services',
-  ['Hello Jacopo,', '', 'I am interested in your website services.', '', 'Website address: ', 'What I would like to achieve: ', '', 'Kind regards,', ''].join('\n'),
+  ['Hello Jacopo,', '', 'I am interested in your services.', '', 'Website address (if any): ', 'What I would like to achieve: ', '', 'Kind regards,', ''].join('\n'),
 );
+
+const newSiteIncluded = [
+  'A design made for your content, starting from websites and references you like',
+  'The pages you need: gallery, video, events, menu, blog or shop links',
+  'One or more languages (English, Italian, German, Polish and others), set up so Google shows each visitor the right one',
+  'Contact form, and call, map and WhatsApp buttons that work on phones',
+  'Google Search Console, Google Analytics, sitemap and structured data set up from the first day',
+  'Readable by AI assistants such as ChatGPT, Claude, Perplexity and Gemini, with an llms.txt file and a clear AI crawler policy',
+  'Fast, low-cost static hosting with HTTPS; your domain and e-mail set up or kept as they are',
+  'A simple way to update content yourself, or updates handled for you with the care plan',
+];
+
+const recentSites = [
+  { label: 'cerkiewtorun.pl', href: 'https://cerkiewtorun.pl' },
+  { label: 'concertprograms.eu', href: 'https://concertprograms.eu' },
+  { label: 'leonardocastellano.com', href: 'https://leonardocastellano.com' },
+  { label: 'fattidisangue.it', href: 'https://fattidisangue.it' },
+];
+
+const careAreas = [
+  {
+    title: 'Hosting and safety',
+    items: [
+      'Hosting, HTTPS certificate and domain renewal checked',
+      'The site monitored around the clock, with an alert if it goes down',
+      'Software and security settings kept up to date',
+      'Backups of the site and its content',
+    ],
+  },
+  {
+    title: 'Changes',
+    items: [
+      'Small changes sent by e-mail: text, images, opening hours, events, new pages',
+      'A set number of changes each month, without a new quote each time',
+      'A reply within two working days',
+    ],
+  },
+  {
+    title: 'Monthly report',
+    items: [
+      'Visitors, most-read pages and where people come from',
+      'The Google searches that show your site, and visits from AI assistants',
+      'Broken links and loading speed checked',
+      'A full website audit once a year',
+    ],
+  },
+];
+
+const videoAreas = [
+  {
+    title: 'Editing',
+    items: [
+      'Cut to the music and the story, in vertical 9:16 for Reels, TikTok and Shorts',
+      'Extra 16:9 or 1:1 versions for YouTube, websites and ads',
+      'Colour correction, titles, logo and sponsor elements',
+    ],
+  },
+  {
+    title: 'Sound and subtitles',
+    items: [
+      'Audio cleaned and levelled, music placed in sync with the picture',
+      'Licensed or royalty-free music when needed',
+      'Subtitles in one or more languages, on the picture or as separate files',
+    ],
+  },
+  {
+    title: 'Review and delivery',
+    items: [
+      'Each version on a private review page, with comments and drawings on exact frames',
+      'Numbered versions, so every note is applied to the right cut',
+      'Final files in the sizes and formats each platform needs',
+    ],
+  },
+];
 
 const wpReasons = [
   {
@@ -149,28 +287,31 @@ const auditAreas = [
 ];
 
 const overview = [
-  { id: 'wordpress-migration', n: '01', title: 'Moving off WordPress', text: 'Your site rebuilt as a fast static site, with the same content and addresses, and nothing left to patch.', price: 'Quote on request' },
-  { id: 'performance-seo', n: '02', title: 'Performance, SEO and AI visibility', text: 'A faster site that ranks properly on Google and can be read and cited by AI assistants.', price: 'Quote on request' },
-  { id: 'website-audit', n: '03', title: 'Website audit', text: 'A written report on security, speed, search, AI visibility and accessibility, with what to fix first.', price: '€29, fixed price' },
+  { id: 'new-website', n: '01', title: 'New website', text: 'A fast website for a business, an artist or an association, in one or more languages, with nothing to patch.', price: 'Quote on request' },
+  { id: 'care-plan', n: '02', title: 'Website care plan', text: 'Hosting, small changes, monitoring and a monthly report, for one fixed monthly fee.', price: 'Monthly fee' },
+  { id: 'wordpress-migration', n: '03', title: 'Moving off WordPress', text: 'Your site rebuilt as a fast static site, with the same content and addresses, and nothing left to patch.', price: 'Quote on request' },
+  { id: 'performance-seo', n: '04', title: 'Performance, SEO and AI visibility', text: 'A faster site that ranks properly on Google and can be read and cited by AI assistants.', price: 'Quote on request' },
+  { id: 'website-audit', n: '05', title: 'Website audit', text: 'A written report on security, speed, search, AI visibility and accessibility, with what to fix first.', price: '€29, fixed price' },
+  { id: 'video-editing', n: '06', title: 'Video editing', text: 'Reels, Shorts and clips edited from your footage, with subtitles and a private review page.', price: 'Quote on request' },
 ];
 
 const steps = [
-  { n: '01', title: 'Your message', text: 'You send the pre-filled e-mail with your website address and a few details.' },
-  { n: '02', title: 'Review and quote', text: 'I look at the site, measure what can be measured, and reply with a written proposal and a fixed quote. The audit has a fixed price, so you receive an invoice instead.' },
-  { n: '03', title: 'The work', text: 'I carry out the agreed work. Changes are made on a copy of the site, and nothing changes on the live site until you approve it.' },
-  { n: '04', title: 'Handover', text: 'You receive the audit report, or the new version goes live with a short report of what was changed and the measurements before and after.' },
+  { n: '01', title: 'Your message', text: 'You send the pre-filled e-mail with your website address or a short description of the project.' },
+  { n: '02', title: 'Review and quote', text: 'I look at the site or the footage and reply with a written proposal and a fixed quote. The audit has a fixed price, so you receive an invoice instead.' },
+  { n: '03', title: 'The work', text: 'I carry out the agreed work. Website changes are made on a copy, and nothing changes on the live site until you approve it. Videos arrive version by version on a private review page.' },
+  { n: '04', title: 'Handover', text: 'The site goes live with a short report of what was done, you receive the audit report, or the final video files are delivered. With the care plan, the monthly reports follow.' },
 ];
 ---
 <SiteLayout
   title="Services"
-  description="Website services by Jacopo Castellano: moving websites off WordPress to a faster, safer platform, and improving speed, SEO and visibility in Google and AI assistants."
+  description="Services by Jacopo Castellano: new websites, a monthly website care plan, moving sites off WordPress, speed, SEO and AI visibility, website audits, and video editing for social media."
 >
   <section class="pg-hero">
     <div class="wrap">
       <span class="label">Services</span>
-      <h1>Faster, safer websites.</h1>
+      <h1>Websites and video.</h1>
       <div class="pg-intro">
-        <p>Three services for owners of existing websites: moving a site off WordPress, making a site faster and easier to find on Google and in AI assistants, and a fixed-price audit for those who first want to know where their site stands. Migration and performance work are quoted individually after a first look at the site.</p>
+        <p>New websites and a monthly plan to look after them; moving a site off WordPress, making it faster and easier to find on Google and in AI assistants, and a fixed-price audit for those who first want to know where their site stands; and video editing for social media. Everything except the audit is quoted individually after a first look at the project.</p>
       </div>
       <nav class="sv-boxes" aria-label="Services">
         {overview.map((o) => (
@@ -185,9 +326,53 @@ const steps = [
     </div>
   </section>
 
-  <section class="sv-service" id="wordpress-migration">
+  <section class="sv-service" id="new-website">
     <div class="wrap">
-      <div class="section-head"><h2>Moving off WordPress</h2><span class="label">01</span></div>
+      <div class="section-head"><h2>New website</h2><span class="label">01</span></div>
+      <p class="sv-lead">A new website for a business, an artist or an association: fast, in one or more languages, and with nothing to patch.</p>
+      <p class="sv-text">I design and build static websites, from scratch or from the material you already have. They load quickly, cost little to host, and have no database, plugins or admin login that need constant updates and protection.</p>
+
+      <h3 class="sv-h3">What is included</h3>
+      <ul class="sv-list">
+        {newSiteIncluded.map((i) => <li>{i}</li>)}
+      </ul>
+
+      <p class="sv-text">Recent sites: {recentSites.map((r, i) => (<>{i > 0 && ', '}<a class="sv-link" href={r.href} target="_blank" rel="noopener">{r.label}</a></>))}.</p>
+
+      <div class="sv-cta">
+        <a class="pill" href={newSiteMail}>Ask for a quote &rarr;</a>
+        <span class="label">Opens a pre-written e-mail to {mail}</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="on-dark sv-service sv-dark" id="care-plan">
+    <div class="wrap">
+      <div class="section-head"><h2>Website care plan</h2><span class="label">02</span></div>
+      <p class="sv-lead">Your website looked after every month: hosting, small changes, checks and a short report, for one fixed monthly fee.</p>
+      <p class="sv-text">For sites I build or move, and for existing static sites. Problems are found before visitors notice them, and small changes do not need a new quote each time.</p>
+
+      <div class="sv-grid sv-grid-3">
+        {careAreas.map((a) => (
+          <div class="sv-cell">
+            <h4>{a.title}</h4>
+            <ul>{a.items.map((i) => <li>{i}</li>)}</ul>
+          </div>
+        ))}
+      </div>
+
+      <p class="sv-text">The monthly fee depends on the size of the site and how often it changes. You can stop the plan at the end of any month, and the site and its files stay yours.</p>
+
+      <div class="sv-cta">
+        <a class="pill" href={careMail}>Ask for a quote &rarr;</a>
+        <span class="label">Opens a pre-written e-mail to {mail}</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="sv-service sv-gap" id="wordpress-migration">
+    <div class="wrap">
+      <div class="section-head"><h2>Moving off WordPress</h2><span class="label">03</span></div>
       <p class="sv-lead">I rebuild WordPress websites as fast static sites, with the same content and addresses, and without the database, plugins and admin login that need constant updating and protection.</p>
 
       <h3 class="sv-h3">Why move</h3>
@@ -216,7 +401,7 @@ const steps = [
 
   <section class="on-dark sv-service sv-dark" id="performance-seo">
     <div class="wrap">
-      <div class="section-head"><h2>Performance, SEO and AI visibility</h2><span class="label">02</span></div>
+      <div class="section-head"><h2>Performance, SEO and AI visibility</h2><span class="label">04</span></div>
       <p class="sv-lead">A technical review and repair of an existing website, on any platform, so that it loads quickly, ranks properly on Google, and can be read and cited by AI assistants such as ChatGPT, Claude, Perplexity and Gemini.</p>
       <p class="sv-text">More people now ask an AI assistant instead of searching. Those tools read websites the way search engines do, and they skip pages that are slow, hidden behind scripts or missing basic information.</p>
 
@@ -240,7 +425,7 @@ const steps = [
 
   <section class="sv-service sv-gap" id="website-audit">
     <div class="wrap">
-      <div class="section-head"><h2>Website audit</h2><span class="label">03</span></div>
+      <div class="section-head"><h2>Website audit</h2><span class="label">05</span></div>
       <p class="sv-lead">A complete check of an existing website, delivered as a written report: what works, what is at risk, and what to fix first.</p>
       <p class="sv-text">The audit changes nothing on the site. Every finding comes with the page where it occurs, why it matters and how to fix it, ranked by urgency, so you can act on it yourself, pass it to your current developer, or ask me to carry out the fixes.</p>
 
@@ -264,7 +449,29 @@ const steps = [
     </div>
   </section>
 
-  <section class="on-dark sv-gap">
+  <section class="on-dark sv-service sv-dark" id="video-editing">
+    <div class="wrap">
+      <div class="section-head"><h2>Video editing</h2><span class="label">06</span></div>
+      <p class="sv-lead">Short videos edited for social media and the web: Reels, Shorts and clips, in the formats each platform needs.</p>
+      <p class="sv-text">You send the footage with a private upload link, no account needed. I edit it in DaVinci Resolve and put each version on a private review page, where you can leave comments on exact frames. I apply the notes and send the next version until you approve it.</p>
+
+      <div class="sv-grid sv-grid-3">
+        {videoAreas.map((a) => (
+          <div class="sv-cell">
+            <h4>{a.title}</h4>
+            <ul>{a.items.map((i) => <li>{i}</li>)}</ul>
+          </div>
+        ))}
+      </div>
+
+      <div class="sv-cta">
+        <a class="pill" href={videoMail}>Ask for a quote &rarr;</a>
+        <span class="label">Opens a pre-written e-mail to {mail}</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="sv-gap">
     <div class="wrap">
       <div class="section-head"><h2>How it works</h2></div>
       <ol class="sv-steps">
@@ -317,6 +524,8 @@ const steps = [
   .sv-cell p, .sv-cell li { margin-top: 12px; font-size: 16px; line-height: 1.55; color: var(--text-soft); }
   .on-dark .sv-cell p, .on-dark .sv-cell li { color: var(--inverse-muted); }
   .sv-cell ul { list-style: none; padding: 0; }
+  .sv-link { border-bottom: 1px solid var(--hairline); }
+  .sv-link:hover { border-color: currentColor; }
   .sv-src { display: inline-block; margin-top: 14px; font-size: 13px; color: var(--muted); border-bottom: 1px solid var(--hairline); }
 
   .sv-list { margin-top: 32px; list-style: none; padding: 0; max-width: 72ch; }
@@ -335,10 +544,9 @@ const steps = [
   .sv-end .sv-lead { margin-top: 24px; }
 
   @media (max-width: 900px) {
-    .sv-boxes { grid-template-columns: 1fr; }
-    .sv-grid-3, .sv-steps { grid-template-columns: 1fr 1fr; }
+    .sv-boxes, .sv-grid-3, .sv-steps { grid-template-columns: 1fr 1fr; }
   }
   @media (max-width: 620px) {
-    .sv-grid, .sv-grid-3, .sv-steps { grid-template-columns: 1fr; }
+    .sv-boxes, .sv-grid, .sv-grid-3, .sv-steps { grid-template-columns: 1fr; }
   }
 </style>
