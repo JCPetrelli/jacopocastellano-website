@@ -148,6 +148,12 @@ const auditAreas = [
   { title: 'Mobile and content', text: 'Layout on phones and tablets, outdated or duplicate pages, missing contact details and privacy information.' },
 ];
 
+const overview = [
+  { id: 'wordpress-migration', n: '01', title: 'Moving off WordPress', text: 'Your site rebuilt as a fast static site, with the same content and addresses, and nothing left to patch.', price: 'Quote on request' },
+  { id: 'performance-seo', n: '02', title: 'Performance, SEO and AI visibility', text: 'A faster site that ranks properly on Google and can be read and cited by AI assistants.', price: 'Quote on request' },
+  { id: 'website-audit', n: '03', title: 'Website audit', text: 'A written report on security, speed, search, AI visibility and accessibility, with what to fix first.', price: '€29, fixed price' },
+];
+
 const steps = [
   { n: '01', title: 'Your message', text: 'You send the pre-filled e-mail with your website address and a few details.' },
   { n: '02', title: 'Review and quote', text: 'I look at the site, measure what can be measured, and reply with a written proposal and a fixed quote. The audit has a fixed price, so you receive an invoice instead.' },
@@ -165,12 +171,17 @@ const steps = [
       <h1>Faster, safer websites.</h1>
       <div class="pg-intro">
         <p>Three services for owners of existing websites: moving a site off WordPress, making a site faster and easier to find on Google and in AI assistants, and a fixed-price audit for those who first want to know where their site stands. Migration and performance work are quoted individually after a first look at the site.</p>
-        <nav class="sv-jump" aria-label="Services">
-          <a class="pill" href="#wordpress-migration">WordPress migration</a>
-          <a class="pill" href="#performance-seo">Performance, SEO and AI visibility</a>
-          <a class="pill" href="#website-audit">Website audit</a>
-        </nav>
       </div>
+      <nav class="sv-boxes" aria-label="Services">
+        {overview.map((o) => (
+          <a class="sv-box" href={`#${o.id}`}>
+            <span class="label">{o.n}</span>
+            <h2>{o.title}</h2>
+            <p>{o.text}</p>
+            <span class="sv-box-foot"><span>{o.price}</span><span aria-hidden="true">&darr;</span></span>
+          </a>
+        ))}
+      </nav>
     </div>
   </section>
 
@@ -281,7 +292,14 @@ const steps = [
 </SiteLayout>
 
 <style>
-  .sv-jump { margin-top: 36px; display: flex; gap: 12px; flex-wrap: wrap; }
+  .sv-boxes { margin-top: clamp(56px, 7vw, 88px); display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .sv-box { display: flex; flex-direction: column; gap: 14px; padding: 28px 28px 24px; border: 1px solid var(--border); border-radius: 4px; transition: border-color 0.4s var(--ease), background-color 0.4s var(--ease); }
+  .sv-box:hover, .sv-box:focus-visible { border-color: currentColor; background: rgba(255, 255, 255, 0.04); }
+  .sv-box h2 { font-size: 24px; font-weight: 400; line-height: 1.2; letter-spacing: -0.01em; }
+  .sv-box p { font-size: 16px; line-height: 1.5; color: var(--text-soft); flex: 1; }
+  .sv-box-foot { margin-top: 10px; padding-top: 16px; border-top: 1px solid var(--hairline); display: flex; justify-content: space-between; font-size: 14px; }
+  .sv-box:hover .sv-box-foot span:last-child { transform: translateY(3px); }
+  .sv-box-foot span:last-child { transition: transform 0.4s var(--ease); }
   .sv-service { scroll-margin-top: 80px; }
   .sv-dark, .sv-gap { margin-top: var(--section-gap); }
   .on-dark .sv-steps li { border-color: var(--inverse-border); }
@@ -317,6 +335,7 @@ const steps = [
   .sv-end .sv-lead { margin-top: 24px; }
 
   @media (max-width: 900px) {
+    .sv-boxes { grid-template-columns: 1fr; }
     .sv-grid-3, .sv-steps { grid-template-columns: 1fr 1fr; }
   }
   @media (max-width: 620px) {
