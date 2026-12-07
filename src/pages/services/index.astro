@@ -51,17 +51,21 @@ const performanceMail = mailto(
 );
 
 const auditMail = mailto(
-  'Inquiry: website audit',
+  'Order: website audit',
   [
     'Hello Jacopo,',
     '',
-    'I would like an audit of my website and would appreciate a quote.',
+    'I would like to order the website audit (EUR 29).',
     '',
     'Website address: ',
     'Approximate number of pages: ',
     'Platform the site is built on (if known): ',
     'What concerns me most (security, speed, Google ranking, AI visibility, accessibility): ',
-    'Preferred timeframe: ',
+    '',
+    'Invoice details',
+    'Name or company: ',
+    'Address: ',
+    'VAT number (if any): ',
     '',
     'Anything else you should know: ',
     '',
@@ -146,7 +150,7 @@ const auditAreas = [
 
 const steps = [
   { n: '01', title: 'Your message', text: 'You send the pre-filled e-mail with your website address and a few details.' },
-  { n: '02', title: 'Review and quote', text: 'I look at the site, measure what can be measured, and reply with a written proposal and a fixed quote.' },
+  { n: '02', title: 'Review and quote', text: 'I look at the site, measure what can be measured, and reply with a written proposal and a fixed quote. The audit has a fixed price, so you receive an invoice instead.' },
   { n: '03', title: 'The work', text: 'I carry out the agreed work. Changes are made on a copy of the site, and nothing changes on the live site until you approve it.' },
   { n: '04', title: 'Handover', text: 'You receive the audit report, or the new version goes live with a short report of what was changed and the measurements before and after.' },
 ];
@@ -160,7 +164,7 @@ const steps = [
       <span class="label">Services</span>
       <h1>Faster, safer websites.</h1>
       <div class="pg-intro">
-        <p>Three services for owners of existing websites: moving a site off WordPress, making a site faster and easier to find on Google and in AI assistants, and a full audit for those who first want to know where their site stands. Every job is quoted individually after a first look at the site.</p>
+        <p>Three services for owners of existing websites: moving a site off WordPress, making a site faster and easier to find on Google and in AI assistants, and a fixed-price audit for those who first want to know where their site stands. Migration and performance work are quoted individually after a first look at the site.</p>
         <nav class="sv-jump" aria-label="Services">
           <a class="pill" href="#wordpress-migration">WordPress migration</a>
           <a class="pill" href="#performance-seo">Performance, SEO and AI visibility</a>
@@ -238,11 +242,13 @@ const steps = [
         ))}
       </div>
 
-      <p class="sv-text">The report is a PDF in plain language, with a short summary for decision makers and the technical details for whoever does the work. The scope depends on the size of the site, from the home page and a few key pages to a few hundred pages.</p>
+      <p class="sv-text">The report is a PDF in plain language, with a short summary for decision makers and the technical details for whoever does the work. It covers the whole site, whatever its size.</p>
+
+      <p class="sv-price">€29 <span class="label">Fixed price, whole site</span></p>
 
       <div class="sv-cta">
-        <a class="pill" href={auditMail}>Ask for a quote &rarr;</a>
-        <span class="label">Opens a pre-written e-mail to {mail}</span>
+        <a class="pill" href={auditMail}>Order the audit &rarr;</a>
+        <span class="label">Opens a pre-written order e-mail to {mail}. Payment by invoice.</span>
       </div>
     </div>
   </section>
@@ -299,6 +305,7 @@ const steps = [
   .sv-list li { padding: 14px 0; border-top: 1px solid var(--hairline); font-size: 16px; line-height: 1.55; }
   .sv-list li:last-child { border-bottom: 1px solid var(--hairline); }
 
+  .sv-price { margin-top: 48px; font-size: clamp(40px, 5vw, 56px); font-weight: 300; letter-spacing: -0.02em; display: flex; align-items: baseline; gap: 20px; flex-wrap: wrap; }
   .sv-cta { margin-top: 56px; display: flex; gap: 16px 20px; align-items: center; flex-wrap: wrap; }
 
   .sv-steps { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; }

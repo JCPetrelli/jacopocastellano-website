@@ -27,12 +27,12 @@ img { display: block; max-width: 100%; border-radius: 0; }
 .topbar .name { font-size: 16px; font-weight: 400; white-space: nowrap; justify-self: start; }
 .topbar .mark { font-size: 16px; font-weight: 400; letter-spacing: 0.06em; white-space: nowrap; justify-self: center; }
 .topbar .topnav { justify-self: end; display: flex; gap: 22px; font-size: 12px; text-transform: uppercase; letter-spacing: 0.06em; }
-.topbar .topnav a { opacity: 0.85; transition: opacity 0.4s ease; padding: 6px 0; }
+.topbar .topnav a { white-space: nowrap; opacity: 0.85; transition: opacity 0.4s ease; padding: 6px 0; }
 .topbar .topnav a:hover, .topbar .topnav a[aria-current] { opacity: 1; }
 .topbar .topnav a[aria-current] { border-bottom: 1px solid currentColor; }
 .menu-btn { display: none; justify-self: end; background: none; border: 0; color: inherit; font: inherit;
   font-size: 12px; text-transform: uppercase; letter-spacing: 0.06em; padding: 10px 0 10px 12px; cursor: pointer; }
-@media (max-width: 1079px) { .topbar .topnav { display: none; } .menu-btn { display: block; } }
+@media (max-width: 1279px) { .topbar .topnav { display: none; } .menu-btn { display: block; } }
 @media (max-width: 480px) { .topbar .name, .topbar .mark { font-size: 13px; } .topbar { gap: 8px; } }
 .topbar.menu-open { color: #fff; background: transparent; backdrop-filter: none; -webkit-backdrop-filter: none; }
 
