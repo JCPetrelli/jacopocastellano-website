@@ -19,11 +19,13 @@ interface Props {
   breadcrumbs?: { name: string; url: string }[];
   /** true when the page opens on the dark iridescent hero: top bar starts white */
   overHero?: boolean;
+  /** html lang attribute; only the Italian services page sets it */
+  lang?: string;
 }
 const {
   title,
   description = 'Senior Software Engineer & Video Designer crafting elegant digital experiences at the intersection of code and visual storytelling.',
-  image, type = 'website', publishedTime, modifiedTime, tags = [], breadcrumbs, overHero = false,
+  image, type = 'website', publishedTime, modifiedTime, tags = [], breadcrumbs, overHero = false, lang = 'en',
 } = Astro.props;
 const noindex = !LIVE;
 const livePath = Astro.url.pathname.replace(P, '') || '/';
@@ -31,7 +33,7 @@ const shareImage = image ?? (noindex ? '/og/index.png' : await ogImageFor(livePa
 const here = Astro.url.pathname;
 ---
 <!doctype html>
-<html lang="en">
+<html lang={lang}>
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -43,7 +45,7 @@ const here = Astro.url.pathname;
   <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
   <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)" />
   <SEO title={title} description={description} image={shareImage} type={type} publishedTime={publishedTime}
-    modifiedTime={modifiedTime} tags={tags} noindex={noindex} breadcrumbs={breadcrumbs} />
+    modifiedTime={modifiedTime} tags={tags} noindex={noindex} breadcrumbs={breadcrumbs} locale={lang === 'it' ? 'it_IT' : 'en_US'} />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet" />

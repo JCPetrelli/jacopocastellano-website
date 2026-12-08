@@ -1,0 +1,266 @@
+---
+// Services page, shared by /services/ (English, default) and /services/it/ (Italian).
+// All copy and the pre-written quote e-mails live in src/i18n/services.ts.
+import SiteLayout from '../../layouts/redesign/SiteLayout.astro';
+import LangFlag from './LangFlag.astro';
+import { P } from '../../layouts/redesign/paths';
+import { servicesCopy, servicesMail as mail, recentSites, type Lang } from '../../i18n/services';
+
+interface Props { lang: Lang }
+const t = servicesCopy[Astro.props.lang];
+const c = t.common;
+const site = 'https://jacopocastellano.com';
+---
+<SiteLayout title={t.meta.title} description={t.meta.description} lang={t.htmlLang}>
+  <Fragment slot="head">
+    <link rel="alternate" hreflang="en" href={`${site}${servicesCopy.en.path}`} />
+    <link rel="alternate" hreflang="it" href={`${site}${servicesCopy.it.path}`} />
+    <link rel="alternate" hreflang="x-default" href={`${site}${servicesCopy.en.path}`} />
+  </Fragment>
+
+  <section class="pg-hero">
+    <div class="wrap sv-hero-wrap">
+      <LangFlag lang={t.switchTo.lang} href={`${P}${t.switchTo.path}`} label={t.switchTo.label} aria={t.switchTo.aria} />
+      <span class="label">{t.hero.label}</span>
+      <h1>{t.hero.h1}</h1>
+      <div class="pg-intro">
+        <p>{t.hero.intro}</p>
+      </div>
+      <nav class="sv-boxes" aria-label={t.hero.navAria}>
+        {t.overview.map((o) => (
+          <a class="sv-box" href={`#${o.id}`}>
+            <span class="label">{o.n}</span>
+            <h2>{o.title}</h2>
+            <p>{o.text}</p>
+            <span class="sv-box-foot"><span>{o.price}</span><span aria-hidden="true">&darr;</span></span>
+          </a>
+        ))}
+      </nav>
+    </div>
+  </section>
+
+  <section class="sv-service" id="new-website">
+    <div class="wrap">
+      <div class="section-head"><h2>{t.overview[0].title}</h2><span class="label">01</span></div>
+      <p class="sv-lead">{t.newSite.lead}</p>
+      <p class="sv-text">{t.newSite.text}</p>
+
+      <h3 class="sv-h3">{c.included}</h3>
+      <ul class="sv-list">
+        {t.newSite.included.map((i) => <li>{i}</li>)}
+      </ul>
+
+      <p class="sv-text">{c.recentSites}: {recentSites.map((r, i) => (<>{i > 0 && ', '}<a class="sv-link" href={r.href} target="_blank" rel="noopener">{r.label}</a></>))}.</p>
+
+      <div class="sv-cta">
+        <a class="pill" href={t.mails.newSite}>{c.askQuote} &rarr;</a>
+        <span class="label">{c.opensMail} {mail}</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="on-dark sv-service sv-dark" id="care-plan">
+    <div class="wrap">
+      <div class="section-head"><h2>{t.overview[1].title}</h2><span class="label">02</span></div>
+      <p class="sv-lead">{t.care.lead}</p>
+      <p class="sv-text">{t.care.text}</p>
+
+      <div class="sv-grid sv-grid-3">
+        {t.care.areas.map((a) => (
+          <div class="sv-cell">
+            <h4>{a.title}</h4>
+            <ul>{a.items.map((i) => <li>{i}</li>)}</ul>
+          </div>
+        ))}
+      </div>
+
+      <p class="sv-text">{t.care.fee}</p>
+
+      <div class="sv-cta">
+        <a class="pill" href={t.mails.care}>{c.askQuote} &rarr;</a>
+        <span class="label">{c.opensMail} {mail}</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="sv-service sv-gap" id="wordpress-migration">
+    <div class="wrap">
+      <div class="section-head"><h2>{t.overview[2].title}</h2><span class="label">03</span></div>
+      <p class="sv-lead">{t.wp.lead}</p>
+
+      <h3 class="sv-h3">{t.wp.whyTitle}</h3>
+      <p class="sv-text">{t.wp.whyText}</p>
+      <div class="sv-grid">
+        {t.wp.reasons.map((r) => (
+          <div class="sv-cell">
+            <h4>{r.title}</h4>
+            <p>{r.text}</p>
+            {r.source && <a class="sv-src" href={r.source.href} target="_blank" rel="noopener">{c.source}: {r.source.label}</a>}
+          </div>
+        ))}
+      </div>
+
+      <h3 class="sv-h3">{c.included}</h3>
+      <ul class="sv-list">
+        {t.wp.included.map((i) => <li>{i}</li>)}
+      </ul>
+
+      <div class="sv-cta">
+        <a class="pill" href={t.mails.migration}>{c.askQuote} &rarr;</a>
+        <span class="label">{c.opensMail} {mail}</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="on-dark sv-service sv-dark" id="performance-seo">
+    <div class="wrap">
+      <div class="section-head"><h2>{t.overview[3].title}</h2><span class="label">04</span></div>
+      <p class="sv-lead">{t.perf.lead}</p>
+      <p class="sv-text">{t.perf.text}</p>
+
+      <div class="sv-grid sv-grid-3">
+        {t.perf.areas.map((a) => (
+          <div class="sv-cell">
+            <h4>{a.title}</h4>
+            <ul>{a.items.map((i) => <li>{i}</li>)}</ul>
+          </div>
+        ))}
+      </div>
+
+      <p class="sv-text">{t.perf.report}</p>
+
+      <div class="sv-cta">
+        <a class="pill" href={t.mails.performance}>{c.askQuote} &rarr;</a>
+        <span class="label">{c.opensMail} {mail}</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="sv-service sv-gap" id="website-audit">
+    <div class="wrap">
+      <div class="section-head"><h2>{t.overview[4].title}</h2><span class="label">05</span></div>
+      <p class="sv-lead">{t.audit.lead}</p>
+      <p class="sv-text">{t.audit.text}</p>
+
+      <div class="sv-grid sv-grid-3">
+        {t.audit.areas.map((a) => (
+          <div class="sv-cell">
+            <h4>{a.title}</h4>
+            <p>{a.text}</p>
+          </div>
+        ))}
+      </div>
+
+      <p class="sv-text">{t.audit.report}</p>
+
+      <p class="sv-price">€29 <span class="label">{t.audit.priceLabel}</span></p>
+
+      <div class="sv-cta">
+        <a class="pill" href={t.mails.audit}>{t.audit.order} &rarr;</a>
+        <span class="label">{t.audit.orderNote.replace('{mail}', mail)}</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="on-dark sv-service sv-dark" id="video-editing">
+    <div class="wrap">
+      <div class="section-head"><h2>{t.overview[5].title}</h2><span class="label">06</span></div>
+      <p class="sv-lead">{t.video.lead}</p>
+      <p class="sv-text">{t.video.text}</p>
+
+      <div class="sv-grid sv-grid-3">
+        {t.video.areas.map((a) => (
+          <div class="sv-cell">
+            <h4>{a.title}</h4>
+            <ul>{a.items.map((i) => <li>{i}</li>)}</ul>
+          </div>
+        ))}
+      </div>
+
+      <div class="sv-cta">
+        <a class="pill" href={t.mails.video}>{c.askQuote} &rarr;</a>
+        <span class="label">{c.opensMail} {mail}</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="sv-gap">
+    <div class="wrap">
+      <div class="section-head"><h2>{t.steps.title}</h2></div>
+      <ol class="sv-steps">
+        {t.steps.items.map((s) => (
+          <li>
+            <span class="label">{s.n}</span>
+            <h3>{s.title}</h3>
+            <p>{s.text}</p>
+          </li>
+        ))}
+      </ol>
+    </div>
+  </section>
+
+  <section class="sv-end">
+    <div class="wrap">
+      <span class="label">{t.end.label}</span>
+      <p class="sv-lead">{t.end.lead}</p>
+      <div class="sv-cta">
+        <a class="pill" href={t.mails.general}>{mail}</a>
+        <a class="pill" href={`${P}/contact/`}>{t.end.contactForm}</a>
+      </div>
+    </div>
+  </section>
+</SiteLayout>
+
+<style>
+  .sv-hero-wrap { position: relative; }
+  .sv-boxes { margin-top: clamp(56px, 7vw, 88px); display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .sv-box { display: flex; flex-direction: column; gap: 14px; padding: 28px 28px 24px; border: 1px solid var(--border); border-radius: 4px; transition: border-color 0.4s var(--ease), background-color 0.4s var(--ease); }
+  .sv-box:hover, .sv-box:focus-visible { border-color: currentColor; background: rgba(255, 255, 255, 0.04); }
+  .sv-box h2 { font-size: 24px; font-weight: 400; line-height: 1.2; letter-spacing: -0.01em; }
+  .sv-box p { font-size: 16px; line-height: 1.5; color: var(--text-soft); flex: 1; }
+  .sv-box-foot { margin-top: 10px; padding-top: 16px; border-top: 1px solid var(--hairline); display: flex; justify-content: space-between; font-size: 14px; }
+  .sv-box:hover .sv-box-foot span:last-child { transform: translateY(3px); }
+  .sv-box-foot span:last-child { transition: transform 0.4s var(--ease); }
+  .sv-service { scroll-margin-top: 80px; }
+  .sv-dark, .sv-gap { margin-top: var(--section-gap); }
+  .on-dark .sv-steps li { border-color: var(--inverse-border); }
+  .on-dark .sv-steps p { color: var(--inverse-muted); }
+  .sv-lead { max-width: 30ch; font-size: clamp(24px, 3vw, 34px); font-weight: 300; line-height: 1.25; letter-spacing: -0.01em; }
+  .sv-h3 { margin-top: 80px; font-size: 22px; font-weight: 400; }
+  .sv-text { margin-top: 24px; max-width: 62ch; font-size: var(--text-body); line-height: 1.55; color: var(--text-soft); }
+  .on-dark .sv-text { color: var(--inverse-muted); }
+
+  .sv-grid { margin-top: 48px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 40px 48px; }
+  .sv-grid-3 { grid-template-columns: repeat(3, 1fr); margin-bottom: 48px; }
+  .sv-cell { border-top: 1px solid var(--hairline); padding-top: 24px; }
+  .on-dark .sv-cell { border-color: var(--inverse-border); }
+  .sv-cell h4 { font-size: 20px; font-weight: 400; }
+  .sv-cell p, .sv-cell li { margin-top: 12px; font-size: 16px; line-height: 1.55; color: var(--text-soft); }
+  .on-dark .sv-cell p, .on-dark .sv-cell li { color: var(--inverse-muted); }
+  .sv-cell ul { list-style: none; padding: 0; }
+  .sv-link { border-bottom: 1px solid var(--hairline); }
+  .sv-link:hover { border-color: currentColor; }
+  .sv-src { display: inline-block; margin-top: 14px; font-size: 13px; color: var(--muted); border-bottom: 1px solid var(--hairline); }
+
+  .sv-list { margin-top: 32px; list-style: none; padding: 0; max-width: 72ch; }
+  .sv-list li { padding: 14px 0; border-top: 1px solid var(--hairline); font-size: 16px; line-height: 1.55; }
+  .sv-list li:last-child { border-bottom: 1px solid var(--hairline); }
+
+  .sv-price { margin-top: 48px; font-size: clamp(40px, 5vw, 56px); font-weight: 300; letter-spacing: -0.02em; display: flex; align-items: baseline; gap: 20px; flex-wrap: wrap; }
+  .sv-cta { margin-top: 56px; display: flex; gap: 16px 20px; align-items: center; flex-wrap: wrap; }
+
+  .sv-steps { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; }
+  .sv-steps li { border-top: 1px solid var(--hairline); padding-top: 24px; }
+  .sv-steps h3 { margin-top: 14px; font-size: 22px; font-weight: 400; }
+  .sv-steps p { margin-top: 12px; color: var(--text-soft); font-size: 16px; line-height: 1.5; }
+
+  .sv-end { padding-top: var(--section-gap); padding-bottom: var(--section-gap); }
+  .sv-end .sv-lead { margin-top: 24px; }
+
+  @media (max-width: 900px) {
+    .sv-boxes, .sv-grid-3, .sv-steps { grid-template-columns: 1fr 1fr; }
+  }
+  @media (max-width: 620px) {
+    .sv-boxes, .sv-grid, .sv-grid-3, .sv-steps { grid-template-columns: 1fr; }
+  }
+</style>

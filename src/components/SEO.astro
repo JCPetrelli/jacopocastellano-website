@@ -9,6 +9,7 @@ interface Props {
   author?: string;
   tags?: string[];
   noindex?: boolean;
+  locale?: string;
   breadcrumbs?: { name: string; url: string }[];
 }
 
@@ -22,6 +23,7 @@ const {
   author = 'Jacopo Castellano',
   tags = [],
   noindex = false,
+  locale = 'en_US',
   breadcrumbs,
 } = Astro.props;
 
@@ -122,7 +124,7 @@ const breadcrumbSchema = breadcrumbs ? {
 <meta property="og:image" content={imageURL} />
 <meta property="og:image:alt" content={description} />
 <meta property="og:site_name" content={siteName} />
-<meta property="og:locale" content="en_US" />
+<meta property="og:locale" content={locale} />
 
 {type === 'article' && publishedTime && (
   <>
