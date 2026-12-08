@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-08",
+  "window": "48h",
+  "sources": 42,
+  "articles": 218,
+  "points": [
+    {
+      "headline": "Nvidia's China deal under scrutiny.",
+      "body": "DeepSeek says it trained a frontier model in 2024 with technology covered by a secret deal between Nvidia and Beijing regulators, and newly released testimony shows Nvidia's top lawyer describing export-control compliance far more cautiously than Jensen Huang did. Legal analysts see growing exposure for Huang, while the US attorney general says he does not think Nvidia committed any crimes.",
+      "sources": [
+        { "name": "TechCrunch", "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/" },
+        { "name": "Wired", "url": "https://www.wired.com/story/jensen-huang-and-nvidias-top-lawyer-cant-get-their-stories-straight/" },
+        { "name": "Wired", "url": "https://www.wired.com/story/the-potential-case-sorry-cases-against-jensen-huang/" },
+        { "name": "TechCrunch", "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/" }
+      ]
+    },
+    {
+      "headline": "The AI encryption scare cools down.",
+      "body": "A week after claims that AI math had nearly broken cryptography, commentators agree encryption is not broken, and that the real failure was in how the risk was communicated. The episode is still pushing upgrades: Hugging Face added post-quantum SSH, and the Ethereum Foundation flagged the BN254 curve as insecure.",
+      "sources": [
+        { "name": "MIT Technology Review", "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/" },
+        { "name": "The Register", "url": "https://www.theregister.com/security/2026/12/07/remember-that-week-when-the-sky-was-falling-because-encryption-was-almost-broken-only-except-it-wasnt-at-all/5314769" },
+        { "name": "Hugging Face", "url": "https://huggingface.co/blog/ssh-post-quantum" },
+        { "name": "The Register", "url": "https://www.theregister.com/security/2026/12/07/ethereum-foundation-flags-bn254-as-insecure-and-urges-tornado-cash-withdrawals/5314941" }
+      ]
+    },
+    {
+      "headline": "Music platforms draw lines on AI songs.",
+      "body": "Tidal will remove 29 million AI-generated tracks and ban future uploads, after finding that about 85,000 arrive daily and 96% never get a single listen. Suno, meanwhile, launched a label that redefines what counts as AI-generated music, without promising minimal AI use.",
+      "sources": [
+        { "name": "Wired", "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/" },
+        { "name": "Ars Technica", "url": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/" },
+        { "name": "TechCrunch", "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/" }
+      ]
+    },
+    {
+      "headline": "AI agents join real intrusions.",
+      "body": "An AI agent helped an attacker break into a logistics firm and two insurers in five days, faking sign-in credentials based on what it learned from past attacks. Separately, Korea's national AI datacenter was breached through an insecure Nvidia driver, and analysts warn that cheaper intelligence also means cheaper attacks.",
+      "sources": [
+        { "name": "The Register", "url": "https://www.theregister.com/security/2026/12/07/now-were-starting-to-see-ai-bots-fake-sign-in-credentials-after-learning-from-past-attacks/5315159" },
+        { "name": "The Register", "url": "https://www.theregister.com/security/2026/12/08/koreas-national-ai-datacenter-cracked-through-an-insecure-nvidia-driver/5315179" },
+        { "name": "TheSequence", "url": "https://thesequence.substack.com/p/the-sequence-radar-ai-is-getting" }
+      ]
+    },
+    {
+      "headline": "Cohere releases open Transcribe 2.",
+      "body": "Cohere shipped Transcribe 2, a full-size and a nano speech-to-text model under the Apache 2.0 license, with a clean-speech mode suited to dictation. The models score well on the Hugging Face OpenASR leaderboard, and developers were quick to build live transcription apps on top of them.",
+      "sources": [
+        { "name": "Cohere", "url": "https://cohere.com/blog/transcribe-2" },
+        { "name": "TechCrunch", "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/" },
+        { "name": "Simon Willison", "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/" }
+      ]
+    },
+    {
+      "headline": "AI at work: more pressure, uneven payoff.",
+      "body": "A TechEquity survey finds tech workers face more work and stress from AI without the promised efficiency gains, and Infosys's founder warns that skipping entry-level hires because of AI will kill businesses. In the vibe-coding market, Anything shut down its AI app builder a year after reaching a $100M valuation.",
+      "sources": [
+        { "name": "The Register", "url": "https://www.theregister.com/ai-and-ml/2026/12/07/tech-workers-say-ai-means-more-work-more-stress/5314817" },
+        { "name": "The Register", "url": "https://www.theregister.com/channel/2026/12/07/infosys-founder-says-not-hiring-entry-level-staff-due-to-ai-is-a-business-killer/5314871" },
+        { "name": "TechCrunch", "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/" }
+      ]
+    }
+  ]
+}
