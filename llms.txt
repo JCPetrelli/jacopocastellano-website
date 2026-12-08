@@ -135,6 +135,7 @@
 
 ## Optional
 - [AI Digest archive](https://jacopocastellano.com/ai-digest/archive/)
+- [AI Digest 2026-12-08](https://jacopocastellano.com/ai-digest/archive/2026-12-08/)
 - [AI Digest 2026-12-06](https://jacopocastellano.com/ai-digest/archive/2026-12-06/)
 - [AI Digest 2026-12-04](https://jacopocastellano.com/ai-digest/archive/2026-12-04/)
 - [AI Digest 2026-12-02](https://jacopocastellano.com/ai-digest/archive/2026-12-02/)
@@ -144,5 +145,4 @@
 - [AI Digest 2026-11-24](https://jacopocastellano.com/ai-digest/archive/2026-11-24/)
 - [AI Digest 2026-11-22](https://jacopocastellano.com/ai-digest/archive/2026-11-22/)
 - [AI Digest 2026-11-20](https://jacopocastellano.com/ai-digest/archive/2026-11-20/)
-- [AI Digest 2026-11-18](https://jacopocastellano.com/ai-digest/archive/2026-11-18/)
 - [Sitemap](https://jacopocastellano.com/sitemap-index.xml)
