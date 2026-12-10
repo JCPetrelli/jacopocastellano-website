@@ -1,0 +1,438 @@
+{
+ "type": "lottie",
+ "name": "Countdown Timers Vol. 2: 20 Lottie Timers of Exact Length (5 to 60 s, Dark + Light)",
+ "summary": "20 countdown timers as Lottie JSON and dotLottie files, 5, 10, 15, 20, 30 and 60 seconds long, each in a dark and a light version, that reach 0 on the exact second, play a short finish and stop.",
+ "intro": [
+  "20 countdown timers for videos, live streams, quizzes, classrooms and slides. Each one comes in a dark and a light version (40 files). The timers are written as code, so the duration is exact: a 30 second timer reads 0 at exactly 30.0 seconds, and every number changes on a whole second.",
+  "Volume 2 has new designs only; none of them repeats the timers in Creator Countdown &amp; CTA."
+ ],
+ "notes": [
+  "When the time is up you can see it without sound: the 0 turns orange and pulses, plus one short effect per design (a ring flash, a check, a pop, a shake, buzz waves, blinking 00, GO, or the candle going out). Six designs show the time without digits (pie, sand timer, coffee cup, candle, start lights, kitchen dial). The finish takes under one second, then the file holds still on its last frame.",
+  "The style is clean product UI: outlines with round caps, one tangerine accent (#FF6B2C) on both backgrounds, readable tabular digits. No brand logos. Nothing is filled with the background colour, so the timers also work on coloured backgrounds and over video.",
+  "How they play: use <code>loop: false</code>. Each file starts on the full timer, counts to 0 and stops on the finished state. Restart it with <code>goToAndPlay(0, true)</code>. A timer of N seconds is N x 30 + 48 frames long (30 fps): the 0 is at frame N x 30. Nothing changes before its second; the flip clock and the odometer need 2 to 8 frames to show a new digit (the flap and the roll start on the second). README.txt lists every file with its duration and explains how to use the timers in motion-graphics apps (Lottie import plugin), video editors (convert to a video with transparency first), streaming software (browser source) and presentation apps."
+ ],
+ "inside": [
+  "5 seconds: start lights that go out one by one (then GO), a number in a circle that shrinks and pops, a pie timer that empties behind a hand",
+  "10 seconds: a ring of ten dots, a flip clock (10 to 00), a burning fuse that ends in a star burst, ten pills that switch off under the number",
+  "15 seconds: rolling odometer digits, a quiz buzzer that presses and buzzes at 0, a seven-segment display",
+  "20 seconds: a gauge arc with a knob, a capsule bar under a large 0:20 readout, a metronome that beats each second",
+  "30 seconds: a ring of 30 segments, a battery with five cells and the number beside it, a framed sand timer, a coffee cup that empties (break timer)",
+  "60 seconds: a 1:00 readout in a clock face with a sweeping hand, a candle that burns down past marks for 45, 30 and 15 seconds left, a kitchen-timer dial marked 0 to 60"
+ ],
+ "formats": [
+  "<code>.json</code>: Lottie (web players such as lottie-web, iOS and Android Lottie, site builders and design tools that import Lottie, motion-graphics apps via plugins)",
+  "<code>.lottie</code>: dotLottie, smaller, for dotLottie players",
+  "<code>.png</code>: poster frame (a frame in the middle of the count)"
+ ],
+ "specs": [
+  "400x400, 30 fps, transparent background, 11 to 73 kB per JSON file (the 60 second timers are 26 to 71 kB).",
+  "Vector shapes only: no images, fonts or expressions.",
+  "The digits are vector shapes, so no font is needed."
+ ],
+ "licence": "Personal and commercial use (videos, streams, apps, websites, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.",
+ "tags": [
+  "countdown timer",
+  "5 second timer",
+  "10 second timer",
+  "15 second timer",
+  "20 second timer",
+  "30 second timer",
+  "60 second timer",
+  "1 minute timer",
+  "timer",
+  "countdown",
+  "lottie",
+  "animated timer",
+  "video overlay",
+  "quiz timer",
+  "stream overlay",
+  "flip clock",
+  "hourglass",
+  "clock",
+  "dark mode",
+  "light mode"
+ ],
+ "count": 20,
+ "variants": [
+  "dark",
+  "light"
+ ],
+ "groups": [],
+ "items": [
+  {
+   "title": "5 Second Start Lights",
+   "description": "Five lamps go out one per second, right to left; at 0 the housing flashes and GO pops in. Exactly 5 s to 0, then a short finish and hold. Play once. 30 fps.",
+   "seconds": 6.6,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/countdown-timers-vol2/timer2-start-lights-5s-dark.mp4",
+     "bg": "#0e0f15"
+    },
+    "light": {
+     "src": "/store-media/countdown-timers-vol2/timer2-start-lights-5s-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "5 Second Bubble Countdown",
+   "description": "A white number inside an orange circle that shrinks a step each second; at 0 the circle pops into rays and an orange 0 appears. Exactly 5 s to 0, then a short finish and hold. Play once. 30 fps.",
+   "seconds": 6.6,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/countdown-timers-vol2/timer2-bubble-5s-dark.mp4",
+     "bg": "#0e0f15"
+    },
+    "light": {
+     "src": "/store-media/countdown-timers-vol2/timer2-bubble-5s-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "5 Second Pie Timer",
+   "description": "An orange pie wedge empties clockwise behind a hand on a dial with second ticks; at 0 the ring turns orange and a check draws in. Exactly 5 s to 0, then a short finish and hold. Play once. 30 fps.",
+   "seconds": 6.6,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/countdown-timers-vol2/timer2-pie-5s-dark.mp4",
+     "bg": "#0e0f15"
+    },
+    "light": {
+     "src": "/store-media/countdown-timers-vol2/timer2-pie-5s-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "10 Second Dot Ring Timer",
+   "description": "Ten dots around the number; one shrinks away each second. At 0 the small dots ripple orange. Exactly 10 s to 0, then a short finish and hold. Play once. 30 fps.",
+   "seconds": 11.6,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/countdown-timers-vol2/timer2-dots-10s-dark.mp4",
+     "bg": "#0e0f15"
+    },
+    "light": {
+     "src": "/store-media/countdown-timers-vol2/timer2-dots-10s-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "10 Second Flip Clock Timer",
+   "description": "Two flip-clock cards count 10 to 00 with a flap per second; at 00 the cards turn orange. Exactly 10 s to 0, then a short finish and hold. Play once. 30 fps.",
+   "seconds": 11.6,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/countdown-timers-vol2/timer2-flip-clock-10s-dark.mp4",
+     "bg": "#0e0f15"
+    },
+    "light": {
+     "src": "/store-media/countdown-timers-vol2/timer2-flip-clock-10s-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "10 Second Fuse Timer",
+   "description": "A spark burns along a curved fuse toward a star while the number counts down; at 0 the star fills and bursts. Exactly 10 s to 0, then a short finish and hold. Play once. 30 fps.",
+   "seconds": 11.6,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/countdown-timers-vol2/timer2-fuse-10s-dark.mp4",
+     "bg": "#0e0f15"
+    },
+    "light": {
+     "src": "/store-media/countdown-timers-vol2/timer2-fuse-10s-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "10 Second Ten Steps Timer",
+   "description": "Ten pills under the number switch off one per second, left to right; at 0 a wave runs across them. Exactly 10 s to 0, then a short finish and hold. Play once. 30 fps.",
+   "seconds": 11.6,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/countdown-timers-vol2/timer2-steps-10s-dark.mp4",
+     "bg": "#0e0f15"
+    },
+    "light": {
+     "src": "/store-media/countdown-timers-vol2/timer2-steps-10s-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "15 Second Odometer Timer",
+   "description": "Rolling drum digits count 15 to 00 inside a window, each roll on the second; at 00 the window turns orange. Exactly 15 s to 0, then a short finish and hold. Play once. 30 fps.",
+   "seconds": 16.6,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/countdown-timers-vol2/timer2-odometer-15s-dark.mp4",
+     "bg": "#0e0f15"
+    },
+    "light": {
+     "src": "/store-media/countdown-timers-vol2/timer2-odometer-15s-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "15 Second Quiz Buzzer Timer",
+   "description": "The number counts down above a quiz buzzer; at 0 the dome presses, lights up and buzz waves show. Exactly 15 s to 0, then a short finish and hold. Play once. 30 fps.",
+   "seconds": 16.6,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/countdown-timers-vol2/timer2-buzzer-15s-dark.mp4",
+     "bg": "#0e0f15"
+    },
+    "light": {
+     "src": "/store-media/countdown-timers-vol2/timer2-buzzer-15s-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "15 Second Seven Segment Timer",
+   "description": "A two-digit seven-segment display counts 15 to 00; at 00 the digits blink twice and the frame turns orange. Exactly 15 s to 0, then a short finish and hold. Play once. 30 fps.",
+   "seconds": 16.6,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/countdown-timers-vol2/timer2-seven-segment-15s-dark.mp4",
+     "bg": "#0e0f15"
+    },
+    "light": {
+     "src": "/store-media/countdown-timers-vol2/timer2-seven-segment-15s-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "20 Second Knob Arc Timer",
+   "description": "A thick gauge arc shortens with a knob riding its end, the number in the middle; at 0 the knob pulses and the arc flashes. Exactly 20 s to 0, then a short finish and hold. Play once. 30 fps.",
+   "seconds": 21.6,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/countdown-timers-vol2/timer2-knob-arc-20s-dark.mp4",
+     "bg": "#0e0f15"
+    },
+    "light": {
+     "src": "/store-media/countdown-timers-vol2/timer2-knob-arc-20s-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "20 Second Bar Timer",
+   "description": "A capsule bar drains from left to right under a large 0:20 readout; at 0:00 the outline turns orange and shakes. Exactly 20 s to 0, then a short finish and hold. Play once. 30 fps.",
+   "seconds": 21.6,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/countdown-timers-vol2/timer2-bar-20s-dark.mp4",
+     "bg": "#0e0f15"
+    },
+    "light": {
+     "src": "/store-media/countdown-timers-vol2/timer2-bar-20s-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "20 Second Metronome Timer",
+   "description": "A metronome arm swings one beat per second while the number on its base counts down; at 0 the arm stops upright. Exactly 20 s to 0, then a short finish and hold. Play once. 30 fps.",
+   "seconds": 21.6,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/countdown-timers-vol2/timer2-metronome-20s-dark.mp4",
+     "bg": "#0e0f15"
+    },
+    "light": {
+     "src": "/store-media/countdown-timers-vol2/timer2-metronome-20s-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "30 Second Segment Ring Timer",
+   "description": "Thirty ring segments, one switching off per second, around the number; at 0 the ring flashes orange. Exactly 30 s to 0, then a short finish and hold. Play once. 30 fps.",
+   "seconds": 31.6,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/countdown-timers-vol2/timer2-segments-30s-dark.mp4",
+     "bg": "#0e0f15"
+    },
+    "light": {
+     "src": "/store-media/countdown-timers-vol2/timer2-segments-30s-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "30 Second Battery Timer",
+   "description": "Five battery cells drain one after another from the top (one cell per 6 s), the number beside the battery; at 0 the empty battery blinks orange. Exactly 30 s to 0, then a short finish and hold. Play once. 30 fps.",
+   "seconds": 31.6,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/countdown-timers-vol2/timer2-battery-30s-dark.mp4",
+     "bg": "#0e0f15"
+    },
+    "light": {
+     "src": "/store-media/countdown-timers-vol2/timer2-battery-30s-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "30 Second Sand Timer",
+   "description": "Sand drains through a framed hourglass in a stream of grains, empty at exactly 30 s; rays mark the end. Exactly 30 s to 0, then a short finish and hold. Play once. 30 fps.",
+   "seconds": 31.6,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/countdown-timers-vol2/timer2-sand-30s-dark.mp4",
+     "bg": "#0e0f15"
+    },
+    "light": {
+     "src": "/store-media/countdown-timers-vol2/timer2-sand-30s-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "30 Second Coffee Break Timer",
+   "description": "A steaming cup of coffee empties over 30 s; when it is empty the steam is gone and a check draws in. Exactly 30 s to 0, then a short finish and hold. Play once. 30 fps.",
+   "seconds": 31.6,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/countdown-timers-vol2/timer2-coffee-30s-dark.mp4",
+     "bg": "#0e0f15"
+    },
+    "light": {
+     "src": "/store-media/countdown-timers-vol2/timer2-coffee-30s-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "60 Second Clock Face Timer",
+   "description": "A 1:00 readout in the middle of a clock face; a hand sweeps one full turn around it and the ticks it has not reached stay orange. At 0:00 the clock shakes. Exactly 60 s to 0, then a short finish and hold. Play once. 30 fps.",
+   "seconds": 61.6,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/countdown-timers-vol2/timer2-clock-60s-dark.mp4",
+     "bg": "#0e0f15"
+    },
+    "light": {
+     "src": "/store-media/countdown-timers-vol2/timer2-clock-60s-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "60 Second Candle Timer",
+   "description": "A candle burns down over exactly 60 s with a flickering flame, past marks for 45, 30 and 15 seconds left; at 0 the flame goes out with a wisp of smoke and the candle and the 0 turn orange. Exactly 60 s to 0, then a short finish and hold. Play once. 30 fps.",
+   "seconds": 61.6,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/countdown-timers-vol2/timer2-candle-60s-dark.mp4",
+     "bg": "#0e0f15"
+    },
+    "light": {
+     "src": "/store-media/countdown-timers-vol2/timer2-candle-60s-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "60 Second Kitchen Dial Timer",
+   "description": "A kitchen-timer dial marked 0 to 60 turns back from 60 to 0 under the pointer; at 0 the timer rings with a shake. Exactly 60 s to 0, then a short finish and hold. Play once. 30 fps.",
+   "seconds": 61.6,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/countdown-timers-vol2/timer2-kitchen-dial-60s-dark.mp4",
+     "bg": "#0e0f15"
+    },
+    "light": {
+     "src": "/store-media/countdown-timers-vol2/timer2-kitchen-dial-60s-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "value": "20",
+   "label": "animations"
+  },
+  {
+   "value": "2",
+   "label": "versions each: dark and light"
+  },
+  {
+   "value": "3",
+   "label": "files each: JSON, dotLottie, PNG"
+  },
+  {
+   "value": "30",
+   "label": "fps, 400 × 400, transparent"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I play the files on a website?",
+   "a": "Load lottie-web or a dotLottie player and point it at the .json or .lottie file."
+  },
+  {
+   "q": "Do they work on dark and light pages?",
+   "a": "Yes. Every animation comes in a dark and a light version. Switch between them in the gallery above."
+  },
+  {
+   "q": "Can I use them in client work?",
+   "a": "Yes, in your own and your clients' projects. You may not resell or share the files themselves."
+  }
+ ],
+ "hero": "/store-media/countdown-timers-vol2/hero.mp4",
+ "heroLarge": "/store-media/countdown-timers-vol2/hero.mp4",
+ "card": "/store-media/countdown-timers-vol2/card.mp4"
+}

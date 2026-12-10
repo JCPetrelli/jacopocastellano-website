@@ -1,0 +1,434 @@
+{
+ "type": "lottie",
+ "name": "Animated Charts Vol. 2: 20 Lottie Pie, Donut, Gauge and Radial Charts (Dark + Light)",
+ "summary": "20 animated round charts as Lottie JSON and dotLottie files (pies, donuts, rings, gauges, dials and polar charts), each in a dark and a light version, that build themselves from an empty chart in about 1.5 seconds and then hold the finished chart.",
+ "intro": [
+  "20 animated round charts for dashboards, landing pages, pitch decks, explainer videos and social posts. Each one comes in a dark and a light version (40 files). Every file starts on the empty chart (grey tracks, gauge face or dial), the data builds in with a sweep, a short stagger or a needle that overshoots a little and settles, labels pop in, counters count with their mark, and the file stops on the finished chart. It is the companion of Animated Charts Vol. 1 (bars and lines): same palette, same timing, same dark and light themes.",
+  "The 20 charts are 20 different chart types, not one template with different data:",
+  "The data is illustrative and fixed: the numbers in each chart are part of the file and the shapes match them exactly (a 38% slice is 136.8 degrees). The labels are vector shapes, not editable text. No company names or brand logos.",
+  "The style is clean product UI: five accents (blue #3B6EF5, teal #12A594, violet #8657F0, coral #F0553F, amber #E08A00), quiet grey tracks, readable tabular digits. Nothing is filled with the background colour, so the charts also work on coloured backgrounds and over video.",
+  "How they play: use <code>loop: false</code>. Each file starts on the empty chart, builds in about 1.5 to 2 seconds and holds the finished chart (3.2 s in total). Replay with <code>goToAndPlay(0, true)</code>. README.txt lists every file and explains how to change the colours and how to use the files in video editors and slides."
+ ],
+ "notes": [
+  "Pies and donuts: pie chart swept clockwise, donut with a counting total, exploded pie, donut with one highlighted segment, pie with a breakdown bar, before and after pies (38% to 62%), sunburst (two rings), 24-hour donut filled by a clock hand",
+  "Rings and radial charts: radial bar chart, polar area (rose) chart, radar chart with a previous shape, three percentage rings, one progress ring with a big number, two donut KPI cards",
+  "Gauges: half-circle gauge with a needle and zones, speedometer dial 0-100, segmented arc meter, liquid fill gauge with calming waves",
+  "Other: seat chart (60 seats in a half circle) and a compact pie chart icon in a rounded frame"
+ ],
+ "inside": [],
+ "formats": [
+  "<code>.json</code>: Lottie (lottie-web, iOS/Android Lottie libraries, site builders and design tools that import Lottie)",
+  "<code>.lottie</code>: dotLottie, smaller, for dotLottie players",
+  "<code>.png</code>: poster frame (the finished chart)"
+ ],
+ "specs": [
+  "400x400, 30 fps, transparent background, 96 frames, 4-87 kB per JSON file (the liquid gauge is the largest).",
+  "Vector shapes only: no images, fonts or expressions."
+ ],
+ "licence": "Personal and commercial use (apps, websites, videos, presentations, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.",
+ "tags": [
+  "animated chart",
+  "pie chart",
+  "donut chart",
+  "gauge",
+  "speedometer",
+  "progress ring",
+  "radial chart",
+  "radar chart",
+  "sunburst",
+  "data visualization",
+  "dashboard",
+  "infographic",
+  "lottie",
+  "business",
+  "finance",
+  "statistics",
+  "analytics",
+  "presentation",
+  "kpi",
+  "dark mode"
+ ],
+ "count": 20,
+ "variants": [
+  "dark",
+  "light"
+ ],
+ "groups": [],
+ "items": [
+  {
+   "title": "Pie Chart",
+   "description": "Four slices sweep in clockwise over a grey disc and each slice's percent pops in as the sweep passes it. Plays once and holds the finished chart. 30 fps.",
+   "seconds": 3.2,
+   "oneShot": true,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/animated-charts-pies-donuts-gauges/chart-pie-sweep-dark.mp4",
+     "bg": "#0d1018"
+    },
+    "light": {
+     "src": "/store-media/animated-charts-pies-donuts-gauges/chart-pie-sweep-light.mp4",
+     "bg": "#f4f6fa"
+    }
+   }
+  },
+  {
+   "title": "Donut Chart with Total",
+   "description": "Four segments fill one after another while the total in the middle counts up to 1,240, with a legend below. Plays once and holds the finished chart. 30 fps.",
+   "seconds": 3.2,
+   "oneShot": true,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/animated-charts-pies-donuts-gauges/chart-donut-total-dark.mp4",
+     "bg": "#0d1018"
+    },
+    "light": {
+     "src": "/store-media/animated-charts-pies-donuts-gauges/chart-donut-total-light.mp4",
+     "bg": "#f4f6fa"
+    }
+   }
+  },
+  {
+   "title": "Exploded Pie Chart",
+   "description": "Four slices pop in from the centre, then move apart from each other and each slice's percentage pops in on it. Plays once and holds the finished chart. 30 fps.",
+   "seconds": 3.2,
+   "oneShot": true,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/animated-charts-pies-donuts-gauges/chart-exploded-pie-dark.mp4",
+     "bg": "#0d1018"
+    },
+    "light": {
+     "src": "/store-media/animated-charts-pies-donuts-gauges/chart-exploded-pie-light.mp4",
+     "bg": "#f4f6fa"
+    }
+   }
+  },
+  {
+   "title": "Donut with Highlight",
+   "description": "A donut sweeps in next to its legend, then one segment (Mobile, 46%) thickens while the others dim. Plays once and holds the finished chart. 30 fps.",
+   "seconds": 3.2,
+   "oneShot": true,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/animated-charts-pies-donuts-gauges/chart-donut-highlight-dark.mp4",
+     "bg": "#0d1018"
+    },
+    "light": {
+     "src": "/store-media/animated-charts-pies-donuts-gauges/chart-donut-highlight-light.mp4",
+     "bg": "#f4f6fa"
+    }
+   }
+  },
+  {
+   "title": "Pie with Breakdown Bar",
+   "description": "A pie sweeps in, one slice slides out, and connector lines lead to a stacked bar that splits it into three parts. Plays once and holds the finished chart. 30 fps.",
+   "seconds": 3.2,
+   "oneShot": true,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/animated-charts-pies-donuts-gauges/chart-pie-breakdown-dark.mp4",
+     "bg": "#0d1018"
+    },
+    "light": {
+     "src": "/store-media/animated-charts-pies-donuts-gauges/chart-pie-breakdown-light.mp4",
+     "bg": "#f4f6fa"
+    }
+   }
+  },
+  {
+   "title": "Before and After Pies",
+   "description": "Two pies sweep in at 38%, then the after share grows to 62% as its value counts up and a +24 badge pops in. Plays once and holds the finished chart. 30 fps.",
+   "seconds": 3.2,
+   "oneShot": true,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/animated-charts-pies-donuts-gauges/chart-two-pies-dark.mp4",
+     "bg": "#0d1018"
+    },
+    "light": {
+     "src": "/store-media/animated-charts-pies-donuts-gauges/chart-two-pies-light.mp4",
+     "bg": "#f4f6fa"
+    }
+   }
+  },
+  {
+   "title": "Sunburst Chart",
+   "description": "An inner ring of three groups sweeps in, then the outer ring splits each group into two parts. Plays once and holds the finished chart. 30 fps.",
+   "seconds": 3.2,
+   "oneShot": true,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/animated-charts-pies-donuts-gauges/chart-sunburst-dark.mp4",
+     "bg": "#0d1018"
+    },
+    "light": {
+     "src": "/store-media/animated-charts-pies-donuts-gauges/chart-sunburst-light.mp4",
+     "bg": "#f4f6fa"
+    }
+   }
+  },
+  {
+   "title": "Polar Area Chart",
+   "description": "Eight equal-angle wedges grow out from the centre to their values over a round grid. Plays once and holds the finished chart. 30 fps.",
+   "seconds": 3.2,
+   "oneShot": true,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/animated-charts-pies-donuts-gauges/chart-polar-area-dark.mp4",
+     "bg": "#0d1018"
+    },
+    "light": {
+     "src": "/store-media/animated-charts-pies-donuts-gauges/chart-polar-area-light.mp4",
+     "bg": "#f4f6fa"
+    }
+   }
+  },
+  {
+   "title": "Radial Bar Chart",
+   "description": "Four concentric arcs grow clockwise over their tracks, each with its percent at the start. Plays once and holds the finished chart. 30 fps.",
+   "seconds": 3.2,
+   "oneShot": true,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/animated-charts-pies-donuts-gauges/chart-radial-bars-dark.mp4",
+     "bg": "#0d1018"
+    },
+    "light": {
+     "src": "/store-media/animated-charts-pies-donuts-gauges/chart-radial-bars-light.mp4",
+     "bg": "#f4f6fa"
+    }
+   }
+  },
+  {
+   "title": "Radar Chart",
+   "description": "A dashed previous shape grows on a six-axis web, then the current shape grows over it and its points pop. Plays once and holds the finished chart. 30 fps.",
+   "seconds": 3.2,
+   "oneShot": true,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/animated-charts-pies-donuts-gauges/chart-radar-dark.mp4",
+     "bg": "#0d1018"
+    },
+    "light": {
+     "src": "/store-media/animated-charts-pies-donuts-gauges/chart-radar-light.mp4",
+     "bg": "#f4f6fa"
+    }
+   }
+  },
+  {
+   "title": "24-Hour Donut",
+   "description": "A clock hand sweeps once around a 24-hour ring and fills the parts of the day behind it, then 24h pops in the middle. Plays once and holds the finished chart. 30 fps.",
+   "seconds": 3.2,
+   "oneShot": true,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/animated-charts-pies-donuts-gauges/chart-day-donut-dark.mp4",
+     "bg": "#0d1018"
+    },
+    "light": {
+     "src": "/store-media/animated-charts-pies-donuts-gauges/chart-day-donut-light.mp4",
+     "bg": "#f4f6fa"
+    }
+   }
+  },
+  {
+   "title": "Percentage Rings",
+   "description": "Three small rings fill to 25%, 60% and 85% one after another while their numbers count up. Plays once and holds the finished chart. 30 fps.",
+   "seconds": 3.2,
+   "oneShot": true,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/animated-charts-pies-donuts-gauges/chart-percent-rings-dark.mp4",
+     "bg": "#0d1018"
+    },
+    "light": {
+     "src": "/store-media/animated-charts-pies-donuts-gauges/chart-percent-rings-light.mp4",
+     "bg": "#f4f6fa"
+    }
+   }
+  },
+  {
+   "title": "Progress Ring",
+   "description": "One thick ring fills to 72% with a light dot at its tip while the big number in the middle counts up. Plays once and holds the finished chart. 30 fps.",
+   "seconds": 3.2,
+   "oneShot": true,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/animated-charts-pies-donuts-gauges/chart-progress-ring-dark.mp4",
+     "bg": "#0d1018"
+    },
+    "light": {
+     "src": "/store-media/animated-charts-pies-donuts-gauges/chart-progress-ring-light.mp4",
+     "bg": "#f4f6fa"
+    }
+   }
+  },
+  {
+   "title": "Gauge with Needle",
+   "description": "A needle swings over a red, amber and green half circle, settles on 74 in the green zone, and the other zones dim. Plays once and holds the finished chart. 30 fps.",
+   "seconds": 3.2,
+   "oneShot": true,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/animated-charts-pies-donuts-gauges/chart-gauge-needle-dark.mp4",
+     "bg": "#0d1018"
+    },
+    "light": {
+     "src": "/store-media/animated-charts-pies-donuts-gauges/chart-gauge-needle-light.mp4",
+     "bg": "#f4f6fa"
+    }
+   }
+  },
+  {
+   "title": "Speedometer",
+   "description": "A dial with ticks from 0 to 100: the needle and the arc behind it sweep to 82 with a small overshoot. Plays once and holds the finished chart. 30 fps.",
+   "seconds": 3.2,
+   "oneShot": true,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/animated-charts-pies-donuts-gauges/chart-speedometer-dark.mp4",
+     "bg": "#0d1018"
+    },
+    "light": {
+     "src": "/store-media/animated-charts-pies-donuts-gauges/chart-speedometer-light.mp4",
+     "bg": "#f4f6fa"
+    }
+   }
+  },
+  {
+   "title": "Segmented Meter",
+   "description": "Twelve arc segments light up one by one, green to amber, nine of twelve, while the value counts to 75%. Plays once and holds the finished chart. 30 fps.",
+   "seconds": 3.2,
+   "oneShot": true,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/animated-charts-pies-donuts-gauges/chart-segment-meter-dark.mp4",
+     "bg": "#0d1018"
+    },
+    "light": {
+     "src": "/store-media/animated-charts-pies-donuts-gauges/chart-segment-meter-light.mp4",
+     "bg": "#f4f6fa"
+    }
+   }
+  },
+  {
+   "title": "Liquid Fill Gauge",
+   "description": "Liquid rises in a round vessel to 64% with two waves that calm down to a flat surface. Plays once and holds the finished chart. 30 fps.",
+   "seconds": 3.2,
+   "oneShot": true,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/animated-charts-pies-donuts-gauges/chart-liquid-gauge-dark.mp4",
+     "bg": "#0d1018"
+    },
+    "light": {
+     "src": "/store-media/animated-charts-pies-donuts-gauges/chart-liquid-gauge-light.mp4",
+     "bg": "#f4f6fa"
+    }
+   }
+  },
+  {
+   "title": "Seat Chart",
+   "description": "Sixty seats in a half circle fill with four groups' colours from left to right, with the group sizes below. Plays once and holds the finished chart. 30 fps.",
+   "seconds": 3.2,
+   "oneShot": true,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/animated-charts-pies-donuts-gauges/chart-parliament-dark.mp4",
+     "bg": "#0d1018"
+    },
+    "light": {
+     "src": "/store-media/animated-charts-pies-donuts-gauges/chart-parliament-light.mp4",
+     "bg": "#f4f6fa"
+    }
+   }
+  },
+  {
+   "title": "Donut KPI Cards",
+   "description": "Two metric cards, each with a small ring that fills while its percent counts up: sales goal 68%, budget 45%. Plays once and holds the finished chart. 30 fps.",
+   "seconds": 3.2,
+   "oneShot": true,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/animated-charts-pies-donuts-gauges/chart-donut-cards-dark.mp4",
+     "bg": "#0d1018"
+    },
+    "light": {
+     "src": "/store-media/animated-charts-pies-donuts-gauges/chart-donut-cards-light.mp4",
+     "bg": "#f4f6fa"
+    }
+   }
+  },
+  {
+   "title": "Pie Chart Icon",
+   "description": "A compact icon: three quarters of a pie sweep in inside a rounded frame and the last quarter pops out. Plays once and holds the finished chart. 30 fps.",
+   "seconds": 3.2,
+   "oneShot": true,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/animated-charts-pies-donuts-gauges/chart-pie-icon-dark.mp4",
+     "bg": "#0d1018"
+    },
+    "light": {
+     "src": "/store-media/animated-charts-pies-donuts-gauges/chart-pie-icon-light.mp4",
+     "bg": "#f4f6fa"
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "value": "20",
+   "label": "animations"
+  },
+  {
+   "value": "2",
+   "label": "versions each: dark and light"
+  },
+  {
+   "value": "3",
+   "label": "files each: JSON, dotLottie, PNG"
+  },
+  {
+   "value": "30",
+   "label": "fps, 400 × 400, transparent"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I play the files on a website?",
+   "a": "Load lottie-web or a dotLottie player and point it at the .json or .lottie file. Use <code>loop: false</code> for the ones that play once."
+  },
+  {
+   "q": "Do they work on dark and light pages?",
+   "a": "Yes. Every animation comes in a dark and a light version. Switch between them in the gallery above."
+  },
+  {
+   "q": "Can I use them in client work?",
+   "a": "Yes, in your own and your clients' projects. You may not resell or share the files themselves."
+  }
+ ],
+ "hero": "/store-media/animated-charts-pies-donuts-gauges/hero.mp4",
+ "heroLarge": "/store-media/animated-charts-pies-donuts-gauges/hero.mp4",
+ "card": "/store-media/animated-charts-pies-donuts-gauges/card.mp4"
+}

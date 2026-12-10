@@ -1,0 +1,355 @@
+{
+ "type": "lottie",
+ "name": "Emergency Vehicles: 20 Lottie Animations",
+ "summary": "20 emergency vehicle animations as Lottie JSON and dotLottie files: police car, ambulance, fire engine, rescue helicopter, boats, tow truck and flashing warning lights, 400x400, transparent background, seamless loops.",
+ "intro": [
+  "20 looping animations of police, ambulance, fire and rescue vehicles for apps and websites about safety, health care, insurance, roadside assistance, city services and kids' learning, and for explainer videos. Flat vector style with soft overshoot and squash and stretch, in the same style as the Farm Animals and Christmas packs.",
+  "The vehicles move like vehicles: wheels turn at the speed of the road, bodies ride on their suspension, a car dives on the brake and squats when it pulls away, and the warning lamps strobe in double flashes with the red and blue sides in turn."
+ ],
+ "notes": [
+  "All vehicles are original drawings with no lettering, no agency names or badges and no real car models, so they fit any country. The medical emblem is a heart with a pulse line."
+ ],
+ "inside": [
+  "Police: patrol car driving through the city, patrol car front view, patrol car seen from above on the road, police SUV pulling up and driving off, roof light bar close-up with flash patterns, police motorbike, rotating siren beacon",
+  "Medical: ambulance driving, ambulance front view bouncing over bumps, cartoon ambulance hop (loader), rapid response car over a speed bump, paramedic on a bicycle",
+  "Fire: fire engine driving, fire engine front view sounding its air horns, ladder truck raising and extending its ladder, fire hose spraying water onto flames",
+  "Rescue: rescue helicopter winching a rescuer down over the sea, coast guard boat on the waves, fireboat with water cannons, tow truck towing a broken-down car"
+ ],
+ "formats": [
+  "<code>.json</code>: Lottie (lottie-web, iOS and Android Lottie libraries, site builders and design tools that import Lottie)",
+  "<code>.lottie</code>: dotLottie, smaller, for dotLottie players",
+  "<code>.png</code>: poster frame"
+ ],
+ "specs": [
+  "400x400, 60 fps, transparent background, seamless 2-3 s loops, 19-88 kB per JSON file.",
+  "Vector shapes only: no images, fonts or expressions, so colours are easy to change in any Lottie editor."
+ ],
+ "licence": "Personal and commercial use (websites, apps, games, videos, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.",
+ "tags": [
+  "emergency vehicles",
+  "lottie",
+  "police car",
+  "cop car",
+  "ambulance",
+  "fire truck",
+  "fire engine",
+  "rescue helicopter",
+  "siren",
+  "flashing lights",
+  "coast guard",
+  "tow truck",
+  "paramedic",
+  "first responders",
+  "animated icons",
+  "lottie animation",
+  "web animation",
+  "json animation",
+  "vehicle animation",
+  "emergency"
+ ],
+ "count": 20,
+ "variants": [],
+ "groups": [
+  "Police",
+  "Medical",
+  "Fire",
+  "Rescue"
+ ],
+ "items": [
+  {
+   "title": "Police Car Driving",
+   "description": "A white patrol car with a blue stripe drives along a city street, its light bar flashing red and blue, wheels turning and body bouncing on the suspension. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Police",
+   "media": {
+    "default": {
+     "src": "/store-media/emergency-vehicles/emergency-police-car-driving.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Police Car Front View",
+   "description": "A patrol car seen from the front rocks towards you with its light bar strobing and the headlights flashing in turn, streaks flying past. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Police",
+   "media": {
+    "default": {
+     "src": "/store-media/emergency-vehicles/emergency-police-car-front.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Police Car Top View",
+   "description": "A patrol car seen from above weaves along a road with its roof light bar flashing, lane dashes rushing past. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Police",
+   "media": {
+    "default": {
+     "src": "/store-media/emergency-vehicles/emergency-police-car-top-view.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Police SUV Pulls Up",
+   "description": "A blue and white police SUV drives in, brakes hard with a nose dive and a puff of dust, waits with its lights flashing, then squats and drives off. Seamless loop.",
+   "seconds": 2.5,
+   "oneShot": false,
+   "group": "Police",
+   "media": {
+    "default": {
+     "src": "/store-media/emergency-vehicles/emergency-police-suv-pulls-up.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Police Light Bar",
+   "description": "A close-up of a red and blue roof light bar running through flash patterns: sides in turn, a sweep from the middle out, all together. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Police",
+   "media": {
+    "default": {
+     "src": "/store-media/emergency-vehicles/emergency-police-light-bar.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Police Motorbike",
+   "description": "A motorcycle officer in a hi-vis jacket rides a white patrol bike with a flashing blue lamp past the city. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Police",
+   "media": {
+    "default": {
+     "src": "/store-media/emergency-vehicles/emergency-police-motorbike.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Rotating Siren Beacon",
+   "description": "A red dome beacon turns its reflector, sweeping two light beams round and flashing each time a beam faces you. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Police",
+   "media": {
+    "default": {
+     "src": "/store-media/emergency-vehicles/emergency-siren-beacon.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Ambulance Driving",
+   "description": "A white ambulance van with a red stripe and a heart emblem drives past trees and houses, lamps flashing and siren sounding. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Medical",
+   "media": {
+    "default": {
+     "src": "/store-media/emergency-vehicles/emergency-ambulance-driving.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Ambulance Front View",
+   "description": "An ambulance seen from the front bounces over two bumps with squash and stretch, its roof lamps and headlights flashing and the siren sounding. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Medical",
+   "media": {
+    "default": {
+     "src": "/store-media/emergency-vehicles/emergency-ambulance-front.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Cartoon Ambulance Hop",
+   "description": "A chubby cartoon ambulance crouches, hops and lands with a squash while its dome lamp blinks: a cute loader. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Medical",
+   "media": {
+    "default": {
+     "src": "/store-media/emergency-vehicles/emergency-ambulance-hop.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Response Car over a Speed Bump",
+   "description": "A white rapid response car with green stripes drives over a speed bump: the front wheel lifts, then the rear, and the body settles with a bounce. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Medical",
+   "media": {
+    "default": {
+     "src": "/store-media/emergency-vehicles/emergency-response-car-speed-bump.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Paramedic Bike",
+   "description": "A paramedic in a hi-vis jacket pedals a bicycle with a medical bag on the rack and a flashing blue lamp past the city. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Medical",
+   "media": {
+    "default": {
+     "src": "/store-media/emergency-vehicles/emergency-paramedic-bike.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Fire Engine Driving",
+   "description": "A red fire engine with a ladder on the roof, locker shutters and a hose reel drives through the city with its siren sounding. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Fire",
+   "media": {
+    "default": {
+     "src": "/store-media/emergency-vehicles/emergency-fire-engine-driving.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Fire Engine Front View",
+   "description": "A fire engine seen from the front idles with a shudder and sounds its roof air horns twice, jolting with each blast, lights flashing. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Fire",
+   "media": {
+    "default": {
+     "src": "/store-media/emergency-vehicles/emergency-fire-engine-front.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Fire Truck Raising its Ladder",
+   "description": "A parked aerial ladder truck puts its stabiliser feet down, raises and extends its ladder with a basket at the tip, then stows it again. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Fire",
+   "media": {
+    "default": {
+     "src": "/store-media/emergency-vehicles/emergency-fire-ladder-raise.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Fire Hose Spray",
+   "description": "A fire hose nozzle sways and sprays a flowing jet of water onto flames, which duck under the water while steam rises and drops splash. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Fire",
+   "media": {
+    "default": {
+     "src": "/store-media/emergency-vehicles/emergency-fire-hose-spray.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Rescue Helicopter Winch",
+   "description": "A red and white rescue helicopter hovers over the sea, rotors spinning, and winches a rescuer down on a cable; he waves and is hoisted back up. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Rescue",
+   "media": {
+    "default": {
+     "src": "/store-media/emergency-vehicles/emergency-rescue-helicopter.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Coast Guard Boat",
+   "description": "A white patrol boat with an orange band rides the waves, pitching and heaving, its blue and red lamp flashing, radar turning and spray flying off the bow. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Rescue",
+   "media": {
+    "default": {
+     "src": "/store-media/emergency-vehicles/emergency-coast-guard-boat.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Fireboat Water Cannons",
+   "description": "A red fireboat bobs on the waves while the water cannons on its tower throw two big arcs of water over the bow, rising and falling and splashing into the sea. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Rescue",
+   "media": {
+    "default": {
+     "src": "/store-media/emergency-vehicles/emergency-fireboat.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Tow Truck",
+   "description": "An amber tow truck with flashing roof lamps tows a broken-down purple car on its lift, the car smoking from the bonnet and bouncing along. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Rescue",
+   "media": {
+    "default": {
+     "src": "/store-media/emergency-vehicles/emergency-tow-truck.mp4",
+     "bg": "#141933"
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "value": "20",
+   "label": "animations"
+  },
+  {
+   "value": "3",
+   "label": "files each: JSON, dotLottie, PNG"
+  },
+  {
+   "value": "60",
+   "label": "fps, 400 × 400, transparent"
+  },
+  {
+   "value": "1.0",
+   "label": "MB download in all"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I play the files on a website?",
+   "a": "Load lottie-web or a dotLottie player and point it at the .json or .lottie file."
+  },
+  {
+   "q": "Can I change the colours?",
+   "a": "Yes. The files are vector shapes only, so any Lottie editor can recolour them."
+  },
+  {
+   "q": "Can I use them in client work?",
+   "a": "Yes, in your own and your clients' projects. You may not resell or share the files themselves."
+  }
+ ],
+ "hero": "/store-media/emergency-vehicles/hero.mp4",
+ "heroLarge": "/store-media/emergency-vehicles/hero.mp4",
+ "card": "/store-media/emergency-vehicles/card.mp4"
+}

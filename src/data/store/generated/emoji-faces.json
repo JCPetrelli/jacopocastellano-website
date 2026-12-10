@@ -1,0 +1,489 @@
+{
+ "type": "lottie",
+ "name": "Emoji Faces I: 30 Animated Emoji Lottie Files",
+ "summary": "30 animated emoji faces as Lottie JSON and dotLottie files, one original face design with 30 expressions that each move their own way, 400x400, transparent background.",
+ "intro": [
+  "30 animated emoji faces for chat apps, reactions, feedback and rating screens, onboarding, empty states, newsletters, social posts and videos. Every face is the same original character: a soft pebble-shaped head in marigold with plum line features, so the set looks consistent when several faces sit side by side. It is not a copy of any platform's emoji set.",
+  "Each expression has its own motion: the happy face hops with squash and stretch, the laughing face rolls a full turn, the angry face boils red and lets off steam, the melting face drips into a puddle and pulls itself back together, the sleepy face nods off and jerks awake."
+ ],
+ "notes": [],
+ "inside": [
+  "Joy: happy hop, big laugh with happy tears, rolling with laughter, wink, star-struck, silly face with tongue out",
+  "Love: heart eyes, blowing a kiss, shy blush",
+  "Surprise: shocked, mind blown, dizzy with spinning stars, upside-down flip",
+  "Low moods: crying, gloomy face under a rain cloud, eye roll, yawn, sleepy face nodding off",
+  "Body states: freezing cold, melting, queasy and seasick, sneezing, holding breath, nervous with a sweat drop",
+  "Attitude: angry letting off steam, cool face with sunglasses, thinking with thought bubbles, zipped lips, angel with halo, little devil with horns"
+ ],
+ "formats": [
+  "<code>.json</code>: Lottie (lottie-web, iOS and Android Lottie libraries, site builders and design tools that import Lottie)",
+  "<code>.lottie</code>: dotLottie, smaller, for dotLottie players",
+  "<code>.png</code>: poster frame"
+ ],
+ "specs": [
+  "400x400, 60 fps, transparent background, seamless loops of 2-3 s.",
+  "One version per animation that works on dark and light pages (saturated colours with their own shading, nothing drawn in a background colour).",
+  "JSON files are 7-49 kB.",
+  "Vector shapes only: no images, fonts or expressions, so colours are easy to change in any Lottie editor."
+ ],
+ "licence": "Personal and commercial use (websites, apps, games, videos, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.",
+ "tags": [
+  "emoji",
+  "animated emoji",
+  "lottie",
+  "emoji pack",
+  "reactions",
+  "emoticons",
+  "faces",
+  "expressions",
+  "animated icons",
+  "stickers",
+  "chat",
+  "feedback",
+  "laughing",
+  "heart eyes",
+  "crying",
+  "angry",
+  "lottie animation",
+  "web animation",
+  "json animation",
+  "cute"
+ ],
+ "count": 30,
+ "variants": [],
+ "groups": [
+  "Joy",
+  "Love",
+  "Surprise",
+  "Low moods",
+  "Body states",
+  "Attitude"
+ ],
+ "items": [
+  {
+   "title": "Happy Face Hop",
+   "description": "A happy face with an open grin hops up and down with squash and stretch; its eyes squeeze shut on every landing. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Joy",
+   "media": {
+    "default": {
+     "src": "/store-media/emoji-faces/emoji-happy-hop.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Big Laugh with Happy Tears",
+   "description": "A face laughs out loud with squeezed eyes and a wide open mouth, head thrown back, while tears of joy spring from its eyes. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Joy",
+   "media": {
+    "default": {
+     "src": "/store-media/emoji-faces/emoji-big-laugh.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Rolling with Laughter",
+   "description": "A face with squeezed eyes and a huge laugh crouches, rolls a full turn in the air, lands with a squash and keeps giggling. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Joy",
+   "media": {
+    "default": {
+     "src": "/store-media/emoji-faces/emoji-rolling-laugh.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Winking Face",
+   "description": "A face winks: one eye closes, the smile turns into a smirk, the head tilts and a sparkle pops. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Joy",
+   "media": {
+    "default": {
+     "src": "/store-media/emoji-faces/emoji-wink.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Shy Blushing Face",
+   "description": "A shy face looks down and away while its cheeks glow pink and pulse; it squirms from side to side. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Love",
+   "media": {
+    "default": {
+     "src": "/store-media/emoji-faces/emoji-blush.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Sleepy Face Nodding Off",
+   "description": "A sleepy face with closed eyes breathes slowly and blows a sleep bubble, nods off, jerks awake so the bubble pops, and drifts again while Z's rise. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Low moods",
+   "media": {
+    "default": {
+     "src": "/store-media/emoji-faces/emoji-sleepy.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Mind Blown",
+   "description": "A stunned face trembles and squashes, then a puff bursts out of the top of its head with rays and bits, and drifts away. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Surprise",
+   "media": {
+    "default": {
+     "src": "/store-media/emoji-faces/emoji-mind-blown.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Crying Face with Tears",
+   "description": "A sobbing face with shut eyes and a wailing mouth; tears run down both cheeks, drip off the chin and splash. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Low moods",
+   "media": {
+    "default": {
+     "src": "/store-media/emoji-faces/emoji-crying.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Heart Eyes in Love",
+   "description": "A delighted face with heart eyes that beat lub-dub and a big grin; little hearts float up around its head. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Love",
+   "media": {
+    "default": {
+     "src": "/store-media/emoji-faces/emoji-heart-eyes.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Angry Face Letting Off Steam",
+   "description": "A cross face boils from marigold to red, steam puffs shoot out of both sides of its head and it shakes, then cools down. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Attitude",
+   "media": {
+    "default": {
+     "src": "/store-media/emoji-faces/emoji-angry-steam.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Thinking Face with Thought Bubbles",
+   "description": "A thoughtful face glances up and around, raises one brow and nods \"hmm, hmm\" while thought bubbles pop up into a little cloud where a gear ticks round, then pop away. Seamless loop.",
+   "seconds": 2.5,
+   "oneShot": false,
+   "group": "Attitude",
+   "media": {
+    "default": {
+     "src": "/store-media/emoji-faces/emoji-thinking.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Shocked Face",
+   "description": "A startled face: the eyes pop wide, the brows shoot up, the mouth drops open and the face jolts back with shock lines. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Surprise",
+   "media": {
+    "default": {
+     "src": "/store-media/emoji-faces/emoji-shocked.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Cool Face with Sunglasses",
+   "description": "A relaxed face in sunglasses bops to a beat; the shades lift to the forehead, drop back with a bounce and glint. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Attitude",
+   "media": {
+    "default": {
+     "src": "/store-media/emoji-faces/emoji-cool-shades.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Eye Roll",
+   "description": "An unimpressed face rolls its eyes up and around, tips its head back and lets out a sigh. Seamless loop.",
+   "seconds": 2.5,
+   "oneShot": false,
+   "group": "Low moods",
+   "media": {
+    "default": {
+     "src": "/store-media/emoji-faces/emoji-eye-roll.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Dizzy Face with Spinning Stars",
+   "description": "A dizzy face with spinning spiral eyes and a wobbly mouth circles off balance while stars orbit its head. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Surprise",
+   "media": {
+    "default": {
+     "src": "/store-media/emoji-faces/emoji-dizzy.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Blowing a Kiss",
+   "description": "A winking face leans in with puckered lips, and a heart pops from the kiss and floats away. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Love",
+   "media": {
+    "default": {
+     "src": "/store-media/emoji-faces/emoji-blow-kiss.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Nervous Face with Sweat Drop",
+   "description": "A nervous face with gritted teeth and worried brows darts its eyes, gulps, and a big sweat drop slides down its temple. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Body states",
+   "media": {
+    "default": {
+     "src": "/store-media/emoji-faces/emoji-nervous-sweat.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Queasy Seasick Face",
+   "description": "A seasick face: green rises and falls in its skin, puffed cheeks gulp, heavy eyelids, and it sways like a boat. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Body states",
+   "media": {
+    "default": {
+     "src": "/store-media/emoji-faces/emoji-queasy.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Freezing Cold Face",
+   "description": "An ice-blue face with a snow cap and icicles shivers, shudders and chatters its teeth while snowflakes drift past. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Body states",
+   "media": {
+    "default": {
+     "src": "/store-media/emoji-faces/emoji-freezing.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Melting Face",
+   "description": "A calm face melts: drips run down, its base spreads into a puddle and the features slide, then it pulls itself back together with a jelly bounce. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Body states",
+   "media": {
+    "default": {
+     "src": "/store-media/emoji-faces/emoji-melting.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Silly Face with Tongue Out",
+   "description": "A zany face with one big googly eye and one squint sticks its tongue out and wags it while its head bobbles. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Joy",
+   "media": {
+    "default": {
+     "src": "/store-media/emoji-faces/emoji-silly-tongue.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Star-Struck Face",
+   "description": "An excited face with spinning, twinkling star eyes and a big grin hops among sparkles. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Joy",
+   "media": {
+    "default": {
+     "src": "/store-media/emoji-faces/emoji-star-eyes.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Gloomy Face under a Rain Cloud",
+   "description": "A gloomy face with droopy eyes and a frown slumps with a long sigh under a little rain cloud that sinks with it and drizzles on its head. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Low moods",
+   "media": {
+    "default": {
+     "src": "/store-media/emoji-faces/emoji-gloomy-cloud.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Yawning Face",
+   "description": "A drowsy face gives a long yawn: the mouth opens wide, the eyes squeeze shut and the face stretches tall, then a sleepy tear and a blink. Seamless loop.",
+   "seconds": 2.5,
+   "oneShot": false,
+   "group": "Low moods",
+   "media": {
+    "default": {
+     "src": "/store-media/emoji-faces/emoji-yawn.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Zipped Lips",
+   "description": "A face with its mouth zipped shut runs the zipper pull along and back with a hop; the tab swings and the eyes glance sideways. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Attitude",
+   "media": {
+    "default": {
+     "src": "/store-media/emoji-faces/emoji-zipped-lips.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Upside-Down Face Flip",
+   "description": "A calm smiling face flips upside down with a hop, wobbles, and flips back the right way up. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Surprise",
+   "media": {
+    "default": {
+     "src": "/store-media/emoji-faces/emoji-upside-down.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Sneezing Face",
+   "description": "Ah... ah... choo: the eyes narrow and the head tips back twice, then it snaps forward with squeezed eyes and a spray of drops and puffs bursts from its mouth. Starts on the big \"ah\". Seamless loop.",
+   "seconds": 2.5,
+   "oneShot": false,
+   "group": "Body states",
+   "media": {
+    "default": {
+     "src": "/store-media/emoji-faces/emoji-sneeze.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Angel Face with Halo",
+   "description": "An innocent face with big shiny eyes and a soft smile floats while little wings flutter and a golden halo bobs above it. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Attitude",
+   "media": {
+    "default": {
+     "src": "/store-media/emoji-faces/emoji-halo.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Little Devil with Horns",
+   "description": "A mischievous face with scheming eyes and a sly grin wiggles its red horns and swishes a pointed tail. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Attitude",
+   "media": {
+    "default": {
+     "src": "/store-media/emoji-faces/emoji-little-devil.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Holding Breath",
+   "description": "A face holds its breath: cheeks puff out, it flushes pink and trembles, then lets it all out in a gust and smiles with relief. Seamless loop.",
+   "seconds": 2.5,
+   "oneShot": false,
+   "group": "Body states",
+   "media": {
+    "default": {
+     "src": "/store-media/emoji-faces/emoji-holding-breath.mp4",
+     "bg": "#141933"
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "value": "30",
+   "label": "animations"
+  },
+  {
+   "value": "3",
+   "label": "files each: JSON, dotLottie, PNG"
+  },
+  {
+   "value": "60",
+   "label": "fps, 400 × 400, transparent"
+  },
+  {
+   "value": "1.1",
+   "label": "MB download in all"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I play the files on a website?",
+   "a": "Load lottie-web or a dotLottie player and point it at the .json or .lottie file."
+  },
+  {
+   "q": "Can I change the colours?",
+   "a": "Yes. The files are vector shapes only, so any Lottie editor can recolour them."
+  },
+  {
+   "q": "Can I use them in client work?",
+   "a": "Yes, in your own and your clients' projects. You may not resell or share the files themselves."
+  }
+ ],
+ "hero": "/store-media/emoji-faces/hero.mp4",
+ "heroLarge": "/store-media/emoji-faces/hero.mp4",
+ "card": "/store-media/emoji-faces/card.mp4"
+}

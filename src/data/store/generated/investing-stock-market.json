@@ -1,0 +1,617 @@
+{
+ "type": "lottie",
+ "name": "Investing and Stock Market: 30 Lottie Animated Icons (Dark + Light)",
+ "summary": "30 investing and stock market animations as Lottie JSON and dotLottie files, each in a dark and a light version, 400x400, 60 fps, transparent background, 3-second seamless loops.",
+ "intro": [
+  "30 animated icons for finance apps, investing dashboards, landing pages, newsletters and explainer videos about saving and investing. Each one comes in a dark and a light version (60 files).",
+  "The style is clean product UI with a data-story feel: grey line art with one highlight colour per icon (gain green, loss red or gold), easeOutExpo motion, small soft overshoots on landings, and marks that move between states instead of fading in and out (the donut segments rebalance, the heatmap tiles recolour, the order book reshapes). The numbers are drawn as vector shapes. No logos, no exchange, broker or app names, no ticker symbols."
+ ],
+ "notes": [
+  "How they play: every file is a seamless 3-second loop. The story icons (rising arrow, compound growth, growth plant, briefcase, price alert, calculator, calendar, goal target, phone) start and end on the finished picture, so <code>loop: false</code> stops on a complete icon and <code>loop: true</code> replays the story every 3 seconds.",
+  "Nothing is filled with the background colour, so the files work on any background, not only on the dark and white they were drawn for. The coins are plain gold coins without currency signs."
+ ],
+ "inside": [
+  "Market data, moving all the time: live candlesticks (the last candle ticks up and down and changes colour), ticker tape, live market line with a price tag, market heatmap (treemap), market depth chart (bids and asks)",
+  "Growth: rising arrow over bars, growth plant with an arrowhead stem, compound growth (coin stacks of 1, 2, 3, 5 and 8), rocket on a rising line",
+  "Market mood: bull market (the bull thrusts up), bear market (the bear swipes down), up and down arrows (volatility), gain and loss badge that flips like a split-flap",
+  "Saving and safety: piggy bank, gold bars, safe that opens on gold bars, hedge umbrella (red arrows glance off), long-term hourglass that flips",
+  "Planning: portfolio donut that rebalances, risk dial, risk and reward scale, diversification (eggs hop between three baskets), investment goal target, recurring investment calendar, returns calculator that counts up to 12 %",
+  "Tools: portfolio briefcase with a chart, market analysis magnifier, trading on a phone (a hand cursor taps the buy button), price alert (the bell rings when the line crosses the target), global markets globe"
+ ],
+ "formats": [
+  "<code>.json</code>: Lottie, for lottie-web, the iOS and Android Lottie libraries, site builders and design tools that import Lottie",
+  "<code>.lottie</code>: dotLottie, smaller, for dotLottie players",
+  "<code>.png</code>: poster frame"
+ ],
+ "specs": [
+  "400x400, 60 fps, 180 frames (3 s), transparent background, 5-49 kB per JSON file.",
+  "Vector shapes only: no images, fonts or expressions, so colours are easy to change in any Lottie editor."
+ ],
+ "licence": "Personal and commercial use (websites, apps, games, videos, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.",
+ "tags": [
+  "investing",
+  "stock market",
+  "investment",
+  "finance",
+  "trading",
+  "lottie",
+  "animated icons",
+  "stocks",
+  "candlestick",
+  "bull market",
+  "bear market",
+  "portfolio",
+  "piggy bank",
+  "compound interest",
+  "fintech",
+  "dark mode",
+  "light mode",
+  "growth",
+  "savings",
+  "ui animation"
+ ],
+ "count": 30,
+ "variants": [
+  "dark",
+  "light"
+ ],
+ "groups": [
+  "Market data, moving all the time",
+  "Growth",
+  "Market mood",
+  "Saving and safety",
+  "Planning",
+  "Tools"
+ ],
+ "items": [
+  {
+   "title": "Live Candlesticks",
+   "description": "Five closed candles and a live one that ticks up and down, turning red below its open and green above it, with a dashed price line and tag following the price. Continuous loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Market data, moving all the time",
+   "media": {
+    "dark": {
+     "src": "/store-media/investing-stock-market/invest-candlesticks-live-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/investing-stock-market/invest-candlesticks-live-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Ticker Tape",
+   "description": "A rounded strip where green gains and red losses scroll by, with a sparkline strip scrolling under them and a blinking live dot. No ticker symbols. Continuous loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Market data, moving all the time",
+   "media": {
+    "dark": {
+     "src": "/store-media/investing-stock-market/invest-ticker-tape-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/investing-stock-market/invest-ticker-tape-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Rising Arrow",
+   "description": "A green zigzag growth arrow over rising context bars: it erases, the bars sink, then it draws again with its head riding the tip and the bars rise in turn. Rests on the arrow.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Growth",
+   "media": {
+    "dark": {
+     "src": "/store-media/investing-stock-market/invest-rising-arrow-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/investing-stock-market/invest-rising-arrow-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Bull Market",
+   "description": "A bull head lowers and thrusts upward with a snort while a green up badge jumps. Seamless loop that rests on the icon.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Market mood",
+   "media": {
+    "dark": {
+     "src": "/store-media/investing-stock-market/invest-bull-market-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/investing-stock-market/invest-bull-market-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Bear Market",
+   "description": "A paw swings in and swipes down across the bear, three red claw marks draw, and the red down badge drops. Seamless loop that rests on the icon.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Market mood",
+   "media": {
+    "dark": {
+     "src": "/store-media/investing-stock-market/invest-bear-market-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/investing-stock-market/invest-bear-market-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Piggy Bank",
+   "description": "A plain gold coin hovers, drops edge-on into the slot of a grey line-art piggy bank, the pig squashes and wags its tail, sparkles twinkle and a new coin pops in. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Saving and safety",
+   "media": {
+    "dark": {
+     "src": "/store-media/investing-stock-market/invest-piggy-bank-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/investing-stock-market/invest-piggy-bank-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Growth Plant",
+   "description": "A sprout whose stem ends in an arrowhead sinks into its pot and grows back, its four leaves unfolding in turn as the stem passes them. Rests on the grown plant.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Growth",
+   "media": {
+    "dark": {
+     "src": "/store-media/investing-stock-market/invest-growth-plant-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/investing-stock-market/invest-growth-plant-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Compound Growth",
+   "description": "Five coin stacks of 1, 2, 3, 5 and 8 coins sink and rebuild coin by coin, then a green curve draws over their tops with an arrowhead. Rests on the full stacks.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Growth",
+   "media": {
+    "dark": {
+     "src": "/store-media/investing-stock-market/invest-compound-growth-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/investing-stock-market/invest-compound-growth-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Portfolio Rebalance",
+   "description": "A donut chart of four holdings rebalances twice: the segments slide to new shares, the green one widens as it changes and its percentage in the centre updates. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Planning",
+   "media": {
+    "dark": {
+     "src": "/store-media/investing-stock-market/invest-portfolio-donut-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/investing-stock-market/invest-portfolio-donut-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Risk Dial",
+   "description": "A gauge with green, amber and red zones: the needle swings to low risk, surges to high risk, shivers in the red and settles on medium. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Planning",
+   "media": {
+    "dark": {
+     "src": "/store-media/investing-stock-market/invest-risk-dial-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/investing-stock-market/invest-risk-dial-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Portfolio Briefcase",
+   "description": "A briefcase hops and lands with a squash; its bar chart sinks into it and rises out again after the landing, tallest bar in green. Rests on the case with the chart out.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Tools",
+   "media": {
+    "dark": {
+     "src": "/store-media/investing-stock-market/invest-briefcase-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/investing-stock-market/invest-briefcase-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Market Analysis",
+   "description": "A magnifying glass glides along a grey line chart; under the glass the line is magnified and turns green. Continuous loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Tools",
+   "media": {
+    "dark": {
+     "src": "/store-media/investing-stock-market/invest-magnifier-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/investing-stock-market/invest-magnifier-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Up and Down Arrows",
+   "description": "A green up arrow and a red down arrow pump in turn with anticipation, stretch and a landing squash. Volatility in one icon. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Market mood",
+   "media": {
+    "dark": {
+     "src": "/store-media/investing-stock-market/invest-up-down-arrows-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/investing-stock-market/invest-up-down-arrows-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Live Market Line",
+   "description": "A green market line with a soft gradient scrolls left; its tip rides the right edge with a pulsing dot, a dashed price line and a price tag. Continuous loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Market data, moving all the time",
+   "media": {
+    "dark": {
+     "src": "/store-media/investing-stock-market/invest-live-line-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/investing-stock-market/invest-live-line-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Gold Bars",
+   "description": "The top gold bar lifts off a stack of six, turns, drops back with a thud that squashes the stack, and a glint runs across it. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Saving and safety",
+   "media": {
+    "dark": {
+     "src": "/store-media/investing-stock-market/invest-gold-bars-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/investing-stock-market/invest-gold-bars-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Safe",
+   "description": "A safe's dial spins the combination, the handle turns, the door swings open on gold bars and shuts with a thud. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Saving and safety",
+   "media": {
+    "dark": {
+     "src": "/store-media/investing-stock-market/invest-safe-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/investing-stock-market/invest-safe-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Investment Goal",
+   "description": "A gold-fletched arrow is pulled out of the bullseye and leaves the frame, then flies back in, strikes the green bull with a squash and a ping and quivers. Seamless loop that rests on the hit.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Planning",
+   "media": {
+    "dark": {
+     "src": "/store-media/investing-stock-market/invest-goal-target-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/investing-stock-market/invest-goal-target-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Long-Term Hourglass",
+   "description": "Gold sand runs from the top of an hourglass into a growing pile, then the glass flips over with a soft overshoot. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Saving and safety",
+   "media": {
+    "dark": {
+     "src": "/store-media/investing-stock-market/invest-hourglass-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/investing-stock-market/invest-hourglass-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Returns Calculator",
+   "description": "Two calculator keys tap, the green equals key is pressed and the display counts up to a green 12 % with an up marker. Rests on the result.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Planning",
+   "media": {
+    "dark": {
+     "src": "/store-media/investing-stock-market/invest-returns-calculator-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/investing-stock-market/invest-returns-calculator-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Gain and Loss Badge",
+   "description": "A green 4.2 % gain badge flips over like a split-flap to a red 1.3 % loss and flips back. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Market mood",
+   "media": {
+    "dark": {
+     "src": "/store-media/investing-stock-market/invest-gain-badge-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/investing-stock-market/invest-gain-badge-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Global Markets",
+   "description": "A globe turns while a green market dot with an up marker orbits it on a tilted ring, passing behind and in front. Continuous loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Tools",
+   "media": {
+    "dark": {
+     "src": "/store-media/investing-stock-market/invest-global-markets-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/investing-stock-market/invest-global-markets-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Trading on Phone",
+   "description": "A hand cursor taps the green buy button on a phone; the button presses with a ripple and the chart on the screen jumps up, then settles. No app or broker marks. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Tools",
+   "media": {
+    "dark": {
+     "src": "/store-media/investing-stock-market/invest-trading-phone-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/investing-stock-market/invest-trading-phone-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Price Alert",
+   "description": "A green price line draws across a dashed amber target; as it crosses, the bell rings with a swinging clapper and a red badge pops. Rests on the alert.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Tools",
+   "media": {
+    "dark": {
+     "src": "/store-media/investing-stock-market/invest-price-alert-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/investing-stock-market/invest-price-alert-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Diversification",
+   "description": "Three eggs in three baskets hop one basket along in turn; the last one arcs over the others with a spin and the baskets squash as they catch. Continuous loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Planning",
+   "media": {
+    "dark": {
+     "src": "/store-media/investing-stock-market/invest-diversify-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/investing-stock-market/invest-diversify-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Risk and Reward Scale",
+   "description": "A balance with a red down arrow on one pan and a green up arrow on the other tips, rocks back and forth and settles level. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Planning",
+   "media": {
+    "dark": {
+     "src": "/store-media/investing-stock-market/invest-risk-reward-scale-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/investing-stock-market/invest-risk-reward-scale-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Rocket Growth",
+   "description": "A rocket rests at the top of a rising green line, crouches with a puff, launches out of the frame and flies back in to land on its spot with an overshoot, speed lines streaming past. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Growth",
+   "media": {
+    "dark": {
+     "src": "/store-media/investing-stock-market/invest-rocket-growth-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/investing-stock-market/invest-rocket-growth-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Recurring Investment",
+   "description": "A calendar resets while its green repeat badge turns, then the same weekday fills green with a check, week after week. Rests on the filled calendar.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Planning",
+   "media": {
+    "dark": {
+     "src": "/store-media/investing-stock-market/invest-recurring-investment-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/investing-stock-market/invest-recurring-investment-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Market Heatmap",
+   "description": "A treemap of seven holdings recolours in waves of green gains and red losses, each tile pulsing as it changes. Continuous loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Market data, moving all the time",
+   "media": {
+    "dark": {
+     "src": "/store-media/investing-stock-market/invest-market-heatmap-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/investing-stock-market/invest-market-heatmap-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Hedge Umbrella",
+   "description": "Red down arrows rain on a line-art umbrella and glance off while the green growth bars under it stay dry; the umbrella dips at each hit. Continuous loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Saving and safety",
+   "media": {
+    "dark": {
+     "src": "/store-media/investing-stock-market/invest-hedge-umbrella-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/investing-stock-market/invest-hedge-umbrella-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Market Depth Chart",
+   "description": "Green bid steps and red ask steps rise away from a dashed mid-price line; the order book reshapes and the mid price drifts. Continuous loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Market data, moving all the time",
+   "media": {
+    "dark": {
+     "src": "/store-media/investing-stock-market/invest-depth-chart-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/investing-stock-market/invest-depth-chart-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "value": "30",
+   "label": "animations"
+  },
+  {
+   "value": "2",
+   "label": "versions each: dark and light"
+  },
+  {
+   "value": "3",
+   "label": "files each: JSON, dotLottie, PNG"
+  },
+  {
+   "value": "60",
+   "label": "fps, 400 × 400, transparent"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I play the files on a website?",
+   "a": "Load lottie-web or a dotLottie player and point it at the .json or .lottie file."
+  },
+  {
+   "q": "Can I change the colours?",
+   "a": "Yes. The files are vector shapes only, so any Lottie editor can recolour them."
+  },
+  {
+   "q": "Do they work on dark and light pages?",
+   "a": "Yes. Every animation comes in a dark and a light version. Switch between them in the gallery above."
+  },
+  {
+   "q": "Can I use them in client work?",
+   "a": "Yes, in your own and your clients' projects. You may not resell or share the files themselves."
+  }
+ ],
+ "hero": "/store-media/investing-stock-market/hero.mp4",
+ "heroLarge": "/store-media/investing-stock-market/hero.mp4",
+ "card": "/store-media/investing-stock-market/card.mp4"
+}

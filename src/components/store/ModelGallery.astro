@@ -1,0 +1,43 @@
+---
+// JC-1727 — the instruments of an Orchestra product, each as its turntable film, plus detail renders.
+import type { OrchestraData } from '../../data/store';
+interface Props { d: OrchestraData; }
+const { d } = Astro.props;
+---
+<section class="pp-gallery-sec" id="gallery">
+  <div class="wrap">
+    <div class="section-head"><h2>{d.count === 1 ? 'All round' : `All ${d.count}, turning`}</h2><span class="label">Turntable renders</span></div>
+    {d.families.length > 0 && (
+      <div class="pp-toolbar">
+        <nav class="pp-filters" aria-label="Filter">
+          <button type="button" class="pill is-on" data-filter="all">All <span class="st-count">{d.count}</span></button>
+          {d.families.map((f) => <button type="button" class="pill" data-filter={f}>{f} <span class="st-count">{d.items.filter((i) => i.family === f).length}</span></button>)}
+        </nav>
+      </div>
+    )}
+    <ul class:list={['pp-grid', 'pp-grid-wide', { 'pp-grid-one': d.count === 1 }]}>
+      {d.items.map((it) => (
+        <li class="pp-tile" data-group={it.family} style="--tile-bg:#000">
+          <div class="pp-tile-anim pp-tile-169"><video muted loop playsinline preload="none" data-src={it.video}></video></div>
+          <button type="button" class="pp-open pp-open-169" data-open="gallery" data-kind="video" data-large={it.large}
+                  data-title={it.title} data-caption={`${it.family}${it.moving ? ' · moving parts' : ''}`}
+                  aria-label={`Open ${it.title} full size`}></button>
+          <div class="pp-tile-meta">
+            <h3>{it.title}</h3>
+            <span class="label">{it.family}{it.moving ? ' · moving parts' : ''}</span>
+          </div>
+        </li>
+      ))}
+    </ul>
+    {d.pictures.length > 0 && (
+      <div class="oi-gallery pp-pictures">
+        {d.pictures.map((pic) => (
+          <button type="button" class="pp-pic" data-open="pictures" data-kind="image" data-large={pic.large}
+                  data-title="Detail render" aria-label="Open detail render full size">
+            <img src={pic.src} alt="Detail render" loading="lazy" decoding="async" />
+          </button>
+        ))}
+      </div>
+    )}
+  </div>
+</section>

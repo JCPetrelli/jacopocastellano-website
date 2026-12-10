@@ -1,0 +1,16 @@
+---
+// JC-1727 — up to four other products from the same shelf.
+import type { Product } from '../../data/store';
+import { products } from '../../data/store';
+import ProductCard from './ProductCard.astro';
+interface Props { p: Product; }
+const { p } = Astro.props;
+const same = products.filter((x) => x.shelf === p.shelf && x.slug !== p.slug);
+const related = (same.length ? same : products.filter((x) => x.slug !== p.slug)).slice(0, 4);
+---
+<section class="pp-related">
+  <div class="wrap">
+    <div class="section-head"><h2>Goes well with</h2><a href="/store/">All products &rarr;</a></div>
+    <div class="pp-rel-grid">{related.map((r) => <ProductCard p={r} />)}</div>
+  </div>
+</section>

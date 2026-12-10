@@ -1,0 +1,603 @@
+{
+ "type": "lottie",
+ "name": "Animated Charts Vol. 1: 30 Lottie Bar, Column, Line and Area Charts (Dark + Light)",
+ "summary": "30 animated charts as Lottie JSON and dotLottie files (bars, columns, lines, areas and close relatives), each in a dark and a light version, that build themselves from an empty chart frame in about 1.5 seconds and then hold the finished chart.",
+ "intro": [
+  "30 animated charts for dashboards, landing pages, pitch decks, explainer videos and social posts about growth and results. Each one comes in a dark and a light version (60 files). Every file starts on the empty chart (axes, grid and tick labels), the data builds in with a short stagger and a small settle, value labels pop in, and the file stops on the finished chart.",
+  "The 30 charts are 30 different chart types, not one template with different data:",
+  "The data is illustrative and fixed: the numbers in each chart are part of the file and the shapes match them exactly (a bar labelled 62 is 62 units of its axis). The labels are vector shapes, not editable text. No company names, tickers or brand logos.",
+  "The style is clean product UI: five accents (blue #3B6EF5, teal #12A594, violet #8657F0, coral #F0553F, amber #E08A00), one main accent per chart, quiet grey grids, readable tabular digits. Nothing is filled with the background colour, so the charts also work on coloured backgrounds and over video.",
+  "How they play: use <code>loop: false</code>. Each file starts on the empty chart, builds in about 1.5 seconds and holds the finished chart for more than a second (3.2 s in total; the bar chart race 4 s). Replay with <code>goToAndPlay(0, true)</code>. README.txt lists every file and explains how to change the colours and how to use the files in video editors and slides."
+ ],
+ "notes": [
+  "Columns and bars: column chart, bar ranking (values count up), grouped columns (two series), stacked columns, 100% stacked bars, positive and negative columns, waterfall chart with a counting total, histogram with a bell curve, lollipop chart, dumbbell chart, bullet chart with targets, before and after columns with a +63% badge, bar chart race (one overtake, the period changes from Q1 to Q2)",
+  "Lines and areas: line with a moving dot, three lines with a legend, cumulative line with milestone flags, area chart with a gradient, stacked area chart, line with a peak callout, growth arrow that breaks through the top line, V-shaped decline and recovery, line with a dashed forecast after a NOW marker, line with a widening confidence band",
+  "Other: three sparkline cards (users, revenue, orders), candlestick chart with a last-price tag, combo chart (columns and a line on a second axis), Gantt timeline with a today marker, slope chart, pictogram dots (1 dot = 10%), and a compact analytics icon (three bars and a trend arrow in a rounded frame)"
+ ],
+ "inside": [],
+ "formats": [
+  "<code>.json</code>: Lottie (web players such as lottie-web, iOS and Android Lottie, site builders and design tools that import Lottie, motion-graphics apps via plugins)",
+  "<code>.lottie</code>: dotLottie, smaller, for dotLottie players",
+  "<code>.png</code>: poster frame (the finished chart)"
+ ],
+ "specs": [
+  "400x400, 30 fps, transparent background, 96 frames (bar chart race 120), 12 to 111 kB per JSON file (the bar chart race is the largest, 111 kB).",
+  "Vector shapes only: no images, fonts or expressions."
+ ],
+ "licence": "Personal and commercial use (apps, websites, videos, presentations, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.",
+ "tags": [
+  "animated chart",
+  "chart",
+  "graph",
+  "bar chart",
+  "line chart",
+  "column chart",
+  "area chart",
+  "data visualization",
+  "dashboard",
+  "infographic",
+  "lottie",
+  "business",
+  "finance",
+  "growth",
+  "statistics",
+  "analytics",
+  "presentation",
+  "waterfall chart",
+  "candlestick",
+  "dark mode"
+ ],
+ "count": 30,
+ "variants": [
+  "dark",
+  "light"
+ ],
+ "groups": [],
+ "items": [
+  {
+   "title": "Column Chart",
+   "description": "Six columns grow from the baseline one after another; the tallest gets a value label. Plays once and holds the finished chart. 30 fps.",
+   "seconds": 3.2,
+   "oneShot": true,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/animated-charts-bars-lines/chart-column-growth-dark.mp4",
+     "bg": "#0d1018"
+    },
+    "light": {
+     "src": "/store-media/animated-charts-bars-lines/chart-column-growth-light.mp4",
+     "bg": "#f4f6fa"
+    }
+   }
+  },
+  {
+   "title": "Bar Ranking",
+   "description": "Five horizontal bars race to their length, ranked 1 to 5, with values counting up at their ends. Plays once and holds the finished chart. 30 fps.",
+   "seconds": 3.2,
+   "oneShot": true,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/animated-charts-bars-lines/chart-bar-ranking-dark.mp4",
+     "bg": "#0d1018"
+    },
+    "light": {
+     "src": "/store-media/animated-charts-bars-lines/chart-bar-ranking-light.mp4",
+     "bg": "#f4f6fa"
+    }
+   }
+  },
+  {
+   "title": "Grouped Columns",
+   "description": "Two series side by side per quarter (current and previous period) with a legend. Plays once and holds the finished chart. 30 fps.",
+   "seconds": 3.2,
+   "oneShot": true,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/animated-charts-bars-lines/chart-grouped-columns-dark.mp4",
+     "bg": "#0d1018"
+    },
+    "light": {
+     "src": "/store-media/animated-charts-bars-lines/chart-grouped-columns-light.mp4",
+     "bg": "#f4f6fa"
+    }
+   }
+  },
+  {
+   "title": "Stacked Columns",
+   "description": "Five columns fill segment by segment, bottom series first, then the total pops above the last one. Plays once and holds the finished chart. 30 fps.",
+   "seconds": 3.2,
+   "oneShot": true,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/animated-charts-bars-lines/chart-stacked-columns-dark.mp4",
+     "bg": "#0d1018"
+    },
+    "light": {
+     "src": "/store-media/animated-charts-bars-lines/chart-stacked-columns-light.mp4",
+     "bg": "#f4f6fa"
+    }
+   }
+  },
+  {
+   "title": "100% Stacked Bars",
+   "description": "Four horizontal bars split into three shares that sweep in from the left, with the first share in percent. Plays once and holds the finished chart. 30 fps.",
+   "seconds": 3.2,
+   "oneShot": true,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/animated-charts-bars-lines/chart-stacked-100-dark.mp4",
+     "bg": "#0d1018"
+    },
+    "light": {
+     "src": "/store-media/animated-charts-bars-lines/chart-stacked-100-light.mp4",
+     "bg": "#f4f6fa"
+    }
+   }
+  },
+  {
+   "title": "Positive and Negative Columns",
+   "description": "Columns grow up and down from a zero line: gains in teal, losses in coral. Plays once and holds the finished chart. 30 fps.",
+   "seconds": 3.2,
+   "oneShot": true,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/animated-charts-bars-lines/chart-pos-neg-columns-dark.mp4",
+     "bg": "#0d1018"
+    },
+    "light": {
+     "src": "/store-media/animated-charts-bars-lines/chart-pos-neg-columns-light.mp4",
+     "bg": "#f4f6fa"
+    }
+   }
+  },
+  {
+   "title": "Waterfall Chart",
+   "description": "A start value, five steps up and down that float from the running level, connector lines, and a total that counts up. Plays once and holds the finished chart. 30 fps.",
+   "seconds": 3.2,
+   "oneShot": true,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/animated-charts-bars-lines/chart-waterfall-dark.mp4",
+     "bg": "#0d1018"
+    },
+    "light": {
+     "src": "/store-media/animated-charts-bars-lines/chart-waterfall-light.mp4",
+     "bg": "#f4f6fa"
+    }
+   }
+  },
+  {
+   "title": "Histogram",
+   "description": "Thirteen bins grow from the middle outward into a bell shape, then a dashed curve draws over them. Plays once and holds the finished chart. 30 fps.",
+   "seconds": 3.2,
+   "oneShot": true,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/animated-charts-bars-lines/chart-histogram-dark.mp4",
+     "bg": "#0d1018"
+    },
+    "light": {
+     "src": "/store-media/animated-charts-bars-lines/chart-histogram-light.mp4",
+     "bg": "#f4f6fa"
+    }
+   }
+  },
+  {
+   "title": "Lollipop Chart",
+   "description": "Seven stems rise with their dots for each day of the week; the highest one is marked with a ping and its value. Plays once and holds the finished chart. 30 fps.",
+   "seconds": 3.2,
+   "oneShot": true,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/animated-charts-bars-lines/chart-lollipop-dark.mp4",
+     "bg": "#0d1018"
+    },
+    "light": {
+     "src": "/store-media/animated-charts-bars-lines/chart-lollipop-light.mp4",
+     "bg": "#f4f6fa"
+    }
+   }
+  },
+  {
+   "title": "Dumbbell Chart",
+   "description": "Five rows: a dot marks the before value, then a bar stretches to the after value. Plays once and holds the finished chart. 30 fps.",
+   "seconds": 3.2,
+   "oneShot": true,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/animated-charts-bars-lines/chart-dumbbell-dark.mp4",
+     "bg": "#0d1018"
+    },
+    "light": {
+     "src": "/store-media/animated-charts-bars-lines/chart-dumbbell-light.mp4",
+     "bg": "#f4f6fa"
+    }
+   }
+  },
+  {
+   "title": "Bullet Chart",
+   "description": "Three bullet bars grow over grey range bands, and a target mark drops onto each. Plays once and holds the finished chart. 30 fps.",
+   "seconds": 3.2,
+   "oneShot": true,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/animated-charts-bars-lines/chart-bullet-dark.mp4",
+     "bg": "#0d1018"
+    },
+    "light": {
+     "src": "/store-media/animated-charts-bars-lines/chart-bullet-light.mp4",
+     "bg": "#f4f6fa"
+    }
+   }
+  },
+  {
+   "title": "Before and After",
+   "description": "Two wide columns, before (38) and after (62), the old level as a dashed line, an arrow and a +63% badge. Plays once and holds the finished chart. 30 fps.",
+   "seconds": 3.2,
+   "oneShot": true,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/animated-charts-bars-lines/chart-before-after-dark.mp4",
+     "bg": "#0d1018"
+    },
+    "light": {
+     "src": "/store-media/animated-charts-bars-lines/chart-before-after-light.mp4",
+     "bg": "#f4f6fa"
+    }
+   }
+  },
+  {
+   "title": "Bar Chart Race",
+   "description": "Five bars grow to their values, then keep racing from Q1 to Q2: B overtakes A, the values count with the bars, and the two swap places and colours. Plays once and holds the finished chart. 30 fps.",
+   "seconds": 4.0,
+   "oneShot": true,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/animated-charts-bars-lines/chart-bar-race-dark.mp4",
+     "bg": "#0d1018"
+    },
+    "light": {
+     "src": "/store-media/animated-charts-bars-lines/chart-bar-race-light.mp4",
+     "bg": "#f4f6fa"
+    }
+   }
+  },
+  {
+   "title": "Line Chart with Moving Dot",
+   "description": "A smooth line draws left to right with a dot riding its tip, then a 36K value tag pops at the end. Plays once and holds the finished chart. 30 fps.",
+   "seconds": 3.2,
+   "oneShot": true,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/animated-charts-bars-lines/chart-line-dot-dark.mp4",
+     "bg": "#0d1018"
+    },
+    "light": {
+     "src": "/store-media/animated-charts-bars-lines/chart-line-dot-light.mp4",
+     "bg": "#f4f6fa"
+    }
+   }
+  },
+  {
+   "title": "Multi-Line Chart",
+   "description": "Three series draw in one after another with points and end dots, with a legend of coloured dots. Plays once and holds the finished chart. 30 fps.",
+   "seconds": 3.2,
+   "oneShot": true,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/animated-charts-bars-lines/chart-multi-line-dark.mp4",
+     "bg": "#0d1018"
+    },
+    "light": {
+     "src": "/store-media/animated-charts-bars-lines/chart-multi-line-light.mp4",
+     "bg": "#f4f6fa"
+    }
+   }
+  },
+  {
+   "title": "Cumulative Line with Milestones",
+   "description": "A cumulative line climbs to 3.6K and plants a flag at each thousand it passes. Plays once and holds the finished chart. 30 fps.",
+   "seconds": 3.2,
+   "oneShot": true,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/animated-charts-bars-lines/chart-milestones-dark.mp4",
+     "bg": "#0d1018"
+    },
+    "light": {
+     "src": "/store-media/animated-charts-bars-lines/chart-milestones-light.mp4",
+     "bg": "#f4f6fa"
+    }
+   }
+  },
+  {
+   "title": "Area Chart",
+   "description": "A smooth area with a soft gradient rises from the baseline to its shape, then the last value is marked. Plays once and holds the finished chart. 30 fps.",
+   "seconds": 3.2,
+   "oneShot": true,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/animated-charts-bars-lines/chart-area-rise-dark.mp4",
+     "bg": "#0d1018"
+    },
+    "light": {
+     "src": "/store-media/animated-charts-bars-lines/chart-area-rise-light.mp4",
+     "bg": "#f4f6fa"
+    }
+   }
+  },
+  {
+   "title": "Stacked Area Chart",
+   "description": "Three layers rise one on top of the other into a stacked area chart with a legend. Plays once and holds the finished chart. 30 fps.",
+   "seconds": 3.2,
+   "oneShot": true,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/animated-charts-bars-lines/chart-stacked-areas-dark.mp4",
+     "bg": "#0d1018"
+    },
+    "light": {
+     "src": "/store-media/animated-charts-bars-lines/chart-stacked-areas-light.mp4",
+     "bg": "#f4f6fa"
+    }
+   }
+  },
+  {
+   "title": "Line with Peak Callout",
+   "description": "A line draws across; as it passes the peak a dot pings, a dashed drop line falls and a PEAK 78 callout pops. Plays once and holds the finished chart. 30 fps.",
+   "seconds": 3.2,
+   "oneShot": true,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/animated-charts-bars-lines/chart-peak-callout-dark.mp4",
+     "bg": "#0d1018"
+    },
+    "light": {
+     "src": "/store-media/animated-charts-bars-lines/chart-peak-callout-light.mp4",
+     "bg": "#f4f6fa"
+    }
+   }
+  },
+  {
+   "title": "Growth Arrow",
+   "description": "A thick zigzag arrow climbs from the corner and breaks through the dashed top line with a small burst. Plays once and holds the finished chart. 30 fps.",
+   "seconds": 3.2,
+   "oneShot": true,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/animated-charts-bars-lines/chart-growth-arrow-dark.mp4",
+     "bg": "#0d1018"
+    },
+    "light": {
+     "src": "/store-media/animated-charts-bars-lines/chart-growth-arrow-light.mp4",
+     "bg": "#f4f6fa"
+    }
+   }
+  },
+  {
+   "title": "V-Shaped Recovery",
+   "description": "A coral line falls to its low at 26, then a teal line recovers to 84. Plays once and holds the finished chart. 30 fps.",
+   "seconds": 3.2,
+   "oneShot": true,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/animated-charts-bars-lines/chart-v-recovery-dark.mp4",
+     "bg": "#0d1018"
+    },
+    "light": {
+     "src": "/store-media/animated-charts-bars-lines/chart-v-recovery-light.mp4",
+     "bg": "#f4f6fa"
+    }
+   }
+  },
+  {
+   "title": "Line with Forecast",
+   "description": "A solid line draws up to a NOW marker, then a dashed forecast continues to 66. Plays once and holds the finished chart. 30 fps.",
+   "seconds": 3.2,
+   "oneShot": true,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/animated-charts-bars-lines/chart-forecast-dark.mp4",
+     "bg": "#0d1018"
+    },
+    "light": {
+     "src": "/store-media/animated-charts-bars-lines/chart-forecast-light.mp4",
+     "bg": "#f4f6fa"
+    }
+   }
+  },
+  {
+   "title": "Line with Confidence Band",
+   "description": "A line draws with a band around it that widens with uncertainty, revealed as the line moves. Plays once and holds the finished chart. 30 fps.",
+   "seconds": 3.2,
+   "oneShot": true,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/animated-charts-bars-lines/chart-confidence-band-dark.mp4",
+     "bg": "#0d1018"
+    },
+    "light": {
+     "src": "/store-media/animated-charts-bars-lines/chart-confidence-band-light.mp4",
+     "bg": "#f4f6fa"
+    }
+   }
+  },
+  {
+   "title": "Sparkline Cards",
+   "description": "Three metric cards (users, revenue, orders) whose values pop in, mini lines draw and change badges appear. Plays once and holds the finished chart. 30 fps.",
+   "seconds": 3.2,
+   "oneShot": true,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/animated-charts-bars-lines/chart-sparkline-cards-dark.mp4",
+     "bg": "#0d1018"
+    },
+    "light": {
+     "src": "/store-media/animated-charts-bars-lines/chart-sparkline-cards-light.mp4",
+     "bg": "#f4f6fa"
+    }
+   }
+  },
+  {
+   "title": "Candlestick Chart",
+   "description": "Ten candles build left to right (body from open to close, then the wick), and a dashed last-price line with a tag. Plays once and holds the finished chart. 30 fps.",
+   "seconds": 3.2,
+   "oneShot": true,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/animated-charts-bars-lines/chart-candlestick-dark.mp4",
+     "bg": "#0d1018"
+    },
+    "light": {
+     "src": "/store-media/animated-charts-bars-lines/chart-candlestick-light.mp4",
+     "bg": "#f4f6fa"
+    }
+   }
+  },
+  {
+   "title": "Combo Chart",
+   "description": "Columns grow on the left axis, then a growth line with points draws over them on a second, percent axis. Plays once and holds the finished chart. 30 fps.",
+   "seconds": 3.2,
+   "oneShot": true,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/animated-charts-bars-lines/chart-combo-dark.mp4",
+     "bg": "#0d1018"
+    },
+    "light": {
+     "src": "/store-media/animated-charts-bars-lines/chart-combo-light.mp4",
+     "bg": "#f4f6fa"
+    }
+   }
+  },
+  {
+   "title": "Gantt Timeline",
+   "description": "Five tasks over nine weeks slide in as bars, the running task fills to today, and a today marker drops. Plays once and holds the finished chart. 30 fps.",
+   "seconds": 3.2,
+   "oneShot": true,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/animated-charts-bars-lines/chart-gantt-dark.mp4",
+     "bg": "#0d1018"
+    },
+    "light": {
+     "src": "/store-media/animated-charts-bars-lines/chart-gantt-light.mp4",
+     "bg": "#f4f6fa"
+    }
+   }
+  },
+  {
+   "title": "Slope Chart",
+   "description": "Five items move from before to after; one rising line is highlighted with its values (54 to 71), the others stay grey. Plays once and holds the finished chart. 30 fps.",
+   "seconds": 3.2,
+   "oneShot": true,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/animated-charts-bars-lines/chart-slope-dark.mp4",
+     "bg": "#0d1018"
+    },
+    "light": {
+     "src": "/store-media/animated-charts-bars-lines/chart-slope-light.mp4",
+     "bg": "#f4f6fa"
+    }
+   }
+  },
+  {
+   "title": "Pictogram Dots",
+   "description": "Four rows of ten dots fill from the left; each dot is 10 %, with the percent at the end of the row. Plays once and holds the finished chart. 30 fps.",
+   "seconds": 3.2,
+   "oneShot": true,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/animated-charts-bars-lines/chart-pictogram-dark.mp4",
+     "bg": "#0d1018"
+    },
+    "light": {
+     "src": "/store-media/animated-charts-bars-lines/chart-pictogram-light.mp4",
+     "bg": "#f4f6fa"
+    }
+   }
+  },
+  {
+   "title": "Analytics Icon",
+   "description": "A compact icon: three bars grow inside a rounded frame and a trend arrow draws over them. Plays once and holds the finished chart. 30 fps.",
+   "seconds": 3.2,
+   "oneShot": true,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/animated-charts-bars-lines/chart-analytics-icon-dark.mp4",
+     "bg": "#0d1018"
+    },
+    "light": {
+     "src": "/store-media/animated-charts-bars-lines/chart-analytics-icon-light.mp4",
+     "bg": "#f4f6fa"
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "value": "30",
+   "label": "animations"
+  },
+  {
+   "value": "2",
+   "label": "versions each: dark and light"
+  },
+  {
+   "value": "3",
+   "label": "files each: JSON, dotLottie, PNG"
+  },
+  {
+   "value": "30",
+   "label": "fps, 400 × 400, transparent"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I play the files on a website?",
+   "a": "Load lottie-web or a dotLottie player and point it at the .json or .lottie file. Use <code>loop: false</code> for the ones that play once."
+  },
+  {
+   "q": "Do they work on dark and light pages?",
+   "a": "Yes. Every animation comes in a dark and a light version. Switch between them in the gallery above."
+  },
+  {
+   "q": "Can I use them in client work?",
+   "a": "Yes, in your own and your clients' projects. You may not resell or share the files themselves."
+  }
+ ],
+ "hero": "/store-media/animated-charts-bars-lines/hero.mp4",
+ "heroLarge": "/store-media/animated-charts-bars-lines/hero.mp4",
+ "card": "/store-media/animated-charts-bars-lines/card.mp4"
+}

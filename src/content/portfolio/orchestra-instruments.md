@@ -26,7 +26,7 @@ role: "Design and development"
 
 Orchestra Instruments is a pack of 36 3D models covering the symphony orchestra: strings, woodwind, brass, percussion and keyboards (celesta, harpsichord, fortepiano, concert grand), plus a mandolin and a hurdy-gurdy. It is for sale as a download.
 
-[Get the pack](/orchestra-instruments/) · [Buy on Gumroad](https://jacopocastellano.gumroad.com/l/orchestra-instruments)
+[Get the pack](/store/orchestra-instruments/) · [Buy on Gumroad](https://jacopocastellano.gumroad.com/l/orchestra-instruments)
 
 <video controls muted playsinline preload="metadata" poster="/images/portfolio/orchestra_instruments/all_instruments.jpg" style="width:100%">
   <source src="/videos/orchestra-instruments-promo.mp4" type="video/mp4" />
@@ -64,4 +64,4 @@ Every exported file is imported again into a clean Blender and compared with a m
 
 The models are stylised. Woodwind key mechanisms and brass tubing are simplified, and the lower detail levels are made automatically. Only the woods have image textures; everything else uses plain materials.
 
-[Get the pack](/orchestra-instruments/)
+[Get the pack](/store/orchestra-instruments/)

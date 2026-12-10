@@ -1,0 +1,617 @@
+{
+ "type": "lottie",
+ "name": "Empty States: 30 Lottie Empty-State Illustrations (Dark + Light)",
+ "summary": "30 animated empty-state illustrations for apps and websites as Lottie JSON and dotLottie files, each in a dark and a light version, 400x400, 60 fps, 4-second seamless loops, transparent background.",
+ "intro": [
+  "30 small spot illustrations for the screen that has nothing on it yet: the picture above \"No messages yet\", \"Your cart is empty\" or \"No results\". Each one comes in a dark and a light version (60 files).",
+  "The style is flat and quiet: three slate tones per theme and one indigo accent (#6366F1), soft rounded shapes, no text and no people. The motion is ambient: things float, sway or breathe, and one small detail moves every couple of seconds (a paper plane circles, a Z rises, a drop falls, a radar sweeps). An empty state can stay on screen for minutes, so nothing flashes or bounces hard."
+ ],
+ "notes": [
+  "How they play: every file is a seamless 4-second loop with no start or end state (<code>loop: true</code>). Frame 0 is the poster frame and shows the whole drawing.",
+  "No shape is filled with the background colour, so the files also sit well on cards and tinted panels of the same lightness, not only on pure white or near-black."
+ ],
+ "inside": [
+  "Messages: no messages (inbox tray, paper plane), no notifications (sleeping bell), no comments (speech bubble with typing dots), no contacts (address book, empty contact card)",
+  "Search: no search results (magnifier), no filter results (funnel with one drop), no location (flat map with a hopping pin), page not found (turning signpost)",
+  "Shopping: empty cart (cart with a swinging price tag), no orders (open empty box), no transactions (wallet, a moth flies out), no favourites (heart), no reviews (three outlined stars)",
+  "Files and media: no files (open folder, falling leaf), no documents (blank pages, the top one lifts off), no photos (image placeholder with a rising sun), no videos (clapperboard), no music (headphones and a note), no downloads (open tray and arrow), empty trash (clean bin, the lid hops open)",
+  "Data and time: no data (empty chart), no events (empty calendar), no history (clock and history arrow), no alerts (radar sweep), all done (ticked checklist and a plant)",
+  "People and system: no team members (empty avatar slot with a plus button), no internet (searching wifi), no device connected (a plug that stops just short of its socket), no access (padlock), nothing here yet (seedling in a pot)"
+ ],
+ "formats": [
+  "<code>.json</code>: Lottie, for any Lottie player: lottie-web, the iOS and Android Lottie libraries, and site builders and design tools that import Lottie JSON",
+  "<code>.lottie</code>: dotLottie, smaller, for dotLottie players",
+  "<code>.png</code>: poster frame"
+ ],
+ "specs": [
+  "400x400, 60 fps, 240 frames (4 s), transparent background, 4 to 14 kB per JSON file.",
+  "Vector shapes only: no images, fonts, text or expressions, so colours are easy to change in any Lottie editor."
+ ],
+ "licence": "Personal and commercial use (websites, apps, games, videos, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.",
+ "tags": [
+  "empty state",
+  "empty states",
+  "lottie",
+  "ui animation",
+  "illustration",
+  "no data",
+  "no results",
+  "empty cart",
+  "no messages",
+  "no notifications",
+  "404",
+  "placeholder",
+  "onboarding",
+  "dark mode",
+  "light mode",
+  "animated illustration",
+  "web animation",
+  "app animation",
+  "product design",
+  "saas"
+ ],
+ "count": 30,
+ "variants": [
+  "dark",
+  "light"
+ ],
+ "groups": [
+  "Messages",
+  "Search",
+  "Shopping",
+  "Files and media",
+  "Data and time",
+  "People and system"
+ ],
+ "items": [
+  {
+   "title": "No Messages",
+   "description": "An empty inbox tray while a paper plane circles above it on a dashed path. Seamless loop.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Messages",
+   "media": {
+    "dark": {
+     "src": "/store-media/empty-states/empty-no-messages-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/empty-states/empty-no-messages-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "No Notifications",
+   "description": "A bell sways gently in its sleep while small Zs rise beside it. Seamless loop.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Messages",
+   "media": {
+    "dark": {
+     "src": "/store-media/empty-states/empty-no-notifications-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/empty-states/empty-no-notifications-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "No Search Results",
+   "description": "A magnifier sweeps in a slow figure eight over an empty floor; faint sparkles come and go. Seamless loop.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Search",
+   "media": {
+    "dark": {
+     "src": "/store-media/empty-states/empty-no-results-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/empty-states/empty-no-results-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Empty Cart",
+   "description": "An empty shopping cart rocks on its wheels; a blank indigo price tag swings from the handle. Seamless loop.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Shopping",
+   "media": {
+    "dark": {
+     "src": "/store-media/empty-states/empty-empty-cart-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/empty-states/empty-empty-cart-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "No Orders",
+   "description": "An open cardboard box with nothing inside; dust motes drift out and the flaps sway. Seamless loop.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Shopping",
+   "media": {
+    "dark": {
+     "src": "/store-media/empty-states/empty-no-orders-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/empty-states/empty-no-orders-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "No Favourites",
+   "description": "A grey heart floats with a soft double beat every 2 seconds; a dashed indigo outline travels round it. Seamless loop.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Shopping",
+   "media": {
+    "dark": {
+     "src": "/store-media/empty-states/empty-no-favourites-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/empty-states/empty-no-favourites-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "No Files",
+   "description": "An open, empty folder; a leaf drifts down and slips inside. Seamless loop.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Files and media",
+   "media": {
+    "dark": {
+     "src": "/store-media/empty-states/empty-no-files-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/empty-states/empty-no-files-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "No Photos",
+   "description": "An image placeholder: the sun rises and sets behind the hills and a cloud drifts across. Seamless loop.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Files and media",
+   "media": {
+    "dark": {
+     "src": "/store-media/empty-states/empty-no-photos-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/empty-states/empty-no-photos-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "No Data",
+   "description": "Empty chart axes with dashed bar placeholders; a flat line draws itself, fades and draws again. Seamless loop.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Data and time",
+   "media": {
+    "dark": {
+     "src": "/store-media/empty-states/empty-no-data-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/empty-states/empty-no-data-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "No Internet",
+   "description": "A wifi signal searching: its arcs light up from the dot outward every 2 seconds, the last one only faintly. Seamless loop.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "People and system",
+   "media": {
+    "dark": {
+     "src": "/store-media/empty-states/empty-no-internet-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/empty-states/empty-no-internet-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "No Events",
+   "description": "An empty calendar page; its corner lifts and settles and today's square glows softly. Seamless loop.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Data and time",
+   "media": {
+    "dark": {
+     "src": "/store-media/empty-states/empty-no-events-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/empty-states/empty-no-events-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "All Done",
+   "description": "A checklist with every row ticked next to a small plant whose leaves sway. Seamless loop.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Data and time",
+   "media": {
+    "dark": {
+     "src": "/store-media/empty-states/empty-all-done-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/empty-states/empty-all-done-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "No Contacts",
+   "description": "An address book whose indigo index tab steps from one letter tab to the next as if searching; an empty contact card with a dashed avatar floats in front. Seamless loop.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Messages",
+   "media": {
+    "dark": {
+     "src": "/store-media/empty-states/empty-no-contacts-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/empty-states/empty-no-contacts-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "No Comments",
+   "description": "A speech bubble floats with three dots breathing in turn, a smaller bubble behind it. Seamless loop.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Messages",
+   "media": {
+    "dark": {
+     "src": "/store-media/empty-states/empty-no-comments-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/empty-states/empty-no-comments-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "No Downloads",
+   "description": "An open tray with an empty dashed slot; an arrow bobs slowly above it and the slot glows softly when it comes lowest. Seamless loop.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Files and media",
+   "media": {
+    "dark": {
+     "src": "/store-media/empty-states/empty-no-downloads-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/empty-states/empty-no-downloads-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "No Music",
+   "description": "Headphones rest on the floor, rocking a little, while a single note floats up and fades. Seamless loop.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Files and media",
+   "media": {
+    "dark": {
+     "src": "/store-media/empty-states/empty-no-music-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/empty-states/empty-no-music-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "No Videos",
+   "description": "A clapperboard opens slowly and claps softly once per loop; the play button answers with a small pulse. Seamless loop.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Files and media",
+   "media": {
+    "dark": {
+     "src": "/store-media/empty-states/empty-no-videos-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/empty-states/empty-no-videos-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "No Location",
+   "description": "A folded map lying flat with a dashed route; a large pin hops from spot to spot, a ring spreading at each landing, without settling. Seamless loop.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Search",
+   "media": {
+    "dark": {
+     "src": "/store-media/empty-states/empty-no-location-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/empty-states/empty-no-location-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "No Transactions",
+   "description": "A wallet's strap lifts open and a moth flutters out and away; nothing else comes out. Seamless loop.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Shopping",
+   "media": {
+    "dark": {
+     "src": "/store-media/empty-states/empty-no-transactions-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/empty-states/empty-no-transactions-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "No Documents",
+   "description": "A stack of blank pages; the top page lifts off with its corner curling up, then drops back with a little tap that makes the clip spring. Seamless loop.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Files and media",
+   "media": {
+    "dark": {
+     "src": "/store-media/empty-states/empty-no-documents-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/empty-states/empty-no-documents-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Empty Trash",
+   "description": "A clean, empty bin crouches, its lid hops open, two sparkles pop out, and the lid drops back with a small bounce. Seamless loop.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Files and media",
+   "media": {
+    "dark": {
+     "src": "/store-media/empty-states/empty-empty-trash-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/empty-states/empty-empty-trash-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "No Device Connected",
+   "description": "A plug backs off, lunges at its socket and stops just short every 2 seconds; a spark, the socket holes glow and the socket flinches. Seamless loop.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "People and system",
+   "media": {
+    "dark": {
+     "src": "/store-media/empty-states/empty-no-device-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/empty-states/empty-no-device-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Nothing Here Yet",
+   "description": "A seedling in a pot; a water drop falls every 2 seconds and the sprout stretches a little. Seamless loop.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "People and system",
+   "media": {
+    "dark": {
+     "src": "/store-media/empty-states/empty-first-time-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/empty-states/empty-first-time-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Page Not Found",
+   "description": "A signpost whose top arrow turns slowly on its pole, now pointing one way, now the other. Seamless loop.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Search",
+   "media": {
+    "dark": {
+     "src": "/store-media/empty-states/empty-page-not-found-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/empty-states/empty-page-not-found-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "No Access",
+   "description": "A padlock with an indigo keyhole; a clear glint sweeps the body every 2 seconds and the shackle jiggles once as if someone tried it. Seamless loop.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "People and system",
+   "media": {
+    "dark": {
+     "src": "/store-media/empty-states/empty-no-access-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/empty-states/empty-no-access-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "No Reviews",
+   "description": "Three outlined stars float; the middle one fills indigo, twinkles and empties again (the loop starts with it almost full). Seamless loop.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Shopping",
+   "media": {
+    "dark": {
+     "src": "/store-media/empty-states/empty-no-reviews-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/empty-states/empty-no-reviews-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "No Team Members",
+   "description": "An empty avatar slot with a turning dashed ring and an indigo plus button that pings every 2 seconds. Seamless loop.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "People and system",
+   "media": {
+    "dark": {
+     "src": "/store-media/empty-states/empty-no-team-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/empty-states/empty-no-team-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "No Alerts",
+   "description": "A radar screen sweeping calmly in one lap per loop; nothing shows up. Seamless loop.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Data and time",
+   "media": {
+    "dark": {
+     "src": "/store-media/empty-states/empty-no-alerts-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/empty-states/empty-no-alerts-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "No History",
+   "description": "A clock inside a history arrow; the minute hand makes one slow lap per loop. Seamless loop.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Data and time",
+   "media": {
+    "dark": {
+     "src": "/store-media/empty-states/empty-no-history-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/empty-states/empty-no-history-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "No Filter Results",
+   "description": "A filter funnel: one drop hangs at the spout, falls and ripples on the floor, and a new one slowly forms. Seamless loop.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Search",
+   "media": {
+    "dark": {
+     "src": "/store-media/empty-states/empty-no-filter-results-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/empty-states/empty-no-filter-results-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "value": "30",
+   "label": "animations"
+  },
+  {
+   "value": "2",
+   "label": "versions each: dark and light"
+  },
+  {
+   "value": "3",
+   "label": "files each: JSON, dotLottie, PNG"
+  },
+  {
+   "value": "60",
+   "label": "fps, 400 × 400, transparent"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I play the files on a website?",
+   "a": "Load lottie-web or a dotLottie player and point it at the .json or .lottie file."
+  },
+  {
+   "q": "Can I change the colours?",
+   "a": "Yes. The files are vector shapes only, so any Lottie editor can recolour them."
+  },
+  {
+   "q": "Do they work on dark and light pages?",
+   "a": "Yes. Every animation comes in a dark and a light version. Switch between them in the gallery above."
+  },
+  {
+   "q": "Can I use them in client work?",
+   "a": "Yes, in your own and your clients' projects. You may not resell or share the files themselves."
+  }
+ ],
+ "hero": "/store-media/empty-states/hero.mp4",
+ "heroLarge": "/store-media/empty-states/hero.mp4",
+ "card": "/store-media/empty-states/card.mp4"
+}

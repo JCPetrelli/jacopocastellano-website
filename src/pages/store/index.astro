@@ -1,418 +1,83 @@
 ---
-// JC-827 — store page.
-// PRODUCTS: the gumroad-store skill edits this array.
+// JC-1727 — store page: search and shelf chips on top, a seasonal feature, then one sideways row per shelf.
+// Products come from src/data/store/catalog.json (the gumroad-store skill edits it, then `just store`).
 import SiteLayout from '../../layouts/redesign/SiteLayout.astro';
+import { products, shelves, featured, bySlug, price } from '../../data/store';
+import ProductCard from '../../components/store/ProductCard.astro';
+import '../../styles/redesign/store-cards.css';
 import '../../styles/redesign/store.css';
-import Framed from '../../components/redesign/Framed.astro';
 
-const products = [
-  {
-    title: 'Christmas Loaders',
-    kind: 'Animation pack',
-    description: 'Festive loading animations for websites and apps in the Christmas season.',
-    price: '€9',
-    image: '/images/store/christmas_loaders_lottie.jpg',
-    href: 'https://jacopocastellano.gumroad.com/l/christmas-lottie',
-    external: true,
-  },
-  {
-    title: 'Christmas Animated Icons & Stickers',
-    kind: 'Animation pack',
-    description: 'Christmas characters and decorations to animate holiday sites, apps and posts.',
-    price: '€14',
-    image: '/images/store/christmas_icons_lottie.jpg',
-    href: 'https://jacopocastellano.gumroad.com/l/christmas-animated-icons',
-    external: true,
-  },
-  {
-    title: 'New Year Animated Icons & Stickers',
-    kind: 'Animation pack',
-    description: 'Fireworks, champagne and countdowns for New Year\'s Eve, reusable every year.',
-    price: '€9',
-    image: '/images/store/new_year_lottie.jpg',
-    href: 'https://jacopocastellano.gumroad.com/l/new-year-lottie',
-    external: true,
-  },
-  {
-    title: 'Winter Animated Icons & Stickers',
-    kind: 'Animation pack',
-    description: 'Snowy winter scenes with no holiday symbols, good all season long.',
-    price: '€9',
-    image: '/images/store/winter_lottie.jpg',
-    href: 'https://jacopocastellano.gumroad.com/l/winter-lottie',
-    external: true,
-  },
-  {
-    title: 'Winter Sports',
-    kind: 'Animation pack',
-    description: 'Skiing, skating, hockey and more for winter sports content.',
-    price: '€9',
-    image: '/images/store/winter_sports_lottie.jpg',
-    href: 'https://jacopocastellano.gumroad.com/l/winter-sports-lottie',
-    external: true,
-  },
-  {
-    title: 'Fireworks and Bursts',
-    kind: 'Animation pack',
-    description: 'Looping firework effects for celebrations, launches and big moments.',
-    price: '€9',
-    image: '/images/store/fireworks_lottie.jpg',
-    href: 'https://jacopocastellano.gumroad.com/l/fireworks-lottie',
-    external: true,
-  },
-  {
-    title: 'AI Agent States',
-    kind: 'Animation pack',
-    description: 'Show what an AI assistant is doing: thinking, searching, done or failed.',
-    price: '€9',
-    image: '/images/store/ai_agent_states_lottie.jpg',
-    href: 'https://jacopocastellano.gumroad.com/l/ai-agent-states-lottie',
-    external: true,
-  },
-  {
-    title: 'Messages and Chat',
-    kind: 'Animation pack',
-    description: 'Typing dots, read receipts and reactions for chat and messaging apps.',
-    price: '€14',
-    image: '/images/store/messages_chat_lottie.jpg',
-    href: 'https://jacopocastellano.gumroad.com/l/messages-chat-lottie',
-    external: true,
-  },
-  {
-    title: 'Emoji Faces I',
-    kind: 'Animation pack',
-    description: 'One original emoji character with 30 animated expressions.',
-    price: '€14',
-    image: '/images/store/emoji_faces_lottie.jpg',
-    href: 'https://jacopocastellano.gumroad.com/l/emoji-faces-lottie',
-    external: true,
-  },
-  {
-    title: 'AI and Robots',
-    kind: 'Animation pack',
-    description: 'Friendly robots and AI symbols for tech products and explainers.',
-    price: '€14',
-    image: '/images/store/ai_robots_lottie.jpg',
-    href: 'https://jacopocastellano.gumroad.com/l/ai-robots-lottie',
-    external: true,
-  },
-  {
-    title: 'Sports Equipment',
-    kind: 'Animation pack',
-    description: 'Balls, rackets and gym gear in motion for sports and fitness apps.',
-    price: '€14',
-    image: '/images/store/sports_equipment_lottie.jpg',
-    href: 'https://jacopocastellano.gumroad.com/l/sports-equipment-lottie',
-    external: true,
-  },
-  {
-    title: 'Emergency Vehicles',
-    kind: 'Animation pack',
-    description: 'Police, ambulance and fire vehicles with flashing lights.',
-    price: '€9',
-    image: '/images/store/emergency_vehicles_lottie.jpg',
-    href: 'https://jacopocastellano.gumroad.com/l/emergency-vehicles-lottie',
-    external: true,
-  },
-  {
-    title: 'Sea Life Animated Icons',
-    kind: 'Animation pack',
-    description: 'Fish, octopus, turtles and whales for ocean-themed projects.',
-    price: '€14',
-    image: '/images/store/sea_life_lottie.jpg',
-    href: 'https://jacopocastellano.gumroad.com/l/sea-life-lottie',
-    external: true,
-  },
-  {
-    title: 'Character Loaders',
-    kind: 'Animation pack',
-    description: 'Cute mascots that keep busy while your page loads.',
-    price: '€9',
-    image: '/images/store/character_loaders_lottie.jpg',
-    href: 'https://jacopocastellano.gumroad.com/l/character-loaders-lottie',
-    external: true,
-  },
-  {
-    title: 'Animated Charts Vol. 2',
-    kind: 'Animation pack',
-    description: 'Pies, donuts and gauges that build in for dashboards and reports.',
-    price: '€9',
-    image: '/images/store/animated_charts_vol2_lottie.jpg',
-    href: 'https://jacopocastellano.gumroad.com/l/animated-charts-pies-donuts-gauges-lottie',
-    external: true,
-  },
-  {
-    title: 'Currency Symbols and Coins',
-    kind: 'Animation pack',
-    description: 'Coins, currency signs and piggy banks for finance and payment apps.',
-    price: '€14',
-    image: '/images/store/currency_coins_lottie.jpg',
-    href: 'https://jacopocastellano.gumroad.com/l/currency-coins-lottie',
-    external: true,
-  },
-  {
-    title: 'Investing and Stock Market',
-    kind: 'Animation pack',
-    description: 'Candlesticks, tickers and portfolio icons for investing apps.',
-    price: '€14',
-    image: '/images/store/investing_stock_market_lottie.jpg',
-    href: 'https://jacopocastellano.gumroad.com/l/investing-stock-market-lottie',
-    external: true,
-  },
-  {
-    title: 'Countdown Timers Vol. 2',
-    kind: 'Animation pack',
-    description: 'Countdown timers of exact length, from 5 to 60 seconds.',
-    price: '€9',
-    image: '/images/store/countdown_timers_vol2_lottie.jpg',
-    href: 'https://jacopocastellano.gumroad.com/l/countdown-timers-vol2-lottie',
-    external: true,
-  },
-  {
-    title: 'Audio Waves and Equalisers',
-    kind: 'Animation pack',
-    description: 'Waves and equaliser bars for music, podcast and voice apps.',
-    price: '€9',
-    image: '/images/store/audio_waves_lottie.jpg',
-    href: 'https://jacopocastellano.gumroad.com/l/audio-waves-lottie',
-    external: true,
-  },
-  {
-    title: 'Battery and Charging',
-    kind: 'Animation pack',
-    description: 'Battery levels and charging states for devices and EV apps.',
-    price: '€9',
-    image: '/images/store/battery_charging_lottie.jpg',
-    href: 'https://jacopocastellano.gumroad.com/l/battery-charging-lottie',
-    external: true,
-  },
-  {
-    title: 'Mouse Cursors and Clicks',
-    kind: 'Animation pack',
-    description: 'Animated cursors and clicks for tutorials and product demos.',
-    price: '€9',
-    image: '/images/store/mouse_cursors_lottie.jpg',
-    href: 'https://jacopocastellano.gumroad.com/l/mouse-cursor-lottie',
-    external: true,
-  },
-  {
-    title: 'Error and Warning',
-    kind: 'Animation pack',
-    description: 'Clear error and alert animations for when something goes wrong.',
-    price: '€14',
-    image: '/images/store/error_warning_lottie.jpg',
-    href: 'https://jacopocastellano.gumroad.com/l/error-warning-lottie',
-    external: true,
-  },
-  {
-    title: '404 and Offline',
-    kind: 'Animation pack',
-    description: 'Friendlier page-not-found and offline screens.',
-    price: '€9',
-    image: '/images/store/404_offline_lottie.jpg',
-    href: 'https://jacopocastellano.gumroad.com/l/404-offline-lottie',
-    external: true,
-  },
-  {
-    title: 'Confetti and Celebration',
-    kind: 'Animation pack',
-    description: 'Confetti, trophies and balloons to celebrate a win.',
-    price: '€14',
-    image: '/images/store/confetti_celebration_lottie.jpg',
-    href: 'https://jacopocastellano.gumroad.com/l/confetti-celebration-lottie',
-    external: true,
-  },
-  {
-    title: 'Success Checks',
-    kind: 'Animation pack',
-    description: 'Confirmation animations for payments, uploads and completed tasks.',
-    price: '€14',
-    image: '/images/store/success_checks_lottie.jpg',
-    href: 'https://jacopocastellano.gumroad.com/l/success-checks-lottie',
-    external: true,
-  },
-  {
-    title: 'Farm Animals Animated Icons',
-    kind: 'Animation pack',
-    description: 'Walking and hopping farm animals for kids\' apps and stories.',
-    price: '€14',
-    image: '/images/store/farm_animals_lottie.jpg',
-    href: 'https://jacopocastellano.gumroad.com/l/farm-animals-lottie',
-    external: true,
-  },
-  {
-    title: 'Empty States',
-    kind: 'Animation pack',
-    description: 'Illustrations for empty inboxes, carts and search results.',
-    price: '€14',
-    image: '/images/store/empty_states_lottie.jpg',
-    href: 'https://jacopocastellano.gumroad.com/l/empty-states-lottie',
-    external: true,
-  },
-  {
-    title: 'Creator CTA Vol. 2',
-    kind: 'Animation pack',
-    description: 'Follow buttons, lower thirds and live badges for creators and streamers.',
-    price: '€14',
-    image: '/images/store/creator_cta_vol2_lottie.jpg',
-    href: 'https://jacopocastellano.gumroad.com/l/creator-cta-vol2-lottie',
-    external: true,
-  },
-  {
-    title: 'Animated Charts Vol. 1',
-    kind: 'Animation pack',
-    description: 'Bar, line and area charts that build in for presentations and dashboards.',
-    price: '€14',
-    image: '/images/store/animated_charts_vol1_lottie.jpg',
-    href: 'https://jacopocastellano.gumroad.com/l/animated-charts-bars-lines-lottie',
-    external: true,
-  },
-  {
-    title: 'Navigation Arrows',
-    kind: 'Animation pack',
-    description: 'Arrows for scroll hints, next and back, refresh and more.',
-    price: '€14',
-    image: '/images/store/navigation_arrows_lottie.jpg',
-    href: 'https://jacopocastellano.gumroad.com/l/navigation-arrows-lottie',
-    external: true,
-  },
-  {
-    title: 'Creator Countdown & CTA',
-    kind: 'Animation pack',
-    description: 'Countdowns and subscribe buttons for videos and streams.',
-    price: '€9',
-    image: '/images/store/creator_cta_lottie.jpg',
-    href: 'https://jacopocastellano.gumroad.com/l/creator-cta-lottie',
-    external: true,
-  },
-  {
-    title: 'Cute Spooky Halloween Loaders',
-    kind: 'Animation pack',
-    description: 'Cute Halloween loaders for the spooky season.',
-    price: '€7',
-    image: '/images/store/halloween_lottie_loaders.jpg',
-    href: 'https://jacopocastellano.gumroad.com/l/halloween-lottie',
-    external: true,
-  },
-  {
-    title: 'Orchestra Instruments',
-    kind: '3D model pack',
-    description: 'The full orchestra as 3D models at real size, ready for any 3D app.',
-    price: '€29',
-    image: '/images/portfolio/orchestra_instruments/all_instruments.jpg',
-    href: '/orchestra-instruments/',
-    external: false,
-  },
-  {
-    title: 'Keyboards',
-    kind: '3D model pack',
-    description: 'Grand piano, harpsichord, fortepiano and celesta as 3D models.',
-    price: '€19',
-    image: '/images/store/orchestra_keyboards.jpg',
-    href: 'https://jacopocastellano.gumroad.com/l/keyboards',
-    external: true,
-  },
-  {
-    title: 'Bowed Strings',
-    kind: '3D model pack',
-    description: 'Violin, viola, cello and double bass with bows, as 3D models.',
-    price: '€12',
-    image: '/images/store/orchestra_bowed_strings.jpg',
-    href: 'https://jacopocastellano.gumroad.com/l/bowed-strings',
-    external: true,
-  },
-  {
-    title: 'Concert Grand Piano',
-    kind: '3D model',
-    description: 'A detailed concert grand with bench and moving lid and pedals.',
-    price: '€12',
-    image: '/images/store/orchestra_grand_piano.jpg',
-    href: 'https://jacopocastellano.gumroad.com/l/grand-piano',
-    external: true,
-  },
-  {
-    title: 'Two-Manual Harpsichord',
-    kind: '3D model',
-    description: 'A baroque two-manual harpsichord with a lid that opens.',
-    price: '€9',
-    image: '/images/store/orchestra_harpsichord.jpg',
-    href: 'https://jacopocastellano.gumroad.com/l/harpsichord',
-    external: true,
-  },
-  {
-    title: 'Fortepiano (about 1830)',
-    kind: '3D model',
-    description: 'A mahogany fortepiano of about 1830.',
-    price: '€9',
-    image: '/images/store/orchestra_fortepiano.jpg',
-    href: 'https://jacopocastellano.gumroad.com/l/fortepiano',
-    external: true,
-  },
-  {
-    title: 'Concert Harp',
-    kind: '3D model',
-    description: 'A gilt pedal harp with moving pedals.',
-    price: '€7',
-    image: '/images/store/orchestra_concert_harp.jpg',
-    href: 'https://jacopocastellano.gumroad.com/l/concert-harp',
-    external: true,
-  },
-  {
-    title: 'Hurdy-Gurdy',
-    kind: '3D model',
-    description: 'A hurdy-gurdy with a wheel that turns.',
-    price: '€7',
-    image: '/images/store/orchestra_hurdy_gurdy.jpg',
-    href: 'https://jacopocastellano.gumroad.com/l/hurdy-gurdy',
-    external: true,
-  },
-  {
-    title: 'Lottie Floating Loaders (Dark Mode)',
-    kind: 'Animation pack',
-    description: 'Lightweight floating loaders for websites and apps.',
-    price: '€9.99',
-    image: '/images/store/lottie_floating_loaders.jpg',
-    href: 'https://jacopocastellano.gumroad.com/l/lottie-floating-loaders-animation-pack',
-    external: true,
-  },
-];
-
-// group in the order the kinds first appear
-const groups = [...new Set(products.map((p) => p.kind))].map((kind) => ({ kind, items: products.filter((p) => p.kind === kind) }));
-const plural = (k: string) => k + 's';
+const rows = shelves.map((s) => ({ ...s, items: products.filter((p) => p.shelf === s.id) })).filter((s) => s.items.length);
+const feat = featured.slugs.map(bySlug).filter((p) => p !== undefined);
+const featVideo = bySlug(featured.video);
+const featClip = featVideo && 'hero' in featVideo.data ? featVideo.data.hero : '';
+const animations = products.filter((p) => p.data.type === 'lottie').reduce((n, p) => n + ('count' in p.data ? p.data.count : 0), 0);
 ---
-<SiteLayout title="Store" description="Things I make that you can buy: 3D model packs and animation packs.">
+<SiteLayout title="Store" description="Lottie animation packs and 3D model packs: see every animation and model in motion before you buy.">
+  <script slot="head" is:inline src="https://gumroad.com/js/gumroad.js" defer></script>
   <section class="pg-hero">
     <div class="wrap">
       <span class="label">Store</span>
       <h1>Things I make<br />that you can buy.</h1>
       <div class="pg-intro">
-        <p>3D model packs and animation packs.</p>
-        <nav class="st-jump" aria-label="Categories">
-          {groups.map((g) => <a class="pill" href={`#${g.kind.toLowerCase().replace(/\W+/g, '-')}`}>{plural(g.kind)} <span class="st-count">{g.items.length}</span></a>)}
-        </nav>
+        <p>{products.length} packs: {animations.toLocaleString('en')} Lottie animations and an orchestra of 3D models. Every product has a page where you can watch it all move before you buy.</p>
       </div>
     </div>
   </section>
 
-  {groups.map((g, gi) => (
-    <section class:list={['st-group', { 'on-dark': gi === 1 }]} id={g.kind.toLowerCase().replace(/\W+/g, '-')}>
-      <div class="wrap">
-        <div class="section-head"><h2>{plural(g.kind)}</h2><span class="label">{String(g.items.length).padStart(2, '0')}</span></div>
-        {g.items.map((p) => (
-          <a class="st-item" href={p.href} target={p.external ? '_blank' : undefined} rel={p.external ? 'noopener' : undefined}>
-            <Framed src={p.image} alt="" ratio={16 / 9} class="media" />
-            <div class="st-body">
-              <h3>{p.title}</h3>
-              <p>{p.description}</p>
+  <div class="st-tools">
+    <div class="wrap">
+      <label class="st-search">
+        <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="5.5" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M11 11l4 4" stroke="currentColor" stroke-width="1.4"/></svg>
+        <input id="st-q" type="search" placeholder="Search: confetti, chart, arrow, piano…" aria-label="Search the store" autocomplete="off" />
+      </label>
+      <nav class="st-chips" aria-label="Shelves">
+        <button type="button" class="pill is-on" data-chip="all">All <span class="st-count">{products.length}</span></button>
+        {rows.map((s) => <button type="button" class="pill" data-chip={s.id}>{s.title} <span class="st-count">{s.items.length}</span></button>)}
+      </nav>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div id="st-browse">
+      {feat.length > 0 && (
+        <section class="st-feature">
+          <div>
+            <span class="label">{featured.kicker}</span>
+            <h2>{featured.title}</h2>
+            <p>{featured.text}</p>
+            <div class="st-feature-list">
+              {feat.map((p) => <a class="pill" href={p.href}>{p.title} <span class="st-count">{price(p.price)}</span></a>)}
             </div>
-            <div class="st-buy">
-              <span class="st-price">{p.price}</span>
-              <span class="pill">{p.external ? 'Buy' : 'Details'} &rarr;</span>
-            </div>
+          </div>
+          <a class="st-feature-media" href={featVideo?.href}>
+            {featClip ? <video src={featClip} poster={featVideo!.image} muted loop playsinline autoplay preload="metadata"></video> : featVideo && <img src={featVideo.image} alt="" />}
           </a>
-        ))}
-      </div>
+        </section>
+      )}
+
+      {rows.map((s) => (
+        <section class="st-shelf" id={`shelf-${s.id}`}>
+          <div class="st-shelf-head">
+            <h2>{s.title} <span class="st-count">{s.items.length}</span></h2>
+            <button type="button" data-see={s.id}>See all &rarr;</button>
+          </div>
+          <div class="st-rail-wrap">
+            <button type="button" class="st-arrow prev" aria-label="Scroll left">&larr;</button>
+            <div class="st-rail">{s.items.map((p) => <ProductCard p={p} />)}</div>
+            <button type="button" class="st-arrow next" aria-label="Scroll right">&rarr;</button>
+          </div>
+        </section>
+      ))}
+    </div>
+
+    <section class="st-results" id="st-results" hidden>
+      <div class="st-results-head"><h2 id="st-results-title">All products</h2><button type="button" id="st-clear">Back to the shelves</button></div>
+      <div class="st-grid">{products.map((p) => <ProductCard p={p} />)}</div>
+      <p class="st-empty" id="st-empty" hidden>Nothing found. Try another word, or <a href="/contact/">ask me</a> for what you need.</p>
     </section>
-  ))}
+    <div class="st-end"></div>
+  </div>
+
+  <script src="../../scripts/storeIndex.ts"></script>
 </SiteLayout>

@@ -1,0 +1,350 @@
+{
+ "type": "lottie",
+ "name": "Winter Animated Icons & Stickers: 20 Lottie Animations",
+ "summary": "20 winter animated icons and stickers as Lottie JSON and dotLottie files: snow sports, winter clothes, cold weather, mountains and winter animals, 400x400, transparent background, seamless loops.",
+ "intro": [
+  "20 looping winter animations for websites, apps, newsletters, weather and travel pages, social posts and videos. Flat vector style with soft overshoot and squash and stretch, in ice blue, snow white and deep blue with orange, red and gold accents. Same style as the Christmas and New Year packs, so they can be used together.",
+  "There are no Christmas or holiday symbols in this pack, so it works from November to the end of February."
+ ],
+ "notes": [],
+ "inside": [
+  "Snow sports: skier racing downhill past gates, snowboarder doing a backflip with a board grab, child on a sled sliding down a hill, snowball flying at the viewer and splatting on the screen",
+  "Winter clothes: striped scarf tied round a snowy post, fluttering in the wind, bobble hat bouncing with a jiggling pom-pom, winter boots stomping in the snow",
+  "Cold weather: icicles dripping into a puddle, thermometer dropping below zero, frost ferns growing on a window, shivering face with chattering teeth and a breath cloud",
+  "Warm inside: igloo with a glowing doorway, bowl of hot soup with a stirring spoon and steam, log cabin with chimney smoke under the northern lights",
+  "Mountains and roads: snowy peaks with drifting clouds, pine trees in the wind dropping snow, ski lift gondolas gliding into the valley station, snowplough truck pushing snow",
+  "Animals: arctic fox asleep in its tail, snowy owl blinking and turning its head"
+ ],
+ "formats": [
+  "<code>.json</code>: Lottie (web players such as lottie-web, iOS and Android Lottie, site builders and design tools that import Lottie, motion-graphics apps via plugins)",
+  "<code>.lottie</code>: dotLottie, smaller, for dotLottie players",
+  "<code>.png</code>: poster frame"
+ ],
+ "specs": [
+  "400x400, 60 fps, transparent background, seamless loops (2 s), 15-78 kB each.",
+  "Vector shapes only: no images, fonts or expressions, so colours are easy to change in any Lottie editor."
+ ],
+ "licence": "Personal and commercial use (websites, apps, games, videos, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.",
+ "tags": [
+  "winter",
+  "snow",
+  "lottie",
+  "animated icons",
+  "stickers",
+  "skiing",
+  "snowboard",
+  "sled",
+  "snowball",
+  "igloo",
+  "icicles",
+  "thermometer",
+  "cold weather",
+  "frost",
+  "northern lights",
+  "mountains",
+  "arctic fox",
+  "snowy owl",
+  "lottie animation",
+  "json animation"
+ ],
+ "count": 20,
+ "variants": [],
+ "groups": [],
+ "items": [
+  {
+   "title": "Skier Downhill",
+   "description": "A skier in an orange jacket and red bobble hat races down a slope, crouching over the skis while gates pass and snow sprays from the tails. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/winter-icons/winter-skier.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Snowboarder Backflip",
+   "description": "A snowboarder in a bent-knee stance crouches, pops off the snow, grabs the board in a full backflip and lands in a burst of snow. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/winter-icons/winter-snowboarder.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Sled Ride",
+   "description": "A child on a wooden sled with red runners slides down a snowy hill, speeding up, scarf flying and snow spraying. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/winter-icons/winter-sled-ride.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Snowball Splat",
+   "description": "A snowball flies at the viewer and splats on the screen; chunks fly out and the splat slides down and drips. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/winter-icons/winter-snowball-splat.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Igloo",
+   "description": "An igloo of snow blocks with a warm glowing doorway, a red flag waving on top, stars twinkling and snow falling. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/winter-icons/winter-igloo.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Mountain Peak",
+   "description": "Two snowy mountain peaks under a pale winter sun while clouds drift past in front and behind and snow falls. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/winter-icons/winter-mountain-peak.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Pine Forest in the Wind",
+   "description": "Three snowy pine trees bend in a gust of wind; a clump of snow drops off a branch with a puff and builds up again. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/winter-icons/winter-pine-forest.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Icicles Dripping",
+   "description": "Icicles hang from a snowy eave; drops form at the tips one after another, fall and splash into a puddle. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/winter-icons/winter-icicles.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Thermometer Below Zero",
+   "description": "A thermometer warms up red, then drops below the zero mark as the liquid turns blue, frost forms and it shivers. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/winter-icons/winter-thermometer.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Frosted Window",
+   "description": "Frost ferns grow in from the corners of a wooden window while snow falls outside under the moon, then melt away. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/winter-icons/winter-frosted-window.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Scarf in the Wind",
+   "description": "A knitted teal and white striped scarf wrapped round a snowy wooden post ripples and flutters in the wind; the short end swings below the knot. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/winter-icons/winter-scarf.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Bobble Hat Bounce",
+   "description": "A red knitted bobble hat with a blue ribbed cuff hops twice; the pom-pom lags behind and jiggles on each landing. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/winter-icons/winter-bobble-hat.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Winter Boots Stomping",
+   "description": "A pair of orange winter boots with fur cuffs stomp in the snow one after the other, kicking up puffs. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/winter-icons/winter-winter-boots.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Hot Soup",
+   "description": "A red bowl of hot soup with carrots and herbs; a spoon stirs, the vegetables bob and steam rises. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/winter-icons/winter-hot-soup.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Snowplough Truck",
+   "description": "An orange snowplough truck with a flashing beacon pushes a pile of snow with its blade along a snowy road. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/winter-icons/winter-snowplough.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Ski Lift Gondola",
+   "description": "Red and orange gondola cabins glide along the ski lift cable past a pylon into the valley station, swinging gently above snowy mountains. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/winter-icons/winter-gondola.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Cabin under the Aurora",
+   "description": "A log cabin with warm windows and chimney smoke between snowy pines, while green and violet northern lights ripple above. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/winter-icons/winter-aurora-cabin.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Arctic Fox Asleep",
+   "description": "A white arctic fox sleeps curled up in its bushy tail, breathing slowly, while Zzz float up and snow falls. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/winter-icons/winter-arctic-fox.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Snowy Owl",
+   "description": "A white snowy owl with yellow eyes sits on a snowy branch, blinks, turns its head and looks back. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/winter-icons/winter-snowy-owl.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Shivering Face",
+   "description": "A blue cold face in an orange bobble hat shivers, teeth chattering, a drop on its nose and its breath puffing out in clouds. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/winter-icons/winter-shivering-face.mp4",
+     "bg": "#141933"
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "value": "20",
+   "label": "animations"
+  },
+  {
+   "value": "3",
+   "label": "files each: JSON, dotLottie, PNG"
+  },
+  {
+   "value": "60",
+   "label": "fps, 400 × 400, transparent"
+  },
+  {
+   "value": "1.0",
+   "label": "MB download in all"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I play the files on a website?",
+   "a": "Load lottie-web or a dotLottie player and point it at the .json or .lottie file."
+  },
+  {
+   "q": "Can I change the colours?",
+   "a": "Yes. The files are vector shapes only, so any Lottie editor can recolour them."
+  },
+  {
+   "q": "Can I use them in client work?",
+   "a": "Yes, in your own and your clients' projects. You may not resell or share the files themselves."
+  }
+ ],
+ "hero": "/store-media/winter-icons/hero.mp4",
+ "heroLarge": "/store-media/winter-icons/hero.mp4",
+ "card": "/store-media/winter-icons/card.mp4"
+}

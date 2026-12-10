@@ -1,0 +1,489 @@
+{
+ "type": "lottie",
+ "name": "Confetti and Celebration: 30 Lottie Animations",
+ "summary": "30 confetti and celebration animations as Lottie JSON and dotLottie files: full-screen confetti bursts, awards, party scenes and happy gestures, 400x400, transparent background.",
+ "intro": [
+  "30 celebration animations for success screens, rewards, onboarding, birthday and launch pages, newsletters, social posts and videos. Flat vector style with soft overshoot and squash and stretch, in pink, gold, teal, blue and violet. Same style as the Christmas and New Year packs, so they can be used together.",
+  "Three of the animations are one-shot confetti bursts: they start on an empty frame, burst, and end empty, so they can play once over a page or a video at the moment something good happens. The other 27 are seamless loops."
+ ],
+ "notes": [],
+ "inside": [
+  "Confetti overlays: confetti cannon from the bottom edge, side cannons from both corners, confetti pop from the centre (these three play once), coin shower, rising balloons",
+  "Awards: trophy, gold medal that flips to show a 1, star award badge, achievement unlocked (padlock opens, badge turns gold), crown, three-star rating, winners podium, level up",
+  "Party: curly streamers, bunting, balloon pop, glitter sparkle, dot fireworks (heart, ring and star), gift box with confetti, birthday cake with candles blown out, party face, fanfare trumpet, rocket launch, ribbon cutting",
+  "Lettering: \"CONGRATS\" banner that unfurls, \"YAY!\" with jumping letters",
+  "Gestures: clapping hands, high five, thumbs up, heart burst"
+ ],
+ "formats": [
+  "<code>.json</code>: Lottie (lottie-web, iOS and Android Lottie libraries, site builders and design tools that import Lottie)",
+  "<code>.lottie</code>: dotLottie, smaller, for dotLottie players",
+  "<code>.png</code>: poster frame"
+ ],
+ "specs": [
+  "400x400, 60 fps, transparent background.",
+  "One version per animation that works on dark and light pages (saturated colours with their own shading, nothing drawn in a background colour).",
+  "Loops of 2-3 s (rising balloons 4 s); the three bursts are 2.5 s, made to play once (<code>loop: false</code>).",
+  "JSON files are 12-140 kB.",
+  "Vector shapes only: no images, fonts or expressions, so colours are easy to change in any Lottie editor.",
+  "The lettering is drawn as vector shapes, so no font is needed."
+ ],
+ "licence": "Personal and commercial use (websites, apps, games, videos, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.",
+ "tags": [
+  "confetti",
+  "celebration",
+  "congratulations",
+  "lottie",
+  "animated icons",
+  "confetti overlay",
+  "trophy",
+  "award",
+  "achievement",
+  "party",
+  "birthday",
+  "balloons",
+  "fireworks",
+  "success animation",
+  "reward",
+  "level up",
+  "gamification",
+  "lottie animation",
+  "web animation",
+  "json animation"
+ ],
+ "count": 30,
+ "variants": [],
+ "groups": [
+  "Confetti overlays",
+  "Awards",
+  "Party",
+  "Lettering",
+  "Gestures"
+ ],
+ "items": [
+  {
+   "title": "Confetti Cannon",
+   "description": "A fountain of confetti, streamer curls and dots shoots up from the bottom edge, fans open near the top and flutters down out of frame. Plays once from an empty frame and ends empty: drop it over any page or video.",
+   "seconds": 2.5,
+   "oneShot": true,
+   "group": "Confetti overlays",
+   "media": {
+    "default": {
+     "src": "/store-media/confetti-celebration/celebration-confetti-cannon.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Side Cannons",
+   "description": "Two jets of confetti fire in from the bottom corners, cross over the middle of the screen and drift down. Plays once from an empty frame and ends empty, as a full-screen overlay.",
+   "seconds": 2.5,
+   "oneShot": true,
+   "group": "Confetti overlays",
+   "media": {
+    "default": {
+     "src": "/store-media/confetti-celebration/celebration-side-cannons.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Confetti Pop",
+   "description": "A star flash and a double burst of rays pop in the centre, then confetti and curls burst out in every direction and drift down. Plays once from an empty frame and ends empty.",
+   "seconds": 2.5,
+   "oneShot": true,
+   "group": "Confetti overlays",
+   "media": {
+    "default": {
+     "src": "/store-media/confetti-celebration/celebration-confetti-pop.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Coin Shower",
+   "description": "Gold coins with a star face tumble down through the whole frame at three speeds, with a few twinkles. Seamless full-frame loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Confetti overlays",
+   "media": {
+    "default": {
+     "src": "/store-media/confetti-celebration/celebration-coin-shower.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Curly Streamers",
+   "description": "Three curly ribbon streamers hang from a garland string; their curls spin like springs and bounce while confetti drifts down behind. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Party",
+   "media": {
+    "default": {
+     "src": "/store-media/confetti-celebration/celebration-streamers.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Party Bunting",
+   "description": "Two strings of colourful pennant flags sag and bounce in the breeze, every flag swinging on its own beat. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Party",
+   "media": {
+    "default": {
+     "src": "/store-media/confetti-celebration/celebration-bunting.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Rising Balloons",
+   "description": "Balloons in eight colours float up through the whole frame, each swaying on its string. 4 s seamless full-frame loop.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Confetti overlays",
+   "media": {
+    "default": {
+     "src": "/store-media/confetti-celebration/celebration-balloons-rising.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Balloon Pop",
+   "description": "A balloon bobs, swells and pops in a flash with rubber scraps, rays and confetti; the string drops and a new balloon blows up from the knot. Seamless loop.",
+   "seconds": 2.5,
+   "oneShot": false,
+   "group": "Party",
+   "media": {
+    "default": {
+     "src": "/store-media/confetti-celebration/celebration-balloon-pop.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Glitter Sparkle",
+   "description": "A big gold sparkle turns and pulses in a field of smaller pink, teal and white sparkles and glitter dots that twinkle in a wave. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Party",
+   "media": {
+    "default": {
+     "src": "/store-media/confetti-celebration/celebration-glitter.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Dot Fireworks",
+   "description": "Fireworks drawn with dots: a heart-shaped burst, a double ring and a star open one after another over launch trails, droop and crackle out. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Party",
+   "media": {
+    "default": {
+     "src": "/store-media/confetti-celebration/celebration-firework-dots.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Trophy",
+   "description": "A gold cup trophy crouches, hops and lands with a squash while confetti puffs from both sides and sparkles twinkle. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Awards",
+   "media": {
+    "default": {
+     "src": "/store-media/confetti-celebration/celebration-trophy.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Gold Medal",
+   "description": "A gold medal on a striped ribbon swings like a pendulum and flips once to show a 1 on its back. 3 s seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Awards",
+   "media": {
+    "default": {
+     "src": "/store-media/confetti-celebration/celebration-medal.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Star Award Badge",
+   "description": "A scalloped award seal with ribbon tails pops and wobbles, its star spins a fifth of a turn and rays burst out. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Awards",
+   "media": {
+    "default": {
+     "src": "/store-media/confetti-celebration/celebration-star-badge.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Achievement Unlocked",
+   "description": "A locked grey hexagon: the padlock shakes and springs open, the badge flips to gold and shows a gem in a burst of rays and sparkles, then flips back. 3 s seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Awards",
+   "media": {
+    "default": {
+     "src": "/store-media/confetti-celebration/celebration-achievement-unlocked.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Crown",
+   "description": "A gold crown hops off its cushion, turns in the air and lands with a squash; its pink, teal and blue jewels light up one by one. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Awards",
+   "media": {
+    "default": {
+     "src": "/store-media/confetti-celebration/celebration-crown.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Three Stars Rating",
+   "description": "Three empty star slots fill one by one: each star flies in, lands with a squash, a ring and rays, then all three drop out together. 3 s seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Awards",
+   "media": {
+    "default": {
+     "src": "/store-media/confetti-celebration/celebration-three-stars.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Winners Podium",
+   "description": "A three-step podium rises step by step, 3, 2, then 1; a gold star drops onto the top step with a bounce and confetti, then the steps sink back. 3 s seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Awards",
+   "media": {
+    "default": {
+     "src": "/store-media/confetti-celebration/celebration-podium.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Level Up",
+   "description": "A violet disc with a bold up arrow: the arrow shoots up out of the top with speed lines, a new one rises in, and the LEVEL UP label bounces. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Awards",
+   "media": {
+    "default": {
+     "src": "/store-media/confetti-celebration/celebration-level-up.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Congrats Banner",
+   "description": "A ribbon banner unfurls from the middle, its tails fold out and CONGRATS pops in letter by letter with confetti; the letters wave, then the banner rolls back up. 3 s seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Lettering",
+   "media": {
+    "default": {
+     "src": "/store-media/confetti-celebration/celebration-congrats-banner.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "YAY! Lettering",
+   "description": "YAY! in chunky pink, gold, teal and blue letters with a dark extrusion: each letter crouches, jumps and lands with a squash in a wave while sparkles pop. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Lettering",
+   "media": {
+    "default": {
+     "src": "/store-media/confetti-celebration/celebration-yay-lettering.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Gift Box Confetti",
+   "description": "A teal gift box wiggles, its lid pops off with a spin and confetti and streamers fountain out; the lid falls back and closes. Seamless loop.",
+   "seconds": 2.5,
+   "oneShot": false,
+   "group": "Party",
+   "media": {
+    "default": {
+     "src": "/store-media/confetti-celebration/celebration-gift-confetti.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Birthday Cake",
+   "description": "A two-tier cake with three candles: a puff of air blows the flames out one by one, smoke curls up and the candles light again with a sparkle. 3 s seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Party",
+   "media": {
+    "default": {
+     "src": "/store-media/confetti-celebration/celebration-birthday-cake.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Party Face",
+   "description": "A round lilac face in a gold party hat bops its head to the beat with happy closed eyes and a big smile; the hat and pompom swing behind the beat and confetti drifts down. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Party",
+   "media": {
+    "default": {
+     "src": "/store-media/confetti-celebration/celebration-party-face.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Fanfare Trumpet",
+   "description": "A gold fanfare trumpet with a hanging pennant blasts twice: it recoils, the bell flares, and sound arcs, music notes and confetti burst out. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Party",
+   "media": {
+    "default": {
+     "src": "/store-media/confetti-celebration/celebration-fanfare-trumpet.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Rocket Launch",
+   "description": "A cartoon rocket roars upward on a flickering flame while speed lines and stars stream past and smoke puffs and confetti trail behind it. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Party",
+   "media": {
+    "default": {
+     "src": "/store-media/confetti-celebration/celebration-rocket-launch.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Ribbon Cutting",
+   "description": "Scissors snip a red ribbon between two gold posts: the halves drop and swing, the bow falls and confetti bursts; then the ribbon ties itself back together. Seamless loop.",
+   "seconds": 2.5,
+   "oneShot": false,
+   "group": "Party",
+   "media": {
+    "default": {
+     "src": "/store-media/confetti-celebration/celebration-ribbon-cutting.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Clapping Hands",
+   "description": "Two hands seen side-on, thumbs up, swing shut from the wrists, clap twice, wind up and clap twice again; each clap squashes the palms and throws gold and pink impact lines. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Gestures",
+   "media": {
+    "default": {
+     "src": "/store-media/confetti-celebration/celebration-clapping-hands.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "High Five",
+   "description": "Two raised hands in teal and pink sleeves swing in and slap at the top with a star flash, rays and a ring, then rebound. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Gestures",
+   "media": {
+    "default": {
+     "src": "/store-media/confetti-celebration/celebration-high-five.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Thumbs Up",
+   "description": "A thumbs-up winds down, pumps up with a stretch and lands with a squash while a ring, rays and three stars pop. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Gestures",
+   "media": {
+    "default": {
+     "src": "/store-media/confetti-celebration/celebration-thumbs-up.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Heart Burst",
+   "description": "A big red heart beats lub-dub; on every beat a heart-shaped echo ripples out and small hearts in five colours burst from its edge, float up, sway and fade, with a few twinkles. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Gestures",
+   "media": {
+    "default": {
+     "src": "/store-media/confetti-celebration/celebration-heart-burst.mp4",
+     "bg": "#141933"
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "value": "30",
+   "label": "animations"
+  },
+  {
+   "value": "3",
+   "label": "files each: JSON, dotLottie, PNG"
+  },
+  {
+   "value": "60",
+   "label": "fps, 400 × 400, transparent"
+  },
+  {
+   "value": "1.4",
+   "label": "MB download in all"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I play the files on a website?",
+   "a": "Load lottie-web or a dotLottie player and point it at the .json or .lottie file. Use <code>loop: false</code> for the ones that play once."
+  },
+  {
+   "q": "Can I change the colours?",
+   "a": "Yes. The files are vector shapes only, so any Lottie editor can recolour them."
+  },
+  {
+   "q": "Can I use them in client work?",
+   "a": "Yes, in your own and your clients' projects. You may not resell or share the files themselves."
+  }
+ ],
+ "hero": "/store-media/confetti-celebration/hero.mp4",
+ "heroLarge": "/store-media/confetti-celebration/hero.mp4",
+ "card": "/store-media/confetti-celebration/card.mp4"
+}

@@ -1,0 +1,480 @@
+{
+ "type": "lottie",
+ "name": "Currency Symbols and Coins: 30 Lottie Animations",
+ "summary": "30 money animations as Lottie JSON and dotLottie files: coin flips and spins, dollar, euro, pound, yen, rupee and won signs, banknotes, piggy bank, coin jar and other money scenes, 400x400, transparent background.",
+ "intro": [
+  "30 currency and coin animations for finance and banking apps, checkout and pricing pages, savings and budgeting tools, fintech onboarding, newsletters, slides and videos. Flat vector style with soft overshoot and squash and stretch, in coin gold, silver and bronze, note green and bright accent colours. Same style as the Confetti and Celebration and Christmas packs, so they can be used together."
+ ],
+ "notes": [],
+ "inside": [
+  "Coins: coin flip (heads and tails), coin spinning on its edge, coin stack, shining pound coin, rolling yen coin, coin hop loader, coin ring spinner, happy coin character, cashback, coin mint press",
+  "Currency signs: dollar sign bounce, euro badge, hanging pound sign, jelly yen sign, rupee seal stamp, won sign that assembles, currency sign reel ($ € £ ¥ ₹ ₩), currency exchange (dollar and euro coins swap), coins orbiting a globe",
+  "Money scenes: piggy bank, coin jar, money bag, waving banknote, cash counting, flying money with wings, money plant, coin magnet, balance scale with dollar and euro coins, gold bars, savings growth chart"
+ ],
+ "formats": [
+  "<code>.json</code>: Lottie (lottie-web, iOS and Android Lottie libraries, site builders and design tools that import Lottie)",
+  "<code>.lottie</code>: dotLottie, smaller, for dotLottie players",
+  "<code>.png</code>: poster frame"
+ ],
+ "specs": [
+  "400x400, 60 fps, transparent background, seamless loops of 1.5-3 s (the globe 4 s).",
+  "One version per animation that works on dark and light pages (saturated colours with their own shading, nothing drawn in a background colour).",
+  "JSON files are 5-65 kB.",
+  "Vector shapes only: no images, fonts or expressions, so colours are easy to change in any Lottie editor.",
+  "The currency signs are drawn as vector shapes, so no font is needed.",
+  "The coins and notes are generic designs, not copies of real money."
+ ],
+ "licence": "Personal and commercial use (websites, apps, games, videos, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.",
+ "tags": [
+  "currency",
+  "coin",
+  "money",
+  "lottie",
+  "animated icons",
+  "dollar",
+  "euro",
+  "pound",
+  "yen",
+  "rupee",
+  "piggy bank",
+  "savings",
+  "banknote",
+  "cash",
+  "finance",
+  "fintech",
+  "coin flip",
+  "currency exchange",
+  "lottie animation",
+  "json animation"
+ ],
+ "count": 30,
+ "variants": [],
+ "groups": [],
+ "items": [
+  {
+   "title": "Coin Flip",
+   "description": "A hand flicks a gold dollar coin up with its thumb; the coin tumbles end over end, star side and dollar side taking turns, and is caught flat on the thumb. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/currency-coins/currency-coin-flip.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Coin Spinning on its Edge",
+   "description": "A silver euro coin spins on its edge on the table, the sign and the star side taking turns, while it leans slowly from side to side. Continuous loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/currency-coins/currency-coin-spin.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Coin Stack",
+   "description": "Gold coins pop in and drop one by one onto a stack with a squash each; the top coins pop away and the stack builds again. Seamless loop.",
+   "seconds": 2.5,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/currency-coins/currency-coin-stack.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Shining Pound Coin",
+   "description": "A big gold coin with a pound sign floats and sways while a sheen sweeps across its face and sparkles twinkle around it. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/currency-coins/currency-coin-shine.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Rolling Yen Coin",
+   "description": "A bronze coin with a yen sign rolls along a dashed ground line, speed lines trailing behind it. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/currency-coins/currency-coin-roll.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Coin Hop Loader",
+   "description": "Three coins with dollar, euro and pound signs hop one after another, flip once in the air and land with a squash, like a dot loader. Seamless loop.",
+   "seconds": 1.5,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/currency-coins/currency-coin-loader.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Coin Ring Spinner",
+   "description": "Eight silver coins in a ring turn gold and grow in turn around a gold dollar coin that breathes. Seamless spinner loop.",
+   "seconds": 1.6,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/currency-coins/currency-coin-spinner.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Happy Coin",
+   "description": "A smiling gold coin character with little arms and feet hops, waves and blinks. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/currency-coins/currency-happy-coin.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Cashback",
+   "description": "A green circular arrow sweeps once around a gold dollar coin, which flips and pops as the arrow comes round. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/currency-coins/currency-cashback.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Coin Mint Press",
+   "description": "A press stamps a blank bronze disc on an anvil with sparks; the struck coin jumps up face on with a euro sign, sparkles and pops away. Seamless loop.",
+   "seconds": 2.5,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/currency-coins/currency-coin-mint.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Dollar Sign",
+   "description": "A green dollar sign bounces with squash and stretch over its shadow. Seamless loop.",
+   "seconds": 1.5,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/currency-coins/currency-dollar-sign.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Euro Sign",
+   "description": "A blue badge with a white euro sign pops and sends two rounded rings out. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/currency-coins/currency-euro-sign.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Pound Sign",
+   "description": "A violet round sign with a pound symbol hangs from a wooden bar and swings gently, the plaque lagging behind. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/currency-coins/currency-pound-sign.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Yen Sign",
+   "description": "A pink yen sign stretches, squashes and wobbles like jelly, throwing off two drops. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/currency-coins/currency-yen-sign.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Rupee Sign",
+   "description": "An orange seal with a rupee sign lifts, tilts and stamps down with rays and dust puffs. Seamless loop.",
+   "seconds": 2.5,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/currency-coins/currency-rupee-sign.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Won Sign",
+   "description": "Two teal bars slide in through a W to build the won sign, which squashes on each bar, then slide out again. Seamless loop.",
+   "seconds": 2.5,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/currency-coins/currency-won-sign.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Currency Sign Reel",
+   "description": "A rounded tile rolls through dollar, euro, pound, yen, rupee and won signs like a slot reel, changing colour with each sign. Seamless loop.",
+   "seconds": 2.4,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/currency-coins/currency-currency-reel.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Currency Exchange",
+   "description": "A gold dollar coin and a silver euro coin swap places along two green circular arrows, and swap back. Seamless loop.",
+   "seconds": 2.5,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/currency-coins/currency-currency-exchange.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Global Currency",
+   "description": "Four coins with dollar, euro, pound and yen signs orbit a blue globe, passing behind it and in front. Seamless loop.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/currency-coins/currency-global-currency.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Piggy Bank",
+   "description": "A gold coin drops into the slot of a pink piggy bank, which squashes and wobbles; a new coin pops in above. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/currency-coins/currency-piggy-bank.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Coin Jar",
+   "description": "A glass jar full of coins wobbles; the coins inside jump and two coins hop out of the top, flip and fall back in. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/currency-coins/currency-coin-jar.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Money Bag",
+   "description": "A tied sack with a dollar sign hops; three coins pop out of the top and land beside it, then pop away. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/currency-coins/currency-money-bag.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Waving Banknote",
+   "description": "A green banknote with a dollar sign ripples like a flag in the wind while it sways. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/currency-coins/currency-banknote.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Cash Counting",
+   "description": "Banknotes flip one after another from one stack to the other, landing face down. Seamless loop.",
+   "seconds": 1.6,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/currency-coins/currency-cash-counting.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Flying Money",
+   "description": "A green banknote with white wings flaps and bobs as it flies, with speed lines behind. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/currency-coins/currency-flying-money.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Money Plant",
+   "description": "A stem grows from a pot, two leaves pop out and a gold coin blooms on top with sparkles. Seamless loop.",
+   "seconds": 2.5,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/currency-coins/currency-money-plant.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Coin Magnet",
+   "description": "A red horseshoe magnet pulls three coins in, jolts as they stick, sends out field arcs, and lets them drop. Seamless loop.",
+   "seconds": 2.5,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/currency-coins/currency-coin-magnet.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Currency Balance Scale",
+   "description": "A gold balance scale holds a dollar coin and a euro coin; the euro lifts away, the beam tips, and the euro drops back so the beam settles level. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/currency-coins/currency-balance-scale.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Gold Bars",
+   "description": "A sheen runs across a pile of three gold bars, then the top bar hops, turns a somersault and lands back with a squash that jolts the bars below; sparkles twinkle. Seamless loop.",
+   "seconds": 2.5,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/currency-coins/currency-gold-bars.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Savings Growth",
+   "description": "Four coin stacks climb from one to four coins while a green trend arrow draws up over them, then drop back to their base coins. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/currency-coins/currency-savings-growth.mp4",
+     "bg": "#141933"
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "value": "30",
+   "label": "animations"
+  },
+  {
+   "value": "3",
+   "label": "files each: JSON, dotLottie, PNG"
+  },
+  {
+   "value": "60",
+   "label": "fps, 400 × 400, transparent"
+  },
+  {
+   "value": "1.1",
+   "label": "MB download in all"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I play the files on a website?",
+   "a": "Load lottie-web or a dotLottie player and point it at the .json or .lottie file."
+  },
+  {
+   "q": "Can I change the colours?",
+   "a": "Yes. The files are vector shapes only, so any Lottie editor can recolour them."
+  },
+  {
+   "q": "Can I use them in client work?",
+   "a": "Yes, in your own and your clients' projects. You may not resell or share the files themselves."
+  }
+ ],
+ "hero": "/store-media/currency-coins/hero.mp4",
+ "heroLarge": "/store-media/currency-coins/hero.mp4",
+ "card": "/store-media/currency-coins/card.mp4"
+}

@@ -1,0 +1,616 @@
+{
+ "type": "lottie",
+ "name": "Messages and Chat: 30 Lottie Chat and Messaging Animations (Dark + Light)",
+ "summary": "30 chat and messaging animations for apps and websites as Lottie JSON and dotLottie files, each in a dark and a light version, 400x400, 60 fps, transparent background, 3-second seamless loops.",
+ "intro": [
+  "30 animations for chat screens, inboxes and messaging features: typing dots, read receipts, unread badges, reactions, replies, attachments, voice recording and more. Each one comes in a dark and a light version (60 files). The pack shares its look with the Success Checks and Error and Warning packs.",
+  "The style is clean product UI: speech bubbles drawn as outlines (incoming) or filled with one indigo accent (outgoing, #6366F1 in the dark version, #4F46E5 in the light one), easeOutExpo motion and small soft overshoots on every bubble and badge pop. Rose is used only for unread badges, hearts and the recording dot. All drawings are original: no app logos, no app-shaped bubbles, no product names."
+ ],
+ "notes": [
+  "How they play: every file is a seamless 3-second loop that starts and ends on its resting state (the message sent, the badge shown, the pin in), so <code>loop: false</code> stops on a finished picture and <code>loop: true</code> repeats the moment. Typing dots, chat thread, voice recording and chatbot move all the time.",
+  "No part is filled with the background colour: the gaps around badges are real cut-outs, so the files work on any background, not only on the dark and white they were drawn for."
+ ],
+ "inside": [
+  "Status: typing dots, read receipts (pending clock, sent, delivered, read), new message badge, unread counter (counts 1 to 9+), online status (presence dot goes away and comes back)",
+  "Messages: chat thread that scrolls as messages arrive, conversation (two bubbles taking turns), compose and send, send button, phone chat, message notification banner, chat list loading skeleton",
+  "Actions: swipe to reply, heart reaction (double tap), reaction picker, forward message, delete message (into the bin), pinned message, scheduled message, mention (@)",
+  "Content: attachment (paperclip and file), photo message (image loading), location message (map pin), voice recording (hold the mic button), new message envelope",
+  "More: group chat (three people take turns), bell with a chat bubble, muted chat, secure chat (padlock), chatbot"
+ ],
+ "formats": [
+  "<code>.json</code>: Lottie, for lottie-web, the iOS and Android Lottie libraries, site builders and design tools that import Lottie",
+  "<code>.lottie</code>: dotLottie, smaller, for dotLottie players",
+  "<code>.png</code>: poster frame"
+ ],
+ "specs": [
+  "400x400, 60 fps, 180 frames (3 s), transparent background, 4-27 kB per JSON file.",
+  "Vector shapes only: no images, fonts or expressions, so colours are easy to change in any Lottie editor.",
+  "The digits and the @ are drawn as vector shapes, so no font is needed."
+ ],
+ "licence": "Personal and commercial use (websites, apps, games, videos, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.",
+ "tags": [
+  "chat",
+  "message",
+  "messaging",
+  "chat bubble",
+  "speech bubble",
+  "typing indicator",
+  "read receipt",
+  "unread badge",
+  "notification",
+  "reaction",
+  "lottie",
+  "ui animation",
+  "micro interaction",
+  "animated icons",
+  "dark mode",
+  "light mode",
+  "inbox",
+  "voice message",
+  "chatbot",
+  "web animation"
+ ],
+ "count": 30,
+ "variants": [
+  "dark",
+  "light"
+ ],
+ "groups": [
+  "Status",
+  "Messages",
+  "Actions",
+  "Content",
+  "More"
+ ],
+ "items": [
+  {
+   "title": "Typing Dots",
+   "description": "Three dots bob in a wave inside an incoming chat bubble that breathes softly. Continuous loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Status",
+   "media": {
+    "dark": {
+     "src": "/store-media/messages-chat/chat-typing-dots-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/messages-chat/chat-typing-dots-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Read Receipts",
+   "description": "A clock spins while the message is pending, one check draws (sent), a second joins (delivered) and an indigo chip pops in behind them as they turn white (read). Seamless loop that rests on read.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Status",
+   "media": {
+    "dark": {
+     "src": "/store-media/messages-chat/chat-read-receipts-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/messages-chat/chat-read-receipts-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "New Message Badge",
+   "description": "A chat bubble icon hops and jiggles and a rose badge pops into a cut-out gap at its corner with a ping. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Status",
+   "media": {
+    "dark": {
+     "src": "/store-media/messages-chat/chat-new-message-badge-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/messages-chat/chat-new-message-badge-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Unread Counter",
+   "description": "A rose badge counts unread messages from 1 to 9+, bumping on each one, then clears back to 1. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Status",
+   "media": {
+    "dark": {
+     "src": "/store-media/messages-chat/chat-unread-counter-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/messages-chat/chat-unread-counter-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "New Message Envelope",
+   "description": "The badge clears, the envelope flap opens, a letter rises and sinks back, the flap closes and the badge pops again. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Content",
+   "media": {
+    "dark": {
+     "src": "/store-media/messages-chat/chat-envelope-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/messages-chat/chat-envelope-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Voice Recording",
+   "description": "A mic button held down sends out ripples while a rose recording dot blinks and a live waveform moves in the input bar. Continuous loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Content",
+   "media": {
+    "dark": {
+     "src": "/store-media/messages-chat/chat-voice-record-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/messages-chat/chat-voice-record-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Swipe to Reply",
+   "description": "An incoming bubble is dragged to the right, a reply arrow appears, it springs back and the reply pops in with a quoted line. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Actions",
+   "media": {
+    "dark": {
+     "src": "/store-media/messages-chat/chat-swipe-reply-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/messages-chat/chat-swipe-reply-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Heart Reaction",
+   "description": "A double tap on a bubble: a big heart pops over it with rays and flies down to a badge on its corner. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Actions",
+   "media": {
+    "dark": {
+     "src": "/store-media/messages-chat/chat-heart-reaction-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/messages-chat/chat-heart-reaction-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Reaction Picker",
+   "description": "A bubble steps down as a reaction tray pops above it, the four icons wave in turn, the star is picked and flies down to a badge on the bubble. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Actions",
+   "media": {
+    "dark": {
+     "src": "/store-media/messages-chat/chat-reaction-picker-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/messages-chat/chat-reaction-picker-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Group Chat",
+   "description": "Three people take turns: each one hops and speaks in a bubble above their avatar. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "More",
+   "media": {
+    "dark": {
+     "src": "/store-media/messages-chat/chat-group-chat-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/messages-chat/chat-group-chat-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Bell with Chat Bubble",
+   "description": "A bell rings with its clapper swinging and sound arcs, then an indigo chat bubble pops out at its corner. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "More",
+   "media": {
+    "dark": {
+     "src": "/store-media/messages-chat/chat-bell-bubble-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/messages-chat/chat-bell-bubble-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Chat Thread",
+   "description": "Incoming and outgoing messages arrive at the bottom one by one and the conversation scrolls up. Continuous loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Messages",
+   "media": {
+    "dark": {
+     "src": "/store-media/messages-chat/chat-thread-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/messages-chat/chat-thread-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Send Button",
+   "description": "An indigo send button is pressed: the arrow shoots out to the right with speed lines, a check draws in as the message is sent, then the arrow slides back in. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Messages",
+   "media": {
+    "dark": {
+     "src": "/store-media/messages-chat/chat-send-button-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/messages-chat/chat-send-button-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Compose and Send",
+   "description": "A line is typed into the input field behind a blinking caret, the send button is tapped and the text rises as an outgoing bubble. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Messages",
+   "media": {
+    "dark": {
+     "src": "/store-media/messages-chat/chat-compose-send-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/messages-chat/chat-compose-send-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Conversation",
+   "description": "Two overlapping speech bubbles, one outlined and one indigo, take turns to speak with a squash and stretch. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Messages",
+   "media": {
+    "dark": {
+     "src": "/store-media/messages-chat/chat-conversation-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/messages-chat/chat-conversation-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Delete Message",
+   "description": "A long press wiggles the bubble, the bin's lid swings open, the bubble flies in and the lid snaps shut, then the message pops back. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Actions",
+   "media": {
+    "dark": {
+     "src": "/store-media/messages-chat/chat-delete-message-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/messages-chat/chat-delete-message-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Mention",
+   "description": "A round indigo bubble with an @ that spins back in; the bubble squashes and sends out a ping. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Actions",
+   "media": {
+    "dark": {
+     "src": "/store-media/messages-chat/chat-mention-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/messages-chat/chat-mention-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Attachment",
+   "description": "A paperclip lifts off a chat bubble and clips back on; the bubble dips and a file pops in. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Content",
+   "media": {
+    "dark": {
+     "src": "/store-media/messages-chat/chat-attachment-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/messages-chat/chat-attachment-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Photo Message",
+   "description": "An image in an outgoing bubble reloads: a progress ring fills, then the hills rise and the sun pops. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Content",
+   "media": {
+    "dark": {
+     "src": "/store-media/messages-chat/chat-photo-message-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/messages-chat/chat-photo-message-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Location Message",
+   "description": "A rose pin lifts off a small map in a chat bubble and drops back in with a squash while ground rings pulse. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Content",
+   "media": {
+    "dark": {
+     "src": "/store-media/messages-chat/chat-location-message-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/messages-chat/chat-location-message-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Pinned Message",
+   "description": "An amber pushpin pulls out of a chat bubble, hovers, and stabs back into its corner; the bubble jolts. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Actions",
+   "media": {
+    "dark": {
+     "src": "/store-media/messages-chat/chat-pinned-message-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/messages-chat/chat-pinned-message-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Muted Chat",
+   "description": "The rose cross clears from a speaker in a chat bubble, sound waves pulse, then the cross pops back with a wobble and the bubble shakes. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "More",
+   "media": {
+    "dark": {
+     "src": "/store-media/messages-chat/chat-muted-chat-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/messages-chat/chat-muted-chat-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Secure Chat",
+   "description": "The padlock in an indigo bubble opens (the shackle lifts and swings aside) and snaps shut with a squash and small sparks. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "More",
+   "media": {
+    "dark": {
+     "src": "/store-media/messages-chat/chat-secure-chat-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/messages-chat/chat-secure-chat-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Online Status",
+   "description": "An avatar's presence dot in a cut-out gap turns amber (away) and pops back to green with a ping. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Status",
+   "media": {
+    "dark": {
+     "src": "/store-media/messages-chat/chat-online-status-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/messages-chat/chat-online-status-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Chatbot",
+   "description": "A friendly robot head bobs, blinks and talks while its speech bubble writes line after line. Continuous loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "More",
+   "media": {
+    "dark": {
+     "src": "/store-media/messages-chat/chat-chatbot-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/messages-chat/chat-chatbot-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Phone Chat",
+   "description": "A phone's chat screen clears and three messages arrive one by one; the phone buzzes on each incoming one. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Messages",
+   "media": {
+    "dark": {
+     "src": "/store-media/messages-chat/chat-phone-chat-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/messages-chat/chat-phone-chat-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Message Notification",
+   "description": "A message banner slides away and the stack behind it steps up; a new banner drops in with a small tilt, its avatar pops, its lines write in and its unread dot pops. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Messages",
+   "media": {
+    "dark": {
+     "src": "/store-media/messages-chat/chat-notification-banner-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/messages-chat/chat-notification-banner-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Chat List Loading",
+   "description": "Skeleton rows of a chat list shimmer, then load row by row with coloured avatars, names and an unread dot. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Messages",
+   "media": {
+    "dark": {
+     "src": "/store-media/messages-chat/chat-list-loading-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/messages-chat/chat-list-loading-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Forward Message",
+   "description": "Copies of a message slide off along an indigo forward arrow, which nudges each time. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Actions",
+   "media": {
+    "dark": {
+     "src": "/store-media/messages-chat/chat-forward-message-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/messages-chat/chat-forward-message-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Scheduled Message",
+   "description": "The minute hand of a clock badge sweeps a full turn, the clock pops and the outgoing message hops as it is sent. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Actions",
+   "media": {
+    "dark": {
+     "src": "/store-media/messages-chat/chat-scheduled-message-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/messages-chat/chat-scheduled-message-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "value": "30",
+   "label": "animations"
+  },
+  {
+   "value": "2",
+   "label": "versions each: dark and light"
+  },
+  {
+   "value": "3",
+   "label": "files each: JSON, dotLottie, PNG"
+  },
+  {
+   "value": "60",
+   "label": "fps, 400 × 400, transparent"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I play the files on a website?",
+   "a": "Load lottie-web or a dotLottie player and point it at the .json or .lottie file."
+  },
+  {
+   "q": "Can I change the colours?",
+   "a": "Yes. The files are vector shapes only, so any Lottie editor can recolour them."
+  },
+  {
+   "q": "Do they work on dark and light pages?",
+   "a": "Yes. Every animation comes in a dark and a light version. Switch between them in the gallery above."
+  },
+  {
+   "q": "Can I use them in client work?",
+   "a": "Yes, in your own and your clients' projects. You may not resell or share the files themselves."
+  }
+ ],
+ "hero": "/store-media/messages-chat/hero.mp4",
+ "heroLarge": "/store-media/messages-chat/hero.mp4",
+ "card": "/store-media/messages-chat/card.mp4"
+}

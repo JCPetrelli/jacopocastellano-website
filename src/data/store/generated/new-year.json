@@ -1,0 +1,358 @@
+{
+ "type": "lottie",
+ "name": "New Year Animated Icons & Stickers: 20 Lottie Animations",
+ "summary": "20 New Year's Eve animated icons and stickers as Lottie JSON and dotLottie files: fireworks, champagne, countdown, party items and lettering, 400x400, transparent background, seamless loops.",
+ "intro": [
+  "20 looping New Year's Eve animations for websites, apps, newsletters, greeting emails, social posts and videos. Flat vector style with soft overshoot and squash and stretch, in gold, champagne, midnight blue, magenta and teal. Same style as the Christmas packs, so they can be used together.",
+  "No year number is drawn in any animation, so the pack works for every New Year."
+ ],
+ "notes": [],
+ "inside": [
+  "Fireworks: chrysanthemum burst (gold, then magenta and teal), rocket with a trail bursting into a gold willow, sparkler throwing sparks",
+  "Drinks: champagne bottle popping its cork with foam, two glasses clinking with a sparkle",
+  "Midnight and countdown: alarm clock ringing at midnight, split-flap countdown from 10 to 1 (8 s loop), tear-off calendar from December 31 to January 1, glowing ball dropping down a pole",
+  "Party: disco ball with light specks, party popper with confetti and streamers, three balloons, party hat, party blower, masquerade mask with feathers, full-frame confetti overlay",
+  "Goals: resolution checklist being ticked, arrow hitting a target",
+  "Lettering: \"Happy New Year\" with letters lighting up in a wave, \"Cheers!\" filling with champagne"
+ ],
+ "formats": [
+  "<code>.json</code>: Lottie (web players such as lottie-web, iOS and Android Lottie, site builders and design tools that import Lottie, motion-graphics apps via plugins)",
+  "<code>.lottie</code>: dotLottie, smaller, for dotLottie players",
+  "<code>.png</code>: poster frame"
+ ],
+ "specs": [
+  "400x400, 60 fps, transparent background, seamless loops (2 s; checklist 2.5 s; countdown 8 s).",
+  "Vector shapes only: no images, fonts or expressions, so colours are easy to change in any Lottie editor.",
+  "The lettering is drawn as vector shapes, so no font is needed."
+ ],
+ "licence": "Personal and commercial use (websites, apps, games, videos, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.",
+ "tags": [
+  "new year",
+  "new years eve",
+  "lottie",
+  "animated icons",
+  "stickers",
+  "fireworks",
+  "champagne",
+  "countdown",
+  "midnight",
+  "happy new year",
+  "cheers",
+  "party",
+  "confetti",
+  "disco ball",
+  "celebration",
+  "lottie animation",
+  "web animation",
+  "email animation",
+  "json animation",
+  "seasonal"
+ ],
+ "count": 20,
+ "variants": [],
+ "groups": [
+  "Fireworks",
+  "Drinks",
+  "Midnight and countdown",
+  "Party",
+  "Goals",
+  "Lettering"
+ ],
+ "items": [
+  {
+   "title": "Chrysanthemum Firework",
+   "description": "Two round firework bursts, gold then magenta and teal, open from the centre, droop and fade while stars twinkle. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Fireworks",
+   "media": {
+    "default": {
+     "src": "/store-media/new-year/newyear-firework-chrysanthemum.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Firework Rocket",
+   "description": "A small rocket shoots up with a gold trail and bursts into a willow of drooping gold sparks that crackle with glitter as they fade. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Fireworks",
+   "media": {
+    "default": {
+     "src": "/store-media/new-year/newyear-firework-rocket.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Champagne Pop",
+   "description": "A champagne bottle shakes, the cork pops off with a gold flash and foam sprays out of the neck. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Drinks",
+   "media": {
+    "default": {
+     "src": "/store-media/new-year/newyear-champagne-pop.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Glasses Clinking",
+   "description": "Two champagne flutes with rising bubbles tilt together and clink with a gold sparkle. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Drinks",
+   "media": {
+    "default": {
+     "src": "/store-media/new-year/newyear-glasses-clink.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Clock Striking Midnight",
+   "description": "An alarm clock ticks from two minutes to twelve to midnight, then rings and shakes with bursts of light. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Midnight and countdown",
+   "media": {
+    "default": {
+     "src": "/store-media/new-year/newyear-clock-midnight.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Countdown 10 to 1",
+   "description": "A split-flap card counts down from 10 to 1, each number flipping down, then gold and magenta rays burst around it. 8 s seamless loop.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "Midnight and countdown",
+   "media": {
+    "default": {
+     "src": "/store-media/new-year/newyear-countdown.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Disco Ball",
+   "description": "A mirror disco ball turns on its string, its tiles catching the light, while coloured light specks circle the room. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Party",
+   "media": {
+    "default": {
+     "src": "/store-media/new-year/newyear-disco-ball.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Party Popper",
+   "description": "A striped party popper recoils and fires confetti, dots and curly streamers that fly up and flutter down across the frame. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Party",
+   "media": {
+    "default": {
+     "src": "/store-media/new-year/newyear-party-popper.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Balloons",
+   "description": "Three balloons, gold, magenta and teal, tied with a bow, float and sway on their strings. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Party",
+   "media": {
+    "default": {
+     "src": "/store-media/new-year/newyear-balloons.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Party Blower",
+   "description": "A striped party blower unrolls with a toot, flutters, then curls back into its coil as it is lifted. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Party",
+   "media": {
+    "default": {
+     "src": "/store-media/new-year/newyear-party-blower.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Party Hat",
+   "description": "A dotted party hat with a gold pompom crouches, jumps and lands with a squash; the pompom wobbles and confetti pops out. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Party",
+   "media": {
+    "default": {
+     "src": "/store-media/new-year/newyear-party-hat.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Sparkler",
+   "description": "A handheld sparkler sways while its burning tip throws out gold and white sparks and drops embers. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Fireworks",
+   "media": {
+    "default": {
+     "src": "/store-media/new-year/newyear-sparkler.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Calendar December 31 to January 1",
+   "description": "A tear-off calendar: the December 31 page tears away, January 1 pops up with confetti, then the old page drops back. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Midnight and countdown",
+   "media": {
+    "default": {
+     "src": "/store-media/new-year/newyear-calendar-jan-1.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Happy New Year Lettering",
+   "description": "The words Happy New Year in gold and cream, each letter popping and lighting up in a wave, with small fireworks in the corners. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Lettering",
+   "media": {
+    "default": {
+     "src": "/store-media/new-year/newyear-happy-new-year.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Cheers Lettering",
+   "description": "The word Cheers! fills up with bubbly champagne, wobbling surface and rising bubbles, pops, then drains. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Lettering",
+   "media": {
+    "default": {
+     "src": "/store-media/new-year/newyear-cheers.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Resolution Checklist",
+   "description": "A clipboard of goals: three boxes are ticked one by one, then a gold star sticker pops on. 2.5 s seamless loop.",
+   "seconds": 2.5,
+   "oneShot": false,
+   "group": "Goals",
+   "media": {
+    "default": {
+     "src": "/store-media/new-year/newyear-resolution-checklist.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Goal Target",
+   "description": "An arrow flies into the bullseye of a target on a stand, quivers, and gold rays and a ripple spread out. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Goals",
+   "media": {
+    "default": {
+     "src": "/store-media/new-year/newyear-goal-target.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Masquerade Mask",
+   "description": "A magenta masquerade mask with gold trim and three feathers sways on its stick while a shine sweeps across it. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Party",
+   "media": {
+    "default": {
+     "src": "/store-media/new-year/newyear-masquerade-mask.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Confetti Overlay",
+   "description": "Confetti pieces, dots and curly streamers flutter down across the whole frame; place it over any scene. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Party",
+   "media": {
+    "default": {
+     "src": "/store-media/new-year/newyear-confetti-overlay.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "New Year Ball Drop",
+   "description": "A glowing gold ball slides down a pole and lands with a burst of light, then a new ball appears at the top. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Midnight and countdown",
+   "media": {
+    "default": {
+     "src": "/store-media/new-year/newyear-ball-drop.mp4",
+     "bg": "#141933"
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "value": "20",
+   "label": "animations"
+  },
+  {
+   "value": "3",
+   "label": "files each: JSON, dotLottie, PNG"
+  },
+  {
+   "value": "60",
+   "label": "fps, 400 × 400, transparent"
+  },
+  {
+   "value": "1.1",
+   "label": "MB download in all"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I play the files on a website?",
+   "a": "Load lottie-web or a dotLottie player and point it at the .json or .lottie file."
+  },
+  {
+   "q": "Can I change the colours?",
+   "a": "Yes. The files are vector shapes only, so any Lottie editor can recolour them."
+  },
+  {
+   "q": "Can I use them in client work?",
+   "a": "Yes, in your own and your clients' projects. You may not resell or share the files themselves."
+  }
+ ],
+ "hero": "/store-media/new-year/hero.mp4",
+ "heroLarge": "/store-media/new-year/hero.mp4",
+ "card": "/store-media/new-year/card.mp4"
+}

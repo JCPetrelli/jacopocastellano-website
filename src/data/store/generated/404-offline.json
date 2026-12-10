@@ -1,0 +1,442 @@
+{
+ "type": "lottie",
+ "name": "404 and Offline: 20 Lottie Page Not Found and No Connection Animations (Dark + Light)",
+ "summary": "20 page-not-found and offline animations for apps and websites as Lottie JSON and dotLottie files, each in a dark and a light version, 400x400, 60 fps, transparent background, 4-second seamless loops.",
+ "intro": [
+  "20 animations for the screens nobody wants to see but every product needs: a page that does not exist, a link that leads nowhere, a lost connection. Each one comes in a dark and a light version (40 files). It shares its look with the Error and Warning pack.",
+  "The style is clean product UI: line art with round caps, one sky-blue accent, red only for the \"offline\" marks. Lost things drift and float on soft sine motion; landings get a small overshoot and squash. No brand logos, no mascots, no product names."
+ ],
+ "notes": [
+  "How they play: every file is a seamless 4-second loop, and frame 0 always shows the full drawing, so the poster frame works as a still too.",
+  "No part is filled with the background colour: the gaps round the slash and the badge are real cut-outs, so the files work on any background, not only on the dark and white they were drawn for."
+ ],
+ "inside": [
+  "404 pages: 404 digits (the 0 topples off the line and hops back), lost astronaut, UFO beaming up pages, vortex swallowing pages, ghost page, balloon carrying a page away, maze with no exit, walking in circles (footprints round a question mark)",
+  "Nothing here: fishing hook pulling up nothing, desert tumbleweed, message in a bottle, lost compass",
+  "Offline and no signal: offline cloud (a red slash with a real gap round it), signal bars dropping to zero, radio tower with broken waves, drifting satellite, globe offline (red badge in a cut-out gap), router offline, airplane mode toggle, reconnecting arrows"
+ ],
+ "formats": [
+  "<code>.json</code>: Lottie, for lottie-web, the iOS and Android Lottie libraries, site builders and design tools that import Lottie",
+  "<code>.lottie</code>: dotLottie, smaller, for dotLottie players",
+  "<code>.png</code>: poster frame"
+ ],
+ "specs": [
+  "400x400, 60 fps, 240 frames (4 s), transparent background, 7-82 kB per JSON file.",
+  "Vector shapes only: no images, fonts or expressions, so colours are easy to change in any Lottie editor.",
+  "The characters (404, N, ?) are drawn as vector shapes, so no font is needed."
+ ],
+ "licence": "Personal and commercial use (websites, apps, games, videos, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.",
+ "tags": [
+  "404",
+  "page not found",
+  "404 page",
+  "offline",
+  "no connection",
+  "no internet",
+  "no signal",
+  "lost",
+  "error page",
+  "lottie",
+  "ui animation",
+  "animated illustration",
+  "dark mode",
+  "light mode",
+  "astronaut",
+  "ufo",
+  "maze",
+  "reconnecting",
+  "airplane mode",
+  "web animation"
+ ],
+ "count": 20,
+ "variants": [
+  "dark",
+  "light"
+ ],
+ "groups": [
+  "404 pages",
+  "Nothing here",
+  "Offline and no signal"
+ ],
+ "items": [
+  {
+   "title": "404 Digits",
+   "description": "A big 404 whose 0 wobbles, topples onto its side on the floor below, rocks there and hops back into place with a squash. Seamless loop.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "404 pages",
+   "media": {
+    "dark": {
+     "src": "/store-media/404-offline/404-digits-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/404-offline/404-digits-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Lost Astronaut",
+   "description": "An astronaut tumbles slowly through space, one arm waving, a cut tether trailing behind; stars twinkle around. Seamless loop.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "404 pages",
+   "media": {
+    "dark": {
+     "src": "/store-media/404-offline/404-astronaut-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/404-offline/404-astronaut-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "UFO Beam",
+   "description": "A flying saucer hovers and tilts, its rim lights chasing, while its beam lifts pages off the ground one after another. Seamless loop.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "404 pages",
+   "media": {
+    "dark": {
+     "src": "/store-media/404-offline/404-ufo-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/404-offline/404-ufo-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Vortex",
+   "description": "Spiral arms turn round a small core and pull lost pages and dots inwards. Seamless loop.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "404 pages",
+   "media": {
+    "dark": {
+     "src": "/store-media/404-offline/404-vortex-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/404-offline/404-vortex-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Drifting Satellite",
+   "description": "A satellite with solar panels drifts and turns slowly; signal arcs leave its dish and break up into dashes. Seamless loop.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Offline and no signal",
+   "media": {
+    "dark": {
+     "src": "/store-media/404-offline/404-satellite-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/404-offline/404-satellite-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Offline Cloud",
+   "description": "A cloud crossed by a red slash with a real gap round it; the slash undraws, the cloud turns blue and tries with three dots, then the slash draws back and the cloud shakes. Seamless loop.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Offline and no signal",
+   "media": {
+    "dark": {
+     "src": "/store-media/404-offline/404-offline-cloud-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/404-offline/404-offline-cloud-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Signal Bars",
+   "description": "Grey signal bars with a red badge; blue fills the bars from the bottom one by one, holds, then drains out tallest first and the badge pops back and wobbles. Seamless loop.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Offline and no signal",
+   "media": {
+    "dark": {
+     "src": "/store-media/404-offline/404-signal-bars-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/404-offline/404-signal-bars-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Radio Tower",
+   "description": "A lattice radio tower whose red tip light blinks while waves leave the mast and crumble into dashes before they get far. Seamless loop.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Offline and no signal",
+   "media": {
+    "dark": {
+     "src": "/store-media/404-offline/404-radio-tower-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/404-offline/404-radio-tower-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Airplane Mode",
+   "description": "A toggle with a plane in its knob switches off (the signal and wifi icons come back), then on again: the knob slides back leaving speed lines on the track, the plane tilts for take-off and the icons are crossed out. Seamless loop.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Offline and no signal",
+   "media": {
+    "dark": {
+     "src": "/store-media/404-offline/404-airplane-mode-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/404-offline/404-airplane-mode-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Globe Offline",
+   "description": "A line globe tries to load: it spins up, turns fast and stalls with a jolt as a red badge in a real cut-out gap bumps and sends a ring out. Seamless loop.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Offline and no signal",
+   "media": {
+    "dark": {
+     "src": "/store-media/404-offline/404-globe-offline-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/404-offline/404-globe-offline-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Router Offline",
+   "description": "A router with a red cross badge between its antennas: the status light blinks and dashed waves fizzle off; it jiggles through a reboot, the badge vanishes and pops back. Seamless loop.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Offline and no signal",
+   "media": {
+    "dark": {
+     "src": "/store-media/404-offline/404-router-offline-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/404-offline/404-router-offline-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Reconnecting",
+   "description": "Two arrows chase round in half-turn steps with a wind-up and overshoot while three dots bounce in turn in the middle. Seamless loop.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Offline and no signal",
+   "media": {
+    "dark": {
+     "src": "/store-media/404-offline/404-reconnecting-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/404-offline/404-reconnecting-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Lost Compass",
+   "description": "A compass needle trembles off north, spins, swings back and forth without finding north and comes back to rest pointing the wrong way. Seamless loop.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Nothing here",
+   "media": {
+    "dark": {
+     "src": "/store-media/404-offline/404-compass-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/404-offline/404-compass-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Ghost Page",
+   "description": "A page with a wavy hem floats like a friendly ghost: the hem ripples, it sways and blinks, its shadow breathes below. Seamless loop.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "404 pages",
+   "media": {
+    "dark": {
+     "src": "/store-media/404-offline/404-ghost-page-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/404-offline/404-ghost-page-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Fishing Hook",
+   "description": "A hook lowers into rolling water, waits, is yanked up empty, swings and drips. Seamless loop.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Nothing here",
+   "media": {
+    "dark": {
+     "src": "/store-media/404-offline/404-fishing-hook-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/404-offline/404-fishing-hook-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Maze With No Exit",
+   "description": "A dot runs the corridors of a maze, bumps into three dead ends (each wall flashes red) and finds its way back to the start. Seamless loop.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "404 pages",
+   "media": {
+    "dark": {
+     "src": "/store-media/404-offline/404-maze-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/404-offline/404-maze-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Balloon Page",
+   "description": "A balloon carries a page away; the page swings under it while clouds drift down past. Seamless loop.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "404 pages",
+   "media": {
+    "dark": {
+     "src": "/store-media/404-offline/404-balloon-page-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/404-offline/404-balloon-page-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Desert Tumbleweed",
+   "description": "A tumbleweed rolls and bounces across the dunes in the wind under a sun, puffing dust where it lands. Seamless loop.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Nothing here",
+   "media": {
+    "dark": {
+     "src": "/store-media/404-offline/404-tumbleweed-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/404-offline/404-tumbleweed-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Message in a Bottle",
+   "description": "A corked bottle with a rolled note bobs and rocks on rolling waves; two gulls hover. Seamless loop.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Nothing here",
+   "media": {
+    "dark": {
+     "src": "/store-media/404-offline/404-message-bottle-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/404-offline/404-message-bottle-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Walking in Circles",
+   "description": "Footprints appear one by one round a circle and fade behind, round a wobbling question mark. Seamless loop.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "404 pages",
+   "media": {
+    "dark": {
+     "src": "/store-media/404-offline/404-footprints-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/404-offline/404-footprints-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "value": "20",
+   "label": "animations"
+  },
+  {
+   "value": "2",
+   "label": "versions each: dark and light"
+  },
+  {
+   "value": "3",
+   "label": "files each: JSON, dotLottie, PNG"
+  },
+  {
+   "value": "60",
+   "label": "fps, 400 × 400, transparent"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I play the files on a website?",
+   "a": "Load lottie-web or a dotLottie player and point it at the .json or .lottie file."
+  },
+  {
+   "q": "Can I change the colours?",
+   "a": "Yes. The files are vector shapes only, so any Lottie editor can recolour them."
+  },
+  {
+   "q": "Do they work on dark and light pages?",
+   "a": "Yes. Every animation comes in a dark and a light version. Switch between them in the gallery above."
+  },
+  {
+   "q": "Can I use them in client work?",
+   "a": "Yes, in your own and your clients' projects. You may not resell or share the files themselves."
+  }
+ ],
+ "hero": "/store-media/404-offline/hero.mp4",
+ "heroLarge": "/store-media/404-offline/hero.mp4",
+ "card": "/store-media/404-offline/card.mp4"
+}

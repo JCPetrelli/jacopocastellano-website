@@ -1,0 +1,183 @@
+{
+ "type": "lottie",
+ "name": "Cute Spooky Halloween Loaders",
+ "summary": "",
+ "intro": [
+  "10 looping Halloween animations for page loaders and UI. Flat vector, bouncy, 400×400, 60 fps, transparent background, seamless loops, 6–25 kB each. No expressions, no images, no text layers or fonts: shapes and keyframes only."
+ ],
+ "notes": [],
+ "inside": [],
+ "formats": [
+  "<code>.json</code>: Lottie animation (lottie-web, LottieFiles, Webflow, Framer, iOS/Android Lottie, After Effects via plugins)",
+  "<code>.lottie</code>: dotLottie version (smaller, for dotLottie players)",
+  "<code>.png</code>: poster frame"
+ ],
+ "specs": [
+  "400x400, 60 fps, transparent background, seamless loops (1-2 s), 6-25 kB each.",
+  "Vector shapes only: no images, fonts or expressions."
+ ],
+ "licence": "Personal and commercial use (websites, apps, games, videos, social posts, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.",
+ "tags": [],
+ "count": 10,
+ "variants": [],
+ "groups": [],
+ "items": [
+  {
+   "title": "Jack-o'-Lantern Pumpkin Hop",
+   "description": "A cheerful jack-o'-lantern bounces with squash and stretch while its candle face flickers. Seamless loading loop.",
+   "seconds": 2.13,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/halloween/halloween-pumpkin-hop.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Floating Cute Ghost",
+   "description": "A friendly ghost floats up and down, waves its little arms, ripples its tail and blinks. Seamless loading loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/halloween/halloween-ghost-float.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Spider Drop on Thread",
+   "description": "A cute purple spider drops on its silk thread, bounces, sways and climbs back up. Seamless loading loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/halloween/halloween-spider-drop.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Flapping Bat",
+   "description": "A little bat flaps its wings and flies a figure-eight path. Seamless loading loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/halloween/halloween-bat-flap.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Bubbling Witch Cauldron",
+   "description": "A witch's cauldron bubbles with green potion over a flickering fire. Bubbles rise and pop. Seamless loading loop.",
+   "seconds": 1.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/halloween/halloween-bubbling-cauldron.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Black Cat and Full Moon",
+   "description": "A black cat sits in front of the full moon, swishes its tail, tilts its head and blinks. Twinkling stars. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/halloween/halloween-black-cat-moon.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Chattering Skull",
+   "description": "A cartoon skull chatters its jaw, shakes, then looks left and right with glowing eyes. Seamless loading loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/halloween/halloween-chattering-skull.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Ghost Peeking from Tombstone",
+   "description": "A small ghost pops up from behind a gravestone, looks around and hides again. Seamless loading loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/halloween/halloween-tombstone-ghost.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Spooky Rolling Eyeball",
+   "description": "A bloodshot eyeball floats, looks around, dilates its pupil and blinks. Seamless loading loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/halloween/halloween-spooky-eyeball.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Flickering Halloween Candle",
+   "description": "A wax candle with a dancing flame, warm glow and a slow wax drip. Seamless loading loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/halloween/halloween-candle-flicker.mp4",
+     "bg": "#141933"
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "value": "10",
+   "label": "animations"
+  },
+  {
+   "value": "3",
+   "label": "files each: JSON, dotLottie, PNG"
+  },
+  {
+   "value": "60",
+   "label": "fps, 400 × 400, transparent"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I play the files on a website?",
+   "a": "Load lottie-web or a dotLottie player and point it at the .json or .lottie file."
+  },
+  {
+   "q": "Can I use them in client work?",
+   "a": "Yes, in your own and your clients' projects. You may not resell or share the files themselves."
+  }
+ ],
+ "hero": "/store-media/halloween/hero.mp4",
+ "heroLarge": "/store-media/halloween/hero.mp4",
+ "card": "/store-media/halloween/card.mp4"
+}

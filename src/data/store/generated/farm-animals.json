@@ -1,0 +1,481 @@
+{
+ "type": "lottie",
+ "name": "Farm Animals Animated Icons: 30 Lottie Animations",
+ "summary": "30 farm animal animations as Lottie JSON and dotLottie files: cows, pigs, horses, sheep, hens and more with walk, trot, gallop, hop and pecking cycles, plus a farmer, barn and tractor, 400x400, transparent background, seamless 2-second loops.",
+ "intro": [
+  "30 looping farm animations for kids' apps and games, learning material, food and farm brands, websites and explainer videos. Flat vector style with soft overshoot and squash and stretch, in the same style as the Christmas and Winter packs.",
+  "The animals move with real cycles: the cow walks with its four legs in the order of a real walk and its hooves planted on the grass, the pig trots with diagonal leg pairs, the horse gallops with a moment in the air, the rabbit crouches and hops, the hen stretches its neck to peck."
+ ],
+ "notes": [],
+ "inside": [
+  "Walk, run and action cycles: cow walking, pig trotting, horse galloping, rabbit hopping, duck waddling, hen pecking grain, rooster crowing on a post, sheep jumping a fence, goat headbutting a hay bale, barn cat stretching, pig wallowing in mud, cow chewing grass, horse eating hay, bull pawing the ground, barn owl flying, mallard dabbling on a pond, chick hatching from an egg",
+  "Idle loops: collie sheepdog panting and wagging, donkey braying, goose honking, turkey fanning its tail, llama chewing, mouse nibbling a seed, bees flying round a hive",
+  "Farm scenes and props: farmer feeding chickens, red barn with a turning weathervane, tractor driving, farm windmill pumping water, scarecrow with a crow, egg basket"
+ ],
+ "formats": [
+  "<code>.json</code>: Lottie (web players such as lottie-web, iOS and Android Lottie, site builders and design tools that import Lottie, motion-graphics apps via plugins)",
+  "<code>.lottie</code>: dotLottie, smaller, for dotLottie players",
+  "<code>.png</code>: poster frame"
+ ],
+ "specs": [
+  "400x400, 60 fps, transparent background, 2 s seamless loops, 11-65 kB per JSON file.",
+  "Vector shapes only: no images, fonts or expressions, so colours are easy to change in any Lottie editor."
+ ],
+ "licence": "Personal and commercial use (websites, apps, games, videos, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.",
+ "tags": [
+  "farm animals",
+  "lottie",
+  "animated icons",
+  "cow",
+  "pig",
+  "horse",
+  "sheep",
+  "chicken",
+  "farmer feeding chickens",
+  "tractor",
+  "barn",
+  "walk cycle",
+  "animal running",
+  "kids",
+  "education",
+  "agriculture",
+  "lottie animation",
+  "web animation",
+  "json animation",
+  "cute animals"
+ ],
+ "count": 30,
+ "variants": [],
+ "groups": [
+  "Walk, run and action cycles",
+  "Idle loops",
+  "Farm scenes and props"
+ ],
+ "items": [
+  {
+   "title": "Cow Walking",
+   "description": "A black and white cow walks along in a four-beat walk, hooves planted on the grass, head nodding and tail swinging. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Walk, run and action cycles",
+   "media": {
+    "default": {
+     "src": "/store-media/farm-animals/farm-cow-walk.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Pig Trotting",
+   "description": "A pink pig trots along with diagonal leg pairs and a bouncy stride, ears flopping and curly tail bouncing. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Walk, run and action cycles",
+   "media": {
+    "default": {
+     "src": "/store-media/farm-animals/farm-pig-trot.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Hen Pecking Grain",
+   "description": "A white hen tips forward and pecks grains off the ground twice, flaps its wing, then looks round. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Walk, run and action cycles",
+   "media": {
+    "default": {
+     "src": "/store-media/farm-animals/farm-hen-pecking.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Rabbit Hopping",
+   "description": "A brown rabbit crouches, springs and hops forward, stretching out in the air and squashing on landing, ears lagging behind. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Walk, run and action cycles",
+   "media": {
+    "default": {
+     "src": "/store-media/farm-animals/farm-rabbit-hop.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Sheep Jumping a Fence",
+   "description": "A woolly sheep trots up and jumps over a wooden fence, tucking its legs in the air: counting sheep. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Walk, run and action cycles",
+   "media": {
+    "default": {
+     "src": "/store-media/farm-animals/farm-sheep-jump.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Horse Galloping",
+   "description": "A bay horse with dark mane, tail and lower legs gallops with a four-beat gallop and a moment in the air with its legs gathered, grass flying past under its hooves. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Walk, run and action cycles",
+   "media": {
+    "default": {
+     "src": "/store-media/farm-animals/farm-horse-gallop.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Duck Waddling",
+   "description": "A white farm duck with an orange bill waddles along, rocking and bobbing with each step, its webbed feet planted flat on the grass, tail curl wiggling. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Walk, run and action cycles",
+   "media": {
+    "default": {
+     "src": "/store-media/farm-animals/farm-duck-waddle.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Rooster Crowing",
+   "description": "A rooster on a fence post flaps, swells its chest, throws its head back and crows at sunrise. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Walk, run and action cycles",
+   "media": {
+    "default": {
+     "src": "/store-media/farm-animals/farm-rooster-crowing.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Sheepdog Panting",
+   "description": "A black and white collie sheepdog with a white ruff sits panting with its tongue out, tilting its head, flicking an ear and sweeping its feathered tail. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Idle loops",
+   "media": {
+    "default": {
+     "src": "/store-media/farm-animals/farm-sheepdog.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Barn Cat Stretching",
+   "description": "A ginger tabby barn cat stretches its front paws forward, raises its tail, yawns and stands back up. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Walk, run and action cycles",
+   "media": {
+    "default": {
+     "src": "/store-media/farm-animals/farm-barn-cat.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Cow Chewing Grass",
+   "description": "A cow seen from the front chews a blade of grass, its jaw sliding from side to side, ears flicking and tail swishing. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Walk, run and action cycles",
+   "media": {
+    "default": {
+     "src": "/store-media/farm-animals/farm-cow-chewing.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Pig Wallowing in Mud",
+   "description": "A happy pig lies in a mud puddle and wriggles from side to side, tail wiggling, while mud splashes up and bubbles pop. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Walk, run and action cycles",
+   "media": {
+    "default": {
+     "src": "/store-media/farm-animals/farm-pig-mud.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Goat Headbutt",
+   "description": "A white goat with a beard and curved horns rears up, lunges and headbutts a hay bale, which rocks while stars burst, then hops back. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Walk, run and action cycles",
+   "media": {
+    "default": {
+     "src": "/store-media/farm-animals/farm-goat-headbutt.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Chick Hatching",
+   "description": "An egg in a straw nest wobbles and cracks; the top flies off, a yellow chick pops up, flaps and cheeps, then ducks back in. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Walk, run and action cycles",
+   "media": {
+    "default": {
+     "src": "/store-media/farm-animals/farm-chick-hatching.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Bees round a Hive",
+   "description": "Three striped bees fly loops round a straw beehive with a honey drip, their wings buzzing. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Idle loops",
+   "media": {
+    "default": {
+     "src": "/store-media/farm-animals/farm-bees-hive.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Donkey Braying",
+   "description": "A grey donkey with very long ears throws its head up and brays hee-haw, its ears swinging back and its tail swishing. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Idle loops",
+   "media": {
+    "default": {
+     "src": "/store-media/farm-animals/farm-donkey-bray.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Goose Honking",
+   "description": "A grey goose stretches its long neck forward, flaps its wings and honks, then stands tall again. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Idle loops",
+   "media": {
+    "default": {
+     "src": "/store-media/farm-animals/farm-goose-honk.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Turkey Fanning its Tail",
+   "description": "A turkey struts with its banded tail fanned out, half-closes it, puffs up and spreads it again, then gobbles with its snood swinging. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Idle loops",
+   "media": {
+    "default": {
+     "src": "/store-media/farm-animals/farm-turkey-fan.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Llama Chewing",
+   "description": "A woolly cream llama with a teal blanket chews its cud with a dropping, grinding jaw, lifts its head with both banana-shaped ears perked, then chews again. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Idle loops",
+   "media": {
+    "default": {
+     "src": "/store-media/farm-animals/farm-llama-chew.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Mouse Nibbling a Seed",
+   "description": "A grey mouse with big pink ears sits up and nibbles a seed in quick bites, whiskers twitching and crumbs falling. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Idle loops",
+   "media": {
+    "default": {
+     "src": "/store-media/farm-animals/farm-mouse-nibble.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Bull Pawing the Ground",
+   "description": "A brown bull with a nose ring and curved horns paws the ground three times, kicking up dust and snorting steam. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Walk, run and action cycles",
+   "media": {
+    "default": {
+     "src": "/store-media/farm-animals/farm-bull-paw.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Duck Dabbling on a Pond",
+   "description": "A mallard drake floats on a pond, tips upside down to feed with its tail up and orange feet kicking in the air, then pops back up with a splash. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Walk, run and action cycles",
+   "media": {
+    "default": {
+     "src": "/store-media/farm-animals/farm-duck-pond.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Horse Eating Hay",
+   "description": "A golden palomino horse lowers its head to a pile of hay, nibbles, lifts a mouthful and chews, flicking an ear. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Walk, run and action cycles",
+   "media": {
+    "default": {
+     "src": "/store-media/farm-animals/farm-horse-hay.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Barn Owl Flying",
+   "description": "A barn owl with a white heart-shaped face flies towards you on broad feathered wings, the wing tips trailing each beat. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Walk, run and action cycles",
+   "media": {
+    "default": {
+     "src": "/store-media/farm-animals/farm-barn-owl.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Farmer Feeding Chickens",
+   "description": "A farmer in a straw hat and overalls takes grain from a bucket and scatters it while two hens peck it up. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Farm scenes and props",
+   "media": {
+    "default": {
+     "src": "/store-media/farm-animals/farm-farmer-feeding-chickens.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Red Barn with Weathervane",
+   "description": "A red barn with white trim and a hay loft; the rooster weathervane on the roof turns in the wind as clouds drift by. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Farm scenes and props",
+   "media": {
+    "default": {
+     "src": "/store-media/farm-animals/farm-barn.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Tractor Driving",
+   "description": "A red tractor with a farmer in the cab drives along, wheels turning, body bouncing and exhaust puffing. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Farm scenes and props",
+   "media": {
+    "default": {
+     "src": "/store-media/farm-animals/farm-tractor.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Farm Windmill",
+   "description": "A farm windpump turns its red and white wheel in the wind on a lattice tower, pumping water that drips into a trough. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Farm scenes and props",
+   "media": {
+    "default": {
+     "src": "/store-media/farm-animals/farm-windmill.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Scarecrow and Crow",
+   "description": "A scarecrow with a sack face and straw hands sways in a field; a crow on its arm caws, flies a loop over its hat and lands again. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Farm scenes and props",
+   "media": {
+    "default": {
+     "src": "/store-media/farm-animals/farm-scarecrow.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Egg Basket",
+   "description": "Fresh eggs drop one by one into a wicker basket full of eggs, which squashes and jiggles while a feather floats past. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Farm scenes and props",
+   "media": {
+    "default": {
+     "src": "/store-media/farm-animals/farm-egg-basket.mp4",
+     "bg": "#141933"
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "value": "30",
+   "label": "animations"
+  },
+  {
+   "value": "3",
+   "label": "files each: JSON, dotLottie, PNG"
+  },
+  {
+   "value": "60",
+   "label": "fps, 400 × 400, transparent"
+  },
+  {
+   "value": "1.2",
+   "label": "MB download in all"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I play the files on a website?",
+   "a": "Load lottie-web or a dotLottie player and point it at the .json or .lottie file."
+  },
+  {
+   "q": "Can I change the colours?",
+   "a": "Yes. The files are vector shapes only, so any Lottie editor can recolour them."
+  },
+  {
+   "q": "Can I use them in client work?",
+   "a": "Yes, in your own and your clients' projects. You may not resell or share the files themselves."
+  }
+ ],
+ "hero": "/store-media/farm-animals/hero.mp4",
+ "heroLarge": "/store-media/farm-animals/hero.mp4",
+ "card": "/store-media/farm-animals/card.mp4"
+}

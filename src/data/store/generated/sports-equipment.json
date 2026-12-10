@@ -1,0 +1,485 @@
+{
+ "type": "lottie",
+ "name": "Sports Equipment: 30 Lottie Animations",
+ "summary": "30 sports equipment animations as Lottie JSON and dotLottie files: balls, rackets, bats, gym weights and training gear in motion, 400x400, transparent background, seamless 2-second loops.",
+ "intro": [
+  "30 looping sports equipment animations for fitness and sports apps, gym and club websites, booking pages, training plans, newsletters, slides and videos. Flat vector style with soft overshoot and squash and stretch: balls bounce, rackets and bats swing, weights lift and land. Same style as the Currency Symbols and Coins and Confetti and Celebration packs, so they can be used together."
+ ],
+ "notes": [],
+ "inside": [
+  "Ball sports: football bounce, basketball swish through the hoop, tennis racket hitting a ball, shuttlecock rally over a net, volleyball spike, American football spiral, table tennis keepy-up, golf putt into the hole",
+  "Fitness: dumbbell flip, kettlebell swing, jump rope, barbell lift, yoga mat rolling up, punching bag, boxing glove punch, water bottle squeeze",
+  "Bat, cue and target games: bowling strike, darts, billiards break, flying disc, bow and arrow, hockey slap shot, baseball bat hit, baseball mitt catch",
+  "Training gear: stopwatch, whistle, skateboard ollie, training cones, running shoe, ball pump"
+ ],
+ "formats": [
+  "<code>.json</code>: Lottie (lottie-web, iOS and Android Lottie libraries, site builders and design tools that import Lottie)",
+  "<code>.lottie</code>: dotLottie, smaller, for dotLottie players",
+  "<code>.png</code>: poster frame"
+ ],
+ "specs": [
+  "400x400, 60 fps, transparent background, seamless 2 s loops.",
+  "One version per animation for dark and light pages (saturated colours with their own shading, nothing drawn in a background colour).",
+  "JSON files are 8-90 kB.",
+  "Vector shapes only: no images, fonts or expressions, so colours are easy to change in any Lottie editor.",
+  "All drawings are original and generic: no brand logos, team or league marks."
+ ],
+ "licence": "Personal and commercial use (websites, apps, games, videos, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.",
+ "tags": [
+  "sports",
+  "sports equipment",
+  "lottie",
+  "animated icons",
+  "fitness",
+  "gym",
+  "football",
+  "basketball",
+  "tennis",
+  "golf",
+  "dumbbell",
+  "boxing",
+  "bowling",
+  "darts",
+  "stopwatch",
+  "workout",
+  "training",
+  "lottie animation",
+  "json animation",
+  "ui animation"
+ ],
+ "count": 30,
+ "variants": [],
+ "groups": [
+  "Ball sports",
+  "Fitness",
+  "Bat, cue and target games",
+  "Training gear"
+ ],
+ "items": [
+  {
+   "title": "Football Bounce",
+   "description": "A black and white football bounces on the spot, squashing on each landing and spinning in the air, with its shadow growing and shrinking. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Ball sports",
+   "media": {
+    "default": {
+     "src": "/store-media/sports-equipment/sports-football-bounce.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Basketball Swish",
+   "description": "A basketball drops through the hoop, the net stretches and swings, the ball bounces away and a new one pops up above the rim. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Ball sports",
+   "media": {
+    "default": {
+     "src": "/store-media/sports-equipment/sports-basketball-swish.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Tennis Racket Hit",
+   "description": "A blue tennis racket winds up and swings through a falling tennis ball, which squashes on the strings and flies off. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Ball sports",
+   "media": {
+    "default": {
+     "src": "/store-media/sports-equipment/sports-tennis-racket-hit.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Shuttlecock Rally",
+   "description": "A white shuttlecock arcs over a badminton net from side to side, cork first, turning round with a small burst at each hit. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Ball sports",
+   "media": {
+    "default": {
+     "src": "/store-media/sports-equipment/sports-shuttlecock-rally.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Volleyball Spike",
+   "description": "A blue, yellow and white volleyball floats, gets spiked down to the floor with speed lines and an impact ring, and floats back up spinning. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Ball sports",
+   "media": {
+    "default": {
+     "src": "/store-media/sports-equipment/sports-volleyball-spike.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "American Football Spiral",
+   "description": "A brown American football flies in a tight spiral, its laces turning round the ball, with speed streaks behind. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Ball sports",
+   "media": {
+    "default": {
+     "src": "/store-media/sports-equipment/sports-american-football-spiral.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Table Tennis Keepy-up",
+   "description": "A white ping-pong ball bounces on a red table tennis bat that dips and tilts at every touch. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Ball sports",
+   "media": {
+    "default": {
+     "src": "/store-media/sports-equipment/sports-table-tennis-bat.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Golf Putt",
+   "description": "A putter taps a golf ball across the green; it rolls, wobbles on the lip and drops into the hole by a waving red flag. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Ball sports",
+   "media": {
+    "default": {
+     "src": "/store-media/sports-equipment/sports-golf-putt.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Dumbbell Flip",
+   "description": "A red dumbbell crouches, jumps, flips end over end and lands with a squash and a puff of dust. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Fitness",
+   "media": {
+    "default": {
+     "src": "/store-media/sports-equipment/sports-dumbbell-flip.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Kettlebell Swing",
+   "description": "An iron kettlebell swings from side to side like a pendulum, with motion trails and a shadow that follows it. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Fitness",
+   "media": {
+    "default": {
+     "src": "/store-media/sports-equipment/sports-kettlebell-swing.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Jump Rope",
+   "description": "A red skipping rope with teal handles turns three times, slapping the floor with a puff on every turn. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Fitness",
+   "media": {
+    "default": {
+     "src": "/store-media/sports-equipment/sports-jump-rope.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Barbell Lift",
+   "description": "A barbell with red and blue plates rises off the floor, bends and trembles at the top, then drops with a bounce and dust. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Fitness",
+   "media": {
+    "default": {
+     "src": "/store-media/sports-equipment/sports-barbell-lift.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Yoga Mat Roll",
+   "description": "A pink yoga mat rolls up into a tight roll and unrolls again across the floor, the spiral turning at its end. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Fitness",
+   "media": {
+    "default": {
+     "src": "/store-media/sports-equipment/sports-yoga-mat-roll.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Punching Bag",
+   "description": "A red punching bag hanging from chains takes two hits with impact bursts, dents and swings with a damped wobble. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Fitness",
+   "media": {
+    "default": {
+     "src": "/store-media/sports-equipment/sports-punching-bag.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Boxing Glove Punch",
+   "description": "A red boxing glove pulls back and throws two quick punches with a stretch, speed lines and a burst at the hit. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Fitness",
+   "media": {
+    "default": {
+     "src": "/store-media/sports-equipment/sports-boxing-glove-punch.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Water Bottle Squeeze",
+   "description": "A blue sports water bottle is squeezed twice and squirts water drops in an arc while the water inside sloshes. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Fitness",
+   "media": {
+    "default": {
+     "src": "/store-media/sports-equipment/sports-water-bottle-squeeze.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Bowling Strike",
+   "description": "A purple bowling ball rolls into five pins, which fly and spin away, then the pins pop back up and a new ball rolls in. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Bat, cue and target games",
+   "media": {
+    "default": {
+     "src": "/store-media/sports-equipment/sports-bowling-strike.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Darts",
+   "description": "Two darts fly into a dartboard one after another, wobble as they stick and are pulled out again; the board knocks back at each hit. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Bat, cue and target games",
+   "media": {
+    "default": {
+     "src": "/store-media/sports-equipment/sports-darts.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Billiards Break",
+   "description": "On a green pool table a cue strikes the white ball into a rack of six coloured balls, which scatter, then the rack sets up again. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Bat, cue and target games",
+   "media": {
+    "default": {
+     "src": "/store-media/sports-equipment/sports-billiards-break.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Flying Disc",
+   "description": "A pink flying disc glides round in a loop, tilting as it turns, its grooves spinning under a glint, with its shadow on the ground. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Bat, cue and target games",
+   "media": {
+    "default": {
+     "src": "/store-media/sports-equipment/sports-flying-disc.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Bow and Arrow",
+   "description": "A wooden bow draws its string back, bends, and releases the arrow with streaks; the string vibrates and a new arrow is nocked. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Bat, cue and target games",
+   "media": {
+    "default": {
+     "src": "/store-media/sports-equipment/sports-bow-and-arrow.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Hockey Slap Shot",
+   "description": "A hockey stick winds up and slaps a puck into a small goal; the net bulges, then a new puck pops up at the stick. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Bat, cue and target games",
+   "media": {
+    "default": {
+     "src": "/store-media/sports-equipment/sports-hockey-slap-shot.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Baseball Bat Hit",
+   "description": "A wooden baseball bat swings at a falling baseball and sends it flying away with an impact burst and a swing trail. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Bat, cue and target games",
+   "media": {
+    "default": {
+     "src": "/store-media/sports-equipment/sports-baseball-bat-hit.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Baseball Mitt Catch",
+   "description": "A leather baseball mitt tosses a ball up and catches it in its pocket with a squash and a small burst, twice. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Bat, cue and target games",
+   "media": {
+    "default": {
+     "src": "/store-media/sports-equipment/sports-baseball-mitt-catch.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Stopwatch",
+   "description": "A teal stopwatch ticks its red hand round in four springy quarter steps, the crown pressing before each step, while the small dial spins. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Training gear",
+   "media": {
+    "default": {
+     "src": "/store-media/sports-equipment/sports-stopwatch.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Whistle",
+   "description": "A silver coach's whistle blows two short blasts, shaking with sound waves rising from it while its red lanyard swings. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Training gear",
+   "media": {
+    "default": {
+     "src": "/store-media/sports-equipment/sports-whistle.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Skateboard Ollie",
+   "description": "A purple skateboard rolls with spinning wheels, snaps its tail into an ollie, flies up level and lands with a squash and dust. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Training gear",
+   "media": {
+    "default": {
+     "src": "/store-media/sports-equipment/sports-skateboard-ollie.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Training Cones",
+   "description": "Three orange and yellow training cones hop one after another with squash and stretch, like a dot loader. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Training gear",
+   "media": {
+    "default": {
+     "src": "/store-media/sports-equipment/sports-training-cones.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Running Shoe",
+   "description": "A blue running shoe jogs on the spot, rolling heel to toe, lifting and landing with a squash while the track dashes pass under it. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Training gear",
+   "media": {
+    "default": {
+     "src": "/store-media/sports-equipment/sports-running-shoe.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Ball Pump",
+   "description": "A yellow floor pump pumps three times and a basketball grows a step with each stroke, then lets the air out with a hiss. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Training gear",
+   "media": {
+    "default": {
+     "src": "/store-media/sports-equipment/sports-ball-pump.mp4",
+     "bg": "#141933"
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "value": "30",
+   "label": "animations"
+  },
+  {
+   "value": "3",
+   "label": "files each: JSON, dotLottie, PNG"
+  },
+  {
+   "value": "60",
+   "label": "fps, 400 × 400, transparent"
+  },
+  {
+   "value": "0.9",
+   "label": "MB download in all"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I play the files on a website?",
+   "a": "Load lottie-web or a dotLottie player and point it at the .json or .lottie file."
+  },
+  {
+   "q": "Can I change the colours?",
+   "a": "Yes. The files are vector shapes only, so any Lottie editor can recolour them."
+  },
+  {
+   "q": "Can I use them in client work?",
+   "a": "Yes, in your own and your clients' projects. You may not resell or share the files themselves."
+  }
+ ],
+ "hero": "/store-media/sports-equipment/hero.mp4",
+ "heroLarge": "/store-media/sports-equipment/hero.mp4",
+ "card": "/store-media/sports-equipment/card.mp4"
+}

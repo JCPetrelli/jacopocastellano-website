@@ -1,0 +1,610 @@
+{
+ "type": "lottie",
+ "name": "Error and Warning: 30 Lottie Error, Warning and Alert Animations (Dark + Light)",
+ "summary": "30 error, warning and alert animations for apps and websites as Lottie JSON and dotLottie files, each in a dark and a light version, 400x400, 60 fps, transparent background, 3-second seamless loops that start and end on the error state.",
+ "intro": [
+  "30 animations for the moment something goes wrong: a form field is invalid, a payment is declined, an upload fails, a server is down, a limit is reached. Each one comes in a dark and a light version (60 files). It is the counterpart of the Success Checks pack and shares its look.",
+  "The style is clean product UI: line icons with round caps, easeOutExpo motion, damped \"no\" shakes, small soft overshoots and squashes on landings. Two accents: error red (#EF4444 in the dark version, #DC2626 in the light one) and warning amber (#F5A524 / #E8960C). No brand logos, no card networks, no product names."
+ ],
+ "notes": [
+  "How they play: 28 of the 30 animations (56 files) are seamless 3-second loops that start and end on the error state, so <code>loop: false</code> stops on the error and <code>loop: true</code> repeats the attention beat or the failure. The error toast and the warning dialog start and end empty, like the UI they draw; play them with <code>loop: false</code> and replay with <code>goToAndPlay(0, true)</code>.",
+  "No part is filled with the background colour: the gaps around the badges are real cut-outs, so the files work on any background, not only on the dark and white they were drawn for."
+ ],
+ "inside": [
+  "Icons: error cross, warning triangle, exclamation mark, prohibited sign, stop sign on its post, alert speech bubble, security alert shield, traffic cone",
+  "Alarms (moving all the time): siren light, alert pulse, server down with smoke, caution tape, bug in the code, glitch screen, overheating thermometer",
+  "Failures with a story (each rewinds and replays the failure): form field invalid, payment failed (red badge in a cut-out gap), upload failed (the arrow bounces off the cloud and snaps in two), retry button, file corrupted (torn page), document warning (scan line, red squiggle, warning badge), cracked screen, broken link (chain), error code card (digits scramble and land on 500)",
+  "More: time out alarm clock, rate limit gauge, robot malfunction, storage full",
+  "UI pieces that appear and leave: error toast with a timer bar, warning dialog with a red confirm button"
+ ],
+ "formats": [
+  "<code>.json</code>: Lottie, for lottie-web, the iOS and Android Lottie libraries, site builders and design tools that import Lottie",
+  "<code>.lottie</code>: dotLottie, smaller, for dotLottie players",
+  "<code>.png</code>: poster frame"
+ ],
+ "specs": [
+  "400x400, 60 fps, 180 frames (3 s), transparent background, 2-55 kB per JSON file.",
+  "Vector shapes only: no images, fonts or expressions, so colours are easy to change in any Lottie editor.",
+  "The words (STOP, Retry, 500) are drawn as vector shapes, so no font is needed."
+ ],
+ "licence": "Personal and commercial use (websites, apps, games, videos, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.",
+ "tags": [
+  "error",
+  "warning",
+  "alert",
+  "error message",
+  "failed",
+  "lottie",
+  "ui animation",
+  "micro interaction",
+  "animated icons",
+  "dark mode",
+  "light mode",
+  "form validation",
+  "payment failed",
+  "upload failed",
+  "server down",
+  "500 error",
+  "caution",
+  "siren",
+  "bug",
+  "web animation"
+ ],
+ "count": 30,
+ "variants": [
+  "dark",
+  "light"
+ ],
+ "groups": [],
+ "items": [
+  {
+   "title": "Error Cross",
+   "description": "A red disc whose white cross shrinks away, spins back in and lands with a ping, then the disc shakes no. Seamless loop that rests on the error icon.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/error-warning/error-cross-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/error-warning/error-cross-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Warning Triangle",
+   "description": "An amber warning triangle crouches, hops and lands with a squash; its exclamation mark drops back in and wobbles. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/error-warning/error-warning-triangle-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/error-warning/error-warning-triangle-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Stop Sign",
+   "description": "An octagonal stop sign on its post swings in a gust round the foot of the post and settles. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/error-warning/error-stop-sign-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/error-warning/error-stop-sign-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Siren Light",
+   "description": "A red beacon whose dome flashes while light rays blink left and right and its glow pulses. Continuous alarm loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/error-warning/error-siren-light-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/error-warning/error-siren-light-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Server Down",
+   "description": "Three server rack units with blinking red lights; smoke rises from the top and the rack shivers now and then. Continuous loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/error-warning/error-server-down-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/error-warning/error-server-down-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Prohibited Sign",
+   "description": "A red prohibited sign (a ring with a slash) spins a full turn on its axis, lands with a squash and sends out a ping. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/error-warning/error-prohibited-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/error-warning/error-prohibited-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Form Field Invalid",
+   "description": "A password field resets, six dots are typed, then it shakes, its border turns red, an error icon pops in and a red helper line draws below. Seamless loop that rests on the error.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/error-warning/error-form-invalid-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/error-warning/error-form-invalid-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Error Toast",
+   "description": "A toast slides in with a red cross icon and two text lines; a red timer bar runs down and the toast slides away. Starts and ends empty.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/error-warning/error-toast-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/error-warning/error-toast-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Payment Failed",
+   "description": "A payment card taps, is declined with a shake, turns red and gets a red cross badge in a cut-out gap. No brand marks. Seamless loop that rests on the declined card.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/error-warning/error-payment-failed-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/error-warning/error-payment-failed-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "File Corrupted",
+   "description": "A torn document snaps together, glitches with red and blue blocks and springs apart again. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/error-warning/error-file-corrupted-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/error-warning/error-file-corrupted-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Upload Failed",
+   "description": "A broken arrow mends, rises into a cloud and bounces off; the cloud shakes, turns red and shows a cross while the arrow snaps in two with red crack marks. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/error-warning/error-upload-failed-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/error-warning/error-upload-failed-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Bug in the Code",
+   "description": "A red beetle scuttles on the spot inside a code window while the code lines scroll under it. Continuous loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/error-warning/error-bug-in-code-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/error-warning/error-bug-in-code-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Glitch Screen",
+   "description": "A monitor showing a warning whose picture jumps, splits into red and blue and tears in short bursts. Continuous loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/error-warning/error-glitch-screen-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/error-warning/error-glitch-screen-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Exclamation Mark",
+   "description": "A big red exclamation mark crouches, jumps with a full spin and lands with a squash; its dot lands a beat later. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/error-warning/error-exclamation-mark-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/error-warning/error-exclamation-mark-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Time Out Alarm",
+   "description": "An alarm clock rattles while its hammer drums on the bells and red ring lines flicker, then it rests. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/error-warning/error-alarm-clock-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/error-warning/error-alarm-clock-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Retry Button",
+   "description": "A red Retry button is pressed, turns grey while its arrow spins two turns, then fails again: red and a shake. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/error-warning/error-retry-button-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/error-warning/error-retry-button-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Caution Tape",
+   "description": "Two crossed amber caution tapes whose stripes run along them while they flutter. Continuous loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/error-warning/error-caution-tape-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/error-warning/error-caution-tape-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Rate Limit Gauge",
+   "description": "A gauge needle quivers in the red, drops to the left, surges back past the limit and quivers again; the red zone pulses. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/error-warning/error-rate-limit-gauge-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/error-warning/error-rate-limit-gauge-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Robot Malfunction",
+   "description": "A robot head with one crossed eye twitches; its antenna light flickers and throws amber sparks. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/error-warning/error-robot-malfunction-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/error-warning/error-robot-malfunction-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Alert Bubble",
+   "description": "A red speech bubble with an exclamation mark knocks twice, emphasis lines flash and the exclamation wobbles. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/error-warning/error-alert-bubble-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/error-warning/error-alert-bubble-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Alert Pulse",
+   "description": "A red alert dot with an exclamation mark beats like a heart, a strong beat and a softer one, and each beat sends a ring out. Continuous alarm loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/error-warning/error-alert-pulse-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/error-warning/error-alert-pulse-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Document Warning",
+   "description": "A scan line runs down a document, one line turns red and gets a squiggle underline, and an amber warning badge pops into a cut-out gap. Seamless loop that rests on the warning.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/error-warning/error-document-warning-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/error-warning/error-document-warning-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Storage Full",
+   "description": "A file drops onto a full red capacity bar and bounces off; the bar shakes and an amber warning badge pulses. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/error-warning/error-storage-full-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/error-warning/error-storage-full-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Error Code",
+   "description": "The digits on an error card scramble and land on 500 with a red pop and a shake. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/error-warning/error-code-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/error-warning/error-code-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Traffic Cone",
+   "description": "A striped traffic cone is knocked, rocks from one base corner to the other and settles. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/error-warning/error-traffic-cone-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/error-warning/error-traffic-cone-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Broken Link",
+   "description": "Two chain links snap together, strain and break apart again with amber sparks and red cracks. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/error-warning/error-broken-chain-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/error-warning/error-broken-chain-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Security Alert",
+   "description": "A shield shudders while its red core flashes and shield-shaped pings ripple out. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/error-warning/error-security-alert-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/error-warning/error-security-alert-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Cracked Screen",
+   "description": "A phone jumps and drops; on impact red marks flash, its screen cracks from one point and glass chips fly out. Seamless loop that rests on the cracked screen.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/error-warning/error-cracked-screen-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/error-warning/error-cracked-screen-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Overheating",
+   "description": "A thermometer's red column jitters near the top, heat waves rise beside it and the bulb glows. Continuous loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/error-warning/error-overheating-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/error-warning/error-overheating-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Warning Dialog",
+   "description": "A confirm dialog opens, its amber warning icon pops and wobbles, the red button is pressed and the dialog closes. Starts and ends empty.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/error-warning/error-warning-dialog-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/error-warning/error-warning-dialog-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "value": "30",
+   "label": "animations"
+  },
+  {
+   "value": "2",
+   "label": "versions each: dark and light"
+  },
+  {
+   "value": "3",
+   "label": "files each: JSON, dotLottie, PNG"
+  },
+  {
+   "value": "60",
+   "label": "fps, 400 × 400, transparent"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I play the files on a website?",
+   "a": "Load lottie-web or a dotLottie player and point it at the .json or .lottie file."
+  },
+  {
+   "q": "Can I change the colours?",
+   "a": "Yes. The files are vector shapes only, so any Lottie editor can recolour them."
+  },
+  {
+   "q": "Do they work on dark and light pages?",
+   "a": "Yes. Every animation comes in a dark and a light version. Switch between them in the gallery above."
+  },
+  {
+   "q": "Can I use them in client work?",
+   "a": "Yes, in your own and your clients' projects. You may not resell or share the files themselves."
+  }
+ ],
+ "hero": "/store-media/error-warning/hero.mp4",
+ "heroLarge": "/store-media/error-warning/hero.mp4",
+ "card": "/store-media/error-warning/card.mp4"
+}

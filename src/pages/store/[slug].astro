@@ -1,0 +1,153 @@
+---
+// JC-1727 — one landing page per product, from src/data/store (catalog.json + generated/).
+// Buy buttons open Gumroad's overlay (gumroad.js) so the visitor stays on the page. Do not add ?wanted=true
+// or data-gumroad-overlay-checkout: with those, gumroad.js sends the visitor to the checkout page instead.
+import SiteLayout from '../../layouts/redesign/SiteLayout.astro';
+import { products, price, type Product, type LottieData, type OrchestraData } from '../../data/store';
+import Facts from '../../components/store/Facts.astro';
+import LottieGallery from '../../components/store/LottieGallery.astro';
+import ModelGallery from '../../components/store/ModelGallery.astro';
+import ProductFaq from '../../components/store/ProductFaq.astro';
+import RelatedProducts from '../../components/store/RelatedProducts.astro';
+import PreviewViewer from '../../components/store/PreviewViewer.astro';
+import BuyBar from '../../components/store/BuyBar.astro';
+import '../../styles/redesign/product.css';
+import '../../styles/redesign/product-page.css';
+import '../../styles/redesign/store-cards.css';
+
+export function getStaticPaths() {
+  return products.filter((p) => !p.external).map((p) => ({ params: { slug: p.slug }, props: { p } }));
+}
+const { p } = Astro.props as { p: Product };
+const lottie = p.data.type === 'lottie' ? (p.data as LottieData) : null;
+const model = p.data.type === 'orchestra' ? (p.data as OrchestraData) : null;
+const d = (lottie ?? model)!;
+const unit = lottie ? `${lottie.count} Lottie animations` : model!.count === 1 ? '3D model' : `${model!.count} 3D models`;
+const lead = lottie ? lottie.intro[0] ?? '' : model!.about;
+const more = lottie ? lottie.intro.slice(1) : [];
+const description = (lottie?.summary || p.card).slice(0, 300);
+const pack = model && model.count < model.packCount ? products.find((x) => x.slug === 'orchestra-instruments') : undefined;
+
+const productSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Product',
+  name: `${p.title}: ${unit}`,
+  description,
+  image: new URL(p.image, Astro.site).toString(),
+  brand: { '@type': 'Person', name: 'Jacopo Castellano' },
+  offers: { '@type': 'Offer', price: String(p.price), priceCurrency: 'EUR', availability: 'https://schema.org/InStock', url: p.gumroadUrl },
+};
+---
+<SiteLayout title={`${p.title}: ${unit}`} description={description} image={p.image}
+  breadcrumbs={[{ name: 'Store', url: '/store/' }, { name: p.title, url: '' }]}>
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(productSchema)} />
+  <script slot="head" is:inline src="https://gumroad.com/js/gumroad.js" defer></script>
+
+  <section class="pg-hero pp-hero">
+    <div class="wrap pp-hero-grid">
+      <div class="pp-hero-text">
+        <a href="/store/" class="back">&larr; Store</a>
+        <span class="label oi-kicker">{p.kind} · {p.shelfTitle}</span>
+        <h1 class="oi-title">{p.title}</h1>
+        <p class="pp-tagline">{p.card}</p>
+        <p class="pp-intro" set:html={lead} />
+        <div class="pp-buy" id="pp-buy">
+          <span class="oi-price">{price(p.price)}</span>
+          <a href={p.gumroadUrl} class="pill pp-cta">Buy now &rarr;</a>
+          <a href="#gallery" class="pill pp-ghost">See {lottie ? 'them' : model!.count === 1 ? 'it' : 'them'} move</a>
+        </div>
+        <span class="label pp-small">One payment · instant download · personal and commercial use</span>
+      </div>
+      <div class="pp-stage">
+        {d.hero
+          ? <video src={d.hero} poster={p.image} muted loop playsinline autoplay preload="metadata"></video>
+          : <img src={p.image} alt="" />}
+        {d.heroLarge && (
+          <button type="button" class="pp-open pp-open-stage" data-open="hero" data-kind="video" data-large={d.heroLarge}
+                  data-title={p.title} aria-label="Play the showcase full size">
+            <span class="pp-open-hint">Full size</span>
+          </button>
+        )}
+      </div>
+    </div>
+  </section>
+
+  <Facts facts={d.facts} />
+
+  {lottie && <LottieGallery d={lottie} />}
+  {model && <ModelGallery d={model} />}
+
+  {lottie && (
+    <>
+      {(more.length > 0 || lottie.notes.length > 0) && (
+        <section style="padding-top:0">
+          <div class="wrap pp-about">
+            <span class="label">About the pack</span>
+            {[...more, ...lottie.notes].map((t) => <p set:html={t} />)}
+          </div>
+        </section>
+      )}
+      <section class="on-dark">
+        <div class="wrap oi-two">
+          <div>
+            <span class="label">Every animation comes as</span>
+            <ul class="oi-list">{lottie.formats.map((f) => <li set:html={f} />)}</ul>
+          </div>
+          <div>
+            <span class="label">Specs</span>
+            <ul class="oi-list">{lottie.specs.map((s) => <li set:html={s} />)}</ul>
+          </div>
+        </div>
+      </section>
+      {lottie.licence && (
+        <section>
+          <div class="wrap oi-two">
+            <div><span class="label">Licence</span><p class="oi-text" set:html={lottie.licence} /></div>
+            <div>{lottie.inside.length > 0 && lottie.groups.length === 0 && (
+              <><span class="label">What is in the pack</span><ul class="oi-list">{lottie.inside.map((x) => <li set:html={x} />)}</ul></>
+            )}</div>
+          </div>
+        </section>
+      )}
+    </>
+  )}
+
+  {model && (
+    <>
+      <section class="on-dark">
+        <div class="wrap oi-two">
+          <div><span class="label">Formats</span><ul class="oi-list">{model.formats.map((f) => <li>{f}</li>)}</ul></div>
+          <div><span class="label">Made to be animated</span><p class="oi-text">{model.animate}</p></div>
+        </div>
+      </section>
+      <section>
+        <div class="wrap oi-two">
+          <div><span class="label">Honest notes</span><ul class="oi-list">{model.notes.map((n) => <li>{n}</li>)}</ul></div>
+          <div>
+            <span class="label">Licence</span><p class="oi-text">{model.licence}</p>
+            {pack && <p class="oi-text pp-upsell">Want the whole orchestra? <a href={pack.href}>All {model.packCount} instruments for {price(pack.price)}</a>.</p>}
+            {!pack && <p class="oi-text pp-upsell"><a href="/portfolio/orchestra-instruments/">How it was made</a></p>}
+          </div>
+        </div>
+      </section>
+    </>
+  )}
+
+  <ProductFaq faq={d.faq} />
+
+  <section class="oi-end">
+    <div class="wrap">
+      <h2>{unit}, {price(p.price)}.</h2>
+      <div class="oi-end-actions">
+        <a href={p.gumroadUrl} class="pill pp-cta">Buy now &rarr;</a>
+        <a href="#gallery" class="pill">See {lottie ? 'them' : model!.count === 1 ? 'it' : 'them'} again</a>
+      </div>
+    </div>
+  </section>
+
+  <RelatedProducts p={p} />
+  <BuyBar p={p} sub={unit} />
+
+  <script src="../../scripts/productPage.ts"></script>
+  <PreviewViewer />
+</SiteLayout>

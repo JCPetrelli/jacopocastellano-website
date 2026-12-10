@@ -2,6 +2,7 @@
 // Built from the content collections, so new posts appear on the next deploy.
 import type { APIContext } from 'astro';
 import { getCollection } from 'astro:content';
+import { products, price } from '../data/store';
 
 const line = (title: string, url: string, note?: string) =>
   `- [${title}](${url})${note ? `: ${note.replace(/\s+/g, ' ').trim()}` : ''}`;
@@ -31,6 +32,9 @@ export async function GET(context: APIContext) {
     line('AI Digest', `${site}/ai-digest/`, 'The latest AI developments in a 2-minute read. RSS: ' + `${site}/ai-digest/rss.xml`),
     line('Services', `${site}/services/`, 'Services: new static websites (multilingual); a monthly website care plan (hosting, changes, monitoring, reports); moving sites off WordPress; performance, SEO and AI-visibility work; website audits (EUR 29, written report); video editing for social media (Reels, Shorts, subtitles, frame-accurate review). Quotes on request via studio@jacopocastellano.com.'),
     line('Store', `${site}/store/`, '3D model packs and animation packs.'),
+    '',
+    '## Store',
+    ...products.map((p) => line(`${p.title} (${p.kind}, ${price(p.price)})`, p.external ? p.gumroadUrl : `${site}${p.href}`, p.card)),
     '',
     '## Blog',
     ...blog.map((p) => line(p.data.title, `${site}/blog/${p.id}/`, p.data.description)),

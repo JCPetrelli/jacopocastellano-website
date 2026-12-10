@@ -1,0 +1,612 @@
+{
+ "type": "lottie",
+ "name": "Navigation Arrows: 30 Lottie Arrow Animations (Dark + Light)",
+ "summary": "30 looping arrow animations for websites and apps (scroll hints, next and back, refresh, download, sort, shuffle and more) as Lottie JSON and dotLottie files, each in a dark and a light version, 400x400, 60 fps, transparent background.",
+ "intro": [
+  "30 animated arrows that each do a job in an interface: tell people to scroll, go to the next slide, go back, open a link in a new tab, refresh, undo, download, sort a table. Each one comes in a dark and a light version (60 files).",
+  "The style is clean product UI: line icons with a 16 px stroke (in the 400 box) and round caps, one arrowhead shape across the pack, easeOutExpo motion with a small settle, and a still rest beat in every loop so a hint on a page does not nag. One azure accent (#2F80FF) works on both backgrounds; neutral parts use a light grey on dark and a near black on light."
+ ],
+ "notes": [
+  "Nothing is filled with the background colour, so the files also work on coloured backgrounds."
+ ],
+ "inside": [
+  "Scroll hints: chevron cascade, mouse with scroll wheel, scroll-down button whose arrow dips out and drops back in, scroll line with a travelling dot, double chevron pill, arrow dropping through a dashed fold line, pull to refresh (a list is pulled down and the arrow turns into a spinner), back to top with a progress ring",
+  "Navigation: next arrow in a pill button (stretch and snap), back button, open in new window, carousel arrows around a slide card with sliding pagination dots, accordion panel with a flipping chevron, expand and collapse corners, cursor clicking a button",
+  "Actions: refresh spin, undo / redo flip, download into a tray, enter key with return arrow, rotate screen, swap arrows, sort up / down toggle, shuffle (crossing arrows straighten and cross again), repeat loop, merge arrows",
+  "Direction: U-turn return arrow, compass needle settling on north, navigation pointer driving along a dotted route, trend up chart line, curved hand-drawn hint arrow"
+ ],
+ "formats": [
+  "<code>.json</code>: Lottie, for web players such as lottie-web, the iOS and Android Lottie libraries, site builders and design tools that import Lottie",
+  "<code>.lottie</code>: dotLottie, smaller, for dotLottie players",
+  "<code>.png</code>: poster frame"
+ ],
+ "specs": [
+  "400x400, 60 fps, seamless loops of 2 to 3.3 seconds (120-200 frames), transparent background, 2 to 27 kB per JSON file.",
+  "Vector shapes only: no images, fonts or expressions, so colours are easy to change in any Lottie editor."
+ ],
+ "licence": "Personal and commercial use (websites, apps, games, videos, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.",
+ "tags": [
+  "arrow",
+  "arrows",
+  "navigation",
+  "scroll down",
+  "scroll indicator",
+  "chevron",
+  "next",
+  "back",
+  "refresh",
+  "download",
+  "undo",
+  "sort",
+  "shuffle",
+  "carousel",
+  "lottie",
+  "ui animation",
+  "micro interaction",
+  "animated icons",
+  "dark mode",
+  "light mode"
+ ],
+ "count": 30,
+ "variants": [
+  "dark",
+  "light"
+ ],
+ "groups": [
+  "Scroll hints",
+  "Navigation",
+  "Actions",
+  "Direction"
+ ],
+ "items": [
+  {
+   "title": "Scroll Down Chevron Cascade",
+   "description": "Three stacked down chevrons light up one after another from the top, each nudging down, then rest dimmed. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Scroll hints",
+   "media": {
+    "dark": {
+     "src": "/store-media/navigation-arrows/arrows-chevron-cascade-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/navigation-arrows/arrows-chevron-cascade-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Mouse Scroll Wheel",
+   "description": "A mouse outline whose wheel line rolls down and fades while a chevron below nudges down, then the wheel comes back. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Scroll hints",
+   "media": {
+    "dark": {
+     "src": "/store-media/navigation-arrows/arrows-mouse-scroll-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/navigation-arrows/arrows-mouse-scroll-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Scroll Button Arrow Dip",
+   "description": "A white down arrow in an azure disc dips out of the bottom and drops back in from the top with a ring ping. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Scroll hints",
+   "media": {
+    "dark": {
+     "src": "/store-media/navigation-arrows/arrows-circle-dip-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/navigation-arrows/arrows-circle-dip-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Scroll Line with Travelling Dot",
+   "description": "A dot runs down a long line, leaving an azure trail, and lights up the arrowhead at the bottom. Seamless loop.",
+   "seconds": 2.5,
+   "oneShot": false,
+   "group": "Scroll hints",
+   "media": {
+    "dark": {
+     "src": "/store-media/navigation-arrows/arrows-scroll-line-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/navigation-arrows/arrows-scroll-line-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Double Chevron Bounce Pill",
+   "description": "A white double chevron in a tall azure pill lifts, drops into the bottom of the pill, bounces once smaller and settles, the lower chevron leading. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Scroll hints",
+   "media": {
+    "dark": {
+     "src": "/store-media/navigation-arrows/arrows-double-chevron-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/navigation-arrows/arrows-double-chevron-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Arrow Drop Through Line",
+   "description": "A down arrow drops through a dashed fold line that opens to let it pass and closes behind it, then a new arrow drops in. Seamless loop.",
+   "seconds": 2.5,
+   "oneShot": false,
+   "group": "Scroll hints",
+   "media": {
+    "dark": {
+     "src": "/store-media/navigation-arrows/arrows-drop-through-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/navigation-arrows/arrows-drop-through-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Pull to Refresh",
+   "description": "Above three list rows, a down arrow and the list are pulled down; the arrow lets go and turns into a spinning arc, the rows spring back with the top one lit as new, and the arrow draws itself again. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Scroll hints",
+   "media": {
+    "dark": {
+     "src": "/store-media/navigation-arrows/arrows-pull-refresh-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/navigation-arrows/arrows-pull-refresh-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Next Arrow Stretch and Snap",
+   "description": "In an azure pill button a white right arrow winds up, snaps far forward as the pill stretches, and settles. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Navigation",
+   "media": {
+    "dark": {
+     "src": "/store-media/navigation-arrows/arrows-next-stretch-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/navigation-arrows/arrows-next-stretch-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Back Button Arrow",
+   "description": "In a rounded button the left arrow head jumps left, the tail draws back to it and runs out again while the button outline lights up. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Navigation",
+   "media": {
+    "dark": {
+     "src": "/store-media/navigation-arrows/arrows-back-button-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/navigation-arrows/arrows-back-button-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Open in New Window",
+   "description": "From inside a box with an open corner, an up-right arrow stretches out past the corner and back. Seamless loop.",
+   "seconds": 2.5,
+   "oneShot": false,
+   "group": "Navigation",
+   "media": {
+    "dark": {
+     "src": "/store-media/navigation-arrows/arrows-open-new-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/navigation-arrows/arrows-open-new-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Expand and Collapse Corners",
+   "description": "Four corner chevrons push out while the window grows, rest, then pull back in. Seamless loop.",
+   "seconds": 2.5,
+   "oneShot": false,
+   "group": "Navigation",
+   "media": {
+    "dark": {
+     "src": "/store-media/navigation-arrows/arrows-expand-collapse-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/navigation-arrows/arrows-expand-collapse-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Swap Arrows",
+   "description": "An arrow pointing right over an arrow pointing left turn around each other and trade places, twice per loop. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Actions",
+   "media": {
+    "dark": {
+     "src": "/store-media/navigation-arrows/arrows-swap-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/navigation-arrows/arrows-swap-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Sort Up Down Toggle",
+   "description": "An up arrow and a down arrow side by side take turns being the active one: azure and nudged. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Actions",
+   "media": {
+    "dark": {
+     "src": "/store-media/navigation-arrows/arrows-sort-toggle-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/navigation-arrows/arrows-sort-toggle-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "U-Turn Return Arrow",
+   "description": "A U-turn arrow is erased from its tail and draws itself again, the head arriving last. Seamless loop.",
+   "seconds": 2.5,
+   "oneShot": false,
+   "group": "Direction",
+   "media": {
+    "dark": {
+     "src": "/store-media/navigation-arrows/arrows-u-turn-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/navigation-arrows/arrows-u-turn-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Compass Heading North",
+   "description": "A needle in a compass ring swings away, swings back and settles on north with a damped wobble. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Direction",
+   "media": {
+    "dark": {
+     "src": "/store-media/navigation-arrows/arrows-compass-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/navigation-arrows/arrows-compass-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Refresh Arrow Spin",
+   "description": "A circular refresh arrow makes one quick turn, its tail shortening on the way, and settles. Seamless loop.",
+   "seconds": 2.5,
+   "oneShot": false,
+   "group": "Actions",
+   "media": {
+    "dark": {
+     "src": "/store-media/navigation-arrows/arrows-refresh-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/navigation-arrows/arrows-refresh-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Undo Redo Flip",
+   "description": "A hook-shaped undo arrow kicks back, flips into a redo arrow, kicks forward and flips back. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Actions",
+   "media": {
+    "dark": {
+     "src": "/store-media/navigation-arrows/arrows-undo-redo-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/navigation-arrows/arrows-undo-redo-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Download to Tray",
+   "description": "A down arrow sinks into an open tray that dips under it, then a new arrow slides in from above. Seamless loop.",
+   "seconds": 2.5,
+   "oneShot": false,
+   "group": "Actions",
+   "media": {
+    "dark": {
+     "src": "/store-media/navigation-arrows/arrows-download-tray-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/navigation-arrows/arrows-download-tray-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Back to Top Progress Ring",
+   "description": "A progress ring fills around an up arrow; when it is full the arrow jumps up and the ring fades for the next round. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Scroll hints",
+   "media": {
+    "dark": {
+     "src": "/store-media/navigation-arrows/arrows-back-to-top-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/navigation-arrows/arrows-back-to-top-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Curved Hand-Drawn Hint Arrow",
+   "description": "A looping hand-drawn arrow draws itself on, the head opens at the end, rests, fades and draws again. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Direction",
+   "media": {
+    "dark": {
+     "src": "/store-media/navigation-arrows/arrows-curved-hint-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/navigation-arrows/arrows-curved-hint-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Trend Up Arrow",
+   "description": "A zigzag chart line with an arrowhead sags flat, then surges up and settles high. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Direction",
+   "media": {
+    "dark": {
+     "src": "/store-media/navigation-arrows/arrows-trend-up-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/navigation-arrows/arrows-trend-up-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Rotate Screen",
+   "description": "Two curved arrows turn a quarter and a phone outline follows, portrait to landscape and back. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Actions",
+   "media": {
+    "dark": {
+     "src": "/store-media/navigation-arrows/arrows-rotate-screen-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/navigation-arrows/arrows-rotate-screen-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Merge Arrows",
+   "description": "Two dots travel along two branches, meet at the junction and continue as one into the arrowhead. Seamless loop.",
+   "seconds": 2.5,
+   "oneShot": false,
+   "group": "Actions",
+   "media": {
+    "dark": {
+     "src": "/store-media/navigation-arrows/arrows-merge-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/navigation-arrows/arrows-merge-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Enter Key Return Arrow",
+   "description": "A keycap presses down and lights up while its return arrow shoots left and springs back. Seamless loop.",
+   "seconds": 2.5,
+   "oneShot": false,
+   "group": "Actions",
+   "media": {
+    "dark": {
+     "src": "/store-media/navigation-arrows/arrows-enter-key-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/navigation-arrows/arrows-enter-key-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Cursor Click Button",
+   "description": "A pointer glides onto a button and clicks: the button fills and a ring ripples, then the pointer glides back. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Navigation",
+   "media": {
+    "dark": {
+     "src": "/store-media/navigation-arrows/arrows-cursor-click-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/navigation-arrows/arrows-cursor-click-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Carousel Arrows",
+   "description": "A slide card between two round arrow buttons, three dots below: next, next, back, back; the card nudges, its picture slides out and back in and the active dot slides each time. Seamless loop.",
+   "seconds": 3.33,
+   "oneShot": false,
+   "group": "Navigation",
+   "media": {
+    "dark": {
+     "src": "/store-media/navigation-arrows/arrows-carousel-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/navigation-arrows/arrows-carousel-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Accordion Expand Chevron",
+   "description": "An open panel folds its rows away and closes while its chevron turns, rests, then opens again. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Navigation",
+   "media": {
+    "dark": {
+     "src": "/store-media/navigation-arrows/arrows-accordion-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/navigation-arrows/arrows-accordion-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Shuffle Arrows",
+   "description": "Two crossing arrows straighten out side by side, rest, then cross over again. Seamless loop.",
+   "seconds": 2.5,
+   "oneShot": false,
+   "group": "Actions",
+   "media": {
+    "dark": {
+     "src": "/store-media/navigation-arrows/arrows-shuffle-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/navigation-arrows/arrows-shuffle-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Repeat Loop Arrows",
+   "description": "A loop of two arrows: an azure pulse runs into the upper head, then into the lower one. Seamless loop.",
+   "seconds": 2.5,
+   "oneShot": false,
+   "group": "Actions",
+   "media": {
+    "dark": {
+     "src": "/store-media/navigation-arrows/arrows-repeat-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/navigation-arrows/arrows-repeat-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Navigation Pointer",
+   "description": "An outlined navigation arrowhead over a dotted route looks left, looks right, settles on its heading and drives on as the route dots stream past. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Direction",
+   "media": {
+    "dark": {
+     "src": "/store-media/navigation-arrows/arrows-nav-pointer-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/navigation-arrows/arrows-nav-pointer-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "value": "30",
+   "label": "animations"
+  },
+  {
+   "value": "2",
+   "label": "versions each: dark and light"
+  },
+  {
+   "value": "3",
+   "label": "files each: JSON, dotLottie, PNG"
+  },
+  {
+   "value": "60",
+   "label": "fps, 400 × 400, transparent"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I play the files on a website?",
+   "a": "Load lottie-web or a dotLottie player and point it at the .json or .lottie file."
+  },
+  {
+   "q": "Can I change the colours?",
+   "a": "Yes. The files are vector shapes only, so any Lottie editor can recolour them."
+  },
+  {
+   "q": "Do they work on dark and light pages?",
+   "a": "Yes. Every animation comes in a dark and a light version. Switch between them in the gallery above."
+  },
+  {
+   "q": "Can I use them in client work?",
+   "a": "Yes, in your own and your clients' projects. You may not resell or share the files themselves."
+  }
+ ],
+ "hero": "/store-media/navigation-arrows/hero.mp4",
+ "heroLarge": "/store-media/navigation-arrows/hero.mp4",
+ "card": "/store-media/navigation-arrows/card.mp4"
+}

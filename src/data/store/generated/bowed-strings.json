@@ -1,0 +1,111 @@
+{
+ "type": "orchestra",
+ "about": "The four bowed strings of the orchestra, each with its bow: carved-looking scrolls, arched plates, f-holes, cut bridges, chinrests, and flamed maple and spruce under a golden varnish, all as image textures.",
+ "formats": [
+  "GLB, FBX, OBJ and USDZ for every instrument, plus the Blender file.",
+  "USDZ opens in Quick Look on a Mac, iPhone or iPad: put the instrument in your room at real size.",
+  "Three detail levels: full, about 45 % and about 18 % of the triangles.",
+  "A PDF catalogue with every instrument's size, counts and parts."
+ ],
+ "animate": "Each instrument is split into named parts under one parent. Nothing is rigged, so you animate them your way.",
+ "notes": [
+  "The models are stylised, not engineering copies.",
+  "Image textures are used on the violin, viola, cello and double bass.",
+  "The lower detail levels are made automatically.",
+  "Every file was re-imported and checked in Blender, and the FBX and OBJ files were opened in TouchDesigner at real size.",
+  "No real maker's name or logo appears anywhere."
+ ],
+ "licence": "Use the models in any number of your own projects, personal or commercial. You may not resell or share the model files themselves. One purchase per person. The full text is in the download.",
+ "families": [],
+ "items": [
+  {
+   "title": "Violin",
+   "family": "Strings",
+   "moving": false,
+   "video": "/store-media/orchestra/violin.mp4",
+   "large": "/store-media/orchestra/large/violin.mp4"
+  },
+  {
+   "title": "Viola",
+   "family": "Strings",
+   "moving": false,
+   "video": "/store-media/orchestra/viola.mp4",
+   "large": "/store-media/orchestra/large/viola.mp4"
+  },
+  {
+   "title": "Cello",
+   "family": "Strings",
+   "moving": false,
+   "video": "/store-media/orchestra/cello.mp4",
+   "large": "/store-media/orchestra/large/cello.mp4"
+  },
+  {
+   "title": "Double Bass",
+   "family": "Strings",
+   "moving": false,
+   "video": "/store-media/orchestra/double_bass.mp4",
+   "large": "/store-media/orchestra/large/double_bass.mp4"
+  }
+ ],
+ "pictures": [
+  {
+   "src": "/store-media/orchestra/pics/violin_scroll.jpg",
+   "large": "/store-media/orchestra/pics/large/violin_scroll.jpg"
+  },
+  {
+   "src": "/store-media/orchestra/pics/violin_bridge.jpg",
+   "large": "/store-media/orchestra/pics/large/violin_bridge.jpg"
+  },
+  {
+   "src": "/store-media/orchestra/pics/cello_scroll.jpg",
+   "large": "/store-media/orchestra/pics/large/cello_scroll.jpg"
+  },
+  {
+   "src": "/store-media/orchestra/pics/double_bass_scroll.jpg",
+   "large": "/store-media/orchestra/pics/large/double_bass_scroll.jpg"
+  }
+ ],
+ "count": 4,
+ "facts": [
+  {
+   "value": "4",
+   "label": "instruments"
+  },
+  {
+   "value": "5",
+   "label": "formats: GLB, FBX, OBJ, USDZ, Blender"
+  },
+  {
+   "value": "3",
+   "label": "detail levels each"
+  },
+  {
+   "value": "1:1",
+   "label": "real sizes, in metres"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Which programs open the files?",
+   "a": "Any 3D program that reads GLB, FBX, OBJ or USDZ, and Blender for the .blend file. USDZ also opens in Quick Look on a Mac, iPhone or iPad."
+  },
+  {
+   "q": "Are the models rigged?",
+   "a": "No. Each instrument is split into named parts, so you can animate the parts you need."
+  },
+  {
+   "q": "Can I use them in commercial work?",
+   "a": "Yes, in any number of your own projects, personal or commercial. You may not resell or share the model files themselves."
+  },
+  {
+   "q": "Is there a bigger pack?",
+   "a": "Yes: Orchestra Instruments has all 36 instruments of the symphony orchestra for €29."
+  }
+ ],
+ "hero": "/store-media/orchestra/hero-violin.mp4",
+ "heroLarge": "/store-media/orchestra/hero-violin.mp4",
+ "card": "/store-media/orchestra/card-violin.mp4",
+ "version": "2.0",
+ "packCount": 36,
+ "packPrice": 29
+}

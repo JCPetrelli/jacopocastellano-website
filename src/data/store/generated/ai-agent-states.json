@@ -1,0 +1,441 @@
+{
+ "type": "lottie",
+ "name": "AI Agent States: 20 Lottie Animations of an AI Assistant at Work (Dark + Light)",
+ "summary": "20 animations of the states an AI assistant goes through in an app (idle, thinking, generating text, calling a tool, searching, waiting for approval, done, error, voice) as Lottie JSON and dotLottie files, each in a dark and a light version, 400x400, 60 fps, transparent background, 3-second seamless loops.",
+ "intro": [
+  "20 animations for the moments when an AI assistant is busy in your product: it thinks, writes an answer, calls a tool, runs a command, searches the web, reads a file, asks for permission, finishes or fails and retries. Each one comes in a dark and a light version (40 files).",
+  "The assistant is drawn as an original, neutral mark: a violet-to-cyan gradient orb with two white waves. It copies no company's logo, and the pack names no product, so it fits any assistant, chatbot or agent.",
+  "The style is clean product UI: line-art cards with round corners, text drawn as bars, easeOutExpo motion and small soft overshoots. One accent gradient (#8B5CF6 to #22D3EE in the dark version, #7C3AED to #0891B2 in the light one), plus green for done, red for errors and amber for waiting."
+ ],
+ "notes": [
+  "How they play: every file is a seamless 3-second loop. Story states start mid-story, so the first frame already shows the state (the check, the finished picture, the printed output). No part is filled with the background colour: the badge gaps are real cut-outs, so the files work on any background."
+ ],
+ "inside": [
+  "Presence: idle orb, thinking (an arc chases round the orb), listening (orb with a microphone, rippling like a voice level), speaking (a pill with four voice bars)",
+  "Writing: generating text (lines stream in behind a caret), streaming tokens (chips build rows that scroll up), writing code (coloured code tokens and a code badge), reasoning steps (a three-step timeline with checks)",
+  "Working: tool call (request and result packets between the orb and a gear tile), running a command (terminal with a green success line), searching the web (magnifier over a turning globe), reading a file (a highlight band reads a document), analysing data (a scan line lights up a bar chart, a trend line draws), generating an image (noise tiles clear to a picture), saving to memory (a card drops onto a stack)",
+  "Outcomes and people: waiting for approval (Allow / Deny card with a flipping hourglass), task done (the orb turns into a green check), error and retry (red alert badge, retry arrow), handoff to a person, sub-agents (three small orbs go out, work and come back)"
+ ],
+ "formats": [
+  "<code>.json</code>: Lottie, for lottie-web, the iOS and Android Lottie libraries, site builders and design tools that import Lottie",
+  "<code>.lottie</code>: dotLottie, smaller, for dotLottie players",
+  "<code>.png</code>: poster frame"
+ ],
+ "specs": [
+  "400x400, 60 fps, 180 frames (3 s), transparent background, 8-69 kB per JSON file.",
+  "Vector shapes only: no images, fonts or expressions, so colours are easy to change in any Lottie editor."
+ ],
+ "licence": "Personal and commercial use (websites, apps, games, videos, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.",
+ "tags": [
+  "ai",
+  "ai assistant",
+  "ai agent",
+  "chatbot",
+  "lottie",
+  "thinking",
+  "loading",
+  "generating",
+  "tool call",
+  "voice assistant",
+  "ui animation",
+  "micro interaction",
+  "animated icons",
+  "dark mode",
+  "light mode",
+  "saas",
+  "web animation",
+  "assistant states"
+ ],
+ "count": 20,
+ "variants": [
+  "dark",
+  "light"
+ ],
+ "groups": [
+  "Presence",
+  "Writing",
+  "Working",
+  "Outcomes and people"
+ ],
+ "items": [
+  {
+   "title": "Idle Orb",
+   "description": "The assistant orb breathes and floats, its outline drifts, its gradient turns slowly and its two white waves sway and swell. Ambient loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Presence",
+   "media": {
+    "dark": {
+     "src": "/store-media/ai-agent-states/ai-agent-idle-orb-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/ai-agent-states/ai-agent-idle-orb-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Thinking",
+   "description": "A gradient arc chases round the assistant orb, its head running ahead and its tail catching up, while the orb pulses. Continuous loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Presence",
+   "media": {
+    "dark": {
+     "src": "/store-media/ai-agent-states/ai-agent-thinking-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/ai-agent-states/ai-agent-thinking-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Reasoning Steps",
+   "description": "Three steps on a timeline: each one spins, completes with a check and hands over to the next; then the list resets. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Writing",
+   "media": {
+    "dark": {
+     "src": "/store-media/ai-agent-states/ai-agent-reasoning-steps-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/ai-agent-states/ai-agent-reasoning-steps-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Generating Text",
+   "description": "A response card fills with text lines at a steady speed behind a violet caret, then clears and starts again. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Writing",
+   "media": {
+    "dark": {
+     "src": "/store-media/ai-agent-states/ai-agent-generating-text-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/ai-agent-states/ai-agent-generating-text-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Streaming Tokens",
+   "description": "Token chips pop out one by one beside the orb in violet and cyan, building rows that turn grey and scroll up as the answer streams. Continuous loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Writing",
+   "media": {
+    "dark": {
+     "src": "/store-media/ai-agent-states/ai-agent-streaming-tokens-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/ai-agent-states/ai-agent-streaming-tokens-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Tool Call",
+   "description": "A request chip runs from the orb along a lit wire to a tool tile, the gear spins while a progress bar fills and turns green, and a result chip with a check runs back to the orb. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Working",
+   "media": {
+    "dark": {
+     "src": "/store-media/ai-agent-states/ai-agent-tool-call-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/ai-agent-states/ai-agent-tool-call-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Running a Command",
+   "description": "A terminal window types a command, prints output lines and a green success line while the cursor blinks. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Working",
+   "media": {
+    "dark": {
+     "src": "/store-media/ai-agent-states/ai-agent-terminal-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/ai-agent-states/ai-agent-terminal-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Writing Code",
+   "description": "Coloured code tokens appear behind a caret in an editor; a gradient code badge sits in a cut-out gap and wobbles when the block is done. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Writing",
+   "media": {
+    "dark": {
+     "src": "/store-media/ai-agent-states/ai-agent-writing-code-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/ai-agent-states/ai-agent-writing-code-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Searching the Web",
+   "description": "A gradient magnifier sweeps over a turning globe in a figure eight. Continuous loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Working",
+   "media": {
+    "dark": {
+     "src": "/store-media/ai-agent-states/ai-agent-web-search-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/ai-agent-states/ai-agent-web-search-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Reading a File",
+   "description": "A highlight band reads a document line by line, each read line darkens, and the assistant orb sits in a cut-out at the page corner. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Working",
+   "media": {
+    "dark": {
+     "src": "/store-media/ai-agent-states/ai-agent-reading-file-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/ai-agent-states/ai-agent-reading-file-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Analysing Data",
+   "description": "A scan line sweeps a bar chart, each bar lights up as it passes, then a trend line with dots draws over the bars. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Working",
+   "media": {
+    "dark": {
+     "src": "/store-media/ai-agent-states/ai-agent-analyzing-data-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/ai-agent-states/ai-agent-analyzing-data-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Waiting for Approval",
+   "description": "An approval card with Allow and Deny buttons; the Allow button breathes, the orb's waves sway and an amber hourglass runs and flips in a cut-out at the corner. Continuous loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Outcomes and people",
+   "media": {
+    "dark": {
+     "src": "/store-media/ai-agent-states/ai-agent-waiting-approval-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/ai-agent-states/ai-agent-waiting-approval-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Task Done",
+   "description": "The orb gathers itself and turns into a green check badge with a ping and rays, holds, and turns back. Seamless loop that starts on the check.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Outcomes and people",
+   "media": {
+    "dark": {
+     "src": "/store-media/ai-agent-states/ai-agent-task-done-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/ai-agent-states/ai-agent-task-done-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Error and Retry",
+   "description": "The orb shakes and its waves turn into a sharp zigzag as a red alert badge pops into a cut-out; a retry arrow circles it, the badge goes and the waves smooth out again. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Outcomes and people",
+   "media": {
+    "dark": {
+     "src": "/store-media/ai-agent-states/ai-agent-error-retry-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/ai-agent-states/ai-agent-error-retry-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Listening",
+   "description": "A gradient orb with a white microphone ripples like a voice level while rings go out. Continuous loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Presence",
+   "media": {
+    "dark": {
+     "src": "/store-media/ai-agent-states/ai-agent-voice-listening-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/ai-agent-states/ai-agent-voice-listening-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Speaking",
+   "description": "A gradient pill with four white bars that stretch and settle like a speaking voice. Continuous loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Presence",
+   "media": {
+    "dark": {
+     "src": "/store-media/ai-agent-states/ai-agent-voice-speaking-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/ai-agent-states/ai-agent-voice-speaking-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Handoff to a Person",
+   "description": "A document leaves the assistant orb, arcs across a dashed path and lands with a person; a green check pops. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Outcomes and people",
+   "media": {
+    "dark": {
+     "src": "/store-media/ai-agent-states/ai-agent-handoff-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/ai-agent-states/ai-agent-handoff-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Sub-agents",
+   "description": "The orb sends three small orbs out to dashed docking slots; each works under a spinner, finishes green and flies back into the main orb. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Outcomes and people",
+   "media": {
+    "dark": {
+     "src": "/store-media/ai-agent-states/ai-agent-sub-agents-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/ai-agent-states/ai-agent-sub-agents-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Saving to Memory",
+   "description": "A card with a bookmark drops from the orb onto a stack of memory cards and the stack moves back one place. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Working",
+   "media": {
+    "dark": {
+     "src": "/store-media/ai-agent-states/ai-agent-save-memory-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/ai-agent-states/ai-agent-save-memory-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Generating an Image",
+   "description": "Noise tiles fill a frame in random order, then clear tile by tile to reveal a picture of mountains and a sun. Seamless loop that starts on the picture.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Working",
+   "media": {
+    "dark": {
+     "src": "/store-media/ai-agent-states/ai-agent-image-generating-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/ai-agent-states/ai-agent-image-generating-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "value": "20",
+   "label": "animations"
+  },
+  {
+   "value": "2",
+   "label": "versions each: dark and light"
+  },
+  {
+   "value": "3",
+   "label": "files each: JSON, dotLottie, PNG"
+  },
+  {
+   "value": "60",
+   "label": "fps, 400 × 400, transparent"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I play the files on a website?",
+   "a": "Load lottie-web or a dotLottie player and point it at the .json or .lottie file."
+  },
+  {
+   "q": "Can I change the colours?",
+   "a": "Yes. The files are vector shapes only, so any Lottie editor can recolour them."
+  },
+  {
+   "q": "Do they work on dark and light pages?",
+   "a": "Yes. Every animation comes in a dark and a light version. Switch between them in the gallery above."
+  },
+  {
+   "q": "Can I use them in client work?",
+   "a": "Yes, in your own and your clients' projects. You may not resell or share the files themselves."
+  }
+ ],
+ "hero": "/store-media/ai-agent-states/hero.mp4",
+ "heroLarge": "/store-media/ai-agent-states/hero.mp4",
+ "card": "/store-media/ai-agent-states/card.mp4"
+}

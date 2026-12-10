@@ -1,0 +1,10 @@
+---
+// JC-1727 — the four big numbers under a product's hero.
+interface Props { facts: { value: string; label: string }[]; }
+const { facts } = Astro.props;
+---
+<section class="oi-facts-band">
+  <ul class="wrap oi-facts">
+    {facts.map((f) => <li><strong>{f.value}</strong><span class="label">{f.label}</span></li>)}
+  </ul>
+</section>

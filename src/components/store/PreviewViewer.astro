@@ -1,0 +1,24 @@
+---
+// JC-1727 — full-size viewer for the store product pages. Any element with data-open opens it:
+// data-kind="video"|"image" with data-large (a bigger file, loaded only now), or "tile" for a Lottie
+// tile (plays the tile's own 800 px clip on its background). Arrows step through the same data-open set.
+---
+<dialog class="pv" id="pv" aria-label="Preview">
+  <div class="pv-frame">
+    <div class="pv-media" id="pv-media"></div>
+    <div class="pv-meta">
+      <div>
+        <h3 id="pv-title"></h3>
+        <p id="pv-caption"></p>
+      </div>
+      <span class="label" id="pv-count"></span>
+    </div>
+  </div>
+  <button type="button" class="pv-btn pv-prev" id="pv-prev" aria-label="Previous">←</button>
+  <button type="button" class="pv-btn pv-next" id="pv-next" aria-label="Next">→</button>
+  <button type="button" class="pv-btn pv-close" id="pv-close" aria-label="Close">×</button>
+</dialog>
+<script>
+  import { initViewer } from '../../scripts/previewViewer';
+  initViewer();
+</script>

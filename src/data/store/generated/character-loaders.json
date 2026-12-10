@@ -1,0 +1,348 @@
+{
+ "type": "lottie",
+ "name": "Character Loaders: 20 Lottie Animations",
+ "summary": "20 small mascot characters that walk, wait, sleep and keep busy, as looping Lottie loaders: JSON and dotLottie, 400x400, transparent background.",
+ "intro": [
+  "20 looping loading and waiting animations acted by small original mascots: blobs, beans and little creatures with kawaii faces. Use them as page loaders, empty or waiting states, upload screens, chat \"typing\" states and \"please wait\" moments in apps and on websites. Flat vector style with soft overshoot and squash and stretch, the same family as the other loader packs."
+ ],
+ "notes": [],
+ "inside": [
+  "Walking bean, foot-tapping wait with a wristwatch, sleepy mochi in a nightcap, progress bar lift, juggling dots",
+  "Twirl spin, typing at a keyboard with a three-dot bubble, shovel dig, fishing wait, unicycle ride",
+  "Jump rope, hula hoop, bubble gum that pops, peek out of a box, reading a book with page turns",
+  "Balloon float, hourglass flip, pushing a rolling loading ring, drum beat, swing"
+ ],
+ "formats": [
+  "<code>.json</code>: Lottie (lottie-web, iOS and Android Lottie libraries, site builders and design tools that import Lottie)",
+  "<code>.lottie</code>: dotLottie, smaller, for dotLottie players",
+  "<code>.png</code>: poster frame"
+ ],
+ "specs": [
+  "400x400, 60 fps, transparent background, 2 s seamless loops, 18-117 kB per JSON file.",
+  "One version for dark and light pages: every mascot and prop is drawn in mid tones that read on both.",
+  "Vector shapes only: no images, fonts or expressions, so colours are easy to change in any Lottie editor."
+ ],
+ "licence": "Personal and commercial use (websites, apps, games, videos, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.",
+ "tags": [
+  "lottie",
+  "loader",
+  "character",
+  "mascot",
+  "animation",
+  "preloader",
+  "loading",
+  "waiting",
+  "cute",
+  "kawaii",
+  "blob",
+  "creature",
+  "progress bar",
+  "typing indicator",
+  "lottie animation",
+  "animated icons",
+  "web animation",
+  "ui animation",
+  "json animation",
+  "empty state"
+ ],
+ "count": 20,
+ "variants": [],
+ "groups": [],
+ "items": [
+  {
+   "title": "Walking Bean",
+   "description": "An orange bean mascot walks in place, arms swinging and body bobbing, over a moving floor. Seamless loading loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/character-loaders/character-bean-walk.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Foot Tapping Wait",
+   "description": "A yellow marshmallow mascot with hands on hips taps its foot, looks around and checks its wristwatch. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/character-loaders/character-foot-tap-wait.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Sleepy Mochi",
+   "description": "A purple mochi mascot in a nightcap sleeps and breathes slowly while Zzz letters float up. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/character-loaders/character-sleepy-zzz.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Progress Bar Lift",
+   "description": "A green puff mascot holds a progress bar over its head; the bar fills in steps, it hops when full, then starts again.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/character-loaders/character-progress-lift.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Juggling Dots",
+   "description": "A teal horned blob juggles three coloured dots in a shower pattern and follows them with its eyes. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/character-loaders/character-dot-juggle.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Twirl Spin",
+   "description": "A pink drop mascot balances on one foot, spins twice with its arms out and wobbles to a stop. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/character-loaders/character-twirl-spin.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Typing Mascot",
+   "description": "A blue pear mascot types on a keyboard at a desk while a speech bubble shows three bouncing dots. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/character-loaders/character-typing-dots.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Shovel Dig",
+   "description": "A green pebble mascot digs into a mound of dirt with a shovel and tosses the dirt over its shoulder. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/character-loaders/character-shovel-dig.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Fishing Wait",
+   "description": "A coral mascot with a sprout sits on a crate and fishes; the float bobs, gets two nibbles and the mascot perks up. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/character-loaders/character-fishing-wait.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Unicycle Ride",
+   "description": "An indigo ball mascot pedals a unicycle with its arms out for balance while the floor rolls by. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/character-loaders/character-unicycle-pedal.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Jump Rope",
+   "description": "A blue rice-ball mascot skips rope: the rope swings over its head and under its feet as it hops. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/character-loaders/character-jump-rope.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Hula Hoop",
+   "description": "A purple bean mascot swings its hips to keep a striped hula hoop turning, arms waving in the air. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/character-loaders/character-hula-hoop.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Bubble Gum",
+   "description": "A yellow mascot blows a pink bubble-gum bubble in three puffs until it pops over its face. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/character-loaders/character-bubble-gum.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Box Peek",
+   "description": "An orange mascot peeks out of a cardboard box, pops up with arms raised and ducks back in. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/character-loaders/character-box-peek.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Reading Book",
+   "description": "A teal egg mascot with round glasses reads an open book, its eyes follow the lines and the pages turn. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/character-loaders/character-book-read.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Balloon Float",
+   "description": "A coral bean mascot floats up and down holding a pink balloon, legs kicking gently. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/character-loaders/character-balloon-float.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Hourglass Flip",
+   "description": "A pink pebble mascot watches the sand run through an hourglass, then taps it and it flips over. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/character-loaders/character-hourglass-flip.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Ring Push",
+   "description": "A green egg mascot leans in and pushes a big rolling loading ring along the floor, sweating. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/character-loaders/character-ball-push.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Drum Beat",
+   "description": "A purple ball mascot drums with two sticks; the drum head bounces on every hit and music notes float up. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/character-loaders/character-drum-beat.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Swing",
+   "description": "A happy yellow puff mascot swings back and forth on a wooden swing, kicking its legs. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/character-loaders/character-swing.mp4",
+     "bg": "#141933"
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "value": "20",
+   "label": "animations"
+  },
+  {
+   "value": "3",
+   "label": "files each: JSON, dotLottie, PNG"
+  },
+  {
+   "value": "60",
+   "label": "fps, 400 × 400, transparent"
+  },
+  {
+   "value": "0.7",
+   "label": "MB download in all"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I play the files on a website?",
+   "a": "Load lottie-web or a dotLottie player and point it at the .json or .lottie file."
+  },
+  {
+   "q": "Can I change the colours?",
+   "a": "Yes. The files are vector shapes only, so any Lottie editor can recolour them."
+  },
+  {
+   "q": "Can I use them in client work?",
+   "a": "Yes, in your own and your clients' projects. You may not resell or share the files themselves."
+  }
+ ],
+ "hero": "/store-media/character-loaders/hero.mp4",
+ "heroLarge": "/store-media/character-loaders/hero.mp4",
+ "card": "/store-media/character-loaders/card.mp4"
+}

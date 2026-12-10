@@ -1,0 +1,483 @@
+{
+ "type": "lottie",
+ "name": "AI and Robots: 30 Lottie Animations",
+ "summary": "30 robot and AI animations as Lottie JSON and dotLottie files: friendly robot characters, a robot arm, drone, rover, neural network, AI chip and sparkle, 400x400, transparent background.",
+ "intro": [
+  "30 animations about robots and artificial intelligence for AI product pages, tech blogs, onboarding screens, presentations, social posts and videos. Flat vector style with soft overshoot and squash and stretch, in blue, teal, violet, coral, amber and pink. Same style as the Christmas, Halloween and Confetti packs."
+ ],
+ "notes": [],
+ "inside": [
+  "Robot characters: waving, walking, charging (the battery fills and it wakes up), dancing, sleeping, in love, changing emotions on a TV head, wind-up tin toy, unicycle, jetpack, robot assembly, reading a book, coding on a laptop, sending a signal from a dish antenna, thinking with gears, robot dog",
+  "Machines: robot arm that picks up and places a cube, quadcopter drone, robot vacuum, planet rover, six-legged spider robot, robot eye with a focusing lens",
+  "AI symbols: neural network with travelling signals, AI chip with circuit traces, half brain half circuit, AI sparkle, automation gears with a sparkle, face recognition scan, android head scan, robot and human handshake"
+ ],
+ "formats": [
+  "<code>.json</code>: Lottie (lottie-web, iOS and Android Lottie libraries, site builders and design tools that import Lottie)",
+  "<code>.lottie</code>: dotLottie, smaller, for dotLottie players",
+  "<code>.png</code>: poster frame"
+ ],
+ "specs": [
+  "400x400, 60 fps, transparent background, seamless loops of 2-4 s.",
+  "One version per animation that works on dark and light pages (every part has its own colour and shading, nothing is drawn in a background colour).",
+  "JSON files are 8-73 kB.",
+  "Vector shapes only: no images, fonts or expressions, so colours are easy to change in any Lottie editor.",
+  "All drawings are original."
+ ],
+ "licence": "Personal and commercial use (websites, apps, games, videos, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.",
+ "tags": [
+  "robot",
+  "ai",
+  "artificial intelligence",
+  "lottie",
+  "animated icons",
+  "robot animation",
+  "machine learning",
+  "neural network",
+  "ai chip",
+  "robot arm",
+  "drone",
+  "automation",
+  "technology",
+  "cute robot",
+  "robotics",
+  "lottie animation",
+  "web animation",
+  "json animation",
+  "tech illustration",
+  "futuristic"
+ ],
+ "count": 30,
+ "variants": [],
+ "groups": [
+  "Robot characters",
+  "Machines",
+  "AI symbols"
+ ],
+ "items": [
+  {
+   "title": "Waving Robot",
+   "description": "A friendly blue robot with a screen face and an antenna waves hello, tilts its head and blinks. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Robot characters",
+   "media": {
+    "default": {
+     "src": "/store-media/ai-robots/robot-waving-robot.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Walking Robot",
+   "description": "A violet robot walks in place seen from the side, feet planted on a moving floor, arms swinging. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Robot characters",
+   "media": {
+    "default": {
+     "src": "/store-media/ai-robots/robot-walking-robot.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Charging Robot",
+   "description": "A sleepy teal robot is plugged in; its chest battery fills segment by segment, then it wakes up and hops. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Robot characters",
+   "media": {
+    "default": {
+     "src": "/store-media/ai-robots/robot-charging-robot.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Dancing Robot",
+   "description": "A coral robot does the robot dance: arms snap from pose to pose on the beat while music notes pop. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Robot characters",
+   "media": {
+    "default": {
+     "src": "/store-media/ai-robots/robot-dancing-robot.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Sleeping Robot",
+   "description": "A blue robot sits and sleeps with closed eyes, breathing slowly; Z letters rise and the antenna light glows. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Robot characters",
+   "media": {
+    "default": {
+     "src": "/store-media/ai-robots/robot-sleeping-robot.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Robot in Love",
+   "description": "A round violet robot with heart eyes sways happily; the heart on its chest beats and small hearts float up. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Robot characters",
+   "media": {
+    "default": {
+     "src": "/store-media/ai-robots/robot-robot-in-love.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Robot Emotions",
+   "description": "A robot with a retro TV head changes its screen face: happy, wink, surprised and laughing, with a flicker between. Seamless loop.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Robot characters",
+   "media": {
+    "default": {
+     "src": "/store-media/ai-robots/robot-robot-emotions.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Wind-up Toy Robot",
+   "description": "A red tin toy robot waddles on the spot, swinging its stiff arms, while the key on its back turns. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Robot characters",
+   "media": {
+    "default": {
+     "src": "/store-media/ai-robots/robot-wind-up-robot.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Unicycle Robot",
+   "description": "A one-eyed blue robot balances on a single wheel, rolling back and forth and correcting with its arms. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Robot characters",
+   "media": {
+    "default": {
+     "src": "/store-media/ai-robots/robot-unicycle-robot.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Jetpack Robot",
+   "description": "A round pink robot flies a figure eight on two jet flames, tilting into each turn and swinging its arms. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Robot characters",
+   "media": {
+    "default": {
+     "src": "/store-media/ai-robots/robot-jetpack-robot.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Robot Assembly",
+   "description": "A pink robot on two big wheels: its head pops off and spins, the arms come loose, then everything snaps back with sparks and the eyes power on. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Robot characters",
+   "media": {
+    "default": {
+     "src": "/store-media/ai-robots/robot-robot-assembly.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Reading Robot",
+   "description": "A green robot reads a book, its eyes following the lines; it turns a page and a spark of an idea pops. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Robot characters",
+   "media": {
+    "default": {
+     "src": "/store-media/ai-robots/robot-reading-robot.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Robot Coding on a Laptop",
+   "description": "A teal robot types on a laptop; code brackets, dots and sparkles rise from the screen. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Robot characters",
+   "media": {
+    "default": {
+     "src": "/store-media/ai-robots/robot-laptop-robot.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Robot Sending a Signal",
+   "description": "A dome-headed violet robot looks up at the dish antenna on its head, which sends out signal waves. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Robot characters",
+   "media": {
+    "default": {
+     "src": "/store-media/ai-robots/robot-dish-antenna-robot.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Thinking Robot with Gears",
+   "description": "A blue robot with a glass dome on its head thinks hard: the gears inside spin up in pushes, the head tilts, the eyes look up and idea sparks pop. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Robot characters",
+   "media": {
+    "default": {
+     "src": "/store-media/ai-robots/robot-gear-head-robot.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Robot Dog",
+   "description": "A coral robot dog wags its tail, tilts its head and lifts a paw to give it. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Robot characters",
+   "media": {
+    "default": {
+     "src": "/store-media/ai-robots/robot-robot-dog.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Robot Arm Pick and Place",
+   "description": "A yellow industrial robot arm grips a cube, lifts it over in an arc and sets it down on the other side, then carries it back. Seamless loop.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Machines",
+   "media": {
+    "default": {
+     "src": "/store-media/ai-robots/robot-robot-arm.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Neural Network",
+   "description": "Signals travel through a four-layer neural network; each node lights up as the pulse reaches it. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "AI symbols",
+   "media": {
+    "default": {
+     "src": "/store-media/ai-robots/robot-neural-network.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "AI Chip",
+   "description": "A violet processor chip with AI on it beats softly while data pulses run along the circuit traces into its pins. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "AI symbols",
+   "media": {
+    "default": {
+     "src": "/store-media/ai-robots/robot-ai-chip.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Circuit Brain",
+   "description": "Half brain, half circuit: the circuit traces draw out from the middle with glowing nodes while sparkles pop. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "AI symbols",
+   "media": {
+    "default": {
+     "src": "/store-media/ai-robots/robot-circuit-brain.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "AI Sparkle",
+   "description": "A big golden four-point sparkle turns with a springy snap and a ring, and smaller sparkles twinkle in turn. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "AI symbols",
+   "media": {
+    "default": {
+     "src": "/store-media/ai-robots/robot-ai-sparkle.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Drone Hover",
+   "description": "A coral quadcopter drone hovers and sways with spinning propellers, a camera underneath and a blinking light. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Machines",
+   "media": {
+    "default": {
+     "src": "/store-media/ai-robots/robot-drone-hover.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Robot Eye",
+   "description": "A mechanical eye looks around in quick moves, the lens focuses at each stop and the shutters blink. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Machines",
+   "media": {
+    "default": {
+     "src": "/store-media/ai-robots/robot-robot-eye.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Automation Gears",
+   "description": "Two gears tick round step by step with a springy snap while the sparkle in the middle pulses. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "AI symbols",
+   "media": {
+    "default": {
+     "src": "/store-media/ai-robots/robot-automation-gears.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Face Recognition",
+   "description": "Corner brackets snap around a person, a scan line passes over the face, mesh points appear and the frame turns green. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "AI symbols",
+   "media": {
+    "default": {
+     "src": "/store-media/ai-robots/robot-face-recognition.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Android Head Scan",
+   "description": "A smooth android head is scanned by a glowing line that reveals contour lines and nodes where it passes; the eyes light up with the beam. Seamless loop.",
+   "seconds": 2.5,
+   "oneShot": false,
+   "group": "AI symbols",
+   "media": {
+    "default": {
+     "src": "/store-media/ai-robots/robot-android-head-scan.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Robot Vacuum",
+   "description": "A round smart robot vacuum drives back and forth under pulsing Wi-Fi arcs, bumps at each end and picks up the dust on the floor. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Machines",
+   "media": {
+    "default": {
+     "src": "/store-media/ai-robots/robot-robot-vacuum.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Planet Rover",
+   "description": "A six-wheeled exploration rover drives over pebbles, its camera mast panning and its dish antenna turning. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Machines",
+   "media": {
+    "default": {
+     "src": "/store-media/ai-robots/robot-planet-rover.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Robot and Human Handshake",
+   "description": "A robot hand and a human hand in a firm handshake, fingers wrapped round and thumb on top: three pumps, a squeeze ring and sparkles. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "AI symbols",
+   "media": {
+    "default": {
+     "src": "/store-media/ai-robots/robot-robot-handshake.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Spider Robot",
+   "description": "A six-legged crawler robot with a dome body and one eye walks on a moving floor in a tripod gait. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Machines",
+   "media": {
+    "default": {
+     "src": "/store-media/ai-robots/robot-spider-robot.mp4",
+     "bg": "#141933"
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "value": "30",
+   "label": "animations"
+  },
+  {
+   "value": "3",
+   "label": "files each: JSON, dotLottie, PNG"
+  },
+  {
+   "value": "60",
+   "label": "fps, 400 × 400, transparent"
+  },
+  {
+   "value": "1.2",
+   "label": "MB download in all"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I play the files on a website?",
+   "a": "Load lottie-web or a dotLottie player and point it at the .json or .lottie file."
+  },
+  {
+   "q": "Can I change the colours?",
+   "a": "Yes. The files are vector shapes only, so any Lottie editor can recolour them."
+  },
+  {
+   "q": "Can I use them in client work?",
+   "a": "Yes, in your own and your clients' projects. You may not resell or share the files themselves."
+  }
+ ],
+ "hero": "/store-media/ai-robots/hero.mp4",
+ "heroLarge": "/store-media/ai-robots/hero.mp4",
+ "card": "/store-media/ai-robots/card.mp4"
+}

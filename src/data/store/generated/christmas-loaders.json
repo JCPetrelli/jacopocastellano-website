@@ -1,0 +1,347 @@
+{
+ "type": "lottie",
+ "name": "Christmas Loaders: 20 Lottie Animations",
+ "summary": "20 cute Christmas loading animations as Lottie JSON and dotLottie files, 400x400, transparent background, seamless 2-second loops.",
+ "intro": [
+  "20 looping Christmas animations for page loaders, app screens, newsletters and social posts. Flat vector style with soft overshoot and squash and stretch; the same family as the Cute Spooky Halloween Loaders."
+ ],
+ "notes": [],
+ "inside": [
+  "Bouncing bauble, wobbling snowman, floppy Santa hat, gift box pop, candy cane with scrolling stripes",
+  "Waving gingerbread man, Christmas tree with twinkling lights, pulsing star, reindeer with a glowing nose, snow globe shake",
+  "Swinging stocking, ringing bell, advent candles that relight one by one, wreath spinner, sleigh glide",
+  "Clapping mittens, hot cocoa steam, spinning snowflake, holly berry dot loader, string lights chase"
+ ],
+ "formats": [
+  "<code>.json</code>: Lottie (lottie-web, iOS and Android Lottie libraries, site builders and design tools that import Lottie)",
+  "<code>.lottie</code>: dotLottie, smaller, for dotLottie players",
+  "<code>.png</code>: poster frame"
+ ],
+ "specs": [
+  "400x400, 60 fps, transparent background, 2 s seamless loops, 3-34 kB per JSON file.",
+  "Vector shapes only: no images, fonts or expressions, so colours are easy to change in any Lottie editor."
+ ],
+ "licence": "Personal and commercial use (websites, apps, games, videos, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.",
+ "tags": [
+  "christmas",
+  "lottie",
+  "loader",
+  "animation",
+  "xmas",
+  "holiday",
+  "preloader",
+  "winter",
+  "snowman",
+  "santa hat",
+  "gift",
+  "christmas tree",
+  "reindeer",
+  "snowflake",
+  "lottie animation",
+  "animated icons",
+  "web animation",
+  "ui animation",
+  "json animation",
+  "seasonal"
+ ],
+ "count": 20,
+ "variants": [],
+ "groups": [],
+ "items": [
+  {
+   "title": "Bouncing Christmas Bauble",
+   "description": "A red Christmas bauble with a cute face bounces with squash and stretch and wobbles when it lands. Seamless loading loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/christmas-loaders/christmas-bauble-bounce.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Wobbling Snowman",
+   "description": "A snowman with a top hat and red scarf rocks side to side, waves a twig arm and blinks. Seamless loading loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/christmas-loaders/christmas-snowman-wobble.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Floppy Santa Hat",
+   "description": "A red Santa hat with a fluffy white brim flops its tip from side to side; the pom-pom follows. Seamless loading loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/christmas-loaders/christmas-santa-hat-flop.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Gift Box Pop",
+   "description": "A wrapped gift box squashes, its lid pops off and a smiling star jumps out, then everything closes again. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/christmas-loaders/christmas-gift-box-pop.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Candy Cane Stripes",
+   "description": "A candy cane with a green bow rocks gently while its red stripes scroll along it like a progress bar. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/christmas-loaders/christmas-candy-cane-stripes.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Waving Gingerbread Man",
+   "description": "A gingerbread man with icing, candy buttons and a bow tie hops in place and waves. Seamless loading loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/christmas-loaders/christmas-gingerbread-wave.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Christmas Tree Lights",
+   "description": "A Christmas tree with a golden star and a garland; its lights twinkle one after another in a wave. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/christmas-loaders/christmas-tree-lights.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Pulsing Christmas Star",
+   "description": "A smiling golden star crouches, then pulses out with light rays and a warm glow. Seamless loading loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/christmas-loaders/christmas-star-pulse.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Reindeer with Glowing Nose",
+   "description": "A cute reindeer tilts its head and flicks its ears while its red nose glows twice. Seamless loading loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/christmas-loaders/christmas-reindeer-nose.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Snow Globe Shake",
+   "description": "A snow globe with a little house and tree shakes, the snow swirls and then falls gently. Seamless loading loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/christmas-loaders/christmas-snow-globe-shake.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Swinging Christmas Stocking",
+   "description": "A red stocking with a fluffy cuff swings from a nail; the candy cane and gift inside wobble behind. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/christmas-loaders/christmas-stocking-swing.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Ringing Christmas Bell",
+   "description": "A golden bell with a red bow swings and rings; the clapper follows and sound waves pop on each side. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/christmas-loaders/christmas-bell-ring.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Advent Candles",
+   "description": "Four advent candles on a holly ring: a gust bends the flames and blows them out with a puff of smoke, then they light again one by one. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/christmas-loaders/christmas-advent-candles.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Christmas Wreath Spinner",
+   "description": "A green wreath with red berries turns like a spinner while its red bow wobbles below. Seamless loading loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/christmas-loaders/christmas-wreath-spinner.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Sleigh Glide",
+   "description": "A red sleigh full of gifts glides over the snow, bobbing gently, with wind lines and snow puffs behind. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/christmas-loaders/christmas-sleigh-glide.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Clapping Mittens",
+   "description": "A pair of red knitted mittens with white cuffs clap together with a squash and a small burst. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/christmas-loaders/christmas-mitten-clap.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Hot Cocoa Steam",
+   "description": "A smiling mug of hot cocoa with marshmallows; steam curls rise in turn and the mug breathes. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/christmas-loaders/christmas-cocoa-steam.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Spinning Snowflake",
+   "description": "A white snowflake around a smiling ice hub turns in springy steps of 60 degrees while small stars twinkle. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/christmas-loaders/christmas-snowflake-spin.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Holly Berry Bounce",
+   "description": "Three red holly berries hop one after another on two green holly leaves, like a dot loader. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/christmas-loaders/christmas-holly-bounce.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "String Lights Chase",
+   "description": "A string of colourful Christmas bulbs lights up one after another in a chase while the bulbs sway. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/christmas-loaders/christmas-string-lights-chase.mp4",
+     "bg": "#141933"
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "value": "20",
+   "label": "animations"
+  },
+  {
+   "value": "3",
+   "label": "files each: JSON, dotLottie, PNG"
+  },
+  {
+   "value": "60",
+   "label": "fps, 400 × 400, transparent"
+  },
+  {
+   "value": "1.1",
+   "label": "MB download in all"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I play the files on a website?",
+   "a": "Load lottie-web or a dotLottie player and point it at the .json or .lottie file."
+  },
+  {
+   "q": "Can I change the colours?",
+   "a": "Yes. The files are vector shapes only, so any Lottie editor can recolour them."
+  },
+  {
+   "q": "Can I use them in client work?",
+   "a": "Yes, in your own and your clients' projects. You may not resell or share the files themselves."
+  }
+ ],
+ "hero": "/store-media/christmas-loaders/hero.mp4",
+ "heroLarge": "/store-media/christmas-loaders/hero.mp4",
+ "card": "/store-media/christmas-loaders/card.mp4"
+}

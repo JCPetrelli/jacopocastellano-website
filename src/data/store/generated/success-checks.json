@@ -1,0 +1,616 @@
+{
+ "type": "lottie",
+ "name": "Success Checks: 30 Lottie Confirmation Animations (Dark + Light)",
+ "summary": "30 success and confirmation animations for apps and websites as Lottie JSON and dotLottie files, each in a dark and a light version, 400x400, 60 fps, transparent background, made to play once and stop on the finished state.",
+ "intro": [
+  "30 confirmation animations for the moment something worked: a payment went through, a form was sent, a file finished uploading, a task was ticked. Each one comes in a dark and a light version (60 files).",
+  "The style is clean product UI: line icons with round caps, check marks that draw on, easeOutExpo motion and a small soft overshoot on pops. One emerald accent (#10B981) works on both backgrounds; the star and the trophy turn amber (#F5A524 in the dark version, a deeper #E8960C in the light one). Particles (confetti, rays, sparkles) are few and short. No faces, no brand logos."
+ ],
+ "notes": [
+  "How they play: each file starts on a quiet pending state (an empty ring, an unticked box, the object before its confirmation), plays the confirmation in 0.2 to 1.5 seconds and rests on the finished state for at least one second. Use <code>loop: false</code> and the animation stops on the finished state; to replay it (for example after the next form is sent) call <code>goToAndPlay(0, true)</code>. With <code>loop: true</code> it replays from the pending state after the hold. The poster PNG shows the finished state.",
+  "No part is filled with the background colour: the gaps around the check badges, the envelope, the copy sheet and the ribbon tails of the seal are real cut-outs, so the files work on any background, not only on the dark and white they were drawn for."
+ ],
+ "inside": [
+  "Check circles: check circle draw-on, filled success circle pop, a ring of tick marks that fills like a gauge, dot spinner whose dots light up around a check, check with confetti (a few pieces settle and stay), bold check with radiating lines",
+  "Badges and security: verified seal (an outlined rosette with ribbon tails), shield secured (outline with an inset fill), padlock that locks and shows a check, fingerprint scan passed",
+  "Actions: payment successful (the card turns emerald and a check draws on it), order confirmed (box lid drops, tape, check badge on the lid), email sent (letter into envelope), upload complete (cloud), download complete (arrow into tray), saved bookmark, copied to clipboard, form submitted, sync complete (the arrows stay around the check), timer finished (the stopwatch hand becomes the check)",
+  "UI states: checkbox tick (with a focus ring), checklist with three rows ticking, double check read receipt, toggle switched on, toast that turns from \"Saving\" to \"Success\" (a dark toast in the light version), progress bar that fills in three steps under a percentage readout and gets a check disc at its end",
+  "Rewards: thumbs up, star earned, trophy won, target hit"
+ ],
+ "formats": [
+  "<code>.json</code>: Lottie, for web players such as lottie-web, the iOS and Android Lottie libraries, site builders and design tools that import Lottie, and motion-graphics apps via Lottie import plugins",
+  "<code>.lottie</code>: dotLottie, smaller, for dotLottie players",
+  "<code>.png</code>: poster frame (the finished state)"
+ ],
+ "specs": [
+  "400x400, 60 fps, 150 frames (2.5 s), transparent background, 3 to 34 kB per JSON file.",
+  "Vector shapes only: no images, fonts or expressions, so colours are easy to change in any Lottie editor.",
+  "The words in the toast are drawn as vector shapes, so no font is needed."
+ ],
+ "licence": "Personal and commercial use (websites, apps, games, videos, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.",
+ "tags": [
+  "success",
+  "check mark",
+  "confirmation",
+  "tick",
+  "done",
+  "lottie",
+  "ui animation",
+  "micro interaction",
+  "animated icons",
+  "dark mode",
+  "light mode",
+  "payment successful",
+  "order confirmed",
+  "email sent",
+  "upload complete",
+  "checkbox",
+  "verified badge",
+  "progress",
+  "web animation",
+  "app animation"
+ ],
+ "count": 30,
+ "variants": [
+  "dark",
+  "light"
+ ],
+ "groups": [
+  "Check circles",
+  "Badges and security",
+  "Actions",
+  "UI states",
+  "Rewards"
+ ],
+ "items": [
+  {
+   "title": "Check Circle Draw-On",
+   "description": "A circle and a check mark draw on in emerald over a grey track, then settle. Plays once.",
+   "seconds": 2.5,
+   "oneShot": true,
+   "group": "Check circles",
+   "media": {
+    "dark": {
+     "src": "/store-media/success-checks/success-check-draw-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/success-checks/success-check-draw-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Success Circle Pop",
+   "description": "An emerald disc pops in with a soft overshoot and a ping ring; a white check draws on. Plays once.",
+   "seconds": 2.5,
+   "oneShot": true,
+   "group": "Check circles",
+   "media": {
+    "dark": {
+     "src": "/store-media/success-checks/success-check-pop-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/success-checks/success-check-pop-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Progress Ring to Check",
+   "description": "A ring of 36 tick marks lights up in three steps, then a check draws in the middle. Plays once.",
+   "seconds": 2.5,
+   "oneShot": true,
+   "group": "Check circles",
+   "media": {
+    "dark": {
+     "src": "/store-media/success-checks/success-progress-ring-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/success-checks/success-progress-ring-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Spinner to Check",
+   "description": "Eight spinner dots turn with a fading tail, light up together and a check draws in the middle. Plays once.",
+   "seconds": 2.5,
+   "oneShot": true,
+   "group": "Check circles",
+   "media": {
+    "dark": {
+     "src": "/store-media/success-checks/success-spinner-check-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/success-checks/success-spinner-check-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Success Check with Confetti",
+   "description": "A filled check pops, a small confetti burst flies out and a few pieces settle around it. Plays once.",
+   "seconds": 2.5,
+   "oneShot": true,
+   "group": "Check circles",
+   "media": {
+    "dark": {
+     "src": "/store-media/success-checks/success-check-confetti-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/success-checks/success-check-confetti-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Check with Radiating Lines",
+   "description": "A bold check mark draws on over its grey track, then short lines radiate around it. Plays once.",
+   "seconds": 2.5,
+   "oneShot": true,
+   "group": "Check circles",
+   "media": {
+    "dark": {
+     "src": "/store-media/success-checks/success-check-rays-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/success-checks/success-check-rays-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Verified Seal",
+   "description": "A scalloped rosette spins in as an emerald outline, ribbon tails slide down, a check draws in its inner ring and three sparkles pop. Plays once.",
+   "seconds": 2.5,
+   "oneShot": true,
+   "group": "Badges and security",
+   "media": {
+    "dark": {
+     "src": "/store-media/success-checks/success-verified-seal-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/success-checks/success-verified-seal-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Shield Secured",
+   "description": "A shield outline draws from the top both ways, a smaller filled shield pops inside it and shows a check. Plays once.",
+   "seconds": 2.5,
+   "oneShot": true,
+   "group": "Badges and security",
+   "media": {
+    "dark": {
+     "src": "/store-media/success-checks/success-shield-check-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/success-checks/success-shield-check-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Payment Successful",
+   "description": "A payment card settles level, turns emerald and a check draws on it in place of the number. No brand marks. Plays once.",
+   "seconds": 2.5,
+   "oneShot": true,
+   "group": "Actions",
+   "media": {
+    "dark": {
+     "src": "/store-media/success-checks/success-payment-card-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/success-checks/success-payment-card-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Order Confirmed",
+   "description": "A lid drops onto a parcel box, the tape draws down and a check badge pops on the lid. Plays once.",
+   "seconds": 2.5,
+   "oneShot": true,
+   "group": "Actions",
+   "media": {
+    "dark": {
+     "src": "/store-media/success-checks/success-order-box-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/success-checks/success-order-box-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Email Sent",
+   "description": "A letter slides into an envelope, the flap closes and a check badge pops. Plays once.",
+   "seconds": 2.5,
+   "oneShot": true,
+   "group": "Actions",
+   "media": {
+    "dark": {
+     "src": "/store-media/success-checks/success-email-sent-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/success-checks/success-email-sent-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Upload Complete",
+   "description": "An arrow rises into a cloud and turns into a check while the cloud turns emerald. Plays once.",
+   "seconds": 2.5,
+   "oneShot": true,
+   "group": "Actions",
+   "media": {
+    "dark": {
+     "src": "/store-media/success-checks/success-cloud-upload-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/success-checks/success-cloud-upload-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Download Complete",
+   "description": "An arrow drops into a tray, the tray dips and the arrow turns into a check. Plays once.",
+   "seconds": 2.5,
+   "oneShot": true,
+   "group": "Actions",
+   "media": {
+    "dark": {
+     "src": "/store-media/success-checks/success-download-done-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/success-checks/success-download-done-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Saved Bookmark",
+   "description": "A bookmark fills emerald from the top and a white check draws on. Plays once.",
+   "seconds": 2.5,
+   "oneShot": true,
+   "group": "Actions",
+   "media": {
+    "dark": {
+     "src": "/store-media/success-checks/success-bookmark-saved-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/success-checks/success-bookmark-saved-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Copied to Clipboard",
+   "description": "A sheet slides off its copy and turns into an emerald check card. Plays once.",
+   "seconds": 2.5,
+   "oneShot": true,
+   "group": "Actions",
+   "media": {
+    "dark": {
+     "src": "/store-media/success-checks/success-copied-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/success-checks/success-copied-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Form Submitted",
+   "description": "Form fields fill in, the submit button turns emerald, the page lifts and a check badge pops. Plays once.",
+   "seconds": 2.5,
+   "oneShot": true,
+   "group": "Actions",
+   "media": {
+    "dark": {
+     "src": "/store-media/success-checks/success-form-submitted-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/success-checks/success-form-submitted-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Checkbox Tick",
+   "description": "A checkbox presses in, fills emerald, its ripple stays as a focus ring and a white check draws on. Plays once.",
+   "seconds": 2.5,
+   "oneShot": true,
+   "group": "UI states",
+   "media": {
+    "dark": {
+     "src": "/store-media/success-checks/success-checkbox-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/success-checks/success-checkbox-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Checklist All Done",
+   "description": "Three list rows tick one after another and their text fades to done. Plays once.",
+   "seconds": 2.5,
+   "oneShot": true,
+   "group": "UI states",
+   "media": {
+    "dark": {
+     "src": "/store-media/success-checks/success-checklist-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/success-checks/success-checklist-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Double Check Read Receipt",
+   "description": "A second tick draws next to the first, then both turn emerald: sent, delivered, read. Plays once.",
+   "seconds": 2.5,
+   "oneShot": true,
+   "group": "UI states",
+   "media": {
+    "dark": {
+     "src": "/store-media/success-checks/success-double-check-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/success-checks/success-double-check-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Thumbs Up",
+   "description": "A thumbs-up hand swings upright, fills emerald and short lines radiate. Plays once.",
+   "seconds": 2.5,
+   "oneShot": true,
+   "group": "Rewards",
+   "media": {
+    "dark": {
+     "src": "/store-media/success-checks/success-thumbs-up-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/success-checks/success-thumbs-up-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Star Earned",
+   "description": "A star spins in, fills amber with a ping ring and four sparkles. Plays once.",
+   "seconds": 2.5,
+   "oneShot": true,
+   "group": "Rewards",
+   "media": {
+    "dark": {
+     "src": "/store-media/success-checks/success-star-earned-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/success-checks/success-star-earned-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Trophy Won",
+   "description": "A trophy rises, its cup fills amber from the bottom and sparkles pop. Plays once.",
+   "seconds": 2.5,
+   "oneShot": true,
+   "group": "Rewards",
+   "media": {
+    "dark": {
+     "src": "/store-media/success-checks/success-trophy-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/success-checks/success-trophy-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Target Hit",
+   "description": "An arrow draws back, flies into the centre of a target and quivers; the rings light up emerald from the middle out. Plays once.",
+   "seconds": 2.5,
+   "oneShot": true,
+   "group": "Rewards",
+   "media": {
+    "dark": {
+     "src": "/store-media/success-checks/success-target-hit-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/success-checks/success-target-hit-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Lock Secured",
+   "description": "A padlock shackle drops shut, the body fills emerald and the keyhole becomes a check. Plays once.",
+   "seconds": 2.5,
+   "oneShot": true,
+   "group": "Badges and security",
+   "media": {
+    "dark": {
+     "src": "/store-media/success-checks/success-lock-secured-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/success-checks/success-lock-secured-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Fingerprint Scan Passed",
+   "description": "A scan line sweeps a whorl fingerprint, the ridges turn emerald and a check badge pops. Plays once.",
+   "seconds": 2.5,
+   "oneShot": true,
+   "group": "Badges and security",
+   "media": {
+    "dark": {
+     "src": "/store-media/success-checks/success-fingerprint-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/success-checks/success-fingerprint-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Sync Complete",
+   "description": "Two circular arrows spin, stop and turn emerald, and a check draws in between them. Plays once.",
+   "seconds": 2.5,
+   "oneShot": true,
+   "group": "Actions",
+   "media": {
+    "dark": {
+     "src": "/store-media/success-checks/success-sync-done-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/success-checks/success-sync-done-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Timer Finished",
+   "description": "A stopwatch hand sweeps one lap with a progress arc, then becomes a check; crown, button and quarter ticks turn emerald. Plays once.",
+   "seconds": 2.5,
+   "oneShot": true,
+   "group": "Actions",
+   "media": {
+    "dark": {
+     "src": "/store-media/success-checks/success-timer-done-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/success-checks/success-timer-done-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Toggle Switched On",
+   "description": "A switch knob slides right with a little stretch, the track turns emerald and a check draws on the knob. Plays once.",
+   "seconds": 2.5,
+   "oneShot": true,
+   "group": "UI states",
+   "media": {
+    "dark": {
+     "src": "/store-media/success-checks/success-toggle-on-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/success-checks/success-toggle-on-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Success Toast",
+   "description": "A toast with a spinner and the word Saving turns into a check and the word Success (a dark toast in the light theme). Plays once.",
+   "seconds": 2.5,
+   "oneShot": true,
+   "group": "UI states",
+   "media": {
+    "dark": {
+     "src": "/store-media/success-checks/success-success-toast-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/success-checks/success-success-toast-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Progress Bar Complete",
+   "description": "A progress bar fills in three steps under a percentage readout (0, 46, 82, 100 %) and a check disc pops at its end. Plays once.",
+   "seconds": 2.5,
+   "oneShot": true,
+   "group": "UI states",
+   "media": {
+    "dark": {
+     "src": "/store-media/success-checks/success-progress-bar-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/success-checks/success-progress-bar-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "value": "30",
+   "label": "animations"
+  },
+  {
+   "value": "2",
+   "label": "versions each: dark and light"
+  },
+  {
+   "value": "3",
+   "label": "files each: JSON, dotLottie, PNG"
+  },
+  {
+   "value": "60",
+   "label": "fps, 400 × 400, transparent"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I play the files on a website?",
+   "a": "Load lottie-web or a dotLottie player and point it at the .json or .lottie file. Use <code>loop: false</code> for the ones that play once."
+  },
+  {
+   "q": "Can I change the colours?",
+   "a": "Yes. The files are vector shapes only, so any Lottie editor can recolour them."
+  },
+  {
+   "q": "Do they work on dark and light pages?",
+   "a": "Yes. Every animation comes in a dark and a light version. Switch between them in the gallery above."
+  },
+  {
+   "q": "Can I use them in client work?",
+   "a": "Yes, in your own and your clients' projects. You may not resell or share the files themselves."
+  }
+ ],
+ "hero": "/store-media/success-checks/hero.mp4",
+ "heroLarge": "/store-media/success-checks/hero.mp4",
+ "card": "/store-media/success-checks/card.mp4"
+}

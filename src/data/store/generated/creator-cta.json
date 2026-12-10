@@ -1,0 +1,476 @@
+{
+ "type": "lottie",
+ "name": "Creator Countdown & CTA",
+ "summary": "",
+ "intro": [
+  "20 Lottie animations for video creators, streamers and apps: 10 countdown timers and 10 call-to-action animations. Every animation comes in a Dark and a Light theme (40 files). Stripe/Linear-style UI motion: fast ease-out, small press overshoot, gradient accents. 400x400, 30 fps, transparent background, vector only (no images, fonts, text layers or expressions; letters and digits are vector paths). No platform logos."
+ ],
+ "notes": [
+  "Timers: ring 3 s, 5 s, 10 s, 15 s · digital 00:10, 00:15 · 3-2-1-GO · 5 to 1 with check · hourglass flip · stopwatch 10 s. Each timer counts down in exactly its length, then plays a 1 s finish.",
+  "CTAs: subscribe button + bell · follow button · like heart burst · save bookmark · share paper plane · comment typing dots · notification bell + badge · LIVE badge · @username lower third · thank-you confetti.",
+  "Also included: ring and digital timers of 30 s and 60 s."
+ ],
+ "inside": [],
+ "formats": [
+  "<code>.json</code>: Lottie",
+  "<code>.lottie</code>: dotLottie",
+  "<code>.png</code>: poster"
+ ],
+ "specs": [
+  "400x400, 30 fps, transparent background, vector only (no images, fonts or expressions).",
+  "Timers count down in exactly their length, then play a 1 s finish."
+ ],
+ "licence": "Personal and commercial use (videos, streams, websites, apps, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.",
+ "tags": [],
+ "count": 24,
+ "variants": [
+  "dark",
+  "light"
+ ],
+ "groups": [],
+ "items": [
+  {
+   "title": "3 Second Ring Countdown Timer",
+   "description": "A 3 second countdown: digits tick down inside a gradient progress ring, then a finish sweep. 30 fps.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/creator-cta/creator-ring-timer-3s-dark.mp4",
+     "bg": "#0a0a0f"
+    },
+    "light": {
+     "src": "/store-media/creator-cta/creator-ring-timer-3s-light.mp4",
+     "bg": "#f3f5f9"
+    }
+   }
+  },
+  {
+   "title": "5 Second Ring Countdown Timer",
+   "description": "A 5 second countdown: digits tick down inside a gradient progress ring, then a finish sweep. 30 fps.",
+   "seconds": 6.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/creator-cta/creator-ring-timer-5s-dark.mp4",
+     "bg": "#0a0a0f"
+    },
+    "light": {
+     "src": "/store-media/creator-cta/creator-ring-timer-5s-light.mp4",
+     "bg": "#f3f5f9"
+    }
+   }
+  },
+  {
+   "title": "10 Second Ring Countdown Timer",
+   "description": "A 10 second countdown: digits tick down inside a gradient progress ring, then a finish sweep. 30 fps.",
+   "seconds": 11.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/creator-cta/creator-ring-timer-10s-dark.mp4",
+     "bg": "#0a0a0f"
+    },
+    "light": {
+     "src": "/store-media/creator-cta/creator-ring-timer-10s-light.mp4",
+     "bg": "#f3f5f9"
+    }
+   }
+  },
+  {
+   "title": "15 Second Ring Countdown Timer",
+   "description": "A 15 second countdown: digits tick down inside a gradient progress ring, then a finish sweep. 30 fps.",
+   "seconds": 16.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/creator-cta/creator-ring-timer-15s-dark.mp4",
+     "bg": "#0a0a0f"
+    },
+    "light": {
+     "src": "/store-media/creator-cta/creator-ring-timer-15s-light.mp4",
+     "bg": "#f3f5f9"
+    }
+   }
+  },
+  {
+   "title": "10 Second Digital Timer",
+   "description": "A digital 00:10 readout counts down with a blinking colon and a progress bar. 30 fps.",
+   "seconds": 11.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/creator-cta/creator-digital-timer-10s-dark.mp4",
+     "bg": "#0a0a0f"
+    },
+    "light": {
+     "src": "/store-media/creator-cta/creator-digital-timer-10s-light.mp4",
+     "bg": "#f3f5f9"
+    }
+   }
+  },
+  {
+   "title": "15 Second Digital Timer",
+   "description": "A digital 00:15 readout counts down with a blinking colon and a progress bar. 30 fps.",
+   "seconds": 16.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/creator-cta/creator-digital-timer-15s-dark.mp4",
+     "bg": "#0a0a0f"
+    },
+    "light": {
+     "src": "/store-media/creator-cta/creator-digital-timer-15s-light.mp4",
+     "bg": "#f3f5f9"
+    }
+   }
+  },
+  {
+   "title": "3 2 1 Go Countdown",
+   "description": "Big numbers count 3, 2, 1 with ring bursts, then GO. 30 fps.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/creator-cta/creator-countdown-3-2-1-go-dark.mp4",
+     "bg": "#0a0a0f"
+    },
+    "light": {
+     "src": "/store-media/creator-cta/creator-countdown-3-2-1-go-light.mp4",
+     "bg": "#f3f5f9"
+    }
+   }
+  },
+  {
+   "title": "5 to 1 Countdown with Check",
+   "description": "Big numbers count 5 to 1 with ring bursts, then a check mark. 30 fps.",
+   "seconds": 6.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/creator-cta/creator-countdown-5-to-1-dark.mp4",
+     "bg": "#0a0a0f"
+    },
+    "light": {
+     "src": "/store-media/creator-cta/creator-countdown-5-to-1-light.mp4",
+     "bg": "#f3f5f9"
+    }
+   }
+  },
+  {
+   "title": "Hourglass Flip Loop",
+   "description": "Sand drains through an hourglass, then the glass flips. Seamless loop. 30 fps.",
+   "seconds": 5.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/creator-cta/creator-hourglass-dark.mp4",
+     "bg": "#0a0a0f"
+    },
+    "light": {
+     "src": "/store-media/creator-cta/creator-hourglass-light.mp4",
+     "bg": "#f3f5f9"
+    }
+   }
+  },
+  {
+   "title": "10 Second Stopwatch",
+   "description": "A stopwatch hand sweeps 10 seconds with a gradient progress arc, then the watch shakes. 30 fps.",
+   "seconds": 11.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/creator-cta/creator-stopwatch-10s-dark.mp4",
+     "bg": "#0a0a0f"
+    },
+    "light": {
+     "src": "/store-media/creator-cta/creator-stopwatch-10s-light.mp4",
+     "bg": "#f3f5f9"
+    }
+   }
+  },
+  {
+   "title": "Subscribe Button with Bell",
+   "description": "A cursor clicks a red subscribe button; it turns to SUBSCRIBED and the bell rings. No platform logo. 30 fps.",
+   "seconds": 5.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/creator-cta/creator-subscribe-button-dark.mp4",
+     "bg": "#0a0a0f"
+    },
+    "light": {
+     "src": "/store-media/creator-cta/creator-subscribe-button-light.mp4",
+     "bg": "#f3f5f9"
+    }
+   }
+  },
+  {
+   "title": "Follow Button Click",
+   "description": "A cursor clicks a gradient follow button; it turns to FOLLOWING with a check. No platform logo. 30 fps.",
+   "seconds": 5.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/creator-cta/creator-follow-button-dark.mp4",
+     "bg": "#0a0a0f"
+    },
+    "light": {
+     "src": "/store-media/creator-cta/creator-follow-button-light.mp4",
+     "bg": "#f3f5f9"
+    }
+   }
+  },
+  {
+   "title": "Like Heart Burst",
+   "description": "A heart fills pink with a press, a particle burst and a ring. 30 fps.",
+   "seconds": 5.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/creator-cta/creator-like-heart-dark.mp4",
+     "bg": "#0a0a0f"
+    },
+    "light": {
+     "src": "/store-media/creator-cta/creator-like-heart-light.mp4",
+     "bg": "#f3f5f9"
+    }
+   }
+  },
+  {
+   "title": "Save Bookmark",
+   "description": "A bookmark fills with a gradient, drops in and sparkles. 30 fps.",
+   "seconds": 5.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/creator-cta/creator-save-bookmark-dark.mp4",
+     "bg": "#0a0a0f"
+    },
+    "light": {
+     "src": "/store-media/creator-cta/creator-save-bookmark-light.mp4",
+     "bg": "#f3f5f9"
+    }
+   }
+  },
+  {
+   "title": "Share Paper Plane",
+   "description": "A paper plane flies out with a gradient trail and comes back. 30 fps.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/creator-cta/creator-share-plane-dark.mp4",
+     "bg": "#0a0a0f"
+    },
+    "light": {
+     "src": "/store-media/creator-cta/creator-share-plane-light.mp4",
+     "bg": "#f3f5f9"
+    }
+   }
+  },
+  {
+   "title": "Comment Typing Dots",
+   "description": "A speech bubble with three bouncing typing dots. Seamless loop. 30 fps.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/creator-cta/creator-comment-typing-dark.mp4",
+     "bg": "#0a0a0f"
+    },
+    "light": {
+     "src": "/store-media/creator-cta/creator-comment-typing-light.mp4",
+     "bg": "#f3f5f9"
+    }
+   }
+  },
+  {
+   "title": "Notification Bell with Badge",
+   "description": "A gradient bell rings and a pink badge pops with a count. 30 fps.",
+   "seconds": 5.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/creator-cta/creator-notification-bell-dark.mp4",
+     "bg": "#0a0a0f"
+    },
+    "light": {
+     "src": "/store-media/creator-cta/creator-notification-bell-light.mp4",
+     "bg": "#f3f5f9"
+    }
+   }
+  },
+  {
+   "title": "LIVE Badge Pulse",
+   "description": "A red LIVE badge with a pulsing dot and ripple. Seamless loop. 30 fps.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/creator-cta/creator-live-badge-dark.mp4",
+     "bg": "#0a0a0f"
+    },
+    "light": {
+     "src": "/store-media/creator-cta/creator-live-badge-light.mp4",
+     "bg": "#f3f5f9"
+    }
+   }
+  },
+  {
+   "title": "Username Lower Third",
+   "description": "A lower-third card slides in with an avatar and @USERNAME, holds, and slides out. 30 fps.",
+   "seconds": 5.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/creator-cta/creator-username-lower-third-dark.mp4",
+     "bg": "#0a0a0f"
+    },
+    "light": {
+     "src": "/store-media/creator-cta/creator-username-lower-third-light.mp4",
+     "bg": "#f3f5f9"
+    }
+   }
+  },
+  {
+   "title": "Thank You Confetti",
+   "description": "THANK YOU pops in letter by letter with a confetti burst. 30 fps.",
+   "seconds": 5.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/creator-cta/creator-thank-you-confetti-dark.mp4",
+     "bg": "#0a0a0f"
+    },
+    "light": {
+     "src": "/store-media/creator-cta/creator-thank-you-confetti-light.mp4",
+     "bg": "#f3f5f9"
+    }
+   }
+  },
+  {
+   "title": "30 Second Ring Countdown Timer",
+   "description": "A 30 second countdown in a gradient progress ring. 30 fps.",
+   "seconds": 31.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/creator-cta/creator-ring-timer-30s-dark.mp4",
+     "bg": "#0a0a0f"
+    },
+    "light": {
+     "src": "/store-media/creator-cta/creator-ring-timer-30s-light.mp4",
+     "bg": "#f3f5f9"
+    }
+   }
+  },
+  {
+   "title": "60 Second Ring Countdown Timer",
+   "description": "A 1:00 countdown in a gradient progress ring. 30 fps.",
+   "seconds": 61.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/creator-cta/creator-ring-timer-60s-dark.mp4",
+     "bg": "#0a0a0f"
+    },
+    "light": {
+     "src": "/store-media/creator-cta/creator-ring-timer-60s-light.mp4",
+     "bg": "#f3f5f9"
+    }
+   }
+  },
+  {
+   "title": "30 Second Digital Timer",
+   "description": "A digital 00:30 countdown with a progress bar. 30 fps.",
+   "seconds": 31.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/creator-cta/creator-digital-timer-30s-dark.mp4",
+     "bg": "#0a0a0f"
+    },
+    "light": {
+     "src": "/store-media/creator-cta/creator-digital-timer-30s-light.mp4",
+     "bg": "#f3f5f9"
+    }
+   }
+  },
+  {
+   "title": "60 Second Digital Timer",
+   "description": "A digital 01:00 countdown with a progress bar. 30 fps.",
+   "seconds": 61.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/creator-cta/creator-digital-timer-60s-dark.mp4",
+     "bg": "#0a0a0f"
+    },
+    "light": {
+     "src": "/store-media/creator-cta/creator-digital-timer-60s-light.mp4",
+     "bg": "#f3f5f9"
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "value": "24",
+   "label": "animations"
+  },
+  {
+   "value": "2",
+   "label": "versions each: dark and light"
+  },
+  {
+   "value": "3",
+   "label": "files each: JSON, dotLottie, PNG"
+  },
+  {
+   "value": "30",
+   "label": "fps, 400 × 400, transparent"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I play the files on a website?",
+   "a": "Load lottie-web or a dotLottie player and point it at the .json or .lottie file."
+  },
+  {
+   "q": "Do they work on dark and light pages?",
+   "a": "Yes. Every animation comes in a dark and a light version. Switch between them in the gallery above."
+  },
+  {
+   "q": "Can I use them in client work?",
+   "a": "Yes, in your own and your clients' projects. You may not resell or share the files themselves."
+  }
+ ],
+ "hero": "/store-media/creator-cta/hero.mp4",
+ "heroLarge": "/store-media/creator-cta/hero.mp4",
+ "card": "/store-media/creator-cta/card.mp4"
+}

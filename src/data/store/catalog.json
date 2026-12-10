@@ -1,0 +1,576 @@
+{
+  "_about": "JC-1727. The store's registry: the store page, every /store/<slug>/ page and llms.txt read it. Products are listed newest first. After a change run `just store` (scripts/store/build_store.py), which writes src/data/store/generated/ and public/store-media/ from the pack sources.",
+  "shelves": [
+    {
+      "id": "seasonal",
+      "title": "Seasonal & celebrations"
+    },
+    {
+      "id": "ui",
+      "title": "UI states"
+    },
+    {
+      "id": "creator",
+      "title": "Creator overlays"
+    },
+    {
+      "id": "data",
+      "title": "Data & finance"
+    },
+    {
+      "id": "icons",
+      "title": "Icons & characters"
+    },
+    {
+      "id": "3d",
+      "title": "3D models"
+    }
+  ],
+  "featured": {
+    "kicker": "This season",
+    "title": "Christmas, New Year and winter",
+    "text": "Packs for December and the winter weeks after it.",
+    "slugs": [
+      "christmas-animated-icons",
+      "christmas-loaders",
+      "new-year",
+      "winter-icons",
+      "winter-sports"
+    ],
+    "video": "christmas-animated-icons"
+  },
+  "products": [
+    {
+      "slug": "christmas-loaders",
+      "title": "Christmas Loaders",
+      "shelf": "seasonal",
+      "price": 9,
+      "gumroad": "christmas-lottie",
+      "card": "Festive loading animations for websites and apps in the Christmas season.",
+      "image": "/images/store/christmas_loaders_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "christmas-loaders"
+      }
+    },
+    {
+      "slug": "christmas-animated-icons",
+      "title": "Christmas Animated Icons & Stickers",
+      "shelf": "seasonal",
+      "price": 14,
+      "gumroad": "christmas-animated-icons",
+      "card": "Christmas characters and decorations to animate holiday sites, apps and posts.",
+      "image": "/images/store/christmas_icons_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "christmas-i"
+      }
+    },
+    {
+      "slug": "new-year",
+      "title": "New Year Animated Icons & Stickers",
+      "shelf": "seasonal",
+      "price": 9,
+      "gumroad": "new-year-lottie",
+      "card": "Fireworks, champagne and countdowns for New Year's Eve, reusable every year.",
+      "image": "/images/store/new_year_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "new-year"
+      }
+    },
+    {
+      "slug": "winter-icons",
+      "title": "Winter Animated Icons & Stickers",
+      "shelf": "seasonal",
+      "price": 9,
+      "gumroad": "winter-lottie",
+      "card": "Snowy winter scenes with no holiday symbols, good all season long.",
+      "image": "/images/store/winter_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "winter-and-snow"
+      }
+    },
+    {
+      "slug": "winter-sports",
+      "title": "Winter Sports",
+      "shelf": "seasonal",
+      "price": 9,
+      "gumroad": "winter-sports-lottie",
+      "card": "Skiing, skating, hockey and more for winter sports content.",
+      "image": "/images/store/winter_sports_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "winter-sports"
+      }
+    },
+    {
+      "slug": "fireworks",
+      "title": "Fireworks and Bursts",
+      "shelf": "seasonal",
+      "price": 9,
+      "gumroad": "fireworks-lottie",
+      "card": "Looping firework effects for celebrations, launches and big moments.",
+      "image": "/images/store/fireworks_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "fireworks-and-bursts"
+      }
+    },
+    {
+      "slug": "ai-agent-states",
+      "title": "AI Agent States",
+      "shelf": "ui",
+      "price": 9,
+      "gumroad": "ai-agent-states-lottie",
+      "card": "Show what an AI assistant is doing: thinking, searching, done or failed.",
+      "image": "/images/store/ai_agent_states_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "ai-agent-states"
+      }
+    },
+    {
+      "slug": "messages-chat",
+      "title": "Messages and Chat",
+      "shelf": "ui",
+      "price": 14,
+      "gumroad": "messages-chat-lottie",
+      "card": "Typing dots, read receipts and reactions for chat and messaging apps.",
+      "image": "/images/store/messages_chat_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "messages-and-chat"
+      }
+    },
+    {
+      "slug": "emoji-faces",
+      "title": "Emoji Faces I",
+      "shelf": "icons",
+      "price": 14,
+      "gumroad": "emoji-faces-lottie",
+      "card": "One original emoji character with 30 animated expressions.",
+      "image": "/images/store/emoji_faces_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "emoji-faces-i"
+      }
+    },
+    {
+      "slug": "ai-robots",
+      "title": "AI and Robots",
+      "shelf": "icons",
+      "price": 14,
+      "gumroad": "ai-robots-lottie",
+      "card": "Friendly robots and AI symbols for tech products and explainers.",
+      "image": "/images/store/ai_robots_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "ai-and-robots"
+      }
+    },
+    {
+      "slug": "sports-equipment",
+      "title": "Sports Equipment",
+      "shelf": "icons",
+      "price": 14,
+      "gumroad": "sports-equipment-lottie",
+      "card": "Balls, rackets and gym gear in motion for sports and fitness apps.",
+      "image": "/images/store/sports_equipment_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "sports-equipment"
+      }
+    },
+    {
+      "slug": "emergency-vehicles",
+      "title": "Emergency Vehicles",
+      "shelf": "icons",
+      "price": 9,
+      "gumroad": "emergency-vehicles-lottie",
+      "card": "Police, ambulance and fire vehicles with flashing lights.",
+      "image": "/images/store/emergency_vehicles_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "emergency-vehicles"
+      }
+    },
+    {
+      "slug": "sea-life",
+      "title": "Sea Life Animated Icons",
+      "shelf": "icons",
+      "price": 14,
+      "gumroad": "sea-life-lottie",
+      "card": "Fish, octopus, turtles and whales for ocean-themed projects.",
+      "image": "/images/store/sea_life_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "sea-life"
+      }
+    },
+    {
+      "slug": "character-loaders",
+      "title": "Character Loaders",
+      "shelf": "ui",
+      "price": 9,
+      "gumroad": "character-loaders-lottie",
+      "card": "Cute mascots that keep busy while your page loads.",
+      "image": "/images/store/character_loaders_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "character-loaders"
+      }
+    },
+    {
+      "slug": "animated-charts-pies-donuts-gauges",
+      "title": "Animated Charts Vol. 2",
+      "shelf": "data",
+      "price": 9,
+      "gumroad": "animated-charts-pies-donuts-gauges-lottie",
+      "card": "Pies, donuts and gauges that build in for dashboards and reports.",
+      "image": "/images/store/animated_charts_vol2_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "charts-pies-donuts-gauges"
+      }
+    },
+    {
+      "slug": "currency-coins",
+      "title": "Currency Symbols and Coins",
+      "shelf": "data",
+      "price": 14,
+      "gumroad": "currency-coins-lottie",
+      "card": "Coins, currency signs and piggy banks for finance and payment apps.",
+      "image": "/images/store/currency_coins_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "currency-symbols-and-coins"
+      }
+    },
+    {
+      "slug": "investing-stock-market",
+      "title": "Investing and Stock Market",
+      "shelf": "data",
+      "price": 14,
+      "gumroad": "investing-stock-market-lottie",
+      "card": "Candlesticks, tickers and portfolio icons for investing apps.",
+      "image": "/images/store/investing_stock_market_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "investing-and-stock-market"
+      }
+    },
+    {
+      "slug": "countdown-timers-vol2",
+      "title": "Countdown Timers Vol. 2",
+      "shelf": "creator",
+      "price": 9,
+      "gumroad": "countdown-timers-vol2-lottie",
+      "card": "Countdown timers of exact length, from 5 to 60 seconds.",
+      "image": "/images/store/countdown_timers_vol2_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "countdown-timers-ii"
+      }
+    },
+    {
+      "slug": "audio-waves",
+      "title": "Audio Waves and Equalisers",
+      "shelf": "creator",
+      "price": 9,
+      "gumroad": "audio-waves-lottie",
+      "card": "Waves and equaliser bars for music, podcast and voice apps.",
+      "image": "/images/store/audio_waves_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "audio-waves-and-equalisers"
+      }
+    },
+    {
+      "slug": "battery-charging",
+      "title": "Battery and Charging",
+      "shelf": "ui",
+      "price": 9,
+      "gumroad": "battery-charging-lottie",
+      "card": "Battery levels and charging states for devices and EV apps.",
+      "image": "/images/store/battery_charging_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "battery-and-charging"
+      }
+    },
+    {
+      "slug": "mouse-cursors",
+      "title": "Mouse Cursors and Clicks",
+      "shelf": "ui",
+      "price": 9,
+      "gumroad": "mouse-cursor-lottie",
+      "card": "Animated cursors and clicks for tutorials and product demos.",
+      "image": "/images/store/mouse_cursors_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "mouse-cursors-and-clicks"
+      }
+    },
+    {
+      "slug": "error-warning",
+      "title": "Error and Warning",
+      "shelf": "ui",
+      "price": 14,
+      "gumroad": "error-warning-lottie",
+      "card": "Clear error and alert animations for when something goes wrong.",
+      "image": "/images/store/error_warning_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "error-and-warning"
+      }
+    },
+    {
+      "slug": "404-offline",
+      "title": "404 and Offline",
+      "shelf": "ui",
+      "price": 9,
+      "gumroad": "404-offline-lottie",
+      "card": "Friendlier page-not-found and offline screens.",
+      "image": "/images/store/404_offline_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "404-and-offline"
+      }
+    },
+    {
+      "slug": "confetti-celebration",
+      "title": "Confetti and Celebration",
+      "shelf": "seasonal",
+      "price": 14,
+      "gumroad": "confetti-celebration-lottie",
+      "card": "Confetti, trophies and balloons to celebrate a win.",
+      "image": "/images/store/confetti_celebration_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "confetti-and-celebration"
+      }
+    },
+    {
+      "slug": "success-checks",
+      "title": "Success Checks",
+      "shelf": "ui",
+      "price": 14,
+      "gumroad": "success-checks-lottie",
+      "card": "Confirmation animations for payments, uploads and completed tasks.",
+      "image": "/images/store/success_checks_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "success-checks"
+      }
+    },
+    {
+      "slug": "farm-animals",
+      "title": "Farm Animals Animated Icons",
+      "shelf": "icons",
+      "price": 14,
+      "gumroad": "farm-animals-lottie",
+      "card": "Walking and hopping farm animals for kids' apps and stories.",
+      "image": "/images/store/farm_animals_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "farm-animals"
+      }
+    },
+    {
+      "slug": "empty-states",
+      "title": "Empty States",
+      "shelf": "ui",
+      "price": 14,
+      "gumroad": "empty-states-lottie",
+      "card": "Illustrations for empty inboxes, carts and search results.",
+      "image": "/images/store/empty_states_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "empty-states"
+      }
+    },
+    {
+      "slug": "creator-cta-vol2",
+      "title": "Creator CTA Vol. 2",
+      "shelf": "creator",
+      "price": 14,
+      "gumroad": "creator-cta-vol2-lottie",
+      "card": "Follow buttons, lower thirds and live badges for creators and streamers.",
+      "image": "/images/store/creator_cta_vol2_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "creator-cta-ii-follow-and-username"
+      }
+    },
+    {
+      "slug": "animated-charts-bars-lines",
+      "title": "Animated Charts Vol. 1",
+      "shelf": "data",
+      "price": 14,
+      "gumroad": "animated-charts-bars-lines-lottie",
+      "card": "Bar, line and area charts that build in for presentations and dashboards.",
+      "image": "/images/store/animated_charts_vol1_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "charts-bars-and-lines"
+      }
+    },
+    {
+      "slug": "navigation-arrows",
+      "title": "Navigation Arrows",
+      "shelf": "ui",
+      "price": 14,
+      "gumroad": "navigation-arrows-lottie",
+      "card": "Arrows for scroll hints, next and back, refresh and more.",
+      "image": "/images/store/navigation_arrows_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "navigation-arrows"
+      }
+    },
+    {
+      "slug": "creator-cta",
+      "title": "Creator Countdown & CTA",
+      "shelf": "creator",
+      "price": 9,
+      "gumroad": "creator-cta-lottie",
+      "card": "Countdowns and subscribe buttons for videos and streams.",
+      "image": "/images/store/creator_cta_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "creator-cta"
+      }
+    },
+    {
+      "slug": "halloween",
+      "title": "Cute Spooky Halloween Loaders",
+      "shelf": "seasonal",
+      "price": 7,
+      "gumroad": "halloween-lottie",
+      "card": "Cute Halloween loaders for the spooky season.",
+      "image": "/images/store/halloween_lottie_loaders.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "halloween"
+      }
+    },
+    {
+      "slug": "orchestra-instruments",
+      "title": "Orchestra Instruments",
+      "shelf": "3d",
+      "price": 29,
+      "gumroad": "orchestra-instruments",
+      "card": "The full orchestra as 3D models at real size, ready for any 3D app.",
+      "image": "/images/portfolio/orchestra_instruments/all_instruments.jpg",
+      "source": {
+        "type": "orchestra",
+        "product": "full"
+      }
+    },
+    {
+      "slug": "keyboards",
+      "title": "Keyboards",
+      "shelf": "3d",
+      "price": 19,
+      "gumroad": "keyboards",
+      "card": "Grand piano, harpsichord, fortepiano and celesta as 3D models.",
+      "image": "/images/store/orchestra_keyboards.jpg",
+      "source": {
+        "type": "orchestra",
+        "product": "Keyboards"
+      }
+    },
+    {
+      "slug": "bowed-strings",
+      "title": "Bowed Strings",
+      "shelf": "3d",
+      "price": 12,
+      "gumroad": "bowed-strings",
+      "card": "Violin, viola, cello and double bass with bows, as 3D models.",
+      "image": "/images/store/orchestra_bowed_strings.jpg",
+      "source": {
+        "type": "orchestra",
+        "product": "Bowed_Strings"
+      }
+    },
+    {
+      "slug": "grand-piano",
+      "title": "Concert Grand Piano",
+      "shelf": "3d",
+      "price": 12,
+      "gumroad": "grand-piano",
+      "card": "A detailed concert grand with bench and moving lid and pedals.",
+      "image": "/images/store/orchestra_grand_piano.jpg",
+      "source": {
+        "type": "orchestra",
+        "product": "Grand_Piano"
+      }
+    },
+    {
+      "slug": "harpsichord",
+      "title": "Two-Manual Harpsichord",
+      "shelf": "3d",
+      "price": 9,
+      "gumroad": "harpsichord",
+      "card": "A baroque two-manual harpsichord with a lid that opens.",
+      "image": "/images/store/orchestra_harpsichord.jpg",
+      "source": {
+        "type": "orchestra",
+        "product": "Harpsichord"
+      }
+    },
+    {
+      "slug": "fortepiano",
+      "title": "Fortepiano (about 1830)",
+      "shelf": "3d",
+      "price": 9,
+      "gumroad": "fortepiano",
+      "card": "A mahogany fortepiano of about 1830.",
+      "image": "/images/store/orchestra_fortepiano.jpg",
+      "source": {
+        "type": "orchestra",
+        "product": "Fortepiano"
+      }
+    },
+    {
+      "slug": "concert-harp",
+      "title": "Concert Harp",
+      "shelf": "3d",
+      "price": 7,
+      "gumroad": "concert-harp",
+      "card": "A gilt pedal harp with moving pedals.",
+      "image": "/images/store/orchestra_concert_harp.jpg",
+      "source": {
+        "type": "orchestra",
+        "product": "Concert_Harp"
+      }
+    },
+    {
+      "slug": "hurdy-gurdy",
+      "title": "Hurdy-Gurdy",
+      "shelf": "3d",
+      "price": 7,
+      "gumroad": "hurdy-gurdy",
+      "card": "A hurdy-gurdy with a wheel that turns.",
+      "image": "/images/store/orchestra_hurdy_gurdy.jpg",
+      "source": {
+        "type": "orchestra",
+        "product": "Hurdy_Gurdy"
+      }
+    },
+    {
+      "slug": "lottie-floating-loaders-animation-pack",
+      "title": "Lottie Floating Loaders (Dark Mode)",
+      "shelf": "ui",
+      "price": 9.99,
+      "gumroad": "lottie-floating-loaders-animation-pack",
+      "card": "Lightweight floating loaders for websites and apps.",
+      "image": "/images/store/lottie_floating_loaders.jpg",
+      "source": {
+        "type": "gumroad-only"
+      }
+    }
+  ]
+}

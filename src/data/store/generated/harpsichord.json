@@ -1,0 +1,90 @@
+{
+ "type": "orchestra",
+ "about": "A German two-manual harpsichord after a museum reconstruction: white case with gilt lines, red inside and lid, FF to f''' (61 notes) on each manual, black naturals with arcaded fronts and bone sharps, 2 x 8' and 4' strings, three rows of jacks, a gilt rose, a four-pane music desk and six turned legs on a stretcher frame.",
+ "formats": [
+  "GLB, FBX, OBJ and USDZ for the instrument, plus the Blender file.",
+  "USDZ opens in Quick Look on a Mac, iPhone or iPad: put the instrument in your room at real size.",
+  "Three detail levels: full, about 45 % and about 18 % of the triangles.",
+  "A PDF catalogue with the instrument's size, counts and parts."
+ ],
+ "animate": "Each instrument is split into named parts under one parent. On Harpsichord the parts that move have their origin on the hinge or slide line. Nothing is rigged, so you animate them your way.",
+ "notes": [
+  "The models are stylised, not engineering copies.",
+  "Image textures are used on the harpsichord.",
+  "The lower detail levels are made automatically.",
+  "Every file was re-imported and checked in Blender, and the FBX and OBJ files were opened in TouchDesigner at real size.",
+  "No real maker's name or logo appears anywhere."
+ ],
+ "licence": "Use the models in any number of your own projects, personal or commercial. You may not resell or share the model files themselves. One purchase per person. The full text is in the download.",
+ "families": [],
+ "items": [
+  {
+   "title": "Harpsichord",
+   "family": "Keyboards",
+   "moving": true,
+   "video": "/store-media/orchestra/harpsichord.mp4",
+   "large": "/store-media/orchestra/large/harpsichord.mp4"
+  }
+ ],
+ "pictures": [
+  {
+   "src": "/store-media/orchestra/pics/harpsichord_inside.jpg",
+   "large": "/store-media/orchestra/pics/large/harpsichord_inside.jpg"
+  },
+  {
+   "src": "/store-media/orchestra/pics/harpsichord_keys.jpg",
+   "large": "/store-media/orchestra/pics/large/harpsichord_keys.jpg"
+  },
+  {
+   "src": "/store-media/orchestra/pics/harpsichord_front.jpg",
+   "large": "/store-media/orchestra/pics/large/harpsichord_front.jpg"
+  },
+  {
+   "src": "/store-media/orchestra/pics/harpsichord_stand.jpg",
+   "large": "/store-media/orchestra/pics/large/harpsichord_stand.jpg"
+  }
+ ],
+ "count": 1,
+ "facts": [
+  {
+   "value": "1",
+   "label": "instrument"
+  },
+  {
+   "value": "5",
+   "label": "formats: GLB, FBX, OBJ, USDZ, Blender"
+  },
+  {
+   "value": "3",
+   "label": "detail levels"
+  },
+  {
+   "value": "1:1",
+   "label": "real size, in metres"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Which programs open the files?",
+   "a": "Any 3D program that reads GLB, FBX, OBJ or USDZ, and Blender for the .blend file. USDZ also opens in Quick Look on a Mac, iPhone or iPad."
+  },
+  {
+   "q": "Are the models rigged?",
+   "a": "No. Each instrument is split into named parts, so you can animate the parts you need."
+  },
+  {
+   "q": "Can I use them in commercial work?",
+   "a": "Yes, in any number of your own projects, personal or commercial. You may not resell or share the model files themselves."
+  },
+  {
+   "q": "Is there a bigger pack?",
+   "a": "Yes: Orchestra Instruments has all 36 instruments of the symphony orchestra for €29."
+  }
+ ],
+ "hero": "/store-media/orchestra/hero-harpsichord.mp4",
+ "heroLarge": "/store-media/orchestra/hero-harpsichord.mp4",
+ "card": "/store-media/orchestra/card-harpsichord.mp4",
+ "version": "2.0",
+ "packCount": 36,
+ "packPrice": 29
+}

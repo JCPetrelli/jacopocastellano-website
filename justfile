@@ -90,3 +90,7 @@ image-stats:
 # Deploy: push to main triggers GitHub Actions
 deploy:
     git push origin main
+
+# Store: rebuild product page data + preview clips from catalog.json (optionally only some slugs)
+store *slugs:
+    python3 scripts/store/build_store.py {{slugs}}

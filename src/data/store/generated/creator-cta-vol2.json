@@ -1,0 +1,613 @@
+{
+ "type": "lottie",
+ "name": "Creator CTA Vol. 2: Follow Buttons & Username Tags (30 Lottie Overlays, Dark + Light)",
+ "summary": "30 call-to-action overlays for video creators and streamers (follow and subscribe buttons, username tags, live badges, alerts), as Lottie JSON and dotLottie files, each in a dark and a light version, with no platform logos.",
+ "intro": [
+  "30 call-to-action animations for social video, short vertical video and live streams. Each one comes in a dark and a light version (60 files). Volume 2 adds new ideas to the CTAs in Creator Countdown &amp; CTA; none of them repeats a file from that pack.",
+  "The buttons are generic: a FOLLOW pill, not a platform's button. There are no logos, platform names or brand colours, so one file fits every platform. Each file uses one flat accent from a set of six (magenta, red, blue, violet, mint, amber); README.txt lists the accent of every file, and you can change the colour in any Lottie editor."
+ ],
+ "notes": [
+  "Your own handle: a vector file cannot contain your username, so the tags, lower third and alert animate in with an empty text zone (a soft bar) where you type your own text in your video editor. README.txt gives the safe text area of each one in pixels; the name zones hold about 15 characters. Words that are the same for everyone (FOLLOW, SUBSCRIBED, LIVE, LINK IN BIO, THANKS, ...) are drawn in, as vector outlines.",
+  "Two kinds of file:",
+  "17 loops (2 to 6 s) for things that should keep moving: the live dot, the pointer, the sticker, the counter.",
+  "13 one-shots (5 s) for a video timeline: the overlay animates in from nothing, plays its action, holds for at least 2 seconds and animates out to an empty frame. Drop it anywhere on the timeline.",
+  "The style is clean product UI: crisp pills and cards, quick ease-out motion with a small settle, no drop shadows. Nothing is filled with the background colour, so the files work on coloured backgrounds and over video."
+ ],
+ "inside": [
+  "Follow and subscribe: a FOLLOW pill clicked by a cursor (turns to FOLLOWING with a check), a FOLLOW button tapped by a finger with a ripple, a square profile picture whose add badge flips to a check, a SUBSCRIBE pill and a bell button, a SUBSCRIBED check with confetti, a like / follow / share button row",
+  "Engagement: a double-tap heart burst, a save button (SAVE to SAVED), a comment bubble with typing dots and a counter that goes up by one, a notification bell switch, a pointing hand that taps, five rating stars, poll bars, SOUND ON (with a mute beat), FOLLOW FOR PART 2, a paper plane sent to three friends",
+  "Username and names: an @ username tag, a two-line lower third, a vertical side tag for 9:16 video, a NEW FOLLOWER alert card, name bars with a check award rosette",
+  "Stream and video: a LIVE badge with viewers, an ON AIR sign, STREAM STARTING SOON, a NEW VIDEO sticker, LINK IN BIO with an arrow, SWIPE UP chevrons, a 9:16 card with progress segments, a follower counter (1K, 10K, 100K), a THANKS FOR WATCHING end card"
+ ],
+ "formats": [
+  "<code>.json</code>: Lottie (web players such as lottie-web, iOS and Android Lottie, site builders and design tools that import Lottie, motion-graphics apps via plugins)",
+  "<code>.lottie</code>: dotLottie, smaller, for dotLottie players",
+  "<code>.png</code>: poster frame"
+ ],
+ "specs": [
+  "400x400, 30 fps, transparent background, 5 to 35 kB per JSON file.",
+  "Vector shapes only: no images, fonts or expressions.",
+  "Most video editors need the JSON converted to a video with transparency first; README.txt explains how, and how to use the files as a browser source in streaming software."
+ ],
+ "licence": "Personal and commercial use (videos, streams, apps, websites, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.",
+ "tags": [
+  "follow button",
+  "subscribe button",
+  "username",
+  "lower third",
+  "call to action",
+  "creator",
+  "video overlay",
+  "stream overlay",
+  "live",
+  "like and subscribe",
+  "link in bio",
+  "new follower",
+  "lottie",
+  "animated icons",
+  "short video",
+  "vertical video",
+  "social media",
+  "dark mode",
+  "light mode",
+  "transparent background"
+ ],
+ "count": 30,
+ "variants": [
+  "dark",
+  "light"
+ ],
+ "groups": [
+  "Follow and subscribe",
+  "Engagement",
+  "Username and names",
+  "Stream and video"
+ ],
+ "items": [
+  {
+   "title": "Follow Button Click to Following",
+   "description": "A cursor clicks a magenta FOLLOW pill with a person-plus icon; it turns grey and reads FOLLOWING with a check. Plays in, holds 2 s, plays out. 30 fps.",
+   "seconds": 5.0,
+   "oneShot": false,
+   "group": "Follow and subscribe",
+   "media": {
+    "dark": {
+     "src": "/store-media/creator-cta-vol2/cta2-follow-click-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/creator-cta-vol2/cta2-follow-click-light.mp4",
+     "bg": "#f4f6fa"
+    }
+   }
+  },
+  {
+   "title": "Follow Button Tap Ripple",
+   "description": "A finger taps a big blue FOLLOW button; a ripple spreads inside it and it turns into an outlined FOLLOWING button with a check. Plays in, holds 2 s, plays out. 30 fps.",
+   "seconds": 5.0,
+   "oneShot": false,
+   "group": "Follow and subscribe",
+   "media": {
+    "dark": {
+     "src": "/store-media/creator-cta-vol2/cta2-follow-tap-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/creator-cta-vol2/cta2-follow-tap-light.mp4",
+     "bg": "#f4f6fa"
+    }
+   }
+  },
+  {
+   "title": "Profile Picture Add Badge to Check",
+   "description": "A rounded-square profile picture with a blue add badge on its corner; the badge is pressed and flips to a mint check while the frame turns mint, then back. Seamless loop. 30 fps.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Follow and subscribe",
+   "media": {
+    "dark": {
+     "src": "/store-media/creator-cta-vol2/cta2-avatar-plus-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/creator-cta-vol2/cta2-avatar-plus-light.mp4",
+     "bg": "#f4f6fa"
+    }
+   }
+  },
+  {
+   "title": "Subscribe Button and Bell",
+   "description": "A cursor clicks a violet SUBSCRIBE pill (it turns to SUBSCRIBED), then clicks the bell button under it, which fills and rings. Plays in, holds, plays out. 30 fps.",
+   "seconds": 5.0,
+   "oneShot": false,
+   "group": "Follow and subscribe",
+   "media": {
+    "dark": {
+     "src": "/store-media/creator-cta-vol2/cta2-subscribe-bell-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/creator-cta-vol2/cta2-subscribe-bell-light.mp4",
+     "bg": "#f4f6fa"
+    }
+   }
+  },
+  {
+   "title": "Subscribed Check with Confetti",
+   "description": "A violet check disc pops over a SUBSCRIBED pill with a confetti burst. Plays in, holds, plays out. 30 fps.",
+   "seconds": 5.0,
+   "oneShot": false,
+   "group": "Follow and subscribe",
+   "media": {
+    "dark": {
+     "src": "/store-media/creator-cta-vol2/cta2-subscribed-confetti-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/creator-cta-vol2/cta2-subscribed-confetti-light.mp4",
+     "bg": "#f4f6fa"
+    }
+   }
+  },
+  {
+   "title": "Like Follow Share Row",
+   "description": "Three round buttons (heart, follow, share) light up one by one in magenta, blue and mint, each with an empty zone under it for a count, then rest. Seamless loop. 30 fps.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Follow and subscribe",
+   "media": {
+    "dark": {
+     "src": "/store-media/creator-cta-vol2/cta2-action-row-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/creator-cta-vol2/cta2-action-row-light.mp4",
+     "bg": "#f4f6fa"
+    }
+   }
+  },
+  {
+   "title": "Double Tap Heart Burst",
+   "description": "Two quick tap ripples, then a big magenta heart pops with rays and small hearts floating up. Seamless loop. 30 fps.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Engagement",
+   "media": {
+    "dark": {
+     "src": "/store-media/creator-cta-vol2/cta2-double-tap-heart-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/creator-cta-vol2/cta2-double-tap-heart-light.mp4",
+     "bg": "#f4f6fa"
+    }
+   }
+  },
+  {
+   "title": "Save Bookmark Button",
+   "description": "A rounded button is pressed; it turns violet, the bookmark fills white from the bottom and SAVE turns to SAVED. Plays in, holds, plays out. 30 fps.",
+   "seconds": 5.0,
+   "oneShot": false,
+   "group": "Engagement",
+   "media": {
+    "dark": {
+     "src": "/store-media/creator-cta-vol2/cta2-save-button-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/creator-cta-vol2/cta2-save-button-light.mp4",
+     "bg": "#f4f6fa"
+    }
+   }
+  },
+  {
+   "title": "Comment Typing to Count Bump",
+   "description": "Typing dots bounce in a blue speech bubble; the comment posts and the red counter badge rolls up by one. Seamless loop. 30 fps.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Engagement",
+   "media": {
+    "dark": {
+     "src": "/store-media/creator-cta-vol2/cta2-comment-count-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/creator-cta-vol2/cta2-comment-count-light.mp4",
+     "bg": "#f4f6fa"
+    }
+   }
+  },
+  {
+   "title": "Notification Bell Toggle",
+   "description": "A crossed-out bell next to a switch: the switch turns on, the bell fills amber and rings, then it turns off again. Seamless loop. 30 fps.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Engagement",
+   "media": {
+    "dark": {
+     "src": "/store-media/creator-cta-vol2/cta2-bell-toggle-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/creator-cta-vol2/cta2-bell-toggle-light.mp4",
+     "bg": "#f4f6fa"
+    }
+   }
+  },
+  {
+   "title": "Username Tag Slide In",
+   "description": "An avatar pops in, a pill grows out of it to the right with an @ sign and an empty name zone for your handle. Plays in, holds, plays out. 30 fps.",
+   "seconds": 5.0,
+   "oneShot": false,
+   "group": "Username and names",
+   "media": {
+    "dark": {
+     "src": "/store-media/creator-cta-vol2/cta2-username-tag-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/creator-cta-vol2/cta2-username-tag-light.mp4",
+     "bg": "#f4f6fa"
+    }
+   }
+  },
+  {
+   "title": "Lower Third Two Lines",
+   "description": "A blue strip opens a two-line lower third: a name bar and an @ handle bar, both with empty text zones. Plays in, holds, plays out. 30 fps.",
+   "seconds": 5.0,
+   "oneShot": false,
+   "group": "Username and names",
+   "media": {
+    "dark": {
+     "src": "/store-media/creator-cta-vol2/cta2-lower-third-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/creator-cta-vol2/cta2-lower-third-light.mp4",
+     "bg": "#f4f6fa"
+    }
+   }
+  },
+  {
+   "title": "Vertical Side Tag for 9:16",
+   "description": "A mint username tag that runs up the side of a vertical video: avatar at the bottom, an @ sign and an empty name zone. Plays in, holds, plays out. 30 fps.",
+   "seconds": 5.0,
+   "oneShot": false,
+   "group": "Username and names",
+   "media": {
+    "dark": {
+     "src": "/store-media/creator-cta-vol2/cta2-side-tag-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/creator-cta-vol2/cta2-side-tag-light.mp4",
+     "bg": "#f4f6fa"
+    }
+   }
+  },
+  {
+   "title": "NEW VIDEO Sticker",
+   "description": "A turning amber starburst sticker that reads NEW VIDEO, gently rocking. Seamless loop. 30 fps.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Stream and video",
+   "media": {
+    "dark": {
+     "src": "/store-media/creator-cta-vol2/cta2-new-video-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/creator-cta-vol2/cta2-new-video-light.mp4",
+     "bg": "#f4f6fa"
+    }
+   }
+  },
+  {
+   "title": "LINK IN BIO Arrow",
+   "description": "A violet LINK IN BIO pill with a thick arrow bouncing down under it. Seamless loop. 30 fps.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Stream and video",
+   "media": {
+    "dark": {
+     "src": "/store-media/creator-cta-vol2/cta2-link-in-bio-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/creator-cta-vol2/cta2-link-in-bio-light.mp4",
+     "bg": "#f4f6fa"
+    }
+   }
+  },
+  {
+   "title": "Swipe Up Chevrons",
+   "description": "A column of mint chevrons steps up on every beat, the top one leaving and a new one fading in at the bottom, over the words SWIPE UP. Seamless loop. 30 fps.",
+   "seconds": 2.67,
+   "oneShot": false,
+   "group": "Stream and video",
+   "media": {
+    "dark": {
+     "src": "/store-media/creator-cta-vol2/cta2-swipe-up-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/creator-cta-vol2/cta2-swipe-up-light.mp4",
+     "bg": "#f4f6fa"
+    }
+   }
+  },
+  {
+   "title": "Tap Here Hand Pulse",
+   "description": "A pointing hand hovers next to a blue dot, moves in and taps it, two rings spread from the fingertip, and the hand lifts away. Seamless loop. 30 fps.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Engagement",
+   "media": {
+    "dark": {
+     "src": "/store-media/creator-cta-vol2/cta2-tap-here-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/creator-cta-vol2/cta2-tap-here-light.mp4",
+     "bg": "#f4f6fa"
+    }
+   }
+  },
+  {
+   "title": "Follower Milestone 1K 10K 100K",
+   "description": "A follower count jumps from 1K to 10K to 100K, each step with a mint ring and sparkles, under a person icon. Seamless loop. 30 fps.",
+   "seconds": 6.0,
+   "oneShot": false,
+   "group": "Stream and video",
+   "media": {
+    "dark": {
+     "src": "/store-media/creator-cta-vol2/cta2-milestone-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/creator-cta-vol2/cta2-milestone-light.mp4",
+     "bg": "#f4f6fa"
+    }
+   }
+  },
+  {
+   "title": "LIVE Badge with Viewers",
+   "description": "A big red LIVE badge with a pulsing dot and ripple over a row of three viewer avatars that bounce in turn, an eye icon and an empty zone for your viewer count. Seamless loop. 30 fps.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Stream and video",
+   "media": {
+    "dark": {
+     "src": "/store-media/creator-cta-vol2/cta2-live-viewers-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/creator-cta-vol2/cta2-live-viewers-light.mp4",
+     "bg": "#f4f6fa"
+    }
+   }
+  },
+  {
+   "title": "ON AIR Sign",
+   "description": "A glowing red ON AIR sign with a blinking recording dot and a short flicker. Seamless loop. 30 fps.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Stream and video",
+   "media": {
+    "dark": {
+     "src": "/store-media/creator-cta-vol2/cta2-on-air-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/creator-cta-vol2/cta2-on-air-light.mp4",
+     "bg": "#f4f6fa"
+    }
+   }
+  },
+  {
+   "title": "Stream Starting Soon",
+   "description": "STREAM STARTING SOON over a progress bar with a violet segment running through it. Seamless loop. 30 fps.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Stream and video",
+   "media": {
+    "dark": {
+     "src": "/store-media/creator-cta-vol2/cta2-starting-soon-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/creator-cta-vol2/cta2-starting-soon-light.mp4",
+     "bg": "#f4f6fa"
+    }
+   }
+  },
+  {
+   "title": "New Follower Alert",
+   "description": "A magenta alert card drops in: avatar on its top edge, NEW FOLLOWER in white and an empty zone for the follower's name, with sparkles. Plays in, holds, plays out. 30 fps.",
+   "seconds": 5.0,
+   "oneShot": false,
+   "group": "Username and names",
+   "media": {
+    "dark": {
+     "src": "/store-media/creator-cta-vol2/cta2-follower-alert-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/creator-cta-vol2/cta2-follower-alert-light.mp4",
+     "bg": "#f4f6fa"
+    }
+   }
+  },
+  {
+   "title": "Thanks for Watching End Card",
+   "description": "THANKS FOR WATCHING over two video tiles with play buttons that slide up. Plays in, holds, plays out. 30 fps.",
+   "seconds": 5.0,
+   "oneShot": false,
+   "group": "Stream and video",
+   "media": {
+    "dark": {
+     "src": "/store-media/creator-cta-vol2/cta2-thanks-end-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/creator-cta-vol2/cta2-thanks-end-light.mp4",
+     "bg": "#f4f6fa"
+    }
+   }
+  },
+  {
+   "title": "Rate Five Stars",
+   "description": "A cursor clicks the fifth star; five stars fill amber one after another with sparkles. Plays in, holds, plays out. 30 fps.",
+   "seconds": 5.0,
+   "oneShot": false,
+   "group": "Engagement",
+   "media": {
+    "dark": {
+     "src": "/store-media/creator-cta-vol2/cta2-rate-stars-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/creator-cta-vol2/cta2-rate-stars-light.mp4",
+     "bg": "#f4f6fa"
+    }
+   }
+  },
+  {
+   "title": "Poll Result Bars",
+   "description": "Three poll bars fill to 62, 26 and 12 percent, the winner in violet with a white check; option labels are empty zones. Plays in, holds, plays out. 30 fps.",
+   "seconds": 5.0,
+   "oneShot": false,
+   "group": "Engagement",
+   "media": {
+    "dark": {
+     "src": "/store-media/creator-cta-vol2/cta2-poll-bars-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/creator-cta-vol2/cta2-poll-bars-light.mp4",
+     "bg": "#f4f6fa"
+    }
+   }
+  },
+  {
+   "title": "Vertical Card Progress Segments",
+   "description": "A magenta 9:16 card with an avatar and caption zones: four progress segments along the top fill one by one while a heart beats on each new segment. Seamless loop. 30 fps.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Stream and video",
+   "media": {
+    "dark": {
+     "src": "/store-media/creator-cta-vol2/cta2-progress-card-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/creator-cta-vol2/cta2-progress-card-light.mp4",
+     "bg": "#f4f6fa"
+    }
+   }
+  },
+  {
+   "title": "Name Bar with Check Rosette",
+   "description": "Two empty name bars grow in and a mint award rosette (seal with two ribbon tails) turns in next to them with a check and rays. Generic award, not a platform badge. Plays in, holds, plays out. 30 fps.",
+   "seconds": 5.0,
+   "oneShot": false,
+   "group": "Username and names",
+   "media": {
+    "dark": {
+     "src": "/store-media/creator-cta-vol2/cta2-verified-name-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/creator-cta-vol2/cta2-verified-name-light.mp4",
+     "bg": "#f4f6fa"
+    }
+   }
+  },
+  {
+   "title": "FOLLOW FOR PART 2",
+   "description": "FOLLOW FOR above a big PART and a violet 2 disc that kicks on each beat. Seamless loop. 30 fps.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Engagement",
+   "media": {
+    "dark": {
+     "src": "/store-media/creator-cta-vol2/cta2-part-two-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/creator-cta-vol2/cta2-part-two-light.mp4",
+     "bg": "#f4f6fa"
+    }
+   }
+  },
+  {
+   "title": "SOUND ON Speaker",
+   "description": "A speaker over SOUND ON: three mint waves pulse outward, the sound cuts to a mute cross with a shake, then the waves rush back out one by one. Seamless loop. 30 fps.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Engagement",
+   "media": {
+    "dark": {
+     "src": "/store-media/creator-cta-vol2/cta2-sound-on-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/creator-cta-vol2/cta2-sound-on-light.mp4",
+     "bg": "#f4f6fa"
+    }
+   }
+  },
+  {
+   "title": "Share to Friends Paper Plane",
+   "description": "A folded mint paper plane loops up and glides to three friend avatars, drawing a dotted trail; each friend lights up with a check badge, then the trail clears and a new plane pops in. Seamless loop. 30 fps.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Engagement",
+   "media": {
+    "dark": {
+     "src": "/store-media/creator-cta-vol2/cta2-share-friends-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/creator-cta-vol2/cta2-share-friends-light.mp4",
+     "bg": "#f4f6fa"
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "value": "30",
+   "label": "animations"
+  },
+  {
+   "value": "2",
+   "label": "versions each: dark and light"
+  },
+  {
+   "value": "3",
+   "label": "files each: JSON, dotLottie, PNG"
+  },
+  {
+   "value": "30",
+   "label": "fps, 400 × 400, transparent"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I play the files on a website?",
+   "a": "Load lottie-web or a dotLottie player and point it at the .json or .lottie file."
+  },
+  {
+   "q": "Do they work on dark and light pages?",
+   "a": "Yes. Every animation comes in a dark and a light version. Switch between them in the gallery above."
+  },
+  {
+   "q": "Can I use them in client work?",
+   "a": "Yes, in your own and your clients' projects. You may not resell or share the files themselves."
+  }
+ ],
+ "hero": "/store-media/creator-cta-vol2/hero.mp4",
+ "heroLarge": "/store-media/creator-cta-vol2/hero.mp4",
+ "card": "/store-media/creator-cta-vol2/card.mp4"
+}

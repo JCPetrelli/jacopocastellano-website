@@ -11,6 +11,10 @@ export default defineConfig({
       return item;
     },
   })],
+  // JC-1727: the Orchestra Instruments page moved into the store.
+  redirects: {
+    '/orchestra-instruments': '/store/orchestra-instruments/',
+  },
   build: {
     // Generate clean URLs without .html extension
     format: 'directory',

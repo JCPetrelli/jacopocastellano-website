@@ -1,0 +1,19 @@
+---
+// JC-1727 — one product card: cover picture, preview clip on hover, title, kind, price.
+// Used by the store shelves, the filtered grid and "Goes well with".
+import type { Product } from '../../data/store';
+import { price } from '../../data/store';
+interface Props { p: Product; }
+const { p } = Astro.props;
+const card = 'card' in p.data ? p.data.card : '';
+const names = 'items' in p.data ? p.data.items.map((i) => i.title) : [];
+const search = [p.title, p.card, p.shelfTitle, p.kind, ...('tags' in p.data ? p.data.tags : []), ...names].join(' ').toLowerCase();
+---
+<a class="sc" href={p.href} data-shelf={p.shelf} data-search={search} data-price={p.price}>
+  <div class="sc-media">
+    <img src={p.image} alt="" loading="lazy" decoding="async" />
+    {card && <video muted loop playsinline preload="none" data-src={card}></video>}
+  </div>
+  <div class="sc-row"><h3>{p.title}</h3><span class="sc-price">{price(p.price)}</span></div>
+  <span class="label">{p.kind}</span>
+</a>

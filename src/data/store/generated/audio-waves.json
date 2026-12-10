@@ -1,0 +1,440 @@
+{
+ "type": "lottie",
+ "name": "Audio Waves and Equalisers: 20 Lottie Audio Animations (Dark + Light)",
+ "summary": "20 looping audio animations for websites and apps (audio waves, equalisers, voice messages, recording, speakers, visualisers and more) as Lottie JSON and dotLottie files, each in a dark and a light version, 400x400, 60 fps, transparent background.",
+ "intro": [
+  "20 animated audio elements for players, podcasts, voice notes, calls and voice input. Each one comes in a dark and a light version (40 files).",
+  "The style is clean product UI: a violet to pink gradient accent, cyan as a third colour and a red recording dot, line icons with a 14 px stroke (in the 400 box) and round caps. Bars and lines move on smooth sine rhythms with a phase per bar, meters jump on the beat and fall slowly, and button states change with easeOutExpo. Every loop returns exactly to its start, so there is no jump at the seam."
+ ],
+ "notes": [
+  "Neutral parts use a light grey on dark and a near black on light. Nothing is filled with the background colour, so the files also work on coloured backgrounds."
+ ],
+ "inside": [
+  "Waves and meters: audio wave (mirrored bars in a travelling wave), equaliser bars on a base line, LED level meter with peak blocks, circular visualiser round a music-note disc, spectrum mountain, oscilloscope screen with a sine wave, layered sine waves",
+  "Voice: voice-message bubble with play / pause and a play head, recording bar with a pulsing red dot and live waveform, voice assistant orb, speaking avatar ring with a mic badge, push to talk button with ripples, speech to text (live waveform writing text lines)",
+  "Player and devices: podcast microphone with sound rings, speaker volume waves, mute / unmute toggle, volume slider, headphones on the beat, spinning vinyl record with a tone arm, bouncing music notes"
+ ],
+ "formats": [
+  "<code>.json</code>: Lottie, for web players such as lottie-web, the iOS and Android Lottie libraries, site builders and design tools that import Lottie",
+  "<code>.lottie</code>: dotLottie, smaller, for dotLottie players",
+  "<code>.png</code>: poster frame"
+ ],
+ "specs": [
+  "400x400, 60 fps, seamless loops of 2 to 4 seconds (120-240 frames), transparent background, 5-91 kB per JSON file.",
+  "Vector shapes only: no images, fonts or expressions, so colours are easy to change in any Lottie editor."
+ ],
+ "licence": "Personal and commercial use (websites, apps, games, videos, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.",
+ "tags": [
+  "audio wave",
+  "sound wave",
+  "voice message",
+  "equalizer",
+  "equaliser",
+  "waveform",
+  "audio visualizer",
+  "podcast",
+  "microphone",
+  "recording",
+  "speaker",
+  "volume",
+  "mute",
+  "headphones",
+  "music",
+  "voice assistant",
+  "lottie",
+  "animated icons",
+  "dark mode",
+  "light mode"
+ ],
+ "count": 20,
+ "variants": [
+  "dark",
+  "light"
+ ],
+ "groups": [
+  "Waves and meters",
+  "Voice",
+  "Player and devices"
+ ],
+ "items": [
+  {
+   "title": "Audio Wave",
+   "description": "Thirteen round bars mirrored round a centre line swell in a travelling wave, the middle ones highest, violet to pink. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Waves and meters",
+   "media": {
+    "dark": {
+     "src": "/store-media/audio-waves/audio-wave-bars-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/audio-waves/audio-wave-bars-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Equaliser Bars",
+   "description": "Seven bars on a base line jump on the beat and fall back slowly, the bass bars on the left on every beat. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Waves and meters",
+   "media": {
+    "dark": {
+     "src": "/store-media/audio-waves/audio-eq-bars-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/audio-waves/audio-eq-bars-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "LED Level Meter",
+   "description": "Six columns of LED blocks light up in whole steps while a peak block holds and drops one block at a time. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Waves and meters",
+   "media": {
+    "dark": {
+     "src": "/store-media/audio-waves/audio-led-meter-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/audio-waves/audio-led-meter-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Voice Message",
+   "description": "A voice-message bubble: the play button turns to pause and the waveform fills behind a play head, each bar jumping as it lights, then resets. Seamless loop.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Voice",
+   "media": {
+    "dark": {
+     "src": "/store-media/audio-waves/audio-voice-message-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/audio-waves/audio-voice-message-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Recording Live",
+   "description": "A recording bar: the red dot pulses with a halo while live waveform bars stream in from the right. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Voice",
+   "media": {
+    "dark": {
+     "src": "/store-media/audio-waves/audio-recording-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/audio-waves/audio-recording-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Circular Audio Visualiser",
+   "description": "Thirty-six bars round a violet disc with a music note stretch out in two waves that run round the ring; the disc beats. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Waves and meters",
+   "media": {
+    "dark": {
+     "src": "/store-media/audio-waves/audio-circular-visualiser-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/audio-waves/audio-circular-visualiser-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Oscilloscope Sine Wave",
+   "description": "A rounded screen with a dotted grid: a violet sine wave runs through it over a slower, fainter cyan wave. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Waves and meters",
+   "media": {
+    "dark": {
+     "src": "/store-media/audio-waves/audio-oscilloscope-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/audio-waves/audio-oscilloscope-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Podcast Microphone",
+   "description": "A studio microphone on a stand nods gently while sound rings grow out on both sides. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Player and devices",
+   "media": {
+    "dark": {
+     "src": "/store-media/audio-waves/audio-podcast-mic-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/audio-waves/audio-podcast-mic-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Speaker Volume Waves",
+   "description": "A speaker outline: three sound waves light up one after another, hold and dim together while the cone pushes. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Player and devices",
+   "media": {
+    "dark": {
+     "src": "/store-media/audio-waves/audio-speaker-volume-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/audio-waves/audio-speaker-volume-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Headphones Beat",
+   "description": "Violet headphones nod on the beat, a strong downbeat and a lighter offbeat; the ear cups pump and beat marks burst out beside them. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Player and devices",
+   "media": {
+    "dark": {
+     "src": "/store-media/audio-waves/audio-headphones-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/audio-waves/audio-headphones-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Mute Unmute Toggle",
+   "description": "A round sound button: the speaker's waves fold away, a red cross draws on and the button blushes red, then the waves come back. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Player and devices",
+   "media": {
+    "dark": {
+     "src": "/store-media/audio-waves/audio-mute-toggle-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/audio-waves/audio-mute-toggle-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Voice Assistant Orb",
+   "description": "A violet-pink orb morphs softly over a wider cyan blob and a glow while it turns slowly, like a listening assistant. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Voice",
+   "media": {
+    "dark": {
+     "src": "/store-media/audio-waves/audio-voice-orb-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/audio-waves/audio-voice-orb-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Spectrum Mountain",
+   "description": "A filled frequency spectrum: smooth violet-pink hills rise and fall over a cyan back layer. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Waves and meters",
+   "media": {
+    "dark": {
+     "src": "/store-media/audio-waves/audio-spectrum-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/audio-waves/audio-spectrum-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Vinyl Record",
+   "description": "A vinyl record with a violet and pink label spins under a tone arm that rides the grooves. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Player and devices",
+   "media": {
+    "dark": {
+     "src": "/store-media/audio-waves/audio-vinyl-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/audio-waves/audio-vinyl-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Bouncing Music Notes",
+   "description": "A beamed pair of music notes hops with squash and stretch while a small single note hops in between. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Player and devices",
+   "media": {
+    "dark": {
+     "src": "/store-media/audio-waves/audio-music-notes-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/audio-waves/audio-music-notes-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Speaking Avatar Ring",
+   "description": "A round profile picture with a mic badge; two rings around it swell with the voice level and the badge pops on each word. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Voice",
+   "media": {
+    "dark": {
+     "src": "/store-media/audio-waves/audio-speaking-avatar-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/audio-waves/audio-speaking-avatar-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Layered Sound Waves",
+   "description": "Three sine lines, violet, pink and cyan, weave across with tapered ends, each at its own speed. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Waves and meters",
+   "media": {
+    "dark": {
+     "src": "/store-media/audio-waves/audio-layered-waves-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/audio-waves/audio-layered-waves-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Push to Talk Button",
+   "description": "A round talk button with a microphone is pressed and held while ripples run out, then springs back. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Voice",
+   "media": {
+    "dark": {
+     "src": "/store-media/audio-waves/audio-push-to-talk-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/audio-waves/audio-push-to-talk-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Speech to Text",
+   "description": "A live waveform in a pill talks while text lines below write themselves one after another, then clear. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Voice",
+   "media": {
+    "dark": {
+     "src": "/store-media/audio-waves/audio-speech-to-text-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/audio-waves/audio-speech-to-text-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Volume Slider",
+   "description": "A volume slider knob slides up, down and back; the fill follows and the speaker shows one, two or no waves. Seamless loop.",
+   "seconds": 3.33,
+   "oneShot": false,
+   "group": "Player and devices",
+   "media": {
+    "dark": {
+     "src": "/store-media/audio-waves/audio-volume-slider-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/audio-waves/audio-volume-slider-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "value": "20",
+   "label": "animations"
+  },
+  {
+   "value": "2",
+   "label": "versions each: dark and light"
+  },
+  {
+   "value": "3",
+   "label": "files each: JSON, dotLottie, PNG"
+  },
+  {
+   "value": "60",
+   "label": "fps, 400 × 400, transparent"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I play the files on a website?",
+   "a": "Load lottie-web or a dotLottie player and point it at the .json or .lottie file."
+  },
+  {
+   "q": "Can I change the colours?",
+   "a": "Yes. The files are vector shapes only, so any Lottie editor can recolour them."
+  },
+  {
+   "q": "Do they work on dark and light pages?",
+   "a": "Yes. Every animation comes in a dark and a light version. Switch between them in the gallery above."
+  },
+  {
+   "q": "Can I use them in client work?",
+   "a": "Yes, in your own and your clients' projects. You may not resell or share the files themselves."
+  }
+ ],
+ "hero": "/store-media/audio-waves/hero.mp4",
+ "heroLarge": "/store-media/audio-waves/hero.mp4",
+ "card": "/store-media/audio-waves/card.mp4"
+}

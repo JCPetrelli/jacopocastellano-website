@@ -1,0 +1,483 @@
+{
+ "type": "lottie",
+ "name": "Sea Life Animated Icons: 30 Lottie Animations",
+ "summary": "30 sea creature animations as Lottie JSON and dotLottie files: a puffer fish that inflates, fish, octopus, jellyfish, crabs, a turtle, a whale, a dolphin and reef scenes, 400x400, transparent background, seamless 2-second loops.",
+ "intro": [
+  "30 looping sea animations for kids' apps and games, learning material, aquarium and travel sites, seafood and beach brands, websites and explainer videos. Flat vector style with soft overshoot and squash and stretch, in the same style as the Farm Animals pack.",
+  "Each creature moves its own way: the puffer fish gulps water and puffs up into a spiky ball, the octopus, jellyfish and squid squeeze and shoot up like real jet swimmers, the crab sidesteps, the sea turtle rows with its front flippers, the dolphin leaps out of the waves, the whale blows a spout."
+ ],
+ "notes": [],
+ "inside": [
+  "Fish: puffer fish inflating, reef fish swimming, clownfish in an anemone, school of fish circling, anglerfish with a glowing lure, swordfish dashing, lionfish hovering, seahorse bobbing, fish taking the bait",
+  "Soft and spiny creatures: octopus, jellyfish, squid squirting ink, nautilus, manta ray, moray eel peeking out of a rock, starfish waving, sea urchin, coral reef with seaweed and bubbles",
+  "Shells and crustaceans: crab sidestepping, hermit crab hiding in its shell, lobster snapping, shrimp with a tail flick, clam opening to show a pearl",
+  "Turtles and sea mammals: sea turtle, whale spouting, dolphin jumping, shark fin circling, seal balancing a ball, narwhal, sea otter floating on its back"
+ ],
+ "formats": [
+  "<code>.json</code>: Lottie (lottie-web, iOS/Android Lottie libraries, site builders and design tools that import Lottie)",
+  "<code>.lottie</code>: dotLottie, smaller, for dotLottie players",
+  "<code>.png</code>: poster frame"
+ ],
+ "specs": [
+  "400x400, 60 fps, transparent background, 2 s seamless loops, 15-142 kB per JSON file.",
+  "Vector shapes only: no images, fonts or expressions, so colours are easy to change in any Lottie editor."
+ ],
+ "licence": "Personal and commercial use (websites, apps, games, videos, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.",
+ "tags": [
+  "sea life",
+  "ocean animals",
+  "lottie",
+  "animated icons",
+  "puffer fish",
+  "fish",
+  "octopus",
+  "jellyfish",
+  "crab",
+  "sea turtle",
+  "whale",
+  "dolphin",
+  "shark",
+  "coral reef",
+  "underwater",
+  "kids",
+  "education",
+  "lottie animation",
+  "json animation",
+  "cute sea animals"
+ ],
+ "count": 30,
+ "variants": [],
+ "groups": [
+  "Fish",
+  "Soft and spiny creatures",
+  "Shells and crustaceans",
+  "Turtles and sea mammals"
+ ],
+ "items": [
+  {
+   "title": "Puffer Fish Inflating",
+   "description": "A spotted yellow puffer fish swims along, gulps water and puffs up into a round spiky ball, wobbles, then lets the water out in a stream of bubbles. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Fish",
+   "media": {
+    "default": {
+     "src": "/store-media/sea-life/sea-puffer-fish.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Reef Fish Swimming",
+   "description": "A round striped teal reef fish with pink fins swims in a gentle figure eight, its tail beating and mouth puffing bubbles. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Fish",
+   "media": {
+    "default": {
+     "src": "/store-media/sea-life/sea-reef-fish.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Clownfish in an Anemone",
+   "description": "An orange fish with white bands swims a slow loop in and out of a swaying pink sea anemone growing on a reef rock. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Fish",
+   "media": {
+    "default": {
+     "src": "/store-media/sea-life/sea-clownfish-anemone.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "School of Fish",
+   "description": "A school of silver fish with blue backs and a yellow stripe circles round and round in two rings, turning round at the sides. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Fish",
+   "media": {
+    "default": {
+     "src": "/store-media/sea-life/sea-school-of-fish.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Anglerfish with a Glowing Lure",
+   "description": "A deep sea anglerfish dangles its glowing lure; a small fish swims up to the light and darts away as the big toothy jaw snaps. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Fish",
+   "media": {
+    "default": {
+     "src": "/store-media/sea-life/sea-anglerfish.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Swordfish Dashing",
+   "description": "A blue swordfish with a tall sail fin cruises with a quick tail beat, lunges forward slashing its sword and glides back, speed lines streaming past. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Fish",
+   "media": {
+    "default": {
+     "src": "/store-media/sea-life/sea-swordfish.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Lionfish Hovering",
+   "description": "A red and cream striped lionfish hovers in place, lifting its fan of long striped spines and opening and closing its feathery side fins. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Fish",
+   "media": {
+    "default": {
+     "src": "/store-media/sea-life/sea-lionfish.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Seahorse Bobbing",
+   "description": "An orange seahorse with a ridged belly bobs up and down, its curled tail tightening and loosening and its back fin fluttering. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Fish",
+   "media": {
+    "default": {
+     "src": "/store-media/sea-life/sea-seahorse.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Fish Taking the Bait",
+   "description": "A green fish swims up to a worm on a hook and nibbles it three times; the line jerks up and the fish darts back. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Fish",
+   "media": {
+    "default": {
+     "src": "/store-media/sea-life/sea-fish-bait.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Octopus Swimming",
+   "description": "A purple octopus squeezes its tentacles together, shoots up and drifts down again as its eight tentacles spread and curl. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Soft and spiny creatures",
+   "media": {
+    "default": {
+     "src": "/store-media/sea-life/sea-octopus.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Jellyfish Pulsing",
+   "description": "A pink jellyfish pulses its scalloped bell, rising with each beat and sinking slowly while its frilly arms and long tentacles wave. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Soft and spiny creatures",
+   "media": {
+    "default": {
+     "src": "/store-media/sea-life/sea-jellyfish.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Squid Squirting Ink",
+   "description": "A spotted squid squeezes, squirts a purple ink cloud and shoots upward, then sinks back while the ink fades. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Soft and spiny creatures",
+   "media": {
+    "default": {
+     "src": "/store-media/sea-life/sea-squid-ink.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Nautilus Jetting",
+   "description": "A nautilus with a striped spiral shell pulses backward with small jets, its tentacles trailing and the shell rocking. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Soft and spiny creatures",
+   "media": {
+    "default": {
+     "src": "/store-media/sea-life/sea-nautilus.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Manta Ray Gliding",
+   "description": "A manta ray glides towards you, its wide wings flapping in a slow wave from the body to the tips, its tail trailing. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Soft and spiny creatures",
+   "media": {
+    "default": {
+     "src": "/store-media/sea-life/sea-manta-ray.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Moray Eel Peeking Out",
+   "description": "A green moray eel sways out of a hole in a rock, opening and closing its mouth, snaps at a little yellow fish that darts away, ducks back in, peeks out and slides out again. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Soft and spiny creatures",
+   "media": {
+    "default": {
+     "src": "/store-media/sea-life/sea-moray-eel.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Starfish Waving",
+   "description": "A smiling orange starfish waves one arm, crouches and hops on the sand, landing with a squash. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Soft and spiny creatures",
+   "media": {
+    "default": {
+     "src": "/store-media/sea-life/sea-starfish.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Sea Urchin",
+   "description": "A round purple sea urchin sits on the sand, its long spines swaying in a wave round its body. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Soft and spiny creatures",
+   "media": {
+    "default": {
+     "src": "/store-media/sea-life/sea-sea-urchin.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Coral Reef",
+   "description": "A coral reef with branching coral, brain coral, tube sponges and swaying seaweed; bubbles rise and a small fish swims back and forth. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Soft and spiny creatures",
+   "media": {
+    "default": {
+     "src": "/store-media/sea-life/sea-coral-reef.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Crab Sidestepping",
+   "description": "A red crab on the sand scuttles sideways, stops and throws up its claws snapping them, then scuttles back the other way, leaning into each run, its eyes swaying on their stalks. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Shells and crustaceans",
+   "media": {
+    "default": {
+     "src": "/store-media/sea-life/sea-crab.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Hermit Crab Hiding",
+   "description": "A hermit crab walks with its pink spiral shell, ducks inside when startled, peeks its eyes out and pops out again. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Shells and crustaceans",
+   "media": {
+    "default": {
+     "src": "/store-media/sea-life/sea-hermit-crab.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Lobster Snapping",
+   "description": "A red lobster seen from above snaps its big claws, sweeps its long antennae, walks its legs and flicks its tail fan. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Shells and crustaceans",
+   "media": {
+    "default": {
+     "src": "/store-media/sea-life/sea-lobster.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Shrimp Swimming",
+   "description": "A pink shrimp paddles its little legs, waves its long antennae, then flicks its tail and darts backward. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Shells and crustaceans",
+   "media": {
+    "default": {
+     "src": "/store-media/sea-life/sea-shrimp.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Clam with a Pearl",
+   "description": "A purple clam on the sand opens its shell to show a shining pearl that sparkles, then snaps shut with a puff of bubbles. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Shells and crustaceans",
+   "media": {
+    "default": {
+     "src": "/store-media/sea-life/sea-clam-pearl.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Sea Turtle Swimming",
+   "description": "A green sea turtle with a brown shell swims with slow power strokes of its long front flippers, gliding up and down between strokes. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Turtles and sea mammals",
+   "media": {
+    "default": {
+     "src": "/store-media/sea-life/sea-sea-turtle.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Whale Spouting",
+   "description": "A big blue whale floats at the surface, squashes down and blows a spout of water from its blowhole, the drops falling back, then gives a happy flick of its tail. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Turtles and sea mammals",
+   "media": {
+    "default": {
+     "src": "/store-media/sea-life/sea-whale.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Dolphin Jumping",
+   "description": "A dolphin leaps out of the waves in a high arc and dives back in with a splash and ripples. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Turtles and sea mammals",
+   "media": {
+    "default": {
+     "src": "/store-media/sea-life/sea-dolphin.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Shark Fin Circling",
+   "description": "A shark fin circles round a patch of sea, cutting a foamy wake, with ripples spreading across the water. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Turtles and sea mammals",
+   "media": {
+    "default": {
+     "src": "/store-media/sea-life/sea-shark-fin.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Seal Balancing a Ball",
+   "description": "A grey seal on a sand mound balances a beach ball on its nose, tosses it up, catches it with a squash and claps its flippers. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Turtles and sea mammals",
+   "media": {
+    "default": {
+     "src": "/store-media/sea-life/sea-seal.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Narwhal Swimming",
+   "description": "A speckled narwhal with a long spiral tusk swims with a steady tail beat, bobbing and paddling its flipper. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Turtles and sea mammals",
+   "media": {
+    "default": {
+     "src": "/store-media/sea-life/sea-narwhal.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Sea Otter Floating",
+   "description": "A sea otter floats on its back on the waves, knocks a pink shell on its chest three times, lifts it up to look at it and hugs it back, feet paddling. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Turtles and sea mammals",
+   "media": {
+    "default": {
+     "src": "/store-media/sea-life/sea-sea-otter.mp4",
+     "bg": "#141933"
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "value": "30",
+   "label": "animations"
+  },
+  {
+   "value": "3",
+   "label": "files each: JSON, dotLottie, PNG"
+  },
+  {
+   "value": "60",
+   "label": "fps, 400 × 400, transparent"
+  },
+  {
+   "value": "1.5",
+   "label": "MB download in all"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I play the files on a website?",
+   "a": "Load lottie-web or a dotLottie player and point it at the .json or .lottie file."
+  },
+  {
+   "q": "Can I change the colours?",
+   "a": "Yes. The files are vector shapes only, so any Lottie editor can recolour them."
+  },
+  {
+   "q": "Can I use them in client work?",
+   "a": "Yes, in your own and your clients' projects. You may not resell or share the files themselves."
+  }
+ ],
+ "hero": "/store-media/sea-life/hero.mp4",
+ "heroLarge": "/store-media/sea-life/hero.mp4",
+ "card": "/store-media/sea-life/card.mp4"
+}

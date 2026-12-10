@@ -1,0 +1,442 @@
+{
+ "type": "lottie",
+ "name": "Mouse Cursors and Clicks: 20 Lottie Cursor Animations (Dark + Light)",
+ "summary": "20 looping mouse cursor and click animations for websites, apps and tutorials (click ripple, double click, context menu, hand tap, drag and drop, text selection, resize, zoom, copy, selection box and more) as Lottie JSON and dotLottie files, each in a dark and a light version, 400x400, 60 fps, transparent background.",
+ "intro": [
+  "20 animated cursor and click elements for onboarding hints, product tours, tutorials, feature pages, empty states and \"how it works\" sections. Each one comes in a dark and a light version (40 files).",
+  "The style is clean product UI: line art with a 14 px stroke (in the 400 box), filled cursors with a contrasting rim (a white pointer on dark, a near-black pointer on light), one violet accent for clicks, selections and highlights. Glides use easeOutExpo, a click is a quick press with a ripple, and every loop has a short rest and returns exactly to its start, so there is no jump at the seam."
+ ],
+ "notes": [
+  "All cursors are drawn for this pack: the arrow pointer is the generic shape, and there is no operating system cursor artwork and no system busy indicator. No logos or product names. Nothing is filled with the background colour, so the files also work on coloured backgrounds."
+ ],
+ "inside": [
+  "Clicks: pointer click with ripple on two spots, double click opening a folder, right click with a context menu, hand pointer tapping a button, computer mouse with left and right button clicks, click to copy with a check",
+  "Drag and select: drag and drop a card between two drop zones, grab and pan a canvas, selection box (marquee) over file tiles, text selection with an I-beam",
+  "Tools: window resize with a diagonal resize arrow, move tool with a four-way arrow, crosshair locking onto a target, zoom in and out with a magnifier, pen drawing a signature",
+  "States and extras: busy pointer with three hopping loading dots, not-allowed cursor on a disabled button, link hover (arrow turns into a hand), cursor with a comet trail, two labelled collaborator cursors working on one canvas"
+ ],
+ "formats": [
+  "<code>.json</code>: Lottie, for web players such as lottie-web, the iOS and Android Lottie libraries, site builders and design tools that import Lottie",
+  "<code>.lottie</code>: dotLottie, smaller, for dotLottie players",
+  "<code>.png</code>: poster frame"
+ ],
+ "specs": [
+  "400x400, 60 fps, seamless loops of 2 to 4 seconds (120-240 frames), transparent background, 6-61 kB per JSON file.",
+  "Vector shapes only: no images, fonts or expressions, so colours are easy to change in any Lottie editor."
+ ],
+ "licence": "Personal and commercial use (websites, apps, games, videos, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.",
+ "tags": [
+  "mouse cursor",
+  "cursor",
+  "pointer",
+  "click",
+  "mouse click",
+  "hand pointer",
+  "double click",
+  "right click",
+  "context menu",
+  "drag and drop",
+  "text selection",
+  "resize",
+  "zoom",
+  "crosshair",
+  "selection box",
+  "copy",
+  "lottie",
+  "animated icons",
+  "dark mode",
+  "light mode"
+ ],
+ "count": 20,
+ "variants": [
+  "dark",
+  "light"
+ ],
+ "groups": [
+  "Clicks",
+  "Drag and select",
+  "Tools",
+  "States and extras"
+ ],
+ "items": [
+  {
+   "title": "Pointer Click Ripple",
+   "description": "The arrow pointer glides onto a spot, clicks with a quick press and a violet ripple with ticks bursts from the tip. Seamless loop.",
+   "seconds": 2.67,
+   "oneShot": false,
+   "group": "Clicks",
+   "media": {
+    "dark": {
+     "src": "/store-media/mouse-cursors/cursor-pointer-click-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/mouse-cursors/cursor-pointer-click-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Double Click Open",
+   "description": "Two quick clicks on a folder: it highlights, opens and a sheet rises out, then it closes again. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Clicks",
+   "media": {
+    "dark": {
+     "src": "/store-media/mouse-cursors/cursor-double-click-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/mouse-cursors/cursor-double-click-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Right Click Context Menu",
+   "description": "A right click on a file opens a context menu; the highlight follows the pointer down, a click picks a row and the menu closes. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Clicks",
+   "media": {
+    "dark": {
+     "src": "/store-media/mouse-cursors/cursor-right-click-menu-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/mouse-cursors/cursor-right-click-menu-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Hand Pointer Tap",
+   "description": "A pointing hand taps a Click button: it presses, fills violet with a ring, and fades back. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Clicks",
+   "media": {
+    "dark": {
+     "src": "/store-media/mouse-cursors/cursor-hand-tap-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/mouse-cursors/cursor-hand-tap-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Drag and Drop Card",
+   "description": "The pointer lifts a card, drags it on an arc into the other drop zone, which lights up, drops it, and brings it back. Seamless loop.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Drag and select",
+   "media": {
+    "dark": {
+     "src": "/store-media/mouse-cursors/cursor-drag-drop-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/mouse-cursors/cursor-drag-drop-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Grab and Pan",
+   "description": "An open hand closes into a grab and pans a canvas of dots and shapes under a window, lets go and pans back. Seamless loop.",
+   "seconds": 3.33,
+   "oneShot": false,
+   "group": "Drag and select",
+   "media": {
+    "dark": {
+     "src": "/store-media/mouse-cursors/cursor-grab-pan-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/mouse-cursors/cursor-grab-pan-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Text Selection",
+   "description": "An I-beam cursor drags across a paragraph and the violet selection runs on to the next line, then clears. Seamless loop.",
+   "seconds": 3.5,
+   "oneShot": false,
+   "group": "Drag and select",
+   "media": {
+    "dark": {
+     "src": "/store-media/mouse-cursors/cursor-text-select-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/mouse-cursors/cursor-text-select-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Window Resize",
+   "description": "A diagonal resize arrow drags a window corner out with a small settle and pushes it back. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Tools",
+   "media": {
+    "dark": {
+     "src": "/store-media/mouse-cursors/cursor-resize-window-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/mouse-cursors/cursor-resize-window-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Move Tool",
+   "description": "A four-way move arrow drags a selected square round a small square path, leaving a dashed ghost at each old place. Seamless loop.",
+   "seconds": 3.33,
+   "oneShot": false,
+   "group": "Tools",
+   "media": {
+    "dark": {
+     "src": "/store-media/mouse-cursors/cursor-move-tool-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/mouse-cursors/cursor-move-tool-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Crosshair Target",
+   "description": "A crosshair drifts, snaps onto a target, brackets close in and a click pings it violet. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Tools",
+   "media": {
+    "dark": {
+     "src": "/store-media/mouse-cursors/cursor-crosshair-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/mouse-cursors/cursor-crosshair-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Busy Pointer",
+   "description": "A large arrow pointer floats beside a small card where three loading dots hop and light violet one after another. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "States and extras",
+   "media": {
+    "dark": {
+     "src": "/store-media/mouse-cursors/cursor-busy-pointer-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/mouse-cursors/cursor-busy-pointer-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Not Allowed Cursor",
+   "description": "The pointer reaches a disabled button, a red not-allowed badge pops, pointer and badge shake, then back off. Seamless loop.",
+   "seconds": 2.83,
+   "oneShot": false,
+   "group": "States and extras",
+   "media": {
+    "dark": {
+     "src": "/store-media/mouse-cursors/cursor-not-allowed-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/mouse-cursors/cursor-not-allowed-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Zoom In and Out",
+   "description": "A magnifier cursor clicks a picture, which zooms in round the click; the plus turns to a minus and a second click zooms out. Seamless loop.",
+   "seconds": 3.67,
+   "oneShot": false,
+   "group": "Tools",
+   "media": {
+    "dark": {
+     "src": "/store-media/mouse-cursors/cursor-zoom-in-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/mouse-cursors/cursor-zoom-in-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Link Hover",
+   "description": "The arrow glides onto a link and turns into a pointing hand; the link brightens and its underline draws on, then it all goes back. Seamless loop.",
+   "seconds": 3.33,
+   "oneShot": false,
+   "group": "States and extras",
+   "media": {
+    "dark": {
+     "src": "/store-media/mouse-cursors/cursor-link-hover-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/mouse-cursors/cursor-link-hover-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Mouse Click Buttons",
+   "description": "A computer mouse: the left button lights violet with a ripple, then the right one, the body tipping with each press. Seamless loop.",
+   "seconds": 2.67,
+   "oneShot": false,
+   "group": "Clicks",
+   "media": {
+    "dark": {
+     "src": "/store-media/mouse-cursors/cursor-mouse-buttons-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/mouse-cursors/cursor-mouse-buttons-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Cursor Trail",
+   "description": "The pointer loops a dotted figure eight trailing a tapering violet comet line and a few sparkles. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "States and extras",
+   "media": {
+    "dark": {
+     "src": "/store-media/mouse-cursors/cursor-pointer-trail-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/mouse-cursors/cursor-pointer-trail-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Multiplayer Cursors",
+   "description": "Two labelled collaborator cursors share a canvas: one selects the circle, the other nudges the square. Seamless loop.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "States and extras",
+   "media": {
+    "dark": {
+     "src": "/store-media/mouse-cursors/cursor-multi-cursor-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/mouse-cursors/cursor-multi-cursor-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Click to Copy",
+   "description": "The pointer clicks a copy button in a field: the icon flips to a green check and a Copied tag pops above. Seamless loop.",
+   "seconds": 3.33,
+   "oneShot": false,
+   "group": "Clicks",
+   "media": {
+    "dark": {
+     "src": "/store-media/mouse-cursors/cursor-click-copy-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/mouse-cursors/cursor-click-copy-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Pen Draw Signature",
+   "description": "A pen cursor writes a looping violet signature over a dashed line and lifts; the signature rises and fades as the next one starts. Seamless loop.",
+   "seconds": 3.33,
+   "oneShot": false,
+   "group": "Tools",
+   "media": {
+    "dark": {
+     "src": "/store-media/mouse-cursors/cursor-pen-draw-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/mouse-cursors/cursor-pen-draw-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Selection Box",
+   "description": "The pointer drags a marquee over four file tiles, each turns violet as the box reaches it; a click clears it. Seamless loop.",
+   "seconds": 3.67,
+   "oneShot": false,
+   "group": "Drag and select",
+   "media": {
+    "dark": {
+     "src": "/store-media/mouse-cursors/cursor-selection-box-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/mouse-cursors/cursor-selection-box-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "value": "20",
+   "label": "animations"
+  },
+  {
+   "value": "2",
+   "label": "versions each: dark and light"
+  },
+  {
+   "value": "3",
+   "label": "files each: JSON, dotLottie, PNG"
+  },
+  {
+   "value": "60",
+   "label": "fps, 400 × 400, transparent"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I play the files on a website?",
+   "a": "Load lottie-web or a dotLottie player and point it at the .json or .lottie file."
+  },
+  {
+   "q": "Can I change the colours?",
+   "a": "Yes. The files are vector shapes only, so any Lottie editor can recolour them."
+  },
+  {
+   "q": "Do they work on dark and light pages?",
+   "a": "Yes. Every animation comes in a dark and a light version. Switch between them in the gallery above."
+  },
+  {
+   "q": "Can I use them in client work?",
+   "a": "Yes, in your own and your clients' projects. You may not resell or share the files themselves."
+  }
+ ],
+ "hero": "/store-media/mouse-cursors/hero.mp4",
+ "heroLarge": "/store-media/mouse-cursors/hero.mp4",
+ "card": "/store-media/mouse-cursors/card.mp4"
+}

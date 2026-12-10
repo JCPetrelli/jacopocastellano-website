@@ -1,0 +1,46 @@
+---
+// JC-1727 — every animation of a Lottie pack as a small looping preview clip (never the Lottie file itself).
+// Group chips appear when the listing's groups line up with the files; a Dark/Light switch when the pack has both.
+import type { LottieData } from '../../data/store';
+interface Props { d: LottieData; }
+const { d } = Astro.props;
+const start = d.variants.includes('dark') ? 'dark' : d.variants[0] ?? 'default';
+const fmt = (s: number) => `${s % 1 ? s.toFixed(1) : s} s`;
+---
+<section class="pp-gallery-sec" id="gallery">
+  <div class="wrap">
+    <div class="section-head"><h2>All {d.count}, in motion</h2><span class="label">Open any tile full size</span></div>
+    {(d.groups.length > 0 || d.variants.length > 1) && (
+      <div class="pp-toolbar">
+        <nav class="pp-filters" aria-label="Filter">
+          {d.groups.length > 0 && <button type="button" class="pill is-on" data-filter="all">All <span class="st-count">{d.count}</span></button>}
+          {d.groups.map((g) => <button type="button" class="pill" data-filter={g}>{g} <span class="st-count">{d.items.filter((i) => i.group === g).length}</span></button>)}
+        </nav>
+        {d.variants.length > 1 && (
+          <div class="pp-variant" role="group" aria-label="Version">
+            {d.variants.map((v) => <button type="button" class:list={['pill', { 'is-on': v === start }]} data-variant={v}>{v === 'dark' ? 'Dark' : 'Light'}</button>)}
+          </div>
+        )}
+      </div>
+    )}
+    <ul class="pp-grid" data-variant={start}>
+      {d.items.map((it) => {
+        const clip = it.media[start] ?? Object.values(it.media)[0];
+        return (
+          <li class="pp-tile" data-group={it.group} style={`--tile-bg:${clip.bg}`}
+              data-media={JSON.stringify(it.media)}>
+            <div class="pp-tile-anim"><video muted loop playsinline preload="none" data-src={clip.src}></video></div>
+            <button type="button" class="pp-open" data-open="gallery" data-kind="tile" data-title={it.title}
+                    data-caption={it.description} aria-label={`Open ${it.title} full size`}></button>
+            <div class="pp-tile-meta">
+              <h3>{it.title}</h3>
+              <span class="label">{it.oneShot ? 'Plays once' : 'Loop'}{it.seconds ? ` · ${fmt(it.seconds)}` : ''}</span>
+            </div>
+            <p class="pp-tile-desc">{it.description}</p>
+          </li>
+        );
+      })}
+    </ul>
+    <p class="pp-note">Previews are videos of the animations. You get the Lottie files.</p>
+  </div>
+</section>

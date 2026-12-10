@@ -1,0 +1,14 @@
+---
+// JC-1727 — the buy bar fixed at the bottom once the hero's buy row has scrolled away.
+// The link opens Gumroad's overlay (gumroad.js): keep it a plain product link, without ?wanted=true.
+import type { Product } from '../../data/store';
+import { price } from '../../data/store';
+interface Props { p: Product; sub: string; }
+const { p, sub } = Astro.props;
+---
+<div class="pp-sticky" id="pp-sticky" aria-hidden="true">
+  <div class="wrap pp-sticky-in">
+    <span class="pp-sticky-title">{p.title} <span class="label">{sub}</span></span>
+    <span class="pp-sticky-buy"><strong>{price(p.price)}</strong><a href={p.gumroadUrl} class="pill pp-cta" tabindex="-1">Buy now &rarr;</a></span>
+  </div>
+</div>

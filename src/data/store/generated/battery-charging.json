@@ -1,0 +1,442 @@
+{
+ "type": "lottie",
+ "name": "Battery and Charging: 20 Lottie Charging Animations (Dark + Light)",
+ "summary": "20 looping battery and charging animations for websites and apps (battery levels, charging bolt, plug and connector, wireless pad, solar, EV station, power bank, warnings and more) as Lottie JSON and dotLottie files, each in a dark and a light version, 400x400, 60 fps, transparent background.",
+ "intro": [
+  "20 animated battery and charging elements for device apps, charging screens, energy dashboards, onboarding and status messages. Each one comes in a dark and a light version (40 files).",
+  "The style is clean product UI: line art with a 14 px stroke (in the 400 box) and round caps, charge green, bolt yellow, amber and red. Level colours follow phone conventions (red under 20 %, amber under 50 %, green above). State changes use easeOutExpo, cells and badges pop with a small overshoot, and every loop returns exactly to its start, so there is no jump at the seam."
+ ],
+ "notes": [
+  "The plug, connector, car and chargers are generic shapes with no logos. Neutral parts use a light grey on dark and a near black on light. Nothing is filled with the background colour, so the files also work on coloured backgrounds."
+ ],
+ "inside": [
+  "Battery levels: cells filling one by one, liquid charge with waves and bubbles, percentage counting from 0 to 100 %, circular charge ring with the percentage, fully charged check, battery swap (drained out, full in)",
+  "Charging: charging bolt with a flash, fast charging with a double bolt and speed lines, plug into a wall socket, generic charging connector into a device port, charging cable with energy pulses, wireless charging pad under a phone, power bank charging a phone",
+  "Energy: solar panel charging a battery, EV charging station with a parked car that bounces when full, energy saver leaf, low power mode toggle",
+  "Status and warnings: low battery (sags, then the warning mark pops and it buzzes), overheating with heat waves and a thermometer, battery health heart with a pulse line"
+ ],
+ "formats": [
+  "<code>.json</code>: Lottie, for web players such as lottie-web, the iOS and Android Lottie libraries, site builders and design tools that import Lottie",
+  "<code>.lottie</code>: dotLottie, smaller, for dotLottie players",
+  "<code>.png</code>: poster frame"
+ ],
+ "specs": [
+  "400x400, 60 fps, seamless loops of 2 to 4 seconds (120-240 frames), transparent background, 5-56 kB per JSON file.",
+  "Vector shapes only: no images, fonts or expressions, so colours are easy to change in any Lottie editor."
+ ],
+ "licence": "Personal and commercial use (websites, apps, games, videos, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.",
+ "tags": [
+  "battery",
+  "charging",
+  "charge",
+  "battery level",
+  "low battery",
+  "fully charged",
+  "lightning bolt",
+  "plug",
+  "charging cable",
+  "wireless charging",
+  "power bank",
+  "solar energy",
+  "electric car",
+  "ev charging",
+  "energy saver",
+  "battery percentage",
+  "lottie",
+  "animated icons",
+  "dark mode",
+  "light mode"
+ ],
+ "count": 20,
+ "variants": [
+  "dark",
+  "light"
+ ],
+ "groups": [
+  "Battery levels",
+  "Charging",
+  "Energy",
+  "Status and warnings"
+ ],
+ "items": [
+  {
+   "title": "Battery Cells Filling",
+   "description": "A battery fills cell by cell, red, amber, then green, pulses when full and empties for the next round. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Battery levels",
+   "media": {
+    "dark": {
+     "src": "/store-media/battery-charging/battery-cell-fill-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/battery-charging/battery-cell-fill-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Liquid Charge",
+   "description": "A tall battery fills with green liquid: the surface rolls in waves, bubbles rise, a sparkle at full, then it drains. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Battery levels",
+   "media": {
+    "dark": {
+     "src": "/store-media/battery-charging/battery-liquid-fill-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/battery-charging/battery-liquid-fill-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Charging Bolt",
+   "description": "A big yellow lightning bolt in a ring winds up, strikes with a pop, a flash of rays and a glow, and settles. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Charging",
+   "media": {
+    "dark": {
+     "src": "/store-media/battery-charging/battery-charging-bolt-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/battery-charging/battery-charging-bolt-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Plug Into Socket",
+   "description": "Side view of a plug sliding into a wall socket: the socket light turns green and a bolt badge pops, then it pulls out. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Charging",
+   "media": {
+    "dark": {
+     "src": "/store-media/battery-charging/battery-wall-plug-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/battery-charging/battery-wall-plug-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Wireless Charging Pad",
+   "description": "A phone floats over a round charging pad while green rings ripple out and the bolt on the screen pulses. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Charging",
+   "media": {
+    "dark": {
+     "src": "/store-media/battery-charging/battery-wireless-pad-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/battery-charging/battery-wireless-pad-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Low Battery Warning",
+   "description": "A tired battery with a red sliver sags, then its warning mark pops, the outline turns red and the battery buzzes. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Status and warnings",
+   "media": {
+    "dark": {
+     "src": "/store-media/battery-charging/battery-low-battery-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/battery-charging/battery-low-battery-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Charge Percentage",
+   "description": "A percentage counts from 0 % to 100 % over a battery that fills red, amber, then green, holds and drains. Seamless loop.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Battery levels",
+   "media": {
+    "dark": {
+     "src": "/store-media/battery-charging/battery-percent-readout-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/battery-charging/battery-percent-readout-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Fully Charged Check",
+   "description": "A full green battery: a white check draws on with a pulse and sparkles, holds and fades. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Battery levels",
+   "media": {
+    "dark": {
+     "src": "/store-media/battery-charging/battery-full-check-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/battery-charging/battery-full-check-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Fast Charging",
+   "description": "A full battery leans forward with a double bolt while a sheen sweeps through the charge and speed lines stream behind. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Charging",
+   "media": {
+    "dark": {
+     "src": "/store-media/battery-charging/battery-fast-charge-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/battery-charging/battery-fast-charge-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Solar Charging",
+   "description": "The sun turns over a solar panel, a glint sweeps the cells and energy dots run down a wire into a battery that fills. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Energy",
+   "media": {
+    "dark": {
+     "src": "/store-media/battery-charging/battery-solar-charge-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/battery-charging/battery-solar-charge-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "EV Charging Station",
+   "description": "A charging station feeds a parked car: energy dashes flow down the cable, the battery above the car fills and the car bounces when full. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Energy",
+   "media": {
+    "dark": {
+     "src": "/store-media/battery-charging/battery-ev-charger-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/battery-charging/battery-ev-charger-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Power Bank Charging Phone",
+   "description": "A power bank charges a phone: energy runs up the cable, the bank's LEDs go out one by one as the phone fills. Seamless loop.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Charging",
+   "media": {
+    "dark": {
+     "src": "/store-media/battery-charging/battery-power-bank-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/battery-charging/battery-power-bank-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Charging Cable",
+   "description": "A charging cable in an S curve: green energy pulses run along it and the far plug lights up as each arrives. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Charging",
+   "media": {
+    "dark": {
+     "src": "/store-media/battery-charging/battery-cable-energy-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/battery-charging/battery-cable-energy-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Battery Health",
+   "description": "A heart beats inside a tall battery while a green pulse line runs across below. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Status and warnings",
+   "media": {
+    "dark": {
+     "src": "/store-media/battery-charging/battery-health-heart-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/battery-charging/battery-health-heart-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Circular Charge Ring",
+   "description": "A round charge ring fills with the percentage counting in the middle, pings at 100 % and wipes away. Seamless loop.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Battery levels",
+   "media": {
+    "dark": {
+     "src": "/store-media/battery-charging/battery-charge-ring-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/battery-charging/battery-charge-ring-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Low Power Mode Toggle",
+   "description": "A switch toggles low power mode on and the battery fill turns amber, then it toggles off and goes green again. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Energy",
+   "media": {
+    "dark": {
+     "src": "/store-media/battery-charging/battery-low-power-toggle-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/battery-charging/battery-low-power-toggle-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Energy Saver Leaf",
+   "description": "A green leaf with a white bolt sways while a circular arrow turns round it. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Energy",
+   "media": {
+    "dark": {
+     "src": "/store-media/battery-charging/battery-energy-saver-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/battery-charging/battery-energy-saver-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Battery Swap",
+   "description": "Under a turning swap sign a drained red battery slides out, a full green one slides in and slowly drains to red. Seamless loop.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Battery levels",
+   "media": {
+    "dark": {
+     "src": "/store-media/battery-charging/battery-swap-batteries-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/battery-charging/battery-swap-batteries-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Overheating Warning",
+   "description": "A hot battery shakes, heat waves rise from it and a thermometer's red level climbs and falls. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Status and warnings",
+   "media": {
+    "dark": {
+     "src": "/store-media/battery-charging/battery-overheating-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/battery-charging/battery-overheating-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Charging Connector",
+   "description": "A generic charging connector rises into a port on a device edge; the device light and bolt turn green, then it pulls out. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Charging",
+   "media": {
+    "dark": {
+     "src": "/store-media/battery-charging/battery-charge-connector-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/battery-charging/battery-charge-connector-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "value": "20",
+   "label": "animations"
+  },
+  {
+   "value": "2",
+   "label": "versions each: dark and light"
+  },
+  {
+   "value": "3",
+   "label": "files each: JSON, dotLottie, PNG"
+  },
+  {
+   "value": "60",
+   "label": "fps, 400 × 400, transparent"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I play the files on a website?",
+   "a": "Load lottie-web or a dotLottie player and point it at the .json or .lottie file."
+  },
+  {
+   "q": "Can I change the colours?",
+   "a": "Yes. The files are vector shapes only, so any Lottie editor can recolour them."
+  },
+  {
+   "q": "Do they work on dark and light pages?",
+   "a": "Yes. Every animation comes in a dark and a light version. Switch between them in the gallery above."
+  },
+  {
+   "q": "Can I use them in client work?",
+   "a": "Yes, in your own and your clients' projects. You may not resell or share the files themselves."
+  }
+ ],
+ "hero": "/store-media/battery-charging/hero.mp4",
+ "heroLarge": "/store-media/battery-charging/hero.mp4",
+ "card": "/store-media/battery-charging/card.mp4"
+}

@@ -1,0 +1,353 @@
+{
+ "type": "lottie",
+ "name": "Winter Sports: 20 Lottie Animations",
+ "summary": "20 winter sports animations as Lottie JSON and dotLottie files: skiing, snowboarding, skating, ice hockey, curling, biathlon, bobsleigh and their gear, 400x400, transparent background, seamless 2-second loops.",
+ "intro": [
+  "20 looping winter sports animations for ski resort and sports club websites, apps, newsletters, event pages, social posts and videos. Flat vector style with soft overshoot and squash and stretch, in ice blue, snow white and deep blue with orange, red, teal and gold accents. Same style as the Winter and Snow and Sports Equipment packs, so they can be used together.",
+  "No rings, federation, team or brand marks, and no text, so the files fit any event or language."
+ ],
+ "notes": [],
+ "inside": [
+  "Athletes: ski jumper flying off the hill, cross-country skier striding past pines, skier riding a chairlift, snowboarder in a halfpipe, two-man bobsleigh in the ice channel, figure skater spinning, snowmobile hopping a bump, carving skier seen from above leaving S-shaped tracks",
+  "Games and races: hockey face-off (a referee drops the puck between two sticks), curling stone gliding into the house with sweeping brooms, biathlon targets hit one by one, race start lights with the start wand opening",
+  "Gear: ski goggles with mountains in the lens, ski helmet flip, ski boot buckles snapping shut, skis and poles planted in the snow, ice axe striking an ice wall, snowshoes leaving prints",
+  "At the resort: piste difficulty signs (green circle, blue square, black diamond), ski pass tapping the lift gate"
+ ],
+ "formats": [
+  "<code>.json</code>: Lottie (lottie-web, iOS and Android Lottie libraries, site builders and design tools that import Lottie)",
+  "<code>.lottie</code>: dotLottie, smaller, for dotLottie players",
+  "<code>.png</code>: poster frame"
+ ],
+ "specs": [
+  "400x400, 60 fps, transparent background, 2 s seamless loops, 8-129 kB per JSON file.",
+  "Vector shapes only: no images, fonts or expressions, so colours are easy to change in any Lottie editor."
+ ],
+ "licence": "Personal and commercial use (websites, apps, games, videos, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.",
+ "tags": [
+  "winter sports",
+  "lottie",
+  "skiing",
+  "snowboard",
+  "ice skating",
+  "ice hockey",
+  "curling",
+  "biathlon",
+  "ski jump",
+  "bobsleigh",
+  "ski resort",
+  "chairlift",
+  "cross-country skiing",
+  "figure skating",
+  "snowmobile",
+  "lottie animation",
+  "animated icons",
+  "web animation",
+  "winter",
+  "json animation"
+ ],
+ "count": 20,
+ "variants": [],
+ "groups": [
+  "Athletes",
+  "Games and races",
+  "Gear",
+  "At the resort"
+ ],
+ "items": [
+  {
+   "title": "Ski Jump",
+   "description": "A ski jumper in a red suit races down the in-run, takes off in a flat flying pose with the skis in a V, lands on the hill in a puff of snow and pops back to the top. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Athletes",
+   "media": {
+    "default": {
+     "src": "/store-media/winter-sports/wintersports-ski-jump.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Cross-Country Skier",
+   "description": "A cross-country skier in a teal jacket strides along the track, arms and poles swinging against the legs, while snowy pines drift past. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Athletes",
+   "media": {
+    "default": {
+     "src": "/store-media/winter-sports/wintersports-cross-country-skier.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Chairlift Ride",
+   "description": "A skier rides a chairlift up the cable, swinging gently, waving and kicking the skis while snow falls and mountains slide by. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Athletes",
+   "media": {
+    "default": {
+     "src": "/store-media/winter-sports/wintersports-chairlift.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Snowboard Halfpipe",
+   "description": "A snowboarder rides from wall to wall in a halfpipe, rises upright into the air above each lip and drops back in. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Athletes",
+   "media": {
+    "default": {
+     "src": "/store-media/winter-sports/wintersports-snowboard-halfpipe.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Bobsleigh",
+   "description": "A blue two-man bobsleigh speeds along the ice channel, riding the dips with snow spraying from the runners and speed lines rushing past. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Athletes",
+   "media": {
+    "default": {
+     "src": "/store-media/winter-sports/wintersports-bobsleigh.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Figure Skater Spin",
+   "description": "A figure skater in a violet dress spins on the ice, arms rising overhead and back, skirt flaring, while spin trails circle at her feet and sparkles pop. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Athletes",
+   "media": {
+    "default": {
+     "src": "/store-media/winter-sports/wintersports-figure-skater-spin.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Snowmobile",
+   "description": "A rider on a red snowmobile speeds over the snow, tracks rolling and snow spraying behind, then hops a bump and lands with a puff. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Athletes",
+   "media": {
+    "default": {
+     "src": "/store-media/winter-sports/wintersports-snowmobile.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Carving Skier from Above",
+   "description": "A skier seen from above carves S-turns down the slope, leaving two curving tracks and bursts of spray while pines pass on both sides. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Athletes",
+   "media": {
+    "default": {
+     "src": "/store-media/winter-sports/wintersports-carving-skier.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Hockey Face-off",
+   "description": "A referee's hand drops the puck onto the face-off dot between two hockey sticks; it bounces and one stick slaps it away in a flash, then the hand comes back with a new puck. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Games and races",
+   "media": {
+    "default": {
+     "src": "/store-media/winter-sports/wintersports-hockey-face-off.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Curling Stone",
+   "description": "A curling stone glides up the ice with a slight curl into the centre of the house while two brooms sweep ahead of it; the rings pulse when it stops. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Games and races",
+   "media": {
+    "default": {
+     "src": "/store-media/winter-sports/wintersports-curling-stone.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Biathlon Targets",
+   "description": "Five black biathlon targets are hit one after another, each flipping white with a small flash and a green light, then all reset. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Games and races",
+   "media": {
+    "default": {
+     "src": "/store-media/winter-sports/wintersports-biathlon-targets.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Race Start Lights",
+   "description": "Three start lights turn red one by one with a beep, flash green, and the start wand swings open on its hinge while speed lines rush through the gate. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Games and races",
+   "media": {
+    "default": {
+     "src": "/store-media/winter-sports/wintersports-race-start-lights.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Ski Goggles",
+   "description": "Orange-framed ski goggles with a teal strap bob gently while snowy peaks slide across the mirrored lens, a shine sweeps over it and sparkles glint. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Gear",
+   "media": {
+    "default": {
+     "src": "/store-media/winter-sports/wintersports-ski-goggles.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Ski Helmet",
+   "description": "A red ski helmet with vents and a racing stripe crouches, hops, does a full flip and lands with a squash while the chin strap swings. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Gear",
+   "media": {
+    "default": {
+     "src": "/store-media/winter-sports/wintersports-ski-helmet.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Ski Boot Buckles",
+   "description": "A blue and orange ski boot snaps its four buckles shut one after another, shows a green check, then the buckles spring open again. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Gear",
+   "media": {
+    "default": {
+     "src": "/store-media/winter-sports/wintersports-ski-boot-buckles.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Skis in the Snow",
+   "description": "A pair of skis and poles stuck in a snow pile hop up and plant back in with a squash, snow puffs and a wobble. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Gear",
+   "media": {
+    "default": {
+     "src": "/store-media/winter-sports/wintersports-skis-planted.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Piste Signs",
+   "description": "Three trail difficulty signs, green circle, blue square and black diamond, spin on their posts one by one and hop in the snow. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "At the resort",
+   "media": {
+    "default": {
+     "src": "/store-media/winter-sports/wintersports-piste-signs.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Ski Pass Gate",
+   "description": "An orange ski pass taps the lift gate reader; it beeps, the light turns green with a check and the barrier swings open, then closes again. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "At the resort",
+   "media": {
+    "default": {
+     "src": "/store-media/winter-sports/wintersports-ski-pass-gate.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Ice Axe",
+   "description": "An ice axe with an orange shaft swings into a wall of ice, chips fly out and cracks spread, then it pulls free and winds up again. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Gear",
+   "media": {
+    "default": {
+     "src": "/store-media/winter-sports/wintersports-ice-axe.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Snowshoes",
+   "description": "Seen from above, a pair of orange snowshoes step forward one after the other on a patch of snow, leaving a trail of latticed prints. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Gear",
+   "media": {
+    "default": {
+     "src": "/store-media/winter-sports/wintersports-snowshoes.mp4",
+     "bg": "#141933"
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "value": "20",
+   "label": "animations"
+  },
+  {
+   "value": "3",
+   "label": "files each: JSON, dotLottie, PNG"
+  },
+  {
+   "value": "60",
+   "label": "fps, 400 × 400, transparent"
+  },
+  {
+   "value": "0.7",
+   "label": "MB download in all"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I play the files on a website?",
+   "a": "Load lottie-web or a dotLottie player and point it at the .json or .lottie file."
+  },
+  {
+   "q": "Can I change the colours?",
+   "a": "Yes. The files are vector shapes only, so any Lottie editor can recolour them."
+  },
+  {
+   "q": "Can I use them in client work?",
+   "a": "Yes, in your own and your clients' projects. You may not resell or share the files themselves."
+  }
+ ],
+ "hero": "/store-media/winter-sports/hero.mp4",
+ "heroLarge": "/store-media/winter-sports/hero.mp4",
+ "card": "/store-media/winter-sports/card.mp4"
+}

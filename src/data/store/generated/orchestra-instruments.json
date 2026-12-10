@@ -1,0 +1,347 @@
+{
+ "type": "orchestra",
+ "about": "Every instrument of the symphony orchestra, from the violin to the tubular bells, with a concert grand piano as the centrepiece. 36 models at real sizes, in one style.",
+ "formats": [
+  "GLB, FBX, OBJ and USDZ for every instrument, plus the Blender file.",
+  "USDZ opens in Quick Look on a Mac, iPhone or iPad: put the instrument in your room at real size.",
+  "Three detail levels: full, about 45 % and about 18 % of the triangles.",
+  "870,042 triangles in all at full detail. The lightest model has 1,432, the grand piano 100,182.",
+  "A PDF catalogue with every instrument's size, counts and parts."
+ ],
+ "animate": "Each instrument is split into named parts under one parent. On 13 of them the parts that move have their origin on the hinge or slide line: the trombones' slides, the trumpet's pistons, the piano's lid, fallboard, music desk and pedals, the harp's seven pedals. Nothing is rigged, so you animate them your way.",
+ "notes": [
+  "The models are stylised, not engineering copies.",
+  "Wood grain is an image texture on the bowed strings, the harp, the wooden bars, the keyboards, the mandolin and the hurdy-gurdy. Everything else uses plain materials.",
+  "The lower detail levels are made automatically.",
+  "Every file was re-imported and checked in Blender, and the FBX and OBJ files were opened in TouchDesigner at real size.",
+  "No real maker's name or logo appears anywhere."
+ ],
+ "licence": "Use the models in any number of your own projects, personal or commercial. You may not resell or share the model files themselves. One purchase per person. The full text is in the download.",
+ "families": [
+  "Strings",
+  "Folk strings",
+  "Woodwind",
+  "Brass",
+  "Percussion",
+  "Keyboards"
+ ],
+ "items": [
+  {
+   "title": "Violin",
+   "family": "Strings",
+   "moving": false,
+   "video": "/store-media/orchestra/violin.mp4",
+   "large": "/store-media/orchestra/large/violin.mp4"
+  },
+  {
+   "title": "Viola",
+   "family": "Strings",
+   "moving": false,
+   "video": "/store-media/orchestra/viola.mp4",
+   "large": "/store-media/orchestra/large/viola.mp4"
+  },
+  {
+   "title": "Cello",
+   "family": "Strings",
+   "moving": false,
+   "video": "/store-media/orchestra/cello.mp4",
+   "large": "/store-media/orchestra/large/cello.mp4"
+  },
+  {
+   "title": "Double Bass",
+   "family": "Strings",
+   "moving": false,
+   "video": "/store-media/orchestra/double_bass.mp4",
+   "large": "/store-media/orchestra/large/double_bass.mp4"
+  },
+  {
+   "title": "Harp",
+   "family": "Strings",
+   "moving": true,
+   "video": "/store-media/orchestra/harp.mp4",
+   "large": "/store-media/orchestra/large/harp.mp4"
+  },
+  {
+   "title": "Mandolin",
+   "family": "Folk strings",
+   "moving": false,
+   "video": "/store-media/orchestra/mandolin.mp4",
+   "large": "/store-media/orchestra/large/mandolin.mp4"
+  },
+  {
+   "title": "Hurdy-gurdy",
+   "family": "Folk strings",
+   "moving": true,
+   "video": "/store-media/orchestra/hurdy_gurdy.mp4",
+   "large": "/store-media/orchestra/large/hurdy_gurdy.mp4"
+  },
+  {
+   "title": "Piccolo",
+   "family": "Woodwind",
+   "moving": false,
+   "video": "/store-media/orchestra/piccolo.mp4",
+   "large": "/store-media/orchestra/large/piccolo.mp4"
+  },
+  {
+   "title": "Flute",
+   "family": "Woodwind",
+   "moving": false,
+   "video": "/store-media/orchestra/flute.mp4",
+   "large": "/store-media/orchestra/large/flute.mp4"
+  },
+  {
+   "title": "Oboe",
+   "family": "Woodwind",
+   "moving": false,
+   "video": "/store-media/orchestra/oboe.mp4",
+   "large": "/store-media/orchestra/large/oboe.mp4"
+  },
+  {
+   "title": "Cor anglais",
+   "family": "Woodwind",
+   "moving": false,
+   "video": "/store-media/orchestra/cor_anglais.mp4",
+   "large": "/store-media/orchestra/large/cor_anglais.mp4"
+  },
+  {
+   "title": "Clarinet",
+   "family": "Woodwind",
+   "moving": false,
+   "video": "/store-media/orchestra/clarinet.mp4",
+   "large": "/store-media/orchestra/large/clarinet.mp4"
+  },
+  {
+   "title": "Bass Clarinet",
+   "family": "Woodwind",
+   "moving": false,
+   "video": "/store-media/orchestra/bass_clarinet.mp4",
+   "large": "/store-media/orchestra/large/bass_clarinet.mp4"
+  },
+  {
+   "title": "Bassoon",
+   "family": "Woodwind",
+   "moving": false,
+   "video": "/store-media/orchestra/bassoon.mp4",
+   "large": "/store-media/orchestra/large/bassoon.mp4"
+  },
+  {
+   "title": "Contrabassoon",
+   "family": "Woodwind",
+   "moving": false,
+   "video": "/store-media/orchestra/contrabassoon.mp4",
+   "large": "/store-media/orchestra/large/contrabassoon.mp4"
+  },
+  {
+   "title": "French Horn",
+   "family": "Brass",
+   "moving": false,
+   "video": "/store-media/orchestra/french_horn.mp4",
+   "large": "/store-media/orchestra/large/french_horn.mp4"
+  },
+  {
+   "title": "Trumpet",
+   "family": "Brass",
+   "moving": true,
+   "video": "/store-media/orchestra/trumpet.mp4",
+   "large": "/store-media/orchestra/large/trumpet.mp4"
+  },
+  {
+   "title": "Trombone",
+   "family": "Brass",
+   "moving": true,
+   "video": "/store-media/orchestra/trombone.mp4",
+   "large": "/store-media/orchestra/large/trombone.mp4"
+  },
+  {
+   "title": "Bass Trombone",
+   "family": "Brass",
+   "moving": true,
+   "video": "/store-media/orchestra/bass_trombone.mp4",
+   "large": "/store-media/orchestra/large/bass_trombone.mp4"
+  },
+  {
+   "title": "Tuba",
+   "family": "Brass",
+   "moving": false,
+   "video": "/store-media/orchestra/tuba.mp4",
+   "large": "/store-media/orchestra/large/tuba.mp4"
+  },
+  {
+   "title": "Timpani",
+   "family": "Percussion",
+   "moving": true,
+   "video": "/store-media/orchestra/timpani.mp4",
+   "large": "/store-media/orchestra/large/timpani.mp4"
+  },
+  {
+   "title": "Bass Drum",
+   "family": "Percussion",
+   "moving": false,
+   "video": "/store-media/orchestra/bass_drum.mp4",
+   "large": "/store-media/orchestra/large/bass_drum.mp4"
+  },
+  {
+   "title": "Snare Drum",
+   "family": "Percussion",
+   "moving": true,
+   "video": "/store-media/orchestra/snare_drum.mp4",
+   "large": "/store-media/orchestra/large/snare_drum.mp4"
+  },
+  {
+   "title": "Cymbals",
+   "family": "Percussion",
+   "moving": false,
+   "video": "/store-media/orchestra/cymbals.mp4",
+   "large": "/store-media/orchestra/large/cymbals.mp4"
+  },
+  {
+   "title": "Triangle",
+   "family": "Percussion",
+   "moving": false,
+   "video": "/store-media/orchestra/triangle.mp4",
+   "large": "/store-media/orchestra/large/triangle.mp4"
+  },
+  {
+   "title": "Tambourine",
+   "family": "Percussion",
+   "moving": false,
+   "video": "/store-media/orchestra/tambourine.mp4",
+   "large": "/store-media/orchestra/large/tambourine.mp4"
+  },
+  {
+   "title": "Tam-tam",
+   "family": "Percussion",
+   "moving": false,
+   "video": "/store-media/orchestra/tam_tam.mp4",
+   "large": "/store-media/orchestra/large/tam_tam.mp4"
+  },
+  {
+   "title": "Glockenspiel",
+   "family": "Percussion",
+   "moving": false,
+   "video": "/store-media/orchestra/glockenspiel.mp4",
+   "large": "/store-media/orchestra/large/glockenspiel.mp4"
+  },
+  {
+   "title": "Xylophone",
+   "family": "Percussion",
+   "moving": false,
+   "video": "/store-media/orchestra/xylophone.mp4",
+   "large": "/store-media/orchestra/large/xylophone.mp4"
+  },
+  {
+   "title": "Marimba",
+   "family": "Percussion",
+   "moving": false,
+   "video": "/store-media/orchestra/marimba.mp4",
+   "large": "/store-media/orchestra/large/marimba.mp4"
+  },
+  {
+   "title": "Vibraphone",
+   "family": "Percussion",
+   "moving": true,
+   "video": "/store-media/orchestra/vibraphone.mp4",
+   "large": "/store-media/orchestra/large/vibraphone.mp4"
+  },
+  {
+   "title": "Tubular Bells",
+   "family": "Percussion",
+   "moving": true,
+   "video": "/store-media/orchestra/tubular_bells.mp4",
+   "large": "/store-media/orchestra/large/tubular_bells.mp4"
+  },
+  {
+   "title": "Celesta",
+   "family": "Keyboards",
+   "moving": true,
+   "video": "/store-media/orchestra/celesta.mp4",
+   "large": "/store-media/orchestra/large/celesta.mp4"
+  },
+  {
+   "title": "Harpsichord",
+   "family": "Keyboards",
+   "moving": true,
+   "video": "/store-media/orchestra/harpsichord.mp4",
+   "large": "/store-media/orchestra/large/harpsichord.mp4"
+  },
+  {
+   "title": "Fortepiano",
+   "family": "Keyboards",
+   "moving": true,
+   "video": "/store-media/orchestra/fortepiano.mp4",
+   "large": "/store-media/orchestra/large/fortepiano.mp4"
+  },
+  {
+   "title": "Grand Piano",
+   "family": "Keyboards",
+   "moving": true,
+   "video": "/store-media/orchestra/grand_piano.mp4",
+   "large": "/store-media/orchestra/large/grand_piano.mp4"
+  }
+ ],
+ "pictures": [
+  {
+   "src": "/store-media/orchestra/pics/grand_piano_views.jpg",
+   "large": "/store-media/orchestra/pics/large/grand_piano_views.jpg"
+  },
+  {
+   "src": "/store-media/orchestra/pics/grand_piano_inside.jpg",
+   "large": "/store-media/orchestra/pics/large/grand_piano_inside.jpg"
+  },
+  {
+   "src": "/store-media/orchestra/pics/harpsichord_inside.jpg",
+   "large": "/store-media/orchestra/pics/large/harpsichord_inside.jpg"
+  },
+  {
+   "src": "/store-media/orchestra/pics/harp_neck.jpg",
+   "large": "/store-media/orchestra/pics/large/harp_neck.jpg"
+  },
+  {
+   "src": "/store-media/orchestra/pics/violin_scroll.jpg",
+   "large": "/store-media/orchestra/pics/large/violin_scroll.jpg"
+  },
+  {
+   "src": "/store-media/orchestra/pics/mandolin_rose.jpg",
+   "large": "/store-media/orchestra/pics/large/mandolin_rose.jpg"
+  }
+ ],
+ "count": 36,
+ "facts": [
+  {
+   "value": "36",
+   "label": "instruments"
+  },
+  {
+   "value": "5",
+   "label": "formats: GLB, FBX, OBJ, USDZ, Blender"
+  },
+  {
+   "value": "3",
+   "label": "detail levels each"
+  },
+  {
+   "value": "1:1",
+   "label": "real sizes, in metres"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Which programs open the files?",
+   "a": "Any 3D program that reads GLB, FBX, OBJ or USDZ, and Blender for the .blend file. USDZ also opens in Quick Look on a Mac, iPhone or iPad."
+  },
+  {
+   "q": "Are the models rigged?",
+   "a": "No. Each instrument is split into named parts, so you can animate the parts you need."
+  },
+  {
+   "q": "Can I use them in commercial work?",
+   "a": "Yes, in any number of your own projects, personal or commercial. You may not resell or share the model files themselves."
+  }
+ ],
+ "hero": "/store-media/orchestra/hero-promo.mp4",
+ "heroLarge": "/store-media/orchestra/hero-promo.mp4",
+ "card": "/store-media/orchestra/card-grand_piano.mp4",
+ "version": "2.0",
+ "packCount": 36,
+ "packPrice": 29
+}

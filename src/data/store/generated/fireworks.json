@@ -1,0 +1,354 @@
+{
+ "type": "lottie",
+ "name": "Fireworks and Bursts: 20 Lottie Animations",
+ "summary": "20 firework and burst effects as Lottie JSON and dotLottie files: aerial shells, ground fireworks and celebration accents, 400x400, transparent background, seamless loops.",
+ "intro": [
+  "20 looping firework effects for New Year pages, launch announcements, celebration screens, newsletters and video overlays. Each one is a different kind of firework with its own shape and motion: stars fly out, slow down in the air, droop under gravity and burn out with trails and glittering tips. Flat vector style, the same family as the New Year and Confetti and Celebration packs."
+ ],
+ "notes": [],
+ "inside": [
+  "Sky shells: rocket and peony, chandelier (ring) willow, ringed shell, heart shell, crossette (splitting comets), palm burst",
+  "More shells: strobe glitter, spider burst, fish swimmers, brocade crackle, colour-change dahlia, finale cluster",
+  "Ground fireworks: roman candle, cone fountain, Catherine wheel, spark waterfall curtain, spiral climber",
+  "Accents: sparkler light trail (figure of eight), comic explosion, light-ray burst"
+ ],
+ "formats": [
+  "<code>.json</code>: Lottie (lottie-web, iOS and Android Lottie libraries, site builders and design tools that import Lottie)",
+  "<code>.lottie</code>: dotLottie, smaller, for dotLottie players",
+  "<code>.png</code>: poster frame"
+ ],
+ "specs": [
+  "400x400, 60 fps, transparent background, seamless loops of 0.7 to 2 s, 25-125 kB per JSON file.",
+  "One version per animation: the colours are saturated mid tones that read on dark and on white pages.",
+  "Vector shapes only: no images, fonts or expressions, so colours are easy to change in any Lottie editor.",
+  "No text and no year numbers, so the files work every year."
+ ],
+ "licence": "Personal and commercial use (websites, apps, games, videos, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.",
+ "tags": [
+  "fireworks",
+  "firework",
+  "lottie",
+  "new year",
+  "celebration",
+  "burst",
+  "overlay",
+  "animation",
+  "new years eve",
+  "party",
+  "sparkler",
+  "rocket",
+  "firework show",
+  "festive",
+  "lottie animation",
+  "animated icons",
+  "web animation",
+  "json animation",
+  "holiday",
+  "launch"
+ ],
+ "count": 20,
+ "variants": [],
+ "groups": [
+  "Sky shells",
+  "More shells",
+  "Ground fireworks",
+  "Accents"
+ ],
+ "items": [
+  {
+   "title": "Rocket and Peony",
+   "description": "Two rockets climb on wiggling trails in turn and burst into round peonies of glowing dots that spread, droop and burn out. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Sky shells",
+   "media": {
+    "default": {
+     "src": "/store-media/fireworks/fireworks-rocket-peony.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Chandelier Willow",
+   "description": "Two ring willows in teal, green and blue: stars fly out in a flat ring, stall and hang down on long trails like a chandelier fringe, glittering at the tips. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Sky shells",
+   "media": {
+    "default": {
+     "src": "/store-media/fireworks/fireworks-weeping-willow.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Ringed Shell",
+   "description": "Shells with a tilted ring of comets round a ball of dots, like a planet; two open in turn. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Sky shells",
+   "media": {
+    "default": {
+     "src": "/store-media/fireworks/fireworks-saturn-ring.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Heart Shell",
+   "description": "Red comets on long gold trails streak out into a spiky heart, then the heart sinks and its trails bend down into weeping streaks that glitter and burn out. Seamless loop.",
+   "seconds": 1.4,
+   "oneShot": false,
+   "group": "Sky shells",
+   "media": {
+    "default": {
+     "src": "/store-media/fireworks/fireworks-heart-shell.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Crossette",
+   "description": "Five gold comets shoot out and each one splits into a cross of four teal sparks with a pop. Seamless loop.",
+   "seconds": 1.6,
+   "oneShot": false,
+   "group": "Sky shells",
+   "media": {
+    "default": {
+     "src": "/store-media/fireworks/fireworks-crossette.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Palm Burst",
+   "description": "A thick gold trunk climbs, then heavy fronds arc out and droop like palm leaves, crackling at the tips. Seamless loop.",
+   "seconds": 1.6,
+   "oneShot": false,
+   "group": "Sky shells",
+   "media": {
+    "default": {
+     "src": "/store-media/fireworks/fireworks-palm-burst.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Strobe Glitter",
+   "description": "Two strobe shells, violet and cyan, open in turn into rings of comets that hang, blink on and off out of step and flash with big four-point glints. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "More shells",
+   "media": {
+    "default": {
+     "src": "/store-media/fireworks/fireworks-strobe-glitter.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Spider Burst",
+   "description": "Forty thin straight legs shoot out almost instantly, hang and burn out from the centre while their tips crackle. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "More shells",
+   "media": {
+    "default": {
+     "src": "/store-media/fireworks/fireworks-spider-burst.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Fish Swimmers",
+   "description": "Green and gold sparks wriggle away from the burst on wavy paths like little fish, then fade. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "More shells",
+   "media": {
+    "default": {
+     "src": "/store-media/fireworks/fireworks-fish-swimmers.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Brocade Crackle",
+   "description": "Gold trails spread and sag, then every tip bursts into a crackle of tiny coloured flashes. Seamless loop.",
+   "seconds": 1.5,
+   "oneShot": false,
+   "group": "More shells",
+   "media": {
+    "default": {
+     "src": "/store-media/fireworks/fireworks-brocade-crackle.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Finale Cluster",
+   "description": "Grand finale: six small shells of different kinds pop across the frame in quick succession, so several are always open. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "More shells",
+   "media": {
+    "default": {
+     "src": "/store-media/fireworks/fireworks-finale-cluster.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Colour-Change Dahlia",
+   "description": "Fat petals shoot out round a cyan pistil and change colour as they burn, from magenta through orange to gold. Seamless loop.",
+   "seconds": 1.5,
+   "oneShot": false,
+   "group": "More shells",
+   "media": {
+    "default": {
+     "src": "/store-media/fireworks/fireworks-color-change-dahlia.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Sparkler Light Trail",
+   "description": "A sparkler tip waved in a figure of eight draws a tapering trail of light and throws out little sparks. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Accents",
+   "media": {
+    "default": {
+     "src": "/store-media/fireworks/fireworks-sparkler-loop.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Roman Candle",
+   "description": "A striped tube fires four coloured balls in turn, recoiling with a squash; each ball climbs, slows and pops. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Ground fireworks",
+   "media": {
+    "default": {
+     "src": "/store-media/fireworks/fireworks-roman-candle.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Fountain",
+   "description": "A striped cone fountain on the ground sprays a steady arc of gold sparks that rise, spill over and fall. Seamless loop.",
+   "seconds": 1.2,
+   "oneShot": false,
+   "group": "Ground fireworks",
+   "media": {
+    "default": {
+     "src": "/store-media/fireworks/fireworks-fountain.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Catherine Wheel",
+   "description": "A pinwheel firework spins on its post while two jets spit sparks that fly off and fall. Seamless loop.",
+   "seconds": 0.67,
+   "oneShot": false,
+   "group": "Ground fireworks",
+   "media": {
+    "default": {
+     "src": "/store-media/fireworks/fireworks-catherine-wheel.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Spark Waterfall",
+   "description": "A curtain firework: a fuse across the top pours a steady curtain of gold sparks that fall and fade. Full-frame overlay loop.",
+   "seconds": 1.0,
+   "oneShot": false,
+   "group": "Ground fireworks",
+   "media": {
+    "default": {
+     "src": "/store-media/fireworks/fireworks-spark-waterfall.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Spiral Climber",
+   "description": "Two whistling spinners corkscrew up on spiral trails in turn and pop into small rings. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Ground fireworks",
+   "media": {
+    "default": {
+     "src": "/store-media/fireworks/fireworks-spiral-climber.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Comic Explosion",
+   "description": "A jagged comic-book explosion bangs open with overshoot, boils like hand-drawn frames, throws out lines and debris, and shrinks away. Seamless loop.",
+   "seconds": 1.67,
+   "oneShot": false,
+   "group": "Accents",
+   "media": {
+    "default": {
+     "src": "/store-media/fireworks/fireworks-comic-pow.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Light-Ray Burst",
+   "description": "A sunburst of tapered rays turns slowly round a bright core; once a second the core pumps, the rays kick outward and two rings of light radiate. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Accents",
+   "media": {
+    "default": {
+     "src": "/store-media/fireworks/fireworks-light-ray-burst.mp4",
+     "bg": "#141933"
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "value": "20",
+   "label": "animations"
+  },
+  {
+   "value": "3",
+   "label": "files each: JSON, dotLottie, PNG"
+  },
+  {
+   "value": "60",
+   "label": "fps, 400 × 400, transparent"
+  },
+  {
+   "value": "1.2",
+   "label": "MB download in all"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I play the files on a website?",
+   "a": "Load lottie-web or a dotLottie player and point it at the .json or .lottie file."
+  },
+  {
+   "q": "Can I change the colours?",
+   "a": "Yes. The files are vector shapes only, so any Lottie editor can recolour them."
+  },
+  {
+   "q": "Can I use them in client work?",
+   "a": "Yes, in your own and your clients' projects. You may not resell or share the files themselves."
+  }
+ ],
+ "hero": "/store-media/fireworks/hero.mp4",
+ "heroLarge": "/store-media/fireworks/hero.mp4",
+ "card": "/store-media/fireworks/card.mp4"
+}
