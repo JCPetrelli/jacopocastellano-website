@@ -25,7 +25,8 @@ const d = (lottie ?? model)!;
 const unit = lottie ? `${lottie.count} Lottie animations` : model!.count === 1 ? '3D model' : `${model!.count} 3D models`;
 const lead = lottie ? lottie.intro[0] ?? '' : model!.about;
 const more = lottie ? lottie.intro.slice(1) : [];
-const description = (lottie?.summary || p.card).slice(0, 300);
+const description = (p.seo?.description || lottie?.summary || p.card).slice(0, 300);
+const pageTitle = p.seo?.title || `${p.title}: ${unit}`;
 const pack = model && model.count < model.packCount ? products.find((x) => x.slug === 'orchestra-instruments') : undefined;
 
 const productSchema = {
@@ -38,7 +39,7 @@ const productSchema = {
   offers: { '@type': 'Offer', price: String(p.price), priceCurrency: 'EUR', availability: 'https://schema.org/InStock', url: p.gumroadUrl },
 };
 ---
-<SiteLayout title={`${p.title}: ${unit}`} description={description} image={p.image}
+<SiteLayout title={pageTitle} description={description} image={p.image}
   breadcrumbs={[{ name: 'Store', url: '/store/' }, { name: p.title, url: '' }]}>
   <script slot="head" type="application/ld+json" set:html={JSON.stringify(productSchema)} />
   <script slot="head" is:inline src="https://gumroad.com/js/gumroad.js" defer></script>

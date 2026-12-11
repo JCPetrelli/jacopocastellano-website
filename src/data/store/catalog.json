@@ -467,6 +467,10 @@
       "source": {
         "type": "orchestra",
         "product": "full"
+      },
+      "seo": {
+        "title": "Orchestra 3D Models: 36 Instruments (GLB, FBX, USDZ)",
+        "description": "36 orchestra 3D models at real size: strings, woodwinds, brass, percussion, harp and keyboards, in GLB, FBX, OBJ, USDZ and Blender, with 3 detail levels."
       }
     },
     {

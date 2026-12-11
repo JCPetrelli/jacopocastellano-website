@@ -24,6 +24,8 @@ export type ExternalData = { type: 'external' };
 export type Entry = {
   slug: string; title: string; shelf: string; price: number; gumroad: string; card: string; image: string;
   source: { type: string };
+  // Optional search-result wording for the product page (<title> without the site name, meta description).
+  seo?: { title?: string; description?: string };
 };
 export type Product = Entry & {
   shelfTitle: string; gumroadUrl: string; href: string; external: boolean; kind: string;
