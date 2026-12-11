@@ -7,7 +7,7 @@
   "Three detail levels: full, about 45 % and about 18 % of the triangles.",
   "A PDF catalogue with every instrument's size, counts and parts."
  ],
- "animate": "Each instrument is split into named parts under one parent. Nothing is rigged, so you animate them your way.",
+ "animate": "Each instrument is split into named parts under one parent. On Violin, Viola, Cello and Double Bass the parts that move have their origin on the hinge or slide line. Nothing is rigged, so you animate them your way.",
  "notes": [
   "The models are stylised, not engineering copies.",
   "Image textures are used on the violin, viola, cello and double bass.",
@@ -21,28 +21,28 @@
   {
    "title": "Violin",
    "family": "Strings",
-   "moving": false,
+   "moving": true,
    "video": "/store-media/orchestra/violin.mp4",
    "large": "/store-media/orchestra/large/violin.mp4"
   },
   {
    "title": "Viola",
    "family": "Strings",
-   "moving": false,
+   "moving": true,
    "video": "/store-media/orchestra/viola.mp4",
    "large": "/store-media/orchestra/large/viola.mp4"
   },
   {
    "title": "Cello",
    "family": "Strings",
-   "moving": false,
+   "moving": true,
    "video": "/store-media/orchestra/cello.mp4",
    "large": "/store-media/orchestra/large/cello.mp4"
   },
   {
    "title": "Double Bass",
    "family": "Strings",
-   "moving": false,
+   "moving": true,
    "video": "/store-media/orchestra/double_bass.mp4",
    "large": "/store-media/orchestra/large/double_bass.mp4"
   }
@@ -105,7 +105,7 @@
  "hero": "/store-media/orchestra/hero-violin.mp4",
  "heroLarge": "/store-media/orchestra/hero-violin.mp4",
  "card": "/store-media/orchestra/card-violin.mp4",
- "version": "2.0",
+ "version": "2.1",
  "packCount": 36,
  "packPrice": 29
 }

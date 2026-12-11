@@ -29,28 +29,28 @@
   {
    "title": "Violin",
    "family": "Strings",
-   "moving": false,
+   "moving": true,
    "video": "/store-media/orchestra/violin.mp4",
    "large": "/store-media/orchestra/large/violin.mp4"
   },
   {
    "title": "Viola",
    "family": "Strings",
-   "moving": false,
+   "moving": true,
    "video": "/store-media/orchestra/viola.mp4",
    "large": "/store-media/orchestra/large/viola.mp4"
   },
   {
    "title": "Cello",
    "family": "Strings",
-   "moving": false,
+   "moving": true,
    "video": "/store-media/orchestra/cello.mp4",
    "large": "/store-media/orchestra/large/cello.mp4"
   },
   {
    "title": "Double Bass",
    "family": "Strings",
-   "moving": false,
+   "moving": true,
    "video": "/store-media/orchestra/double_bass.mp4",
    "large": "/store-media/orchestra/large/double_bass.mp4"
   },
@@ -341,7 +341,7 @@
  "hero": "/store-media/orchestra/hero-promo.mp4",
  "heroLarge": "/store-media/orchestra/hero-promo.mp4",
  "card": "/store-media/orchestra/card-grand_piano.mp4",
- "version": "2.0",
+ "version": "2.1",
  "packCount": 36,
  "packPrice": 29
 }
