@@ -45,14 +45,18 @@
 - [Navigation Arrows (Lottie animation pack, €14)](https://jacopocastellano.com/store/navigation-arrows/): Arrows for scroll hints, next and back, refresh and more.
 - [Creator Countdown & CTA (Lottie animation pack, €9)](https://jacopocastellano.com/store/creator-cta/): Countdowns and subscribe buttons for videos and streams.
 - [Cute Spooky Halloween Loaders (Lottie animation pack, €7)](https://jacopocastellano.com/store/halloween/): Cute Halloween loaders for the spooky season.
-- [Orchestra Instruments (3D model pack, €29)](https://jacopocastellano.com/store/orchestra-instruments/): The full orchestra as 3D models at real size, ready for any 3D app.
-- [Keyboards (3D model pack, €19)](https://jacopocastellano.com/store/keyboards/): Grand piano, harpsichord, fortepiano and celesta as 3D models.
-- [Bowed Strings (3D model pack, €12)](https://jacopocastellano.com/store/bowed-strings/): Violin, viola, cello and double bass with bows, as 3D models.
-- [Concert Grand Piano (3D model, €12)](https://jacopocastellano.com/store/grand-piano/): A detailed concert grand with bench and moving lid and pedals.
-- [Two-Manual Harpsichord (3D model, €9)](https://jacopocastellano.com/store/harpsichord/): A baroque two-manual harpsichord with a lid that opens.
-- [Fortepiano (about 1830) (3D model, €9)](https://jacopocastellano.com/store/fortepiano/): A mahogany fortepiano of about 1830.
-- [Concert Harp (3D model, €7)](https://jacopocastellano.com/store/concert-harp/): A gilt pedal harp with moving pedals.
-- [Hurdy-Gurdy (3D model, €7)](https://jacopocastellano.com/store/hurdy-gurdy/): A hurdy-gurdy with a wheel that turns.
+- [Orchestra Instruments (3D model pack, €29)](https://jacopocastellano.com/store/orchestra-instruments/): 36 orchestral instruments as 3D models at real size, from the violin to the tubular bells, in GLB, FBX, OBJ, USDZ and Blender.
+- [Keyboards (3D model pack, €19)](https://jacopocastellano.com/store/keyboards/): Concert grand, two-manual harpsichord, fortepiano of about 1830 and celesta: four keyboards as 3D models, three of them from museum instruments.
+- [Bowed Strings (3D model pack, €12)](https://jacopocastellano.com/store/bowed-strings/): Violin, viola, cello and double bass with their bows, every string, peg and tuner a separate object, ready to animate.
+- [Woodwinds (3D model pack, €12)](https://jacopocastellano.com/store/woodwinds/): Piccolo, flute, oboe, cor anglais, clarinet, bass clarinet, bassoon and contrabassoon as 3D models, with keywork, reeds and mouthpieces.
+- [Brass (3D model pack, €10)](https://jacopocastellano.com/store/brass/): French horn, trumpet, tenor and bass trombone and tuba as 3D models; the pistons, slides and valve levers move.
+- [Percussion (3D model pack, €14)](https://jacopocastellano.com/store/percussion/): Twelve percussion instruments as 3D models, from timpani and bass drum to marimba, vibraphone and tubular bells.
+- [Concert Grand Piano (3D model, €12)](https://jacopocastellano.com/store/grand-piano/): A concert grand with its bench, 88 keys and hammers, and a lid, fallboard, music desk and pedals that move.
+- [Two-Manual Harpsichord (3D model, €9)](https://jacopocastellano.com/store/harpsichord/): A German two-manual harpsichord after a museum reconstruction, 61 notes on each manual, with a lid that opens.
+- [Fortepiano (about 1830) (3D model, €9)](https://jacopocastellano.com/store/fortepiano/): A mahogany grand fortepiano of about 1830, modelled from a museum instrument: 78 keys, wooden frame and a pedal lyre.
+- [Concert Harp (3D model, €7)](https://jacopocastellano.com/store/concert-harp/): A gilt pedal harp with coloured C and F strings and seven pedals that move.
+- [Hurdy-Gurdy (3D model, €7)](https://jacopocastellano.com/store/hurdy-gurdy/): A lute-backed hurdy-gurdy modelled from a museum instrument, with a wheel that turns.
+- [Folk Strings (3D model pack, €9)](https://jacopocastellano.com/store/folk-strings/): A bowl-backed mandolin and a lute-backed hurdy-gurdy as 3D models, for folk, medieval and fantasy scenes.
 - [Lottie Floating Loaders (Dark Mode) (Lottie animation pack, €9.99)](https://jacopocastellano.gumroad.com/l/lottie-floating-loaders-animation-pack): Lightweight floating loaders for websites and apps.
 
 ## Blog
