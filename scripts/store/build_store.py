@@ -110,7 +110,9 @@ def build_orchestra(p: dict) -> dict:
         large = _url('orchestra', 'large', it['name'] + '.mp4')
         jobs.append(POOL.submit(media.clip, it['turntable'], _disk(url), 'turntable'))
         jobs.append(POOL.submit(media.clip, it['turntable'], _disk(large), 'turntable_large'))
-        items.append(dict(title=it['title'], family=it['family'], moving=it['moving'] > 0, video=url, large=large))
+        items.append(dict(title=it['title'], family=it['family'], moving=it['moving'] > 0, video=url, large=large,
+                          size=' × '.join(str(v) for v in it['size_mm']), tris=[it['triangles'][k] for k in ('lod0', 'lod1', 'lod2')],
+                          parts=it['parts']))
     pics = []
     for x in src['extras']:
         name = os.path.basename(x)
@@ -136,12 +138,14 @@ def build_orchestra(p: dict) -> dict:
              {'value': '3', 'label': 'detail levels' + ('' if one else ' each')},
              {'value': '1:1', 'label': 'real size, in metres' if one else 'real sizes, in metres'}]
     faq = [{'q': 'Which programs open the files?', 'a': 'Any 3D program that reads GLB, FBX, OBJ or USDZ, and Blender for the .blend file. USDZ also opens in Quick Look on a Mac, iPhone or iPad.'},
-           {'q': 'Are the models rigged?', 'a': 'No. Each instrument is split into named parts, so you can animate the parts you need.'},
+           {'q': 'Are the models rigged?', 'a': 'There is no armature. Each instrument is split into named parts, and the parts that move have their pivot on the hinge, slide or axis, so you can animate them or attach them to your own rig.'},
+           {'q': 'Can I retexture them?', 'a': next(v for k, v in src['tech'] if k == 'UV maps')},
+           {'q': 'Which game engines?', 'a': f'The files were opened in {orchestra_source._join(orchestra_source.TESTED)}. GLB and FBX are standard, so other engines read them too, but only those are tested.'},
            {'q': 'Can I use them in commercial work?', 'a': 'Yes, in any number of your own projects, personal or commercial. You may not resell or share the model files themselves.'}]
     if p['source']['product'] != 'full':
         faq.append({'q': 'Is there a bigger pack?', 'a': f'Yes: Orchestra Instruments has all {src["packCount"]} instruments of the symphony orchestra for €{src["packPrice"]}.'})
     return dict(type='orchestra', about=src['about'], formats=src['formats'], animate=src['animate'], notes=src['notes'],
-                licence=src['licence'], families=src['families'], items=items, pictures=pics, count=src['count'],
+                licence=src['licence'], families=src['families'], tech=src['tech'], items=items, pictures=pics, count=src['count'],
                 facts=facts, faq=faq, hero=hero, heroLarge=hero, card=card, version=src['version'],
                 packCount=src['packCount'], packPrice=src['packPrice'])
 

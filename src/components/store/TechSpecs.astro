@@ -1,0 +1,34 @@
+---
+// The facts a 3D buyer checks before paying: per-instrument size, triangles and parts, then the
+// pack-wide specs. All values come from the orchestra repo's manifest (scripts/store/orchestra_source.py).
+import type { OrchestraData } from '../../data/store';
+interface Props { d: OrchestraData; }
+const { d } = Astro.props;
+const n = (x: number) => x.toLocaleString('en-US');
+---
+<section class="ts">
+  <div class="wrap">
+    <span class="label">Technical details</span>
+    <dl class="ts-list">
+      {d.tech.map(([k, v]) => <><dt>{k}</dt><dd>{v}</dd></>)}
+    </dl>
+    <div class="ts-scroll">
+      <table class="ts-table">
+        <thead><tr><th>Instrument</th><th>Size (mm)</th><th>Triangles: full</th><th>45 %</th><th>18 %</th><th>Parts</th></tr></thead>
+        <tbody>
+          {d.items.map((it) => <tr><td>{it.title}</td><td>{it.size}</td><td>{n(it.tris[0])}</td><td>{n(it.tris[1])}</td><td>{n(it.tris[2])}</td><td>{it.parts}</td></tr>)}
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+<style>
+  .ts-list { display: grid; grid-template-columns: minmax(8rem, 12rem) minmax(0, 1fr); gap: .55rem 1.5rem; margin: 1rem 0 2rem; }
+  .ts-list dt { font-weight: 600; }
+  .ts-list dd { margin: 0; max-width: 70ch; }
+  .ts-scroll { overflow-x: auto; }
+  .ts-table { border-collapse: collapse; width: 100%; font-size: .95rem; font-variant-numeric: tabular-nums; }
+  .ts-table th, .ts-table td { text-align: left; padding: .5rem 1rem .5rem 0; border-bottom: 1px solid currentColor; border-bottom-color: color-mix(in srgb, currentColor 18%, transparent); white-space: nowrap; }
+  .ts-table th { font-weight: 600; }
+  @media (max-width: 640px) { .ts-list { grid-template-columns: minmax(0, 1fr); gap: .15rem; } .ts-list dd { margin-bottom: .7rem; } }
+</style>

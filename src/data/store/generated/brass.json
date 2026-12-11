@@ -1,0 +1,182 @@
+{
+ "type": "orchestra",
+ "about": "The brass section of the orchestra: French horn, trumpet, tenor and bass trombone and tuba, with mouthpieces and valves; the trumpet's three pistons, both trombone slides and the bass trombone's valve levers move.",
+ "formats": [
+  "GLB, FBX, OBJ and USDZ for every instrument, plus the Blender file.",
+  "USDZ opens in Quick Look on a Mac, iPhone or iPad: put the instrument in your room at real size.",
+  "Three detail levels: full, about 45 % and about 18 % of the triangles.",
+  "A PDF catalogue with every instrument's size, counts and parts."
+ ],
+ "animate": "Each instrument is split into named parts under one root. On Trumpet, Trombone and Bass Trombone the parts that move have their pivot on the hinge, slide or axis. There is no armature, so the parts fit any rig or animation of your own.",
+ "notes": [
+  "The models are stylised, not engineering copies.",
+  "Every part uses plain materials, no image textures.",
+  "The lower detail levels are made automatically.",
+  "Every file was re-imported and checked in Blender. GLB and FBX import into Godot 4.7 at real size, Y-up, with every part, UV map and texture. GLB and FBX import into Unreal Engine 5.5 at real size, with every part and texture. FBX and OBJ open in TouchDesigner at real size.",
+  "No real maker's name or logo appears anywhere."
+ ],
+ "licence": "Use the models in any number of your own projects, personal or commercial. You may not resell or share the model files themselves. Personal licence: one person. Studio licence, chosen at checkout: up to 10 people in one studio, school or company. The full text is in the download.",
+ "families": [],
+ "tech": [
+  [
+   "Units and axes",
+   "Metres, at real size. GLB and USDZ are Y-up; FBX and OBJ are written Y-up, −Z forward."
+  ],
+  [
+   "Hierarchy",
+   "One root empty per instrument, every part a named mesh under it (Violin_bridge, Violin_peg_A …)."
+  ],
+  [
+   "UV maps",
+   "Every part has one. Wood parts keep a tiling map for the grain; every other part has an automatic, non-overlapping unwrap in 0–1, ready to bake or paint."
+  ],
+  [
+   "Textures",
+   "None: every part uses plain material values."
+  ],
+  [
+   "Materials",
+   "glTF metallic-roughness (Principled BSDF in Blender), named after what they are: ebony, brass, mahogany, felt …"
+  ],
+  [
+   "Detail levels",
+   "Full detail in every format; GLB also at about 45 % and 18 % of the triangles (Blender Decimate)."
+  ],
+  [
+   "Opened in",
+   "Blender, Godot 4.7, Unreal Engine 5.5 and TouchDesigner"
+  ],
+  [
+   "Download",
+   "One ZIP, 10.3 MB"
+  ],
+  [
+   "Version",
+   "2.2. Updates are free for everyone who bought."
+  ]
+ ],
+ "items": [
+  {
+   "title": "French Horn",
+   "family": "Brass",
+   "moving": false,
+   "video": "/store-media/orchestra/french_horn.mp4",
+   "large": "/store-media/orchestra/large/french_horn.mp4",
+   "size": "611 × 311 × 516",
+   "tris": [
+    23630,
+    10628,
+    4237
+   ],
+   "parts": 9
+  },
+  {
+   "title": "Trumpet",
+   "family": "Brass",
+   "moving": true,
+   "video": "/store-media/orchestra/trumpet.mp4",
+   "large": "/store-media/orchestra/large/trumpet.mp4",
+   "size": "531 × 128 × 188",
+   "tris": [
+    15100,
+    6787,
+    2708
+   ],
+   "parts": 17
+  },
+  {
+   "title": "Trombone",
+   "family": "Brass",
+   "moving": true,
+   "video": "/store-media/orchestra/trombone.mp4",
+   "large": "/store-media/orchestra/large/trombone.mp4",
+   "size": "1234 × 222 × 385",
+   "tris": [
+    10576,
+    4753,
+    1895
+   ],
+   "parts": 10
+  },
+  {
+   "title": "Bass Trombone",
+   "family": "Brass",
+   "moving": true,
+   "video": "/store-media/orchestra/bass_trombone.mp4",
+   "large": "/store-media/orchestra/large/bass_trombone.mp4",
+   "size": "1234 × 247 × 399",
+   "tris": [
+    15664,
+    7040,
+    2802
+   ],
+   "parts": 14
+  },
+  {
+   "title": "Tuba",
+   "family": "Brass",
+   "moving": false,
+   "video": "/store-media/orchestra/tuba.mp4",
+   "large": "/store-media/orchestra/large/tuba.mp4",
+   "size": "814 × 525 × 992",
+   "tris": [
+    22100,
+    9940,
+    3972
+   ],
+   "parts": 8
+  }
+ ],
+ "pictures": [],
+ "count": 5,
+ "facts": [
+  {
+   "value": "5",
+   "label": "instruments"
+  },
+  {
+   "value": "5",
+   "label": "formats: GLB, FBX, OBJ, USDZ, Blender"
+  },
+  {
+   "value": "3",
+   "label": "detail levels each"
+  },
+  {
+   "value": "1:1",
+   "label": "real sizes, in metres"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Which programs open the files?",
+   "a": "Any 3D program that reads GLB, FBX, OBJ or USDZ, and Blender for the .blend file. USDZ also opens in Quick Look on a Mac, iPhone or iPad."
+  },
+  {
+   "q": "Are the models rigged?",
+   "a": "There is no armature. Each instrument is split into named parts, and the parts that move have their pivot on the hinge, slide or axis, so you can animate them or attach them to your own rig."
+  },
+  {
+   "q": "Can I retexture them?",
+   "a": "Every part has one. Wood parts keep a tiling map for the grain; every other part has an automatic, non-overlapping unwrap in 0–1, ready to bake or paint."
+  },
+  {
+   "q": "Which game engines?",
+   "a": "The files were opened in Blender, Godot 4.7, Unreal Engine 5.5 and TouchDesigner. GLB and FBX are standard, so other engines read them too, but only those are tested."
+  },
+  {
+   "q": "Can I use them in commercial work?",
+   "a": "Yes, in any number of your own projects, personal or commercial. You may not resell or share the model files themselves."
+  },
+  {
+   "q": "Is there a bigger pack?",
+   "a": "Yes: Orchestra Instruments has all 36 instruments of the symphony orchestra for €29."
+  }
+ ],
+ "hero": "/store-media/orchestra/hero-french_horn.mp4",
+ "heroLarge": "/store-media/orchestra/hero-french_horn.mp4",
+ "card": "/store-media/orchestra/card-french_horn.mp4",
+ "version": "2.2",
+ "packCount": 36,
+ "packPrice": 29
+}

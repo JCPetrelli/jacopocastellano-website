@@ -462,7 +462,7 @@
       "shelf": "3d",
       "price": 29,
       "gumroad": "orchestra-instruments",
-      "card": "The full orchestra as 3D models at real size, ready for any 3D app.",
+      "card": "36 orchestral instruments as 3D models at real size, from the violin to the tubular bells, in GLB, FBX, OBJ, USDZ and Blender.",
       "image": "/images/portfolio/orchestra_instruments/all_instruments.jpg",
       "source": {
         "type": "orchestra",
@@ -479,7 +479,7 @@
       "shelf": "3d",
       "price": 19,
       "gumroad": "keyboards",
-      "card": "Grand piano, harpsichord, fortepiano and celesta as 3D models.",
+      "card": "Concert grand, two-manual harpsichord, fortepiano of about 1830 and celesta: four keyboards as 3D models, three of them from museum instruments.",
       "image": "/images/store/orchestra_keyboards.jpg",
       "source": {
         "type": "orchestra",
@@ -492,11 +492,50 @@
       "shelf": "3d",
       "price": 12,
       "gumroad": "bowed-strings",
-      "card": "Violin, viola, cello and double bass with bows, as 3D models.",
+      "card": "Violin, viola, cello and double bass with their bows, every string, peg and tuner a separate object, ready to animate.",
       "image": "/images/store/orchestra_bowed_strings.jpg",
       "source": {
         "type": "orchestra",
         "product": "Bowed_Strings"
+      }
+    },
+    {
+      "slug": "woodwinds",
+      "title": "Woodwinds",
+      "shelf": "3d",
+      "price": 12,
+      "gumroad": "woodwinds",
+      "card": "Piccolo, flute, oboe, cor anglais, clarinet, bass clarinet, bassoon and contrabassoon as 3D models, with keywork, reeds and mouthpieces.",
+      "image": "/images/store/orchestra_woodwinds.jpg",
+      "source": {
+        "type": "orchestra",
+        "product": "Woodwinds"
+      }
+    },
+    {
+      "slug": "brass",
+      "title": "Brass",
+      "shelf": "3d",
+      "price": 10,
+      "gumroad": "brass",
+      "card": "French horn, trumpet, tenor and bass trombone and tuba as 3D models; the pistons, slides and valve levers move.",
+      "image": "/images/store/orchestra_brass.jpg",
+      "source": {
+        "type": "orchestra",
+        "product": "Brass"
+      }
+    },
+    {
+      "slug": "percussion",
+      "title": "Percussion",
+      "shelf": "3d",
+      "price": 14,
+      "gumroad": "percussion",
+      "card": "Twelve percussion instruments as 3D models, from timpani and bass drum to marimba, vibraphone and tubular bells.",
+      "image": "/images/store/orchestra_percussion.jpg",
+      "source": {
+        "type": "orchestra",
+        "product": "Percussion"
       }
     },
     {
@@ -505,7 +544,7 @@
       "shelf": "3d",
       "price": 12,
       "gumroad": "grand-piano",
-      "card": "A detailed concert grand with bench and moving lid and pedals.",
+      "card": "A concert grand with its bench, 88 keys and hammers, and a lid, fallboard, music desk and pedals that move.",
       "image": "/images/store/orchestra_grand_piano.jpg",
       "source": {
         "type": "orchestra",
@@ -518,7 +557,7 @@
       "shelf": "3d",
       "price": 9,
       "gumroad": "harpsichord",
-      "card": "A baroque two-manual harpsichord with a lid that opens.",
+      "card": "A German two-manual harpsichord after a museum reconstruction, 61 notes on each manual, with a lid that opens.",
       "image": "/images/store/orchestra_harpsichord.jpg",
       "source": {
         "type": "orchestra",
@@ -531,7 +570,7 @@
       "shelf": "3d",
       "price": 9,
       "gumroad": "fortepiano",
-      "card": "A mahogany fortepiano of about 1830.",
+      "card": "A mahogany grand fortepiano of about 1830, modelled from a museum instrument: 78 keys, wooden frame and a pedal lyre.",
       "image": "/images/store/orchestra_fortepiano.jpg",
       "source": {
         "type": "orchestra",
@@ -544,7 +583,7 @@
       "shelf": "3d",
       "price": 7,
       "gumroad": "concert-harp",
-      "card": "A gilt pedal harp with moving pedals.",
+      "card": "A gilt pedal harp with coloured C and F strings and seven pedals that move.",
       "image": "/images/store/orchestra_concert_harp.jpg",
       "source": {
         "type": "orchestra",
@@ -557,11 +596,24 @@
       "shelf": "3d",
       "price": 7,
       "gumroad": "hurdy-gurdy",
-      "card": "A hurdy-gurdy with a wheel that turns.",
+      "card": "A lute-backed hurdy-gurdy modelled from a museum instrument, with a wheel that turns.",
       "image": "/images/store/orchestra_hurdy_gurdy.jpg",
       "source": {
         "type": "orchestra",
         "product": "Hurdy_Gurdy"
+      }
+    },
+    {
+      "slug": "folk-strings",
+      "title": "Folk Strings",
+      "shelf": "3d",
+      "price": 9,
+      "gumroad": "folk-strings",
+      "card": "A bowl-backed mandolin and a lute-backed hurdy-gurdy as 3D models, for folk, medieval and fantasy scenes.",
+      "image": "/images/store/orchestra_folk_strings.jpg",
+      "source": {
+        "type": "orchestra",
+        "product": "Folk_Strings"
       }
     },
     {

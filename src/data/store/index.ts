@@ -14,10 +14,10 @@ export type LottieData = {
 };
 export type OrchestraData = {
   type: 'orchestra'; about: string; formats: string[]; animate: string; notes: string[]; licence: string;
-  families: string[]; pictures: { src: string; large: string }[]; count: number; facts: Fact[]; faq: Faq[];
+  families: string[]; tech: [string, string][]; pictures: { src: string; large: string }[]; count: number; facts: Fact[]; faq: Faq[];
   hero: string; heroLarge: string; card: string;
   version: string; packCount: number; packPrice: number;
-  items: { title: string; family: string; moving: boolean; video: string; large: string }[];
+  items: { title: string; family: string; moving: boolean; video: string; large: string; size: string; tris: number[]; parts: number }[];
 };
 export type ExternalData = { type: 'external' };
 

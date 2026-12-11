@@ -7,23 +7,68 @@
   "Three detail levels: full, about 45 % and about 18 % of the triangles.",
   "A PDF catalogue with the instrument's size, counts and parts."
  ],
- "animate": "Each instrument is split into named parts under one parent. On Harpsichord the parts that move have their origin on the hinge or slide line. Nothing is rigged, so you animate them your way.",
+ "animate": "Each instrument is split into named parts under one root. On Harpsichord the parts that move have their pivot on the hinge, slide or axis. There is no armature, so the parts fit any rig or animation of your own.",
  "notes": [
   "The models are stylised, not engineering copies.",
   "Image textures are used on the harpsichord.",
   "The lower detail levels are made automatically.",
-  "Every file was re-imported and checked in Blender, and the FBX and OBJ files were opened in TouchDesigner at real size.",
+  "Every file was re-imported and checked in Blender. GLB and FBX import into Godot 4.7 at real size, Y-up, with every part, UV map and texture. GLB and FBX import into Unreal Engine 5.5 at real size, with every part and texture. FBX and OBJ open in TouchDesigner at real size.",
   "No real maker's name or logo appears anywhere."
  ],
- "licence": "Use the models in any number of your own projects, personal or commercial. You may not resell or share the model files themselves. One purchase per person. The full text is in the download.",
+ "licence": "Use the models in any number of your own projects, personal or commercial. You may not resell or share the model files themselves. Personal licence: one person. Studio licence, chosen at checkout: up to 10 people in one studio, school or company. The full text is in the download.",
  "families": [],
+ "tech": [
+  [
+   "Units and axes",
+   "Metres, at real size. GLB and USDZ are Y-up; FBX and OBJ are written Y-up, −Z forward."
+  ],
+  [
+   "Hierarchy",
+   "One root empty per instrument, every part a named mesh under it (Violin_bridge, Violin_peg_A …)."
+  ],
+  [
+   "UV maps",
+   "Every part has one. Wood parts keep a tiling map for the grain; every other part has an automatic, non-overlapping unwrap in 0–1, ready to bake or paint."
+  ],
+  [
+   "Textures",
+   "4 wood-grain images, 1024 × 1024 PNG, base colour only. No normal or roughness maps: shine and roughness are material values."
+  ],
+  [
+   "Materials",
+   "glTF metallic-roughness (Principled BSDF in Blender), named after what they are: ebony, brass, mahogany, felt …"
+  ],
+  [
+   "Detail levels",
+   "Full detail in every format; GLB also at about 45 % and 18 % of the triangles (Blender Decimate)."
+  ],
+  [
+   "Opened in",
+   "Blender, Godot 4.7, Unreal Engine 5.5 and TouchDesigner"
+  ],
+  [
+   "Download",
+   "One ZIP, 17.7 MB"
+  ],
+  [
+   "Version",
+   "2.2. Updates are free for everyone who bought."
+  ]
+ ],
  "items": [
   {
    "title": "Harpsichord",
    "family": "Keyboards",
    "moving": true,
    "video": "/store-media/orchestra/harpsichord.mp4",
-   "large": "/store-media/orchestra/large/harpsichord.mp4"
+   "large": "/store-media/orchestra/large/harpsichord.mp4",
+   "size": "978 × 2436 × 1643",
+   "tris": [
+    82026,
+    36174,
+    16221
+   ],
+   "parts": 45
   }
  ],
  "pictures": [
@@ -70,7 +115,15 @@
   },
   {
    "q": "Are the models rigged?",
-   "a": "No. Each instrument is split into named parts, so you can animate the parts you need."
+   "a": "There is no armature. Each instrument is split into named parts, and the parts that move have their pivot on the hinge, slide or axis, so you can animate them or attach them to your own rig."
+  },
+  {
+   "q": "Can I retexture them?",
+   "a": "Every part has one. Wood parts keep a tiling map for the grain; every other part has an automatic, non-overlapping unwrap in 0–1, ready to bake or paint."
+  },
+  {
+   "q": "Which game engines?",
+   "a": "The files were opened in Blender, Godot 4.7, Unreal Engine 5.5 and TouchDesigner. GLB and FBX are standard, so other engines read them too, but only those are tested."
   },
   {
    "q": "Can I use them in commercial work?",
@@ -84,7 +137,7 @@
  "hero": "/store-media/orchestra/hero-harpsichord.mp4",
  "heroLarge": "/store-media/orchestra/hero-harpsichord.mp4",
  "card": "/store-media/orchestra/card-harpsichord.mp4",
- "version": "2.0",
+ "version": "2.2",
  "packCount": 36,
  "packPrice": 29
 }

@@ -1,0 +1,153 @@
+{
+ "type": "orchestra",
+ "about": "Two folk string instruments: a bowl-backed mandolin and a lute-backed hurdy-gurdy (vielle à roue) with its key box, wheel and crank. Fits medieval, Renaissance, folk and fantasy scenes.",
+ "formats": [
+  "GLB, FBX, OBJ and USDZ for every instrument, plus the Blender file.",
+  "USDZ opens in Quick Look on a Mac, iPhone or iPad: put the instrument in your room at real size.",
+  "Three detail levels: full, about 45 % and about 18 % of the triangles.",
+  "A PDF catalogue with every instrument's size, counts and parts."
+ ],
+ "animate": "Each instrument is split into named parts under one root. On Hurdy-gurdy the parts that move have their pivot on the hinge, slide or axis. There is no armature, so the parts fit any rig or animation of your own.",
+ "notes": [
+  "The models are stylised, not engineering copies.",
+  "Image textures are used on the mandolin and hurdy-gurdy.",
+  "The lower detail levels are made automatically.",
+  "Every file was re-imported and checked in Blender. GLB and FBX import into Godot 4.7 at real size, Y-up, with every part, UV map and texture. GLB and FBX import into Unreal Engine 5.5 at real size, with every part and texture. FBX and OBJ open in TouchDesigner at real size.",
+  "No real maker's name or logo appears anywhere."
+ ],
+ "licence": "Use the models in any number of your own projects, personal or commercial. You may not resell or share the model files themselves. Personal licence: one person. Studio licence, chosen at checkout: up to 10 people in one studio, school or company. The full text is in the download.",
+ "families": [],
+ "tech": [
+  [
+   "Units and axes",
+   "Metres, at real size. GLB and USDZ are Y-up; FBX and OBJ are written Y-up, −Z forward."
+  ],
+  [
+   "Hierarchy",
+   "One root empty per instrument, every part a named mesh under it (Violin_bridge, Violin_peg_A …)."
+  ],
+  [
+   "UV maps",
+   "Every part has one. Wood parts keep a tiling map for the grain; every other part has an automatic, non-overlapping unwrap in 0–1, ready to bake or paint."
+  ],
+  [
+   "Textures",
+   "7 wood-grain images, 1024 × 1024 PNG, base colour only. No normal or roughness maps: shine and roughness are material values."
+  ],
+  [
+   "Materials",
+   "glTF metallic-roughness (Principled BSDF in Blender), named after what they are: ebony, brass, mahogany, felt …"
+  ],
+  [
+   "Detail levels",
+   "Full detail in every format; GLB also at about 45 % and 18 % of the triangles (Blender Decimate)."
+  ],
+  [
+   "Opened in",
+   "Blender, Godot 4.7, Unreal Engine 5.5 and TouchDesigner"
+  ],
+  [
+   "Download",
+   "One ZIP, 23.7 MB"
+  ],
+  [
+   "Version",
+   "2.2. Updates are free for everyone who bought."
+  ]
+ ],
+ "items": [
+  {
+   "title": "Mandolin",
+   "family": "Folk strings",
+   "moving": false,
+   "video": "/store-media/orchestra/mandolin.mp4",
+   "large": "/store-media/orchestra/large/mandolin.mp4",
+   "size": "206 × 638 × 155",
+   "tris": [
+    38931,
+    17501,
+    7159
+   ],
+   "parts": 23
+  },
+  {
+   "title": "Hurdy-gurdy",
+   "family": "Folk strings",
+   "moving": true,
+   "video": "/store-media/orchestra/hurdy_gurdy.mp4",
+   "large": "/store-media/orchestra/large/hurdy_gurdy.mp4",
+   "size": "274 × 805 × 272",
+   "tris": [
+    28918,
+    13617,
+    6394
+   ],
+   "parts": 26
+  }
+ ],
+ "pictures": [
+  {
+   "src": "/store-media/orchestra/pics/mandolin_rose.jpg",
+   "large": "/store-media/orchestra/pics/large/mandolin_rose.jpg"
+  },
+  {
+   "src": "/store-media/orchestra/pics/mandolin_back.jpg",
+   "large": "/store-media/orchestra/pics/large/mandolin_back.jpg"
+  },
+  {
+   "src": "/store-media/orchestra/pics/hurdy_gurdy_keys.jpg",
+   "large": "/store-media/orchestra/pics/large/hurdy_gurdy_keys.jpg"
+  }
+ ],
+ "count": 2,
+ "facts": [
+  {
+   "value": "2",
+   "label": "instruments"
+  },
+  {
+   "value": "5",
+   "label": "formats: GLB, FBX, OBJ, USDZ, Blender"
+  },
+  {
+   "value": "3",
+   "label": "detail levels each"
+  },
+  {
+   "value": "1:1",
+   "label": "real sizes, in metres"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Which programs open the files?",
+   "a": "Any 3D program that reads GLB, FBX, OBJ or USDZ, and Blender for the .blend file. USDZ also opens in Quick Look on a Mac, iPhone or iPad."
+  },
+  {
+   "q": "Are the models rigged?",
+   "a": "There is no armature. Each instrument is split into named parts, and the parts that move have their pivot on the hinge, slide or axis, so you can animate them or attach them to your own rig."
+  },
+  {
+   "q": "Can I retexture them?",
+   "a": "Every part has one. Wood parts keep a tiling map for the grain; every other part has an automatic, non-overlapping unwrap in 0–1, ready to bake or paint."
+  },
+  {
+   "q": "Which game engines?",
+   "a": "The files were opened in Blender, Godot 4.7, Unreal Engine 5.5 and TouchDesigner. GLB and FBX are standard, so other engines read them too, but only those are tested."
+  },
+  {
+   "q": "Can I use them in commercial work?",
+   "a": "Yes, in any number of your own projects, personal or commercial. You may not resell or share the model files themselves."
+  },
+  {
+   "q": "Is there a bigger pack?",
+   "a": "Yes: Orchestra Instruments has all 36 instruments of the symphony orchestra for €29."
+  }
+ ],
+ "hero": "/store-media/orchestra/hero-mandolin.mp4",
+ "heroLarge": "/store-media/orchestra/hero-mandolin.mp4",
+ "card": "/store-media/orchestra/card-mandolin.mp4",
+ "version": "2.2",
+ "packCount": 36,
+ "packPrice": 29
+}

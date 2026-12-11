@@ -1,0 +1,280 @@
+{
+ "type": "orchestra",
+ "about": "The orchestra's percussion: timpani, bass drum, snare drum, cymbals, triangle, tambourine and tam-tam, and the tuned mallet instruments, from glockenspiel, xylophone, marimba and vibraphone to tubular bells.",
+ "formats": [
+  "GLB, FBX, OBJ and USDZ for every instrument, plus the Blender file.",
+  "USDZ opens in Quick Look on a Mac, iPhone or iPad: put the instrument in your room at real size.",
+  "Three detail levels: full, about 45 % and about 18 % of the triangles.",
+  "A PDF catalogue with every instrument's size, counts and parts."
+ ],
+ "animate": "Each instrument is split into named parts under one root. On Timpani, Snare Drum, Vibraphone and Tubular Bells the parts that move have their pivot on the hinge, slide or axis. There is no armature, so the parts fit any rig or animation of your own.",
+ "notes": [
+  "The models are stylised, not engineering copies.",
+  "Image textures are used on the timpani, bass drum, cymbals, tambourine, tam-tam, xylophone and marimba. Everything else uses plain materials.",
+  "The lower detail levels are made automatically.",
+  "Every file was re-imported and checked in Blender. GLB and FBX import into Godot 4.7 at real size, Y-up, with every part, UV map and texture. GLB and FBX import into Unreal Engine 5.5 at real size, with every part and texture. FBX and OBJ open in TouchDesigner at real size.",
+  "No real maker's name or logo appears anywhere."
+ ],
+ "licence": "Use the models in any number of your own projects, personal or commercial. You may not resell or share the model files themselves. Personal licence: one person. Studio licence, chosen at checkout: up to 10 people in one studio, school or company. The full text is in the download.",
+ "families": [],
+ "tech": [
+  [
+   "Units and axes",
+   "Metres, at real size. GLB and USDZ are Y-up; FBX and OBJ are written Y-up, −Z forward."
+  ],
+  [
+   "Hierarchy",
+   "One root empty per instrument, every part a named mesh under it (Violin_bridge, Violin_peg_A …)."
+  ],
+  [
+   "UV maps",
+   "Every part has one. Wood parts keep a tiling map for the grain; every other part has an automatic, non-overlapping unwrap in 0–1, ready to bake or paint."
+  ],
+  [
+   "Textures",
+   "6 wood-grain images, 1024 × 1024 PNG, base colour only. No normal or roughness maps: shine and roughness are material values."
+  ],
+  [
+   "Materials",
+   "glTF metallic-roughness (Principled BSDF in Blender), named after what they are: ebony, brass, mahogany, felt …"
+  ],
+  [
+   "Detail levels",
+   "Full detail in every format; GLB also at about 45 % and 18 % of the triangles (Blender Decimate)."
+  ],
+  [
+   "Opened in",
+   "Blender, Godot 4.7, Unreal Engine 5.5 and TouchDesigner"
+  ],
+  [
+   "Download",
+   "One ZIP, 30.7 MB"
+  ],
+  [
+   "Version",
+   "2.2. Updates are free for everyone who bought."
+  ]
+ ],
+ "items": [
+  {
+   "title": "Timpani",
+   "family": "Percussion",
+   "moving": true,
+   "video": "/store-media/orchestra/timpani.mp4",
+   "large": "/store-media/orchestra/large/timpani.mp4",
+   "size": "894 × 936 × 816",
+   "tris": [
+    20266,
+    9275,
+    3879
+   ],
+   "parts": 12
+  },
+  {
+   "title": "Bass Drum",
+   "family": "Percussion",
+   "moving": false,
+   "video": "/store-media/orchestra/bass_drum.mp4",
+   "large": "/store-media/orchestra/large/bass_drum.mp4",
+   "size": "1441 × 790 × 1433",
+   "tris": [
+    11566,
+    5094,
+    1936
+   ],
+   "parts": 10
+  },
+  {
+   "title": "Snare Drum",
+   "family": "Percussion",
+   "moving": true,
+   "video": "/store-media/orchestra/snare_drum.mp4",
+   "large": "/store-media/orchestra/large/snare_drum.mp4",
+   "size": "609 × 558 × 872",
+   "tris": [
+    10790,
+    4767,
+    1855
+   ],
+   "parts": 14
+  },
+  {
+   "title": "Cymbals",
+   "family": "Percussion",
+   "moving": false,
+   "video": "/store-media/orchestra/cymbals.mp4",
+   "large": "/store-media/orchestra/large/cymbals.mp4",
+   "size": "322 × 458 × 458",
+   "tris": [
+    7368,
+    3312,
+    1324
+   ],
+   "parts": 4
+  },
+  {
+   "title": "Triangle",
+   "family": "Percussion",
+   "moving": false,
+   "video": "/store-media/orchestra/triangle.mp4",
+   "large": "/store-media/orchestra/large/triangle.mp4",
+   "size": "227 × 208 × 286",
+   "tris": [
+    1432,
+    641,
+    254
+   ],
+   "parts": 5
+  },
+  {
+   "title": "Tambourine",
+   "family": "Percussion",
+   "moving": false,
+   "video": "/store-media/orchestra/tambourine.mp4",
+   "large": "/store-media/orchestra/large/tambourine.mp4",
+   "size": "272 × 272 × 51",
+   "tris": [
+    9468,
+    4256,
+    1688
+   ],
+   "parts": 5
+  },
+  {
+   "title": "Tam-tam",
+   "family": "Percussion",
+   "moving": false,
+   "video": "/store-media/orchestra/tam_tam.mp4",
+   "large": "/store-media/orchestra/large/tam_tam.mp4",
+   "size": "1444 × 785 × 1643",
+   "tris": [
+    4958,
+    2227,
+    891
+   ],
+   "parts": 8
+  },
+  {
+   "title": "Glockenspiel",
+   "family": "Percussion",
+   "moving": false,
+   "video": "/store-media/orchestra/glockenspiel.mp4",
+   "large": "/store-media/orchestra/large/glockenspiel.mp4",
+   "size": "682 × 798 × 881",
+   "tris": [
+    7600,
+    3411,
+    1354
+   ],
+   "parts": 9
+  },
+  {
+   "title": "Xylophone",
+   "family": "Percussion",
+   "moving": false,
+   "video": "/store-media/orchestra/xylophone.mp4",
+   "large": "/store-media/orchestra/large/xylophone.mp4",
+   "size": "1228 × 759 × 908",
+   "tris": [
+    32540,
+    14628,
+    5849
+   ],
+   "parts": 10
+  },
+  {
+   "title": "Marimba",
+   "family": "Percussion",
+   "moving": false,
+   "video": "/store-media/orchestra/marimba.mp4",
+   "large": "/store-media/orchestra/large/marimba.mp4",
+   "size": "2528 × 1122 × 950",
+   "tris": [
+    44714,
+    20105,
+    8035
+   ],
+   "parts": 10
+  },
+  {
+   "title": "Vibraphone",
+   "family": "Percussion",
+   "moving": true,
+   "video": "/store-media/orchestra/vibraphone.mp4",
+   "large": "/store-media/orchestra/large/vibraphone.mp4",
+   "size": "1509 × 968 × 916",
+   "tris": [
+    34170,
+    15233,
+    5979
+   ],
+   "parts": 25
+  },
+  {
+   "title": "Tubular Bells",
+   "family": "Percussion",
+   "moving": true,
+   "video": "/store-media/orchestra/tubular_bells.mp4",
+   "large": "/store-media/orchestra/large/tubular_bells.mp4",
+   "size": "1019 × 560 × 1850",
+   "tris": [
+    8084,
+    3625,
+    1598
+   ],
+   "parts": 11
+  }
+ ],
+ "pictures": [],
+ "count": 12,
+ "facts": [
+  {
+   "value": "12",
+   "label": "instruments"
+  },
+  {
+   "value": "5",
+   "label": "formats: GLB, FBX, OBJ, USDZ, Blender"
+  },
+  {
+   "value": "3",
+   "label": "detail levels each"
+  },
+  {
+   "value": "1:1",
+   "label": "real sizes, in metres"
+  }
+ ],
+ "faq": [
+  {
+   "q": "Which programs open the files?",
+   "a": "Any 3D program that reads GLB, FBX, OBJ or USDZ, and Blender for the .blend file. USDZ also opens in Quick Look on a Mac, iPhone or iPad."
+  },
+  {
+   "q": "Are the models rigged?",
+   "a": "There is no armature. Each instrument is split into named parts, and the parts that move have their pivot on the hinge, slide or axis, so you can animate them or attach them to your own rig."
+  },
+  {
+   "q": "Can I retexture them?",
+   "a": "Every part has one. Wood parts keep a tiling map for the grain; every other part has an automatic, non-overlapping unwrap in 0–1, ready to bake or paint."
+  },
+  {
+   "q": "Which game engines?",
+   "a": "The files were opened in Blender, Godot 4.7, Unreal Engine 5.5 and TouchDesigner. GLB and FBX are standard, so other engines read them too, but only those are tested."
+  },
+  {
+   "q": "Can I use them in commercial work?",
+   "a": "Yes, in any number of your own projects, personal or commercial. You may not resell or share the model files themselves."
+  },
+  {
+   "q": "Is there a bigger pack?",
+   "a": "Yes: Orchestra Instruments has all 36 instruments of the symphony orchestra for €29."
+  }
+ ],
+ "hero": "/store-media/orchestra/hero-timpani.mp4",
+ "heroLarge": "/store-media/orchestra/hero-timpani.mp4",
+ "card": "/store-media/orchestra/card-timpani.mp4",
+ "version": "2.2",
+ "packCount": 36,
+ "packPrice": 29
+}
