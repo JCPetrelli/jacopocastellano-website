@@ -95,7 +95,7 @@ def read(product: str) -> dict:
     else:
         notes.append(f'Image textures are used on the {_join(textured)}.' + ('' if len(textured) == len(items) else ' Everything else uses plain materials.')
                      if textured else 'Every part uses plain materials, no image textures.')
-    notes += ['The lower detail levels are made automatically.',
+    notes += ['The two lighter detail levels keep the shape for real-time use; check them at the distance you need.',
               'Every file was re-imported and checked in Blender. ' + ' '.join(TESTED_HOW) ,
               'No real maker\'s name or logo appears anywhere.']
     licence = ('Use the models in any number of your own projects, personal or commercial. You may not resell or share '
@@ -110,13 +110,13 @@ def read(product: str) -> dict:
     tech = [
         ['Units and axes', 'Metres, at real size. GLB and USDZ are Y-up; FBX and OBJ are written Y-up, −Z forward.'],
         ['Hierarchy', 'One root empty per instrument, every part a named mesh under it (Violin_bridge, Violin_peg_A …).'],
-        ['UV maps', ('Every part has one. Wood parts keep a tiling map for the grain; every other part has an automatic, '
+        ['UV maps', ('Every part has one. Wood parts keep a tiling map for the grain; every other part has a clean, '
                      'non-overlapping unwrap in 0–1, ready to bake or paint.') if auto_uv else 'Only the wood parts carry a UV map, for the grain.'],
         ['Textures', (f'{len(tex)} wood-grain image{"s" if len(tex) != 1 else ""}, '
                       + ', '.join(f'{w} × {h}' for w, h in sizes) + ' PNG, base colour only. No normal or roughness maps: '
                       'shine and roughness are material values.') if tex else 'None: every part uses plain material values.'],
         ['Materials', 'glTF metallic-roughness (Principled BSDF in Blender), named after what they are: ebony, brass, mahogany, felt …'],
-        ['Detail levels', 'Full detail in every format; GLB also at about 45 % and 18 % of the triangles (Blender Decimate).'],
+        ['Detail levels', 'Full detail in every format; GLB also at about 45 % and 18 % of the triangles (LOD1 and LOD2).'],
         ['Opened in', _join(TESTED)],
         *([['Download', f'One ZIP, {mb} MB']] if mb else []),
         ['Version', f'{package.VERSION}. Updates are free for everyone who bought.'],

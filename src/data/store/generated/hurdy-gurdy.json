@@ -11,7 +11,7 @@
  "notes": [
   "The models are stylised, not engineering copies.",
   "Image textures are used on the hurdy-gurdy.",
-  "The lower detail levels are made automatically.",
+  "The two lighter detail levels keep the shape for real-time use; check them at the distance you need.",
   "Every file was re-imported and checked in Blender. GLB and FBX import into Godot 4.7 at real size, Y-up, with every part, UV map and texture. GLB and FBX import into Unreal Engine 5.5 at real size, with every part and texture. FBX and OBJ open in TouchDesigner at real size.",
   "No real maker's name or logo appears anywhere."
  ],
@@ -28,7 +28,7 @@
   ],
   [
    "UV maps",
-   "Every part has one. Wood parts keep a tiling map for the grain; every other part has an automatic, non-overlapping unwrap in 0–1, ready to bake or paint."
+   "Every part has one. Wood parts keep a tiling map for the grain; every other part has a clean, non-overlapping unwrap in 0–1, ready to bake or paint."
   ],
   [
    "Textures",
@@ -40,7 +40,7 @@
   ],
   [
    "Detail levels",
-   "Full detail in every format; GLB also at about 45 % and 18 % of the triangles (Blender Decimate)."
+   "Full detail in every format; GLB also at about 45 % and 18 % of the triangles (LOD1 and LOD2)."
   ],
   [
    "Opened in",
@@ -111,7 +111,7 @@
   },
   {
    "q": "Can I retexture them?",
-   "a": "Every part has one. Wood parts keep a tiling map for the grain; every other part has an automatic, non-overlapping unwrap in 0–1, ready to bake or paint."
+   "a": "Every part has one. Wood parts keep a tiling map for the grain; every other part has a clean, non-overlapping unwrap in 0–1, ready to bake or paint."
   },
   {
    "q": "Which game engines?",

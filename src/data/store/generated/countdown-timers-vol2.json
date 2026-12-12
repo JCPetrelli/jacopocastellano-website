@@ -3,7 +3,7 @@
  "name": "Countdown Timers Vol. 2: 20 Lottie Timers of Exact Length (5 to 60 s, Dark + Light)",
  "summary": "20 countdown timers as Lottie JSON and dotLottie files, 5, 10, 15, 20, 30 and 60 seconds long, each in a dark and a light version, that reach 0 on the exact second, play a short finish and stop.",
  "intro": [
-  "20 countdown timers for videos, live streams, quizzes, classrooms and slides. Each one comes in a dark and a light version (40 files). The timers are written as code, so the duration is exact: a 30 second timer reads 0 at exactly 30.0 seconds, and every number changes on a whole second.",
+  "20 countdown timers for videos, live streams, quizzes, classrooms and slides. Each one comes in a dark and a light version (40 files). Every timer is frame-exact: a 30 second timer reads 0 at exactly 30.0 seconds, and every number changes on a whole second.",
   "Volume 2 has new designs only; none of them repeats the timers in Creator Countdown &amp; CTA."
  ],
  "notes": [
