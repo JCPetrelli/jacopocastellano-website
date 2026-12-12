@@ -71,7 +71,7 @@ def read(product: str) -> dict:
     formats = [
         f'GLB, FBX, OBJ and USDZ for {"the instrument" if one else "every instrument"}, plus the Blender file.',
         'USDZ opens in Quick Look on a Mac, iPhone or iPad: put the instrument in your room at real size.',
-        'Three detail levels: full, about 45 % and about 18 % of the triangles.',
+        'Three detail levels in GLB and FBX: full, about 45 % and about 18 % of the triangles.',
         *(['870,042 triangles in all at full detail. The lightest model has 1,432, the grand piano 100,182.'] if product == 'full' else []),
         f'A PDF catalogue with {"the" if one else "every"} instrument\'s size, counts and parts.',
     ]
@@ -116,7 +116,7 @@ def read(product: str) -> dict:
                       + ', '.join(f'{w} × {h}' for w, h in sizes) + ' PNG, base colour only. No normal or roughness maps: '
                       'shine and roughness are material values.') if tex else 'None: every part uses plain material values.'],
         ['Materials', 'glTF metallic-roughness (Principled BSDF in Blender), named after what they are: ebony, brass, mahogany, felt …'],
-        ['Detail levels', 'Full detail in every format; GLB also at about 45 % and 18 % of the triangles (LOD1 and LOD2).'],
+        ['Detail levels', 'Full detail in every format; GLB and FBX also at about 45 % and 18 % of the triangles (LOD1 and LOD2).'],
         ['Opened in', _join(TESTED)],
         *([['Download', f'One ZIP, {mb} MB']] if mb else []),
         ['Version', f'{package.VERSION}. Updates are free for everyone who bought.'],

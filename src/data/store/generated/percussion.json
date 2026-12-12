@@ -4,7 +4,7 @@
  "formats": [
   "GLB, FBX, OBJ and USDZ for every instrument, plus the Blender file.",
   "USDZ opens in Quick Look on a Mac, iPhone or iPad: put the instrument in your room at real size.",
-  "Three detail levels: full, about 45 % and about 18 % of the triangles.",
+  "Three detail levels in GLB and FBX: full, about 45 % and about 18 % of the triangles.",
   "A PDF catalogue with every instrument's size, counts and parts."
  ],
  "animate": "Each instrument is split into named parts under one root. On Timpani, Snare Drum, Vibraphone and Tubular Bells the parts that move have their pivot on the hinge, slide or axis. There is no armature, so the parts fit any rig or animation of your own.",
@@ -40,7 +40,7 @@
   ],
   [
    "Detail levels",
-   "Full detail in every format; GLB also at about 45 % and 18 % of the triangles (LOD1 and LOD2)."
+   "Full detail in every format; GLB and FBX also at about 45 % and 18 % of the triangles (LOD1 and LOD2)."
   ],
   [
    "Opened in",
@@ -48,11 +48,11 @@
   ],
   [
    "Download",
-   "One ZIP, 30.7 MB"
+   "One ZIP, 38.4 MB"
   ],
   [
    "Version",
-   "2.2. Updates are free for everyone who bought."
+   "2.3. Updates are free for everyone who bought."
   ]
  ],
  "items": [
@@ -274,7 +274,7 @@
  "hero": "/store-media/orchestra/hero-timpani.mp4",
  "heroLarge": "/store-media/orchestra/hero-timpani.mp4",
  "card": "/store-media/orchestra/card-timpani.mp4",
- "version": "2.2",
+ "version": "2.3",
  "packCount": 36,
  "packPrice": 29
 }

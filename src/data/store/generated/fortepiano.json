@@ -4,7 +4,7 @@
  "formats": [
   "GLB, FBX, OBJ and USDZ for the instrument, plus the Blender file.",
   "USDZ opens in Quick Look on a Mac, iPhone or iPad: put the instrument in your room at real size.",
-  "Three detail levels: full, about 45 % and about 18 % of the triangles.",
+  "Three detail levels in GLB and FBX: full, about 45 % and about 18 % of the triangles.",
   "A PDF catalogue with the instrument's size, counts and parts."
  ],
  "animate": "Each instrument is split into named parts under one root. On Fortepiano the parts that move have their pivot on the hinge, slide or axis. There is no armature, so the parts fit any rig or animation of your own.",
@@ -40,7 +40,7 @@
   ],
   [
    "Detail levels",
-   "Full detail in every format; GLB also at about 45 % and 18 % of the triangles (LOD1 and LOD2)."
+   "Full detail in every format; GLB and FBX also at about 45 % and 18 % of the triangles (LOD1 and LOD2)."
   ],
   [
    "Opened in",
@@ -48,11 +48,11 @@
   ],
   [
    "Download",
-   "One ZIP, 20.4 MB"
+   "One ZIP, 26.1 MB"
   ],
   [
    "Version",
-   "2.2. Updates are free for everyone who bought."
+   "2.3. Updates are free for everyone who bought."
   ]
  ],
  "items": [
@@ -133,7 +133,7 @@
  "hero": "/store-media/orchestra/hero-fortepiano.mp4",
  "heroLarge": "/store-media/orchestra/hero-fortepiano.mp4",
  "card": "/store-media/orchestra/card-fortepiano.mp4",
- "version": "2.2",
+ "version": "2.3",
  "packCount": 36,
  "packPrice": 29
 }
