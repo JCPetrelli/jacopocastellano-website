@@ -1,0 +1,179 @@
+---
+// Service page: video projections for classical concerts and ballet.
+// Text adapted from Clavy, a Doppelganger project (doppelganger.mov/clavy.html).
+// Linked from the /services/ overview (box 08).
+import SiteLayout from '../layouts/redesign/SiteLayout.astro';
+import { P } from '../layouts/redesign/paths';
+
+const youtubeId = 'S18tfTQv78o'; // Dracula, Ballett Magdeburg 2019
+const mail = 'studio@jacopocastellano.com';
+const subject = encodeURIComponent('Projections for a concert or ballet');
+const body = encodeURIComponent([
+  'Hello Jacopo,',
+  '',
+  'we are planning a concert / ballet with video projections.',
+  '',
+  'Ensemble or company:',
+  'Programme (works, composers):',
+  'Venue and date:',
+  'Stage or projection surface:',
+  '',
+  'Thank you,',
+].join('\n'));
+const mailto = `mailto:${mail}?subject=${subject}&body=${body}`;
+
+const principles = [
+  { title: 'Balance', text: 'The image and the music have to agree, or the whole thing feels off. Usually you can\'t say why: a cut lands too hard, a colour is too bright, the video is half a second late. Most of these problems sit below conscious attention, so I treat them as design problems and test for them the same way an interface gets tested.' },
+  { title: 'Control', text: 'Nothing is improvised during the concert. One person holds the video parameters and moves them in real time, the way a player shapes a phrase. That only works because everything is prepared first: every cue is set, rehearsed and calibrated before the doors open, so the system behaves like an instrument rather than a file playing back.' },
+  { title: 'Flow', text: 'Classical music doesn\'t keep a fixed clock. The tempo follows the phrase, the breath and the room, and it changes with each performer and each night. The click track that runs pop and techno shows doesn\'t work here. The visuals have to move with the interpretation as it happens.' },
+];
+
+const how = [
+  { n: '01', title: 'The live factor', text: 'In a classical concert the range of colour, dynamics and nuance is wider than software can follow on its own. The instruments are analog and no two readings of a piece are the same. Locking the visuals to a metronome would fight the music instead of supporting it.' },
+  { n: '02', title: 'The on-stage designer', text: 'So the video designer sits on stage and plays: classically trained, reading a score marked for picture as well as sound, following the music from the same place as everyone else in the ensemble.' },
+  { n: '03', title: 'Versions, not a final cut', text: 'Each performance shows something that was missed, so a production keeps changing. There is no single finished film: it exists in versions, adjusted for the performer and the venue.' },
+];
+
+const work = [
+  { img: '/images/portfolio/stabat_mater/stabat5.jpg', title: 'Stabat Mater', year: '2015', note: 'A ballet with choreographer Gonzalo Galguera at Theater Magdeburg, and the first production where this way of working took shape.', href: `${P}/portfolio/stabat-mater/` },
+  { img: '/images/portfolio/los_pasos_perdidos/the_lost_steps2.jpg', title: 'The Lost Steps', year: '2016', note: 'A ballet after Alejo Carpentier\'s novel for the National Ballet of Colombia in Cali. Eleven semi-translucent columns as projection surfaces, in thirteen scene combinations across twenty-four episodes.', href: `${P}/portfolio/the-lost-steps/` },
+  { img: '/images/portfolio/carmina_burana/carmina_burana_4.jpg', title: 'Carmina Burana', year: '2016', note: 'Carl Orff\'s cantata with the Philharmonisches Kammerorchester Berlin and the National Ballet of Colombia. A pre-written video score across all twenty-five movements.', href: `${P}/portfolio/carmina-burana/` },
+  { img: '/images/portfolio/dracula/dracula_projections1.jpg', title: 'Dracula', year: '2019', note: 'A full-length ballet after Bram Stoker at the Magdeburg Opera House, with the Ballett Magdeburg and the Magdeburgische Philharmonie. The dancers moved against their own projected doubles.', href: `${P}/portfolio/dracula/` },
+];
+---
+<SiteLayout
+  title="Projections for Classical Music and Ballet"
+  description="Video projections for classical concerts and ballet, designed for the piece and played live with the music. Jacopo Castellano, Berlin."
+>
+  <section class="pg-hero cm-hero">
+    <div class="wrap">
+      <span class="label">For orchestras, ensembles and ballet companies</span>
+      <h1>A videotrack for live music.</h1>
+      <div class="pg-intro">
+        <p>Video projections for classical concerts and ballet, designed for one piece of music and performed live with it, the way a soundtrack works for a silent film.</p>
+        <div class="pg-actions">
+          <a href={mailto} class="pill">Ask for a quote &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap cm-teaser">
+    <div class="cm-video">
+      <iframe
+        src={`https://www.youtube-nocookie.com/embed/${youtubeId}?rel=0&modestbranding=1`}
+        title="Dracula: video projections, Ballett Magdeburg"
+        loading="lazy"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen
+      ></iframe>
+    </div>
+    <p class="label cm-caption">Dracula, Magdeburg Opera House, 2019.</p>
+  </div>
+
+  <section class="on-dark cm-why">
+    <div class="wrap">
+      <span class="label">The idea</span>
+      <h2 class="cm-h2">Balance, control, flow.</h2>
+      <p class="cm-lead">I design projections for concerts and ballet and then perform them live, together with classical musicians, filmmakers and stage and video designers. The work comes down to three things.</p>
+      <div class="cm-principles">
+        {principles.map((p) => (
+          <div>
+            <h3>{p.title}</h3>
+            <p>{p.text}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="section-head"><h2>How it works</h2></div>
+      <ol class="cm-steps">
+        {how.map((s) => (
+          <li>
+            <span class="label">{s.n}</span>
+            <h3>{s.title}</h3>
+            <p>{s.text}</p>
+          </li>
+        ))}
+      </ol>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="section-head"><h2>Productions</h2><a href={`${P}/portfolio/`}>All projects &rarr;</a></div>
+      <div class="cm-work">
+        {work.map((w) => (
+          <a href={w.href} class="cm-card">
+            <img src={w.img} alt={`${w.title}, ${w.year}`} loading="lazy" />
+            <span class="cm-card-title">{w.title} <span class="label">{w.year}</span></span>
+            <span class="cm-card-note">{w.note}</span>
+          </a>
+        ))}
+      </div>
+      <blockquote class="cm-quote">
+        <p>"The video projections by Jacopo Castellano are particularly effective, creating an atmosphere that is both haunting and beautiful."</p>
+        <cite class="label">Dancing Times, May 2019</cite>
+      </blockquote>
+    </div>
+  </section>
+
+  <section class="on-dark cm-end">
+    <div class="wrap">
+      <span class="label">Clavy</span>
+      <h2 class="cm-h2">Planning a concert or a ballet?</h2>
+      <p class="cm-lead">This work runs under <a class="cm-link" href="https://www.doppelganger.mov/clavy.html" target="_blank" rel="noopener">Clavy</a>, the classical side of Doppelganger. Tell me about the programme, the venue and the date, and I will send you a quote.</p>
+      <div class="cm-actions">
+        <a href={mailto} class="pill">{mail}</a>
+        <a href={`${P}/services/`} class="pill">All services</a>
+      </div>
+    </div>
+  </section>
+</SiteLayout>
+
+<style>
+  .cm-hero h1 { max-width: 14ch; }
+  .cm-teaser { margin-top: clamp(48px, 7vw, 88px); }
+  .cm-video { position: relative; width: 100%; aspect-ratio: 16 / 9; background: #000; }
+  .cm-video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+  .cm-caption { margin-top: 14px; }
+
+  .cm-why, .cm-end { margin-top: var(--section-gap); }
+  .cm-h2 { margin-top: 28px; font-size: var(--text-heading); font-weight: 300; line-height: 1.05; letter-spacing: -0.02em; max-width: 16ch; }
+  .cm-lead { margin-top: 40px; max-width: 58ch; font-size: var(--text-body); line-height: 1.55; color: var(--inverse-muted); }
+  .cm-link { border-bottom: 1px solid currentColor; }
+  .cm-principles { margin-top: 72px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; }
+  .cm-principles div { border-top: 1px solid var(--inverse-border); padding-top: 24px; }
+  .cm-principles h3 { font-size: 22px; font-weight: 400; }
+  .cm-principles p { margin-top: 12px; color: var(--inverse-muted); font-size: 16px; line-height: 1.5; }
+
+  .cm-steps { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; }
+  .cm-steps li { border-top: 1px solid var(--hairline); padding-top: 24px; }
+  .cm-steps h3 { margin-top: 14px; font-size: 22px; font-weight: 400; }
+  .cm-steps p { margin-top: 12px; color: var(--text-soft); font-size: 16px; line-height: 1.5; }
+
+  .cm-work { display: grid; grid-template-columns: 1fr 1fr; gap: 48px 32px; }
+  .cm-card { display: flex; flex-direction: column; gap: 8px; }
+  .cm-card img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; display: block; transition: opacity 0.6s var(--ease); }
+  .cm-card:hover img { opacity: 0.85; }
+  .cm-card-title { margin-top: 8px; font-size: 22px; display: flex; align-items: baseline; gap: 12px; }
+  .cm-card-note { font-size: 16px; line-height: 1.5; color: var(--text-soft); max-width: 52ch; }
+
+  .cm-quote { margin: clamp(64px, 8vw, 104px) 0 0; max-width: 40ch; }
+  .cm-quote p { font-size: clamp(24px, 3vw, 34px); font-weight: 300; line-height: 1.25; letter-spacing: -0.01em; }
+  .cm-quote cite { display: block; margin-top: 20px; font-style: normal; }
+
+  .cm-end { padding-bottom: var(--section-gap); }
+  .cm-actions { margin-top: 48px; display: flex; gap: 12px; flex-wrap: wrap; }
+
+  @media (max-width: 900px) {
+    .cm-principles, .cm-steps { grid-template-columns: 1fr 1fr; }
+  }
+  @media (max-width: 620px) {
+    .cm-principles, .cm-steps, .cm-work { grid-template-columns: 1fr; }
+  }
+</style>

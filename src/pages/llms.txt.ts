@@ -30,7 +30,7 @@ export async function GET(context: APIContext) {
     line('Blog', `${site}/blog/`, 'All articles, newest first. RSS: ' + `${site}/rss.xml`),
     line('Portfolio', `${site}/portfolio/`),
     line('AI Digest', `${site}/ai-digest/`, 'The latest AI developments in a 2-minute read. RSS: ' + `${site}/ai-digest/rss.xml`),
-    line('Services', `${site}/services/`, 'Services: new static websites (multilingual); a monthly website care plan (hosting, changes, monitoring, reports); moving sites off WordPress; performance, SEO and AI-visibility work; website audits (EUR 29, written report); video editing for social media (Reels, Shorts, subtitles, frame-accurate review). Quotes on request via studio@jacopocastellano.com.'),
+    line('Services', `${site}/services/`, 'Services: new static websites (multilingual); a monthly website care plan (hosting, changes, monitoring, reports); moving sites off WordPress; performance, SEO and AI-visibility work; website audits (EUR 29, written report); video editing for social media (Reels, Shorts, subtitles, frame-accurate review). Video projections for puppet theatre (/puppet-theatre/) and for classical concerts and ballet (/classical-music/), played live. Quotes on request via studio@jacopocastellano.com.'),
     line('Store', `${site}/store/`, '3D model packs and animation packs.'),
     '',
     '## Store',

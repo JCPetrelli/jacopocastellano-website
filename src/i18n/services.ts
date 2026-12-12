@@ -17,7 +17,7 @@ export interface ServicesCopy {
   meta: { title: string; description: string };
   switchTo: { lang: Lang; label: string; path: string; aria: string };
   hero: { label: string; h1: string; intro: string; navAria: string };
-  overview: { id: string; n: string; title: string; text: string; price: string }[];
+  overview: { id: string; n: string; title: string; text: string; price: string; href?: string }[];
   common: { askQuote: string; opensMail: string; included: string; recentSites: string; source: string };
   newSite: { lead: string; text: string; included: string[] };
   care: { lead: string; text: string; areas: Item[]; fee: string };
@@ -38,7 +38,7 @@ const recentSites = [
 ];
 export { recentSites };
 
-const ids = ['new-website', 'care-plan', 'wordpress-migration', 'performance-seo', 'website-audit', 'video-editing'];
+const ids = ['new-website', 'care-plan', 'wordpress-migration', 'performance-seo', 'website-audit', 'video-editing', 'puppet-theatre', 'classical-music'];
 
 const en: ServicesCopy = {
   htmlLang: 'en',
@@ -51,7 +51,7 @@ const en: ServicesCopy = {
   hero: {
     label: 'Services',
     h1: 'Websites and video.',
-    intro: 'New websites and a monthly plan to look after them; moving a site off WordPress, making it faster and easier to find on Google and in AI assistants, and a fixed-price audit for those who first want to know where their site stands; and video editing for social media. Everything except the audit is quoted individually after a first look at the project.',
+    intro: 'New websites and a monthly plan to look after them; moving a site off WordPress, making it faster and easier to find on Google and in AI assistants, and a fixed-price audit for those who first want to know where their site stands; video editing for social media; and video projections for puppet theatre, classical concerts and ballet. Everything except the audit is quoted individually after a first look at the project.',
     navAria: 'Services',
   },
   overview: [
@@ -61,6 +61,8 @@ const en: ServicesCopy = {
     { title: 'Performance, SEO and AI visibility', text: 'A faster site that ranks properly on Google and can be read and cited by AI assistants.', price: 'Quote on request' },
     { title: 'Website audit', text: 'A written report on security, speed, search, AI visibility and accessibility, with what to fix first.', price: '€29, fixed price' },
     { title: 'Video editing', text: 'Reels, Shorts and clips edited from your footage, with subtitles and a private review page.', price: 'Quote on request' },
+    { title: 'Projections for puppet theatre', text: 'Video projections built into the set of a puppet or children\'s show, played live during every performance.', price: 'Quote on request', href: '/puppet-theatre/' },
+    { title: 'Projections for classical music', text: 'A videotrack for concerts and ballet, designed for the piece and played live with the music.', price: 'Quote on request', href: '/classical-music/' },
   ].map((o, i) => ({ ...o, id: ids[i], n: `0${i + 1}` })),
   common: {
     askQuote: 'Ask for a quote',
@@ -192,7 +194,7 @@ const it: ServicesCopy = {
   hero: {
     label: 'Servizi',
     h1: 'Siti web e video.',
-    intro: 'Nuovi siti web e un piano mensile per curarli; il passaggio da WordPress a un sito più sicuro, un sito più veloce e più facile da trovare su Google e negli assistenti IA, e un audit a prezzo fisso per chi vuole prima sapere com\'è messo il proprio sito; e il montaggio video per i social. Tutto, tranne l\'audit, ha un preventivo su misura dopo un primo sguardo al progetto.',
+    intro: 'Nuovi siti web e un piano mensile per curarli; il passaggio da WordPress a un sito più sicuro, un sito più veloce e più facile da trovare su Google e negli assistenti IA, e un audit a prezzo fisso per chi vuole prima sapere com\'è messo il proprio sito; il montaggio video per i social; e le proiezioni video per il teatro di figura, i concerti di musica classica e il balletto. Tutto, tranne l\'audit, ha un preventivo su misura dopo un primo sguardo al progetto.',
     navAria: 'Servizi',
   },
   overview: [
@@ -202,6 +204,8 @@ const it: ServicesCopy = {
     { title: 'Velocità, SEO e visibilità nelle IA', text: 'Un sito più veloce, ben posizionato su Google e leggibile e citabile dagli assistenti IA.', price: 'Preventivo su richiesta' },
     { title: 'Audit del sito', text: 'Un report scritto su sicurezza, velocità, ricerca, visibilità nelle IA e accessibilità, con le priorità di intervento.', price: '29 €, prezzo fisso' },
     { title: 'Montaggio video', text: 'Reel, Shorts e clip montati dal tuo girato, con sottotitoli e una pagina privata di revisione.', price: 'Preventivo su richiesta' },
+    { title: 'Proiezioni per il teatro di figura', text: 'Proiezioni video integrate nella scenografia di uno spettacolo di burattini o per bambini, suonate dal vivo a ogni replica.', price: 'Preventivo su richiesta', href: '/puppet-theatre/' },
+    { title: 'Proiezioni per la musica classica', text: 'Una traccia video per concerti e balletti, pensata per il brano e suonata dal vivo con la musica.', price: 'Preventivo su richiesta', href: '/classical-music/' },
   ].map((o, i) => ({ ...o, id: ids[i], n: `0${i + 1}` })),
   common: {
     askQuote: 'Chiedi un preventivo',

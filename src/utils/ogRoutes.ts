@@ -25,9 +25,10 @@ export function getOgCards(): Promise<Map<string, OgCard>> {
       ['contact', { title: 'Contact', subtitle: 'Collaborations, projects, or just to say hello' }],
       ['blog', { title: 'Blog', subtitle: 'Software engineering, video design, the creative process' }],
       ['portfolio', { title: 'Portfolio', subtitle: 'Video design, software and creative projects' }],
-      ['services', { title: 'Services', section: 'Websites and video', subtitle: 'New websites, care plan, WordPress migration, SEO, audits, video editing' }],
-      ['services/it', { title: 'Servizi', section: 'Siti web e video', subtitle: 'Nuovi siti, assistenza, migrazione da WordPress, SEO, audit, montaggio video' }],
+      ['services', { title: 'Services', section: 'Websites and video', subtitle: 'Websites, SEO, audits, video editing, stage projections' }],
+      ['services/it', { title: 'Servizi', section: 'Siti web e video', subtitle: 'Siti web, SEO, audit, montaggio video, proiezioni per la scena' }],
       ['store', { title: 'Store', subtitle: '3D model packs and animation packs' }],
+      ['classical-music', { title: 'A videotrack for live music', section: 'Projections for classical music', subtitle: 'Video for concerts and ballet, played live with the music' }],
       ['puppet-theatre', { title: 'Light for your stage', section: 'Projections for puppet theatre', subtitle: 'Video projections built into the set, played live during the show' }],
       ['ai-digest/archive', { title: 'AI Digest Archive', section: 'AI Digest' }],
     ]);

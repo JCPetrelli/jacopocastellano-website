@@ -28,11 +28,11 @@ const site = 'https://jacopocastellano.com';
       </div>
       <nav class="sv-boxes" aria-label={t.hero.navAria}>
         {t.overview.map((o) => (
-          <a class="sv-box" href={`#${o.id}`}>
+          <a class="sv-box" href={o.href ? `${P}${o.href}` : `#${o.id}`}>
             <span class="label">{o.n}</span>
             <h2>{o.title}</h2>
             <p>{o.text}</p>
-            <span class="sv-box-foot"><span>{o.price}</span><span aria-hidden="true">&darr;</span></span>
+            <span class="sv-box-foot"><span>{o.price}</span><span aria-hidden="true">{o.href ? '\u2192' : '\u2193'}</span></span>
           </a>
         ))}
       </nav>
@@ -213,13 +213,14 @@ const site = 'https://jacopocastellano.com';
 
 <style>
   .sv-hero-wrap { position: relative; }
-  .sv-boxes { margin-top: clamp(56px, 7vw, 88px); display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .sv-boxes { margin-top: clamp(56px, 7vw, 88px); display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
   .sv-box { display: flex; flex-direction: column; gap: 14px; padding: 28px 28px 24px; border: 1px solid var(--border); border-radius: 4px; transition: border-color 0.4s var(--ease), background-color 0.4s var(--ease); }
   .sv-box:hover, .sv-box:focus-visible { border-color: currentColor; background: rgba(255, 255, 255, 0.04); }
   .sv-box h2 { font-size: 24px; font-weight: 400; line-height: 1.2; letter-spacing: -0.01em; }
   .sv-box p { font-size: 16px; line-height: 1.5; color: var(--text-soft); flex: 1; }
   .sv-box-foot { margin-top: 10px; padding-top: 16px; border-top: 1px solid var(--hairline); display: flex; justify-content: space-between; font-size: 14px; }
   .sv-box:hover .sv-box-foot span:last-child { transform: translateY(3px); }
+  .sv-box[href^="/"]:hover .sv-box-foot span:last-child { transform: translateX(3px); }
   .sv-box-foot span:last-child { transition: transform 0.4s var(--ease); }
   .sv-service { scroll-margin-top: 80px; }
   .sv-dark, .sv-gap { margin-top: var(--section-gap); }
@@ -257,6 +258,9 @@ const site = 'https://jacopocastellano.com';
   .sv-end { padding-top: var(--section-gap); padding-bottom: var(--section-gap); }
   .sv-end .sv-lead { margin-top: 24px; }
 
+  @media (max-width: 1100px) {
+    .sv-boxes { grid-template-columns: repeat(3, 1fr); }
+  }
   @media (max-width: 900px) {
     .sv-boxes, .sv-grid-3, .sv-steps { grid-template-columns: 1fr 1fr; }
   }
