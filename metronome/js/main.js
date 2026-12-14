@@ -4,6 +4,7 @@ import { SOUNDS } from './sounds.js';
 import { THEMES, themeById } from './themes.js';
 import { marking, clampBpm, Tapper, MIN_BPM, MAX_BPM } from './tempo.js';
 import { load, save, forget } from './storage.js';
+import { initShare } from './share.js';
 import { buildPendulumScale, setWeight, buildRing, Animator } from './visual.js';
 
 const $ = (id) => document.getElementById(id);
@@ -251,6 +252,7 @@ function bindNudges() {
 /* ---------- keyboard ---------- */
 function bindKeys() {
   document.addEventListener('keydown', (e) => {
+    if (document.getElementById('shareDialog').open) return;
     if (e.target.matches('input[type="number"]') || e.metaKey || e.ctrlKey || e.altKey) return;
     const onButton = e.target.closest('button');
     if (e.code === 'Space' && !onButton) { e.preventDefault(); toggle(); }
@@ -301,6 +303,7 @@ function init() {
   bindDrag();
   bindNudges();
   bindKeys();
+  initShare();
 }
 
 init();

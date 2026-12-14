@@ -163,8 +163,8 @@
 - [Doppelganger](https://jacopocastellano.com/portfolio/doppelganger/): A selection of works from the Doppelganger project — an exploration of doubled forms, mirrored gestures, and the uncanny space between original and reflection.
 - [Gonzalo Galguera](https://jacopocastellano.com/portfolio/gonzalo-galguera/): Trailer for choreographer Gonzalo Galguera's 2015 work — a portrait of movement captured through the lens of video design.
 - [Armentum](https://jacopocastellano.com/portfolio/armentum/): Video design and projections for Armentum, a contemporary dance piece performed by Incolbalet in Cali, Colombia.
-- [Diva](https://jacopocastellano.com/portfolio/diva/): Excerpts from Diva — video design for a ballet production by choreographer Gonzalo Galguera with Magdeburg Ballet.
 - [Dornröschen](https://jacopocastellano.com/portfolio/dornroschen/): Teaser for Dornröschen (Sleeping Beauty) — video design and projections breathing new light into the classic fairy tale on stage.
+- [Diva](https://jacopocastellano.com/portfolio/diva/): Excerpts from Diva — video design for a ballet production by choreographer Gonzalo Galguera with Magdeburg Ballet.
 - [Backup Scripts](https://jacopocastellano.com/portfolio/backup-scripts/): Collection of bash scripts for performing various types of backups, including incremental and full system backups.
 - [Pi Games](https://jacopocastellano.com/portfolio/pi-games/): Simple Python script for mental revision exercises of the first 2000 digits of pi.
 - [Steam Powered Stream Snatcher](https://jacopocastellano.com/portfolio/youtube-downloader/): Command-line tool for downloading YouTube videos with elegance and efficiency.
