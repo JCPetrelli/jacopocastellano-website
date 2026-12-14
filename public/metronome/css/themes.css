@@ -1,11 +1,11 @@
 /* The ten styles of Da Metronome. Each sets colour, type and shape tokens used by base.css. */
-:root, :root[data-theme="ivory"] {
+:root, [data-theme="ivory"] {
   --bg: #f5f1e8; --surface: #fbf8f1; --ink: #1d1a16; --muted: #8a8174; --line: #e2dccf;
   --accent: #9c6b2f; --on-accent: #fbf8f1;
   --font-display: 'Cormorant Garamond', Georgia, serif; --font-ui: 'Inter', system-ui, sans-serif;
   --num-weight: 500;
 }
-:root[data-theme="noir"] {
+[data-theme="noir"] {
   --bg: #0b0b0c; --surface: #141416; --ink: #f3efe6; --muted: #8a857b; --line: #2a2a2e;
   --accent: #c9a45c; --on-accent: #0b0b0c;
   --font-display: 'Cormorant Garamond', Georgia, serif; --font-ui: 'Inter', system-ui, sans-serif;
@@ -13,7 +13,7 @@
   --panel-shadow: 0 30px 80px -40px rgba(201,164,92,.18);
   --play-shadow: 0 12px 40px -14px rgba(201,164,92,.5);
 }
-:root[data-theme="bauhaus"] {
+[data-theme="bauhaus"] {
   --bg: #f2ede3; --surface: #ffffff; --ink: #111111; --muted: #6b665d; --line: #d9d2c4;
   --accent: #d6312b; --on-accent: #ffffff;
   --font-display: 'Space Grotesk', system-ui, sans-serif; --font-ui: 'Space Grotesk', system-ui, sans-serif;
@@ -22,14 +22,14 @@
   --panel-shadow: 10px 10px 0 #1f4e9c; --play-shadow: 6px 6px 0 #f2b705;
   --brand-tracking: -.01em;
 }
-:root[data-theme="nordic"] {
+[data-theme="nordic"] {
   --bg: #eef1f4; --surface: #f8fafb; --ink: #22303c; --muted: #8796a3; --line: #dce3e9;
   --accent: #5b7a99; --on-accent: #f8fafb;
   --font-display: 'Inter', system-ui, sans-serif; --font-ui: 'Inter', system-ui, sans-serif;
   --display-weight: 500; --num-weight: 300; --num-tracking: -.06em; --marking-style: normal; --ui-weight: 400;
   --panel-shadow: 0 24px 50px -36px rgba(34,48,60,.35);
 }
-:root[data-theme="neon"] {
+[data-theme="neon"] {
   --bg: #0a0614; --surface: #130b22; --ink: #f5e9ff; --muted: #8a76a8; --line: #2b1d45;
   --accent: #ff3fb4; --on-accent: #0a0614;
   --font-display: 'Space Grotesk', system-ui, sans-serif; --font-ui: 'Space Grotesk', system-ui, sans-serif;
@@ -43,21 +43,21 @@
 :root[data-theme="neon"] .bpm { color: #c9fbff; }
 :root[data-theme="neon"] body { background: radial-gradient(1200px 600px at 30% 10%, #1d0b36 0%, #0a0614 60%) fixed; }
 
-:root[data-theme="forest"] {
+[data-theme="forest"] {
   --bg: #12231b; --surface: #182c22; --ink: #ece6d4; --muted: #8fa597; --line: #2a4235;
   --accent: #c8a24a; --on-accent: #12231b;
   --font-display: 'Fraunces', Georgia, serif; --font-ui: 'Inter', system-ui, sans-serif;
   --display-weight: 600; --num-weight: 400;
   --panel-shadow: 0 30px 70px -40px rgba(0,0,0,.6);
 }
-:root[data-theme="terracotta"] {
+[data-theme="terracotta"] {
   --bg: #efe2d3; --surface: #f7ede2; --ink: #3b2219; --muted: #9c7c6a; --line: #e0cdb9;
   --accent: #c0582f; --on-accent: #f7ede2;
   --font-display: 'Fraunces', Georgia, serif; --font-ui: 'Inter', system-ui, sans-serif;
   --display-weight: 600; --num-weight: 400;
   --panel-shadow: 0 30px 60px -40px rgba(120,60,30,.35);
 }
-:root[data-theme="ocean"] {
+[data-theme="ocean"] {
   --bg: #0b1d2e; --surface: #10263b; --ink: #e6f1f7; --muted: #7f9bb0; --line: #1f3a52;
   --accent: #4fd1c5; --on-accent: #0b1d2e;
   --font-display: 'Inter', system-ui, sans-serif; --font-ui: 'Inter', system-ui, sans-serif;
@@ -67,7 +67,7 @@
 }
 :root[data-theme="ocean"] body { background: linear-gradient(180deg, #0d2236 0%, #0b1d2e 55%, #081624 100%) fixed; }
 
-:root[data-theme="paper"] {
+[data-theme="paper"] {
   --bg: #ffffff; --surface: #ffffff; --ink: #000000; --muted: #7a7a7a; --line: #e4e4e4;
   --accent: #000000; --on-accent: #ffffff;
   --font-display: 'JetBrains Mono', ui-monospace, monospace; --font-ui: 'JetBrains Mono', ui-monospace, monospace;
@@ -80,10 +80,96 @@
 :root[data-theme="paper"] .sound[aria-checked="true"] { background: #000; color: #fff; }
 :root[data-theme="paper"] .sound[aria-checked="true"] .n { color: #fff; }
 
-:root[data-theme="rose"] {
+[data-theme="rose"] {
   --bg: #f6e9e7; --surface: #fcf4f2; --ink: #3d1f2b; --muted: #a1828b; --line: #ead6d3;
   --accent: #b24a6b; --on-accent: #fcf4f2;
   --font-display: 'Cormorant Garamond', Georgia, serif; --font-ui: 'Inter', system-ui, sans-serif;
   --num-weight: 500;
   --panel-shadow: 0 30px 60px -40px rgba(120,40,70,.3);
 }
+
+/* ---------- Shapes ---------- */
+[data-theme="walnut"] {
+  --bg: #211812; --surface: #2a1f17; --ink: #f2e6d3; --muted: #a8927a; --line: #3d2e22;
+  --accent: #d6a756; --on-accent: #211812;
+  --font-display: 'Cormorant Garamond', Georgia, serif; --font-ui: 'Inter', system-ui, sans-serif;
+  --num-weight: 500; --ui-weight: 300;
+  --wood-a: #5a3a22; --wood-b: #8a5a33;
+  --panel-shadow: 0 30px 80px -40px rgba(0,0,0,.7);
+}
+[data-theme="oxford"] {
+  --bg: #121a2b; --surface: #182237; --ink: #ece7dc; --muted: #8e98ad; --line: #26314a;
+  --accent: #c9a96a; --on-accent: #121a2b;
+  --font-display: 'Fraunces', Georgia, serif; --font-ui: 'Inter', system-ui, sans-serif;
+  --display-weight: 600; --num-weight: 400; --ui-weight: 300;
+  --panel-shadow: 0 30px 80px -40px rgba(0,0,0,.7);
+}
+[data-theme="pocket"] {
+  --bg: #e9e7e2; --surface: #f4f3ef; --ink: #22252a; --muted: #8b8d91; --line: #d6d4ce;
+  --accent: #2f5d8a; --on-accent: #f4f3ef;
+  --font-display: 'Cormorant Garamond', Georgia, serif; --font-ui: 'Inter', system-ui, sans-serif;
+  --num-weight: 500;
+  --case: #b9a27a; --case-2: #d8c7a3;
+  --panel-shadow: 0 30px 60px -40px rgba(30,35,40,.35);
+}
+[data-theme="lcd"] {
+  --bg: #232527; --surface: #2b2e31; --ink: #e9e9e4; --muted: #8d9195; --line: #3a3e42;
+  --accent: #ff6a3d; --on-accent: #1b1c1e;
+  --font-display: 'JetBrains Mono', ui-monospace, monospace; --font-ui: 'JetBrains Mono', ui-monospace, monospace;
+  --font-num: 'JetBrains Mono', ui-monospace, monospace;
+  --num-weight: 400; --num-tracking: -.06em; --marking-style: normal; --display-weight: 600;
+  --round-pill: 10px; --panel-radius: 14px; --chip-radius: 8px; --seg-radius: 8px;
+  --device: #17181a; --screen: #b9c49c; --screen-ink: #1f2a17;
+  --panel-shadow: 0 30px 70px -40px rgba(0,0,0,.8);
+}
+:root[data-theme="lcd"] .bpm { font-size: clamp(4.4rem, 19vw, 7.4rem); }
+[data-theme="studio"] {
+  --bg: #0c0c0d; --surface: #151517; --ink: #f1f1f1; --muted: #7c7c80; --line: #262629;
+  --accent: #ff3b30; --on-accent: #ffffff;
+  --font-display: 'Inter', system-ui, sans-serif; --font-ui: 'Inter', system-ui, sans-serif;
+  --display-weight: 600; --num-weight: 200; --num-tracking: -.06em; --marking-style: normal; --ui-weight: 400;
+  --glow-filter: drop-shadow(0 0 8px rgba(255,59,48,.85));
+  --panel-shadow: 0 30px 80px -40px rgba(255,59,48,.2);
+  --play-shadow: 0 0 34px rgba(255,59,48,.35);
+}
+[data-theme="bounce"] {
+  --bg: #fff3e4; --surface: #fffaf3; --ink: #2b2a33; --muted: #9b8f86; --line: #f0e0cc;
+  --accent: #ff6b4a; --on-accent: #ffffff;
+  --font-display: 'Space Grotesk', system-ui, sans-serif; --font-ui: 'Space Grotesk', system-ui, sans-serif;
+  --display-weight: 600; --num-weight: 600; --num-tracking: -.05em; --marking-style: normal;
+  --panel-radius: 28px; --chip-radius: 16px; --seg-radius: 18px;
+  --panel-shadow: 0 24px 50px -30px rgba(255,107,74,.35);
+  --play-shadow: 0 14px 30px -12px rgba(255,107,74,.6);
+}
+[data-theme="maestro"] {
+  --bg: #faf7f2; --surface: #fffdf9; --ink: #161616; --muted: #8f877c; --line: #e9e2d6;
+  --accent: #8c1c13; --on-accent: #fffdf9;
+  --font-display: 'Cormorant Garamond', Georgia, serif; --font-ui: 'Inter', system-ui, sans-serif;
+  --num-weight: 500;
+  --panel-shadow: 0 30px 60px -40px rgba(60,20,10,.3);
+}
+[data-theme="lake"] {
+  --bg: #dde9e7; --surface: #ecf3f1; --ink: #16323a; --muted: #6f8d90; --line: #c7dad7;
+  --accent: #2f7f86; --on-accent: #ecf3f1;
+  --font-display: 'Inter', system-ui, sans-serif; --font-ui: 'Inter', system-ui, sans-serif;
+  --display-weight: 500; --num-weight: 200; --num-tracking: -.06em; --marking-style: normal; --ui-weight: 300;
+  --panel-shadow: 0 30px 60px -40px rgba(22,50,58,.35);
+}
+:root[data-theme="lake"] body { background: radial-gradient(900px 500px at 30% 20%, #e8f1ef 0%, #dde9e7 55%, #d2e2df 100%) fixed; }
+[data-theme="vinyl"] {
+  --bg: #141414; --surface: #1c1c1c; --ink: #f0ebe3; --muted: #8a857d; --line: #2c2c2c;
+  --accent: #e2503c; --on-accent: #141414;
+  --font-display: 'Space Grotesk', system-ui, sans-serif; --font-ui: 'Space Grotesk', system-ui, sans-serif;
+  --display-weight: 600; --num-weight: 400; --num-tracking: -.04em; --marking-style: normal;
+  --disc: #0b0b0b;
+  --panel-shadow: 0 30px 80px -40px rgba(0,0,0,.8);
+}
+[data-theme="orbit"] {
+  --bg: #05070f; --surface: #0b0f1d; --ink: #e7ecff; --muted: #7a84a6; --line: #1a2038;
+  --accent: #a9b8ff; --on-accent: #05070f;
+  --font-display: 'Inter', system-ui, sans-serif; --font-ui: 'Inter', system-ui, sans-serif;
+  --display-weight: 500; --num-weight: 200; --num-tracking: -.06em; --marking-style: normal; --ui-weight: 300;
+  --glow-filter: drop-shadow(0 0 6px rgba(169,184,255,.8));
+  --panel-shadow: 0 30px 90px -40px rgba(120,140,255,.25);
+}
+:root[data-theme="orbit"] body { background: radial-gradient(1000px 600px at 50% 0%, #0d1430 0%, #05070f 60%) fixed; }

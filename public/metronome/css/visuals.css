@@ -1,0 +1,121 @@
+/* Da Metronome: the twelve visuals. Colours come from the active theme (themes.css). */
+
+/* pendulum */
+.vis-pendulum .scale { fill: none; stroke: var(--line); stroke-width: 1.2; }
+.vis-pendulum .scale-ticks line { stroke: var(--muted); stroke-width: 1; opacity: .55; }
+.vis-pendulum .arm line { stroke: var(--ink); stroke-width: 2.2; stroke-linecap: round; }
+.vis-pendulum .weight { fill: var(--accent); transition: y .25s ease; filter: var(--glow-filter, none); }
+.vis-pendulum .pivot { fill: var(--ink); }
+
+/* ring */
+.vis-ring .seg { fill: none; stroke: var(--line); stroke-width: 9; stroke-linecap: var(--seg-cap, round); transition: stroke .18s ease, opacity .18s ease; }
+.vis-ring .seg.accent { stroke-width: 13; }
+.vis-ring .seg.silent { opacity: .35; stroke-dasharray: 2 5; stroke-linecap: butt; }
+.vis-ring .seg.on { stroke: var(--accent); filter: var(--glow-filter, none); transition: none; }
+.vis-ring .ring-pulse { fill: var(--accent); opacity: 0; transform-box: fill-box; transform-origin: center; transform: scale(.6); }
+.vis-ring .ring-pulse.go { animation: pulse .5s cubic-bezier(.2,.7,.2,1); }
+@keyframes pulse { from { opacity: .18; transform: scale(.75); } to { opacity: 0; transform: scale(1.05); } }
+
+/* shared */
+.vis .silent { opacity: .35; }
+
+/* maelzel: wooden pyramid */
+.vis-maelzel .wa { stop-color: var(--wood-a, #5a3a22); }
+.vis-maelzel .wb { stop-color: var(--wood-b, #8a5a33); }
+.vis-maelzel .case { fill: url(#mzWood); stroke: rgba(0,0,0,.25); stroke-width: 1; }
+.vis-maelzel .plinth, .vis-maelzel .cap { fill: var(--wood-a, #5a3a22); }
+.vis-maelzel .window { fill: var(--bg); opacity: .55; transition: opacity .25s ease, fill .25s ease; }
+.vis-maelzel .window.on { fill: var(--accent); opacity: .32; transition: none; }
+.vis-maelzel .mz-scale line { stroke: var(--accent); stroke-width: 1; opacity: .7; }
+.vis-maelzel .arm line { stroke: #d9d4cc; stroke-width: 2.4; stroke-linecap: round; }
+.vis-maelzel .weight { fill: var(--accent); transition: transform .25s ease; }
+.vis-maelzel .pivot { fill: var(--accent); }
+
+/* grandfather: hanging pendulum */
+.vis-grandfather .trail { fill: none; stroke: var(--line); stroke-width: 1; stroke-dasharray: 1 6; stroke-linecap: round; }
+.vis-grandfather .bracket { fill: var(--muted); opacity: .6; }
+.vis-grandfather .arm line { stroke: var(--accent); stroke-width: 2; opacity: .85; }
+.vis-grandfather .bob { fill: var(--accent); transition: filter .4s ease; }
+.vis-grandfather .bob.on { filter: drop-shadow(0 0 6px var(--accent)); transition: none; }
+.vis-grandfather .bob.accent { filter: drop-shadow(0 0 14px var(--accent)); transition: none; }
+.vis-grandfather .bob-ring { fill: none; stroke: var(--bg); stroke-width: 1.2; opacity: .35; }
+.vis-grandfather .pivot { fill: var(--ink); }
+
+/* pocket watch */
+.vis-pocket .crown { fill: var(--case, #b9a27a); }
+.vis-pocket .case { fill: var(--surface); stroke: var(--case, #b9a27a); stroke-width: 5; }
+.vis-pocket .dial { fill: none; stroke: var(--case-2, var(--line)); stroke-width: 1; }
+.vis-pocket .minor line { stroke: var(--muted); stroke-width: .8; opacity: .55; }
+.vis-pocket .mark { stroke: var(--ink); stroke-width: 2.4; stroke-linecap: round; transition: stroke .2s; }
+.vis-pocket .mark.accent { stroke-width: 3.4; }
+.vis-pocket .mark.on { stroke: var(--accent); transition: none; }
+.vis-pocket .hand line { stroke: var(--accent); stroke-width: 2.2; stroke-linecap: round; }
+.vis-pocket .hand .tail { fill: var(--accent); }
+.vis-pocket .cap { fill: var(--ink); }
+
+/* lcd: digital clip-on */
+.vis-lcd .body { fill: var(--device, #17181a); stroke: rgba(255,255,255,.06); }
+.vis-lcd .screen { fill: var(--screen, #b9c49c); }
+.vis-lcd .digit rect { fill: var(--screen-ink, #1f2a17); opacity: .07; }
+.vis-lcd .digit rect.on { opacity: .9; }
+.vis-lcd .unit { font: 600 10px var(--font-ui); letter-spacing: .12em; fill: var(--screen-ink, #1f2a17); opacity: .8; }
+.vis-lcd .bars rect { fill: var(--screen-ink, #1f2a17); opacity: .08; }
+.vis-lcd .bars rect.on { opacity: .85; }
+.vis-lcd .led { fill: #3a3d40; }
+.vis-lcd .led.on { fill: #6fe07a; filter: drop-shadow(0 0 5px #6fe07a); }
+.vis-lcd .led.accent.on { fill: var(--accent); filter: drop-shadow(0 0 6px var(--accent)); }
+.vis-lcd .power { fill: var(--accent); opacity: .8; }
+
+/* sweep */
+.vis-sweep .track { stroke: var(--line); stroke-width: 2; stroke-linecap: round; }
+.vis-sweep .ticks line { stroke: var(--muted); stroke-width: 1; opacity: .4; }
+.vis-sweep .end { fill: var(--line); transition: fill .35s ease, filter .35s ease; }
+.vis-sweep .end.on { fill: var(--ink); transition: none; }
+.vis-sweep .end.accent { fill: var(--accent); filter: var(--glow-filter, none); transition: none; }
+.vis-sweep .trail circle { fill: var(--accent); }
+.vis-sweep .head { fill: var(--accent); filter: var(--glow-filter, none); }
+
+/* bounce */
+.vis-bounce .pad { fill: var(--line); transition: fill .3s ease; }
+.vis-bounce .pad.accent { fill: var(--muted); opacity: .6; }
+.vis-bounce .pad.on { fill: var(--accent); opacity: 1; transition: none; }
+.vis-bounce .ball { fill: var(--accent); }
+.vis-bounce .shadow { fill: var(--ink); }
+
+/* maestro: conductor */
+.vis-maestro .guide { fill: none; stroke: var(--muted); stroke-width: 1.3; stroke-dasharray: 1 6; stroke-linecap: round; opacity: .55; }
+.vis-maestro .num { font: 500 17px var(--font-display); font-variant-numeric: lining-nums; fill: var(--muted); transition: fill .3s ease; }
+.vis-maestro .num.accent { font-weight: 600; }
+.vis-maestro .num.on { fill: var(--accent); transition: none; }
+.vis-maestro .trail { fill: none; stroke: var(--accent); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; opacity: .45; }
+.vis-maestro .baton { stroke: var(--ink); stroke-width: 2.2; stroke-linecap: round; }
+.vis-maestro .tip { fill: var(--accent); }
+
+/* ripple: water */
+.vis-ripple .rings circle { fill: none; stroke: var(--accent); }
+.vis-ripple .drop { fill: var(--accent); }
+
+/* vinyl */
+.vis-vinyl .record { fill: var(--disc, #0b0b0b); stroke: rgba(255,255,255,.08); }
+.vis-vinyl .grooves circle { fill: none; stroke: rgba(255,255,255,.045); stroke-width: .8; }
+.vis-vinyl .label { fill: var(--accent); }
+.vis-vinyl .notch { fill: var(--bg); opacity: .85; }
+.vis-vinyl .hole { fill: var(--bg); }
+.vis-vinyl .shine { fill: rgba(255,255,255,.035); pointer-events: none; }
+.vis-vinyl .mark { fill: var(--line); transition: fill .3s; }
+.vis-vinyl .mark.on { fill: var(--accent); transition: none; }
+.vis-vinyl .arm-base { fill: var(--surface); stroke: var(--muted); stroke-width: 1; }
+.vis-vinyl .arm { fill: none; stroke: var(--muted); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+.vis-vinyl .head { fill: var(--muted); }
+.vis-vinyl .tonearm { transform-box: view-box; transform-origin: 276px 34px; transition: transform .25s ease; }
+.vis-vinyl .tonearm.nudge { transform: rotate(.8deg); transition: none; }
+
+/* orbit */
+.vis-orbit .path { fill: none; stroke: var(--line); stroke-width: 1; stroke-dasharray: 1 5; stroke-linecap: round; }
+.vis-orbit .sun { fill: var(--accent); opacity: .55; transform-box: fill-box; transform-origin: center; transition: opacity .5s ease, transform .5s ease; }
+.vis-orbit .sun.on { opacity: .85; transform: scale(1.15); transition: none; }
+.vis-orbit .sun.accent { opacity: 1; transform: scale(1.35); filter: var(--glow-filter, none); transition: none; }
+.vis-orbit .station { fill: var(--muted); opacity: .6; transition: fill .3s, opacity .3s; }
+.vis-orbit .station.on { fill: var(--accent); opacity: 1; transition: none; }
+.vis-orbit .tail circle, .vis-orbit .planet { fill: var(--ink); }
+.vis-orbit .planet { filter: var(--glow-filter, none); }

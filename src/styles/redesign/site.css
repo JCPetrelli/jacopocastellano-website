@@ -132,9 +132,12 @@ footer .cols div > * { display: block; }
 footer .cols div > * + * { margin-top: 8px; }
 footer .cols a { display: block; color: var(--text); padding: 3px 0; }
 footer .cols a:hover { color: var(--muted); }
-footer .cols a.foot-metro { display: inline-block; width: 28px; height: 28px; margin: 20px 0 0 -6px; padding: 0; color: var(--text); transition: color 0.3s ease, transform 0.6s var(--ease); transform-origin: 50% 90%; }
+footer .cols a.foot-metro { display: inline-block; width: 28px; height: 28px; margin: 20px 0 0 -6px; padding: 0; color: var(--text); transition: color 0.3s ease; }
 footer .cols a.foot-metro svg { width: 100%; height: 100%; display: block; }
-footer .cols a.foot-metro:hover { color: var(--muted); transform: rotate(-8deg); }
+footer .cols a.foot-metro:hover { color: var(--text); }
+footer .cols a.foot-metro .fm-arm { transform-box: view-box; transform-origin: 12px 17.5px; transition: transform .4s ease; }
+footer .cols a.foot-metro.ticking .fm-arm { animation: fm-swing .5s ease-in-out -.25s infinite alternate; }
+@keyframes fm-swing { from { transform: rotate(-24deg); } to { transform: rotate(24deg); } }
 @media (max-width: 720px) { footer .cols { grid-template-columns: 1fr 1fr; } }
 
 /* Framed images (components/redesign/Framed.astro) */
