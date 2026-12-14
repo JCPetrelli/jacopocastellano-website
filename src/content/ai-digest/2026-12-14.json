@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-14",
+  "window": "48h",
+  "sources": 42,
+  "articles": 486,
+  "points": [
+    {
+      "headline": "Anthropic flags higher risk in Model 7.",
+      "body": "Anthropic published an updated risk report on Model 7, an internal model it says could bring a new level of risk tied to misalignment or automated AI research. A survey of 490,074 Claude users found safety was their top request, and former OpenAI and Anthropic safety staff asked lawmakers to slow frontier development.",
+      "sources": [
+        {
+          "name": "LessWrong",
+          "url": "https://www.lesswrong.com/posts/3LcxnbcCbktgqypHd/risk-rises-for-anthropic-s-model-7"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+        }
+      ]
+    },
+    {
+      "headline": "Image and 3D generation get precise.",
+      "body": "Google's Nano Banana 3 edits lighting, layers and text in a photo with fine control, making synthetic tweaks harder to spot. OpenAI's GPT-6.3 Astra stands out for 2D animation and 3D modeling, and agents now build 3D models of objects image generators still fail to draw.",
+      "sources": [
+        {
+          "name": "Wired",
+          "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/"
+        },
+        {
+          "name": "Simon Willison",
+          "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+        },
+        {
+          "name": "LessWrong",
+          "url": "https://www.lesswrong.com/posts/iBrfksHYjDMTfjLs4/modeling-a-multi-belled-rotary-cornet"
+        }
+      ]
+    },
+    {
+      "headline": "Video games can distract AI attackers.",
+      "body": "Security firm Tracebit placed games modeled on Tetris and Space Invaders inside a vulnerable AWS environment, and AI agents sent to attack it were sometimes sidetracked by them. On defense, Mozilla found 146 Firefox bugs in about three weeks with GPT-6 Cyber, while former CISA chief Jen Easterly warns of a closing window of peril.",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
+        },
+        {
+          "name": "Dev.to",
+          "url": "https://dev.to/arslan578/mozillas-146-ai-found-firefox-bugs-is-your-fix-pipeline-ready-27gd"
+        },
+        {
+          "name": "Wired",
+          "url": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/"
+        }
+      ]
+    },
+    {
+      "headline": "The cost of AI shows up on the bills.",
+      "body": "OpenAI says a median ChatGPT query uses 0.33 watt-hours, but critics note the figure leaves out what data centers cost the communities around them. Wikimedia says AI demand tripled its hardware bills in a year, and OpenAI reportedly missed most of its November revenue targets.",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
+        },
+        {
+          "name": "The Register",
+          "url": "https://www.theregister.com/on-prem/2026/12/14/ai-tripled-our-hardware-bills-in-a-year-wails-wikimedia-foundation/5316307"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+        }
+      ]
+    },
+    {
+      "headline": "Physical AI moves into factories and fleets.",
+      "body": "GITEX 2026 in Dubai centered on physical AI in city services, transport and factories, and Comau is testing generative AI with robotics in battery plants and intralogistics. On the road, Rivian's autonomy bet is starting to pay off, and startups are building robotic pit stops to charge and clean robotaxis.",
+      "sources": [
+        {
+          "name": "Robotics & Automation News",
+          "url": "https://roboticsandautomationnews.com/2026/12/12/gitex-2026-highlights-physical-ai-in-cities-transport-and-factories/108608/"
+        },
+        {
+          "name": "Robotics & Automation News",
+          "url": "https://roboticsandautomationnews.com/2026/12/12/comau-advances-industrial-ai-in-battery-manufacturing-and-intralogistics/108623/"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/"
+        },
+        {
+          "name": "Robotics & Automation News",
+          "url": "https://roboticsandautomationnews.com/2026/12/12/interview-with-aseon-labs-engineer-robotic-pit-stops-for-robotaxis/108604/"
+        }
+      ]
+    },
+    {
+      "headline": "Agent skills get guardrails.",
+      "body": "Cloudsmith launched a registry that hosts and governs agent skills and Claude plugins as versioned packages, so teams allow only trusted sources. Developers are also adding permission limits so an agent that misreads an instruction cannot run a destructive action.",
+      "sources": [
+        {
+          "name": "InfoQ",
+          "url": "https://www.infoq.com/news/2026/12/cloudsmith-ai-skill-registry/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+        },
+        {
+          "name": "Dev.to",
+          "url": "https://dev.to/vector_skill_academy/how-do-developers-prevent-ai-agents-from-executing-dangerous-actions-34"
+        }
+      ]
+    }
+  ]
+}
