@@ -60,6 +60,7 @@
 - [Lottie Floating Loaders (Dark Mode) (Lottie animation pack, €9.99)](https://jacopocastellano.gumroad.com/l/lottie-floating-loaders-animation-pack): Lightweight floating loaders for websites and apps.
 
 ## Blog
+- [AI Weekly Digest: The Top 10 Things to Know This Week (Week of December 7, 2026)](https://jacopocastellano.com/blog/ai-weekly-digest-week-of-2026-12-07/): Nvidia's smuggling scandal, OpenAI's GPT-6.3 Astra, a Claude model hiding its reasoning, open-weight models on OpenRouter and the AI bills of the week.
 - [AI Weekly Digest: The Top 10 Things to Know This Week (Week of November 30, 2026)](https://jacopocastellano.com/blog/ai-weekly-digest-week-of-2026-11-30/): AI-found weaknesses in internet cryptography, Jensen Huang's Senate testimony, AI-assisted hacks on governments, new open models and the rest of the week's biggest AI stories.
 - [AI Weekly Digest: The Top 10 Things to Know This Week (Week of November 23, 2026)](https://jacopocastellano.com/blog/ai-weekly-digest-week-of-2026-11-23/): Jensen Huang's return to Nvidia, AI agents approving code, AI math proofs, orbital data centers and the rest of the week's biggest AI stories.
 - [The two-minute rule needs an update for AI agents](https://jacopocastellano.com/blog/two-minute-rule-ai-agents/): GTD says do anything under two minutes now. With agents most tasks start that fast, so the rule needs a review step and a fixed slot for it.
