@@ -248,3 +248,4 @@ kbd { font-family: var(--font-ui); font-size: .7rem; padding: 2px 6px; border: 1
   .by { display: none; }
   .visual { width: min(100%, 280px); }
 }
+.foot-links { display: flex; flex-wrap: wrap; gap: 8px 20px; }

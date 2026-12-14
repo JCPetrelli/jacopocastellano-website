@@ -29,6 +29,7 @@ export function getOgCards(): Promise<Map<string, OgCard>> {
       ['services/it', { title: 'Servizi', section: 'Siti web e video', subtitle: 'Siti web, SEO, audit, montaggio video, proiezioni per la scena' }],
       ['store', { title: 'Store', subtitle: '3D model packs and animation packs' }],
       ['classical-music', { title: 'A videotrack for live music', section: 'Projections for classical music', subtitle: 'Video for concerts and ballet, played live with the music' }],
+      ['services/musicians', { title: 'A website for your music', section: 'For musicians', subtitle: 'One page for your story, your music, your concerts and bookings' }],
       ['puppet-theatre', { title: 'Light for your stage', section: 'Projections for puppet theatre', subtitle: 'Video projections built into the set, played live during the show' }],
       ['ai-digest/archive', { title: 'AI Digest Archive', section: 'AI Digest' }],
     ]);
