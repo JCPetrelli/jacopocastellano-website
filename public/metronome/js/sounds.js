@@ -176,6 +176,19 @@ export const SOUNDS = [
     id: 'blip', name: '8-Bit Blip',
     play(ctx, out, t, k) { tone(ctx, out, t, { type: 'square', freq: pick(k, 880, 660, 520), to: pick(k, 1760, 1320, 1040), glide: 0.04, gain: 0.13 * LEVEL[k], decay: 0.06 }); },
   },
+  {
+    id: 'sleighbells', name: 'Sleigh Bells', season: 'christmas',
+    play(ctx, out, t, k) {
+      // A few small bells struck a hair apart, like a strap of jingle bells.
+      const n = k === 'accent' ? 5 : k === 'beat' ? 4 : 2;
+      for (let i = 0; i < n; i++) {
+        const tt = t + i * 0.011 + Math.random() * 0.006, f = 2600 + Math.random() * 1700;
+        tone(ctx, out, tt, { freq: f, gain: 0.09 * LEVEL[k], decay: 0.16 + Math.random() * 0.1 });
+        tone(ctx, out, tt, { freq: f * 1.51, gain: 0.04 * LEVEL[k], decay: 0.08 });
+      }
+      noise(ctx, out, t, { filter: 'highpass', freq: 6500, gain: 0.25 * LEVEL[k], decay: 0.07 });
+    },
+  },
 ];
 
 export const soundById = (id) => SOUNDS.find((s) => s.id === id) || SOUNDS[0];

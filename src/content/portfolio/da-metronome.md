@@ -26,6 +26,7 @@ images:
   - "/images/portfolio/da_metronome/styles/18-lake.webp"
   - "/images/portfolio/da_metronome/styles/19-vinyl.webp"
   - "/images/portfolio/da_metronome/styles/20-orbit.webp"
+  - "/images/portfolio/da_metronome/styles/21-christmas.webp"
 tags:
   - Code
   - JavaScript
@@ -50,7 +51,7 @@ Da Metronome is a metronome for practice and rehearsal. It runs in any modern br
 
 ## The styles
 
-The gallery above shows all 20, in this order.
+The gallery above shows all of them, in this order.
 
 Colours, with a swinging pendulum or a ring that lights beat by beat:
 
@@ -77,6 +78,10 @@ Shapes, each with its own animation:
 18. Lake: a ring spreads on still water at every beat, wider on accents.
 19. Vinyl: a record that turns once per bar while the beat marks light up on the rim.
 20. Orbit: a planet with a comet tail that circles through one station per beat.
+
+Seasonal, shown only from 1 December to 6 January, when it is also the default style:
+
+21. Christmas: a tree whose baubles light one per beat along a gold garland, fairy lights that twinkle on their own, a star that flares on accents, and snow falling across the whole page. It comes with an extra Sleigh Bells sound.
 
 ## How it works
 

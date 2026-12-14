@@ -23,6 +23,19 @@ export const THEMES = [
   { id: 'lake', group: 'shape', name: 'Lake', note: 'Water rings', vis: 'ripple', bar: '#dde9e7' },
   { id: 'vinyl', group: 'shape', name: 'Vinyl', note: 'Turntable', vis: 'vinyl', bar: '#141414' },
   { id: 'orbit', group: 'shape', name: 'Orbit', note: 'Planet and stations', vis: 'orbit', bar: '#05070f' },
+
+  { id: 'christmas', group: 'season', season: 'christmas', name: 'Christmas', note: 'Snow and lights', vis: 'tree', bar: '#0e2219', snow: true },
 ];
+
+/** Christmas season: 1 December to 6 January (Epiphany). `?christmas` in the address shows it any day. */
+export function inSeason(season, date = new Date(), search = '') {
+  if (!season) return true;
+  if (new RegExp(`[?&]${season}\\b`).test(search)) return true;
+  const m = date.getMonth(), d = date.getDate();
+  return season === 'christmas' ? m === 11 || (m === 0 && d <= 6) : false;
+}
+
+/** The themes offered right now. */
+export const availableThemes = (date, search) => THEMES.filter((t) => inSeason(t.season, date, search));
 
 export const themeById = (id) => THEMES.find((t) => t.id === id) || THEMES[0];

@@ -283,3 +283,7 @@ kbd { display: inline-grid; place-items: center; min-width: 24px; height: 24px; 
 @media (min-width: 960px) {
   .tabpanel { max-height: calc(100dvh - 250px); overflow-y: auto; scrollbar-width: thin; scrollbar-color: var(--line) transparent; margin-right: -10px; padding-right: 10px; }
 }
+
+/* seasonal snow: a fixed canvas behind everything */
+.snow { position: fixed; inset: 0; width: 100vw; height: 100vh; pointer-events: none; z-index: 0; }
+.app { position: relative; z-index: 1; }
