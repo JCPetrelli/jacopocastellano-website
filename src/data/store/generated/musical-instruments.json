@@ -21,7 +21,7 @@
   "<code>.png</code>: poster frame"
  ],
  "specs": [
-  "400x400, 60 fps, seamless 3-second loops (180 frames), transparent background, 20-84 kB per JSON file.",
+  "400x400, 60 fps, seamless 3-second loops (180 frames), transparent background, 20-134 kB per JSON file.",
   "Vector shapes only: no images, fonts or expressions, so colours are easy to change in any Lottie editor."
  ],
  "licence": "Personal and commercial use (websites, apps, games, videos, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.",
@@ -180,7 +180,7 @@
   },
   {
    "title": "Grand Piano",
-   "description": "A grand piano plays a melody over its keys while the propped lid lifts on the phrase peaks and notes float out.",
+   "description": "A grand piano with its lid propped open plays a melody over its keys; each chord makes the piano bounce and the lid lift, and notes pop out of the lid.",
    "seconds": 3.0,
    "oneShot": false,
    "group": "Keys and studio",
