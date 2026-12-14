@@ -27,19 +27,28 @@
     }
   ],
   "featured": {
-    "kicker": "This season",
-    "title": "Christmas, New Year and winter",
-    "text": "Packs for December and the winter weeks after it.",
+    "kicker": "New",
+    "title": "Musical Instruments",
+    "text": "30 animated instruments, from guitars and violin to brass, woodwinds and a full drum kit, each played in its own way.",
     "slugs": [
-      "christmas-animated-icons",
-      "christmas-loaders",
-      "new-year",
-      "winter-icons",
-      "winter-sports"
+      "musical-instruments"
     ],
-    "video": "christmas-animated-icons"
+    "video": "musical-instruments"
   },
   "products": [
+    {
+      "slug": "musical-instruments",
+      "title": "Musical Instruments",
+      "shelf": "icons",
+      "price": 14,
+      "gumroad": "musical-instruments-lottie",
+      "card": "30 instruments that play themselves: strummed guitars, a bowed violin, piano keys, brass, woodwinds, drums and percussion, in dark and light versions.",
+      "image": "/images/store/musical_instruments_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "musical-instruments"
+      }
+    },
     {
       "slug": "christmas-loaders",
       "title": "Christmas Loaders",

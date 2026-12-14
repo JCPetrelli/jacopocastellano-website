@@ -1,0 +1,612 @@
+{
+ "type": "lottie",
+ "name": "Musical Instruments: 30 Lottie Animations (Dark + Light)",
+ "summary": "30 animated musical instruments for music apps, lessons and websites (guitars, violin, harp, piano, synthesizer, accordion, brass, woodwinds, drums and percussion) as Lottie JSON and dotLottie files, each in a dark and a light version, 400x400, 60 fps, transparent background.",
+ "intro": [
+  "30 instruments drawn as flat two-tone objects, each one played in its own way: an acoustic guitar is strummed by a pick and its strings blur, a violin is bowed, a harp plays a glissando, coloured piano-roll bars fall onto the keys, an accordion squeezes its bellows, a trombone pushes its slide, a drum kit plays a groove, a gong is struck and rings out. Each one comes in a dark and a light version (60 files).",
+  "Every file is a seamless 3-second loop (180 frames at 60 fps) that starts on the full instrument, so frame 0 works as a still icon. Motion is playful but readable: pops overshoot a little, sticks and mallets wind up and rebound, drums squash on the hit, strings vibrate and settle."
+ ],
+ "notes": [
+  "All instruments are generic drawings: no brand body shapes or logos. Nothing is filled with the background colour, so the files also work on coloured backgrounds. The dark versions are meant for dark screens (the grand piano is white there); use the light versions on light pages."
+ ],
+ "inside": [
+  "Strings: acoustic guitar, electric guitar, bass guitar, violin, ukulele, harp, banjo",
+  "Keys and studio: grand piano, piano keys (piano roll), synthesizer, accordion, kalimba, metronome, tuning fork",
+  "Brass and woodwinds: trumpet, saxophone, trombone, French horn, flute, harmonica, pan flute",
+  "Drums and percussion: drum kit, snare drum, bongos, tambourine, maracas, cymbals, triangle, xylophone, gong"
+ ],
+ "formats": [
+  "<code>.json</code>: Lottie, for lottie-web, iOS/Android Lottie libraries, site builders and design tools that import Lottie",
+  "<code>.lottie</code>: dotLottie, smaller, for dotLottie players",
+  "<code>.png</code>: poster frame"
+ ],
+ "specs": [
+  "400x400, 60 fps, seamless 3-second loops (180 frames), transparent background, 20-84 kB per JSON file.",
+  "Vector shapes only: no images, fonts or expressions, so colours are easy to change in any Lottie editor."
+ ],
+ "licence": "Personal and commercial use (websites, apps, games, videos, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.",
+ "tags": [
+  "musical instruments",
+  "music",
+  "guitar",
+  "violin",
+  "piano",
+  "drums",
+  "trumpet",
+  "saxophone",
+  "harp",
+  "xylophone",
+  "synthesizer",
+  "accordion",
+  "music lesson",
+  "music school",
+  "band",
+  "orchestra",
+  "lottie",
+  "animated icons",
+  "dark mode",
+  "light mode"
+ ],
+ "count": 30,
+ "variants": [
+  "dark",
+  "light"
+ ],
+ "groups": [
+  "Strings",
+  "Keys and studio",
+  "Brass and woodwinds",
+  "Drums and percussion"
+ ],
+ "items": [
+  {
+   "title": "Acoustic Guitar",
+   "description": "A tilted acoustic guitar is strummed down and up by a pick; the six strings blur in turn, the body bumps and notes float out.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Strings",
+   "media": {
+    "dark": {
+     "src": "/store-media/musical-instruments/instrument-acoustic-guitar-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/musical-instruments/instrument-acoustic-guitar-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Electric Guitar",
+   "description": "A red electric guitar hits a power chord with zigzag sparks, then tilts into a rock pose while one string bends with vibrato.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Strings",
+   "media": {
+    "dark": {
+     "src": "/store-media/musical-instruments/instrument-electric-guitar-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/musical-instruments/instrument-electric-guitar-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Bass Guitar",
+   "description": "A blue bass guitar is slapped on a syncopated groove; its thick strings swing in slow humps and every slap thumps out a ring.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Strings",
+   "media": {
+    "dark": {
+     "src": "/store-media/musical-instruments/instrument-bass-guitar-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/musical-instruments/instrument-bass-guitar-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Violin",
+   "description": "A violin is bowed in long and short strokes, its strings shimmering under the bow as it sways and notes drift away.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Strings",
+   "media": {
+    "dark": {
+     "src": "/store-media/musical-instruments/instrument-violin-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/musical-instruments/instrument-violin-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Ukulele",
+   "description": "A teal ukulele with a flower hops on the beat, squashes on each landing and rings its four strings.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Strings",
+   "media": {
+    "dark": {
+     "src": "/store-media/musical-instruments/instrument-ukulele-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/musical-instruments/instrument-ukulele-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Harp",
+   "description": "A concert harp plays a glissando: a glow runs up and down the strings, each one ringing as it passes, with sparkles above.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Strings",
+   "media": {
+    "dark": {
+     "src": "/store-media/musical-instruments/instrument-harp-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/musical-instruments/instrument-harp-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Banjo",
+   "description": "A banjo bounces on a two-step while its strings ring in a fast roll and the round drum head flexes.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Strings",
+   "media": {
+    "dark": {
+     "src": "/store-media/musical-instruments/instrument-banjo-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/musical-instruments/instrument-banjo-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Grand Piano",
+   "description": "A grand piano plays a melody over its keys while the propped lid lifts on the phrase peaks and notes float out.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Keys and studio",
+   "media": {
+    "dark": {
+     "src": "/store-media/musical-instruments/instrument-grand-piano-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/musical-instruments/instrument-grand-piano-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Piano Keys",
+   "description": "A keyboard close-up with a piano roll: coloured note bars slide down onto the keys and each key lights in its bar's colour.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Keys and studio",
+   "media": {
+    "dark": {
+     "src": "/store-media/musical-instruments/instrument-piano-keys-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/musical-instruments/instrument-piano-keys-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Synthesizer",
+   "description": "A compact synthesizer plays chords while its knobs turn, the sliders ride and a row of lights chases along the panel.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Keys and studio",
+   "media": {
+    "dark": {
+     "src": "/store-media/musical-instruments/instrument-synthesizer-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/musical-instruments/instrument-synthesizer-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Accordion",
+   "description": "A red accordion squeezes and pulls, its pleated bellows fanning open and shut while keys press and notes puff out.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Keys and studio",
+   "media": {
+    "dark": {
+     "src": "/store-media/musical-instruments/instrument-accordion-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/musical-instruments/instrument-accordion-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Kalimba",
+   "description": "A kalimba thumb piano plays a little tune: steel tines spring and glint one by one and the sound hole rings.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Keys and studio",
+   "media": {
+    "dark": {
+     "src": "/store-media/musical-instruments/instrument-kalimba-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/musical-instruments/instrument-kalimba-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Metronome",
+   "description": "A wooden metronome swings its weighted pendulum from side to side with a tick mark popping out at each end.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Keys and studio",
+   "media": {
+    "dark": {
+     "src": "/store-media/musical-instruments/instrument-metronome-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/musical-instruments/instrument-metronome-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Tuning Fork",
+   "description": "A tuning fork is struck by a rubber mallet; its prongs blur with the vibration and sound arcs spread to both sides.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Keys and studio",
+   "media": {
+    "dark": {
+     "src": "/store-media/musical-instruments/instrument-tuning-fork-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/musical-instruments/instrument-tuning-fork-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Trumpet",
+   "description": "A brass trumpet plays a fanfare: the three valves press in turn, the horn lifts on the long note and sound arcs blast from the bell.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Brass and woodwinds",
+   "media": {
+    "dark": {
+     "src": "/store-media/musical-instruments/instrument-trumpet-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/musical-instruments/instrument-trumpet-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Saxophone",
+   "description": "A golden saxophone sways with the groove while its pearl keys press down the body and notes curl out of the bell.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Brass and woodwinds",
+   "media": {
+    "dark": {
+     "src": "/store-media/musical-instruments/instrument-saxophone-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/musical-instruments/instrument-saxophone-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Trombone",
+   "description": "A trombone pushes its slide out and pulls it back in long glides while the bell bobs and sound arcs roll out.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Brass and woodwinds",
+   "media": {
+    "dark": {
+     "src": "/store-media/musical-instruments/instrument-trombone-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/musical-instruments/instrument-trombone-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "French Horn",
+   "description": "A French horn: a glint runs round its coiled tubing, the valve levers press and the wide bell rings out in waves.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Brass and woodwinds",
+   "media": {
+    "dark": {
+     "src": "/store-media/musical-instruments/instrument-french-horn-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/musical-instruments/instrument-french-horn-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Flute",
+   "description": "A silver flute closes its keys in a run while breath streams over the mouth hole and notes trill out of the end.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Brass and woodwinds",
+   "media": {
+    "dark": {
+     "src": "/store-media/musical-instruments/instrument-flute-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/musical-instruments/instrument-flute-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Harmonica",
+   "description": "A harmonica slides left and right; the hole being played lights up and air and notes puff out of it.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Brass and woodwinds",
+   "media": {
+    "dark": {
+     "src": "/store-media/musical-instruments/instrument-harmonica-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/musical-instruments/instrument-harmonica-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Pan Flute",
+   "description": "A bamboo pan flute: a breath glides along the tops of the pipes and back, each pipe glowing and nodding as it sounds.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Brass and woodwinds",
+   "media": {
+    "dark": {
+     "src": "/store-media/musical-instruments/instrument-pan-flute-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/musical-instruments/instrument-pan-flute-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Drum Kit",
+   "description": "A drum kit plays a groove: the bass drum thumps, the hi-hat chips, the toms bounce through a fill and the crash cymbal swings.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Drums and percussion",
+   "media": {
+    "dark": {
+     "src": "/store-media/musical-instruments/instrument-drum-kit-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/musical-instruments/instrument-drum-kit-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Snare Drum",
+   "description": "Two sticks trade single strokes on a snare drum, then rattle a quick roll; the drum squashes on every stroke.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Drums and percussion",
+   "media": {
+    "dark": {
+     "src": "/store-media/musical-instruments/instrument-snare-drum-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/musical-instruments/instrument-snare-drum-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Bongos",
+   "description": "A pair of bongos is slapped in a left-right pattern: each drum hops, squashes and its head ripples.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Drums and percussion",
+   "media": {
+    "dark": {
+     "src": "/store-media/musical-instruments/instrument-bongos-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/musical-instruments/instrument-bongos-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Tambourine",
+   "description": "A tambourine is shaken with its jingles flashing, then takes a palm hit that pops the head and sends out a ring.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Drums and percussion",
+   "media": {
+    "dark": {
+     "src": "/store-media/musical-instruments/instrument-tambourine-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/musical-instruments/instrument-tambourine-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Maracas",
+   "description": "Two striped maracas shake in turn on their handles while rattle dots burst from their heads.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Drums and percussion",
+   "media": {
+    "dark": {
+     "src": "/store-media/musical-instruments/instrument-maracas-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/musical-instruments/instrument-maracas-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Cymbals",
+   "description": "A pair of hand cymbals swing apart and crash together with a flash of rays, then shimmer and wobble open.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Drums and percussion",
+   "media": {
+    "dark": {
+     "src": "/store-media/musical-instruments/instrument-cymbals-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/musical-instruments/instrument-cymbals-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Triangle",
+   "description": "A triangle hangs from its clip and is struck: it swings and sparkles, then a fast tremolo in the corner rings it again.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Drums and percussion",
+   "media": {
+    "dark": {
+     "src": "/store-media/musical-instruments/instrument-triangle-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/musical-instruments/instrument-triangle-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Xylophone",
+   "description": "Two mallets bounce over a rainbow xylophone in a little tune; each bar dips and glows when struck.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Drums and percussion",
+   "media": {
+    "dark": {
+     "src": "/store-media/musical-instruments/instrument-xylophone-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/musical-instruments/instrument-xylophone-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Gong",
+   "description": "A padded mallet strikes a gong in its red frame; the gong swings back on its cords and rings out in wide shimmering waves.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Drums and percussion",
+   "media": {
+    "dark": {
+     "src": "/store-media/musical-instruments/instrument-gong-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/musical-instruments/instrument-gong-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "value": "30",
+   "label": "animations"
+  },
+  {
+   "value": "2",
+   "label": "versions each: dark and light"
+  },
+  {
+   "value": "3",
+   "label": "files each: JSON, dotLottie, PNG"
+  },
+  {
+   "value": "60",
+   "label": "fps, 400 × 400, transparent"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I play the files on a website?",
+   "a": "Load lottie-web or a dotLottie player and point it at the .json or .lottie file."
+  },
+  {
+   "q": "Can I change the colours?",
+   "a": "Yes. The files are vector shapes only, so any Lottie editor can recolour them."
+  },
+  {
+   "q": "Do they work on dark and light pages?",
+   "a": "Yes. Every animation comes in a dark and a light version. Switch between them in the gallery above."
+  },
+  {
+   "q": "Can I use them in client work?",
+   "a": "Yes, in your own and your clients' projects. You may not resell or share the files themselves."
+  }
+ ],
+ "hero": "/store-media/musical-instruments/hero.mp4",
+ "heroLarge": "/store-media/musical-instruments/hero.mp4",
+ "card": "/store-media/musical-instruments/card.mp4"
+}
