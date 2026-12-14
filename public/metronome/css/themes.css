@@ -1,0 +1,89 @@
+/* The ten styles of Da Metronome. Each sets colour, type and shape tokens used by base.css. */
+:root, :root[data-theme="ivory"] {
+  --bg: #f5f1e8; --surface: #fbf8f1; --ink: #1d1a16; --muted: #8a8174; --line: #e2dccf;
+  --accent: #9c6b2f; --on-accent: #fbf8f1;
+  --font-display: 'Cormorant Garamond', Georgia, serif; --font-ui: 'Inter', system-ui, sans-serif;
+  --num-weight: 500;
+}
+:root[data-theme="noir"] {
+  --bg: #0b0b0c; --surface: #141416; --ink: #f3efe6; --muted: #8a857b; --line: #2a2a2e;
+  --accent: #c9a45c; --on-accent: #0b0b0c;
+  --font-display: 'Cormorant Garamond', Georgia, serif; --font-ui: 'Inter', system-ui, sans-serif;
+  --ui-weight: 300; --num-weight: 500;
+  --panel-shadow: 0 30px 80px -40px rgba(201,164,92,.18);
+  --play-shadow: 0 12px 40px -14px rgba(201,164,92,.5);
+}
+:root[data-theme="bauhaus"] {
+  --bg: #f2ede3; --surface: #ffffff; --ink: #111111; --muted: #6b665d; --line: #d9d2c4;
+  --accent: #d6312b; --on-accent: #ffffff;
+  --font-display: 'Space Grotesk', system-ui, sans-serif; --font-ui: 'Space Grotesk', system-ui, sans-serif;
+  --display-weight: 600; --num-weight: 600; --num-tracking: -.05em; --marking-style: normal;
+  --round: 0; --round-pill: 0; --panel-radius: 0; --panel-radius-sm: 0; --chip-radius: 0; --seg-radius: 0; --seg-cap: butt;
+  --panel-shadow: 10px 10px 0 #1f4e9c; --play-shadow: 6px 6px 0 #f2b705;
+  --brand-tracking: -.01em;
+}
+:root[data-theme="nordic"] {
+  --bg: #eef1f4; --surface: #f8fafb; --ink: #22303c; --muted: #8796a3; --line: #dce3e9;
+  --accent: #5b7a99; --on-accent: #f8fafb;
+  --font-display: 'Inter', system-ui, sans-serif; --font-ui: 'Inter', system-ui, sans-serif;
+  --display-weight: 500; --num-weight: 300; --num-tracking: -.06em; --marking-style: normal; --ui-weight: 400;
+  --panel-shadow: 0 24px 50px -36px rgba(34,48,60,.35);
+}
+:root[data-theme="neon"] {
+  --bg: #0a0614; --surface: #130b22; --ink: #f5e9ff; --muted: #8a76a8; --line: #2b1d45;
+  --accent: #ff3fb4; --on-accent: #0a0614;
+  --font-display: 'Space Grotesk', system-ui, sans-serif; --font-ui: 'Space Grotesk', system-ui, sans-serif;
+  --num-weight: 400; --num-tracking: -.04em; --marking-style: normal;
+  --glow-text: 0 0 18px rgba(63,240,255,.55), 0 0 2px rgba(63,240,255,.9);
+  --glow-box: 0 0 14px rgba(255,63,180,.8);
+  --glow-filter: drop-shadow(0 0 6px rgba(255,63,180,.9));
+  --panel-shadow: 0 0 0 1px rgba(63,240,255,.08), 0 30px 80px -30px rgba(255,63,180,.35);
+  --play-shadow: 0 0 30px rgba(255,63,180,.45);
+}
+:root[data-theme="neon"] .bpm { color: #c9fbff; }
+:root[data-theme="neon"] body { background: radial-gradient(1200px 600px at 30% 10%, #1d0b36 0%, #0a0614 60%) fixed; }
+
+:root[data-theme="forest"] {
+  --bg: #12231b; --surface: #182c22; --ink: #ece6d4; --muted: #8fa597; --line: #2a4235;
+  --accent: #c8a24a; --on-accent: #12231b;
+  --font-display: 'Fraunces', Georgia, serif; --font-ui: 'Inter', system-ui, sans-serif;
+  --display-weight: 600; --num-weight: 400;
+  --panel-shadow: 0 30px 70px -40px rgba(0,0,0,.6);
+}
+:root[data-theme="terracotta"] {
+  --bg: #efe2d3; --surface: #f7ede2; --ink: #3b2219; --muted: #9c7c6a; --line: #e0cdb9;
+  --accent: #c0582f; --on-accent: #f7ede2;
+  --font-display: 'Fraunces', Georgia, serif; --font-ui: 'Inter', system-ui, sans-serif;
+  --display-weight: 600; --num-weight: 400;
+  --panel-shadow: 0 30px 60px -40px rgba(120,60,30,.35);
+}
+:root[data-theme="ocean"] {
+  --bg: #0b1d2e; --surface: #10263b; --ink: #e6f1f7; --muted: #7f9bb0; --line: #1f3a52;
+  --accent: #4fd1c5; --on-accent: #0b1d2e;
+  --font-display: 'Inter', system-ui, sans-serif; --font-ui: 'Inter', system-ui, sans-serif;
+  --display-weight: 500; --num-weight: 300; --num-tracking: -.06em; --marking-style: normal; --ui-weight: 300;
+  --glow-filter: drop-shadow(0 0 5px rgba(79,209,197,.6));
+  --panel-shadow: 0 30px 80px -40px rgba(0,0,0,.7);
+}
+:root[data-theme="ocean"] body { background: linear-gradient(180deg, #0d2236 0%, #0b1d2e 55%, #081624 100%) fixed; }
+
+:root[data-theme="paper"] {
+  --bg: #ffffff; --surface: #ffffff; --ink: #000000; --muted: #7a7a7a; --line: #e4e4e4;
+  --accent: #000000; --on-accent: #ffffff;
+  --font-display: 'JetBrains Mono', ui-monospace, monospace; --font-ui: 'JetBrains Mono', ui-monospace, monospace;
+  --font-num: 'JetBrains Mono', ui-monospace, monospace;
+  --num-weight: 400; --num-tracking: -.06em; --marking-style: normal; --display-weight: 600;
+  --round-pill: 4px; --panel-radius: 4px; --panel-radius-sm: 4px; --chip-radius: 4px; --seg-radius: 4px; --seg-cap: butt;
+  --panel-shadow: none; --play-shadow: none;
+}
+:root[data-theme="paper"] .bpm { font-size: clamp(4.4rem, 19vw, 7.4rem); }
+:root[data-theme="paper"] .sound[aria-checked="true"] { background: #000; color: #fff; }
+:root[data-theme="paper"] .sound[aria-checked="true"] .n { color: #fff; }
+
+:root[data-theme="rose"] {
+  --bg: #f6e9e7; --surface: #fcf4f2; --ink: #3d1f2b; --muted: #a1828b; --line: #ead6d3;
+  --accent: #b24a6b; --on-accent: #fcf4f2;
+  --font-display: 'Cormorant Garamond', Georgia, serif; --font-ui: 'Inter', system-ui, sans-serif;
+  --num-weight: 500;
+  --panel-shadow: 0 30px 60px -40px rgba(120,40,70,.3);
+}

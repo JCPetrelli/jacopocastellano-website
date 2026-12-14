@@ -1,0 +1,306 @@
+// Da Metronome: wires settings, engine, drawing and controls together.
+import { Engine } from './engine.js';
+import { SOUNDS } from './sounds.js';
+import { THEMES, themeById } from './themes.js';
+import { marking, clampBpm, Tapper, MIN_BPM, MAX_BPM } from './tempo.js';
+import { load, save, forget } from './storage.js';
+import { buildPendulumScale, setWeight, buildRing, Animator } from './visual.js';
+
+const $ = (id) => document.getElementById(id);
+const root = document.documentElement;
+
+const s = load({ sounds: SOUNDS.map((x) => x.id), themes: THEMES.map((x) => x.id) });
+const engine = new Engine(s, { onBar: trainerStep });
+const pendulum = document.querySelector('.pendulum');
+const ring = document.querySelector('.ring');
+const anim = new Animator(engine, { pendulum, ring, beats: $('beats'), barNum: $('barNum') });
+const tapper = new Tapper();
+
+let saveTimer;
+function persist() {
+  clearTimeout(saveTimer);
+  saveTimer = setTimeout(() => save(s), 250);
+}
+
+const METERS = [['2/4', 2], ['3/4', 3], ['4/4', 4], ['5/4', 5], ['6/8', 6], ['7/8', 7], ['9/8', 9], ['12/8', 12]];
+
+/* ---------- tempo ---------- */
+function setBpm(v, { quiet = false } = {}) {
+  s.bpm = clampBpm(v);
+  $('bpm').textContent = s.bpm;
+  $('marking').textContent = marking(s.bpm);
+  const r = $('bpmRange');
+  r.value = s.bpm;
+  r.style.setProperty('--fill', `${((s.bpm - MIN_BPM) / (MAX_BPM - MIN_BPM)) * 100}%`);
+  setWeight(pendulum, s.bpm);
+  if (!quiet) persist();
+}
+
+function trainerStep(bar) {
+  const t = s.trainer;
+  if (!t.on || bar % t.every !== 0) return;
+  if (s.bpm < t.target) setBpm(Math.min(t.target, s.bpm + t.step));
+  else if (s.bpm > t.target) setBpm(Math.max(t.target, s.bpm - t.step));
+}
+
+/* ---------- rhythm ---------- */
+function renderBeats() {
+  const box = $('beats');
+  box.replaceChildren();
+  box.classList.toggle('many', s.beats > 8);
+  s.accents.forEach((lvl, i) => {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'beat' + (lvl === 2 ? ' accent' : lvl === 0 ? ' silent' : '');
+    b.setAttribute('aria-label', `Beat ${i + 1}: ${['silent', 'normal', 'accent'][lvl]}`);
+    b.appendChild(document.createElement('i'));
+    b.addEventListener('click', () => {
+      s.accents[i] = (s.accents[i] + 2) % 3; // accent -> normal -> silent -> accent
+      renderBeats();
+      persist();
+    });
+    box.appendChild(b);
+  });
+  buildRing(ring, s.accents);
+  $('beatsOut').textContent = s.beats;
+  document.querySelectorAll('#meters button').forEach((b) => b.setAttribute('aria-pressed', String(+b.dataset.n === s.beats)));
+}
+
+function setBeats(n) {
+  n = Math.min(16, Math.max(1, n));
+  s.accents = Array.from({ length: n }, (_, i) => s.accents[i] ?? (i === 0 ? 2 : 1));
+  s.beats = n;
+  renderBeats();
+  persist();
+}
+
+function setSub(n) {
+  s.subdivision = n;
+  document.querySelectorAll('#subdiv button').forEach((b) => b.setAttribute('aria-checked', String(+b.dataset.sub === n)));
+  persist();
+}
+
+/* ---------- sound + style ---------- */
+function renderSounds() {
+  const box = $('sounds');
+  SOUNDS.forEach((snd, i) => {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'sound';
+    b.setAttribute('role', 'radio');
+    b.dataset.id = snd.id;
+    b.innerHTML = `<span class="n">${String(i + 1).padStart(2, '0')}</span><span></span>`;
+    b.lastChild.textContent = snd.name;
+    b.addEventListener('click', () => {
+      setSound(snd.id);
+      if (!engine.playing) engine.preview(snd.id);
+    });
+    box.appendChild(b);
+  });
+}
+
+function setSound(id) {
+  s.sound = id;
+  document.querySelectorAll('.sound').forEach((b) => b.setAttribute('aria-checked', String(b.dataset.id === id)));
+  persist();
+}
+
+function renderStyles() {
+  const box = $('styles');
+  THEMES.forEach((t) => {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'style-card';
+    b.setAttribute('role', 'radio');
+    b.dataset.id = t.id;
+    const sw = document.createElement('span');
+    sw.className = 'sw';
+    sw.style.background = t.swatch[0];
+    t.swatch.slice(1).forEach((c) => { const i = document.createElement('i'); i.style.background = c; sw.appendChild(i); });
+    const meta = document.createElement('span');
+    meta.className = 'meta';
+    meta.innerHTML = '<b></b><small></small>';
+    meta.firstChild.textContent = t.name;
+    meta.lastChild.textContent = t.note;
+    b.append(sw, meta);
+    b.addEventListener('click', () => setTheme(t.id));
+    box.appendChild(b);
+  });
+}
+
+function setTheme(id) {
+  const t = themeById(id);
+  s.theme = t.id;
+  root.dataset.theme = t.id;
+  root.dataset.vis = t.vis;
+  document.querySelector('meta[name="theme-color"]').setAttribute('content', t.swatch[0]);
+  document.querySelectorAll('.style-card').forEach((b) => b.setAttribute('aria-checked', String(b.dataset.id === t.id)));
+  persist();
+}
+
+/* ---------- transport ---------- */
+let wakeLock = null;
+async function lockScreen() {
+  try { wakeLock = await navigator.wakeLock?.request('screen'); } catch { /* not allowed or unsupported */ }
+}
+document.addEventListener('visibilitychange', () => {
+  if (document.visibilityState === 'visible' && engine.playing) lockScreen();
+});
+
+async function toggle() {
+  const btn = $('play');
+  if (engine.playing) {
+    engine.stop();
+    anim.stop();
+    wakeLock?.release().catch(() => {});
+    wakeLock = null;
+  } else {
+    await engine.start();
+    anim.start();
+    lockScreen();
+  }
+  btn.setAttribute('aria-pressed', String(engine.playing));
+  btn.setAttribute('aria-label', engine.playing ? 'Stop' : 'Start');
+}
+
+function tap() {
+  const v = tapper.tap();
+  if (v) setBpm(v);
+  const b = $('tap');
+  b.classList.add('hit');
+  setTimeout(() => b.classList.remove('hit'), 110);
+}
+
+/* ---------- switches + trainer ---------- */
+function setSwitch(el, on) { el.setAttribute('aria-checked', String(on)); }
+
+function bindTrainer() {
+  const t = s.trainer;
+  const fields = { trStep: 'step', trEvery: 'every', trTarget: 'target' };
+  Object.entries(fields).forEach(([id, key]) => {
+    const el = $(id);
+    el.value = t[key];
+    el.addEventListener('change', () => {
+      const lo = +el.min, hi = +el.max;
+      t[key] = Math.min(hi, Math.max(lo, Math.round(+el.value || lo)));
+      el.value = t[key];
+      persist();
+    });
+  });
+  setSwitch($('trainerOn'), t.on);
+  $('trainerOn').addEventListener('click', () => { t.on = !t.on; setSwitch($('trainerOn'), t.on); persist(); });
+
+  setSwitch($('remember'), s.remember);
+  $('remember').addEventListener('click', () => {
+    s.remember = !s.remember;
+    setSwitch($('remember'), s.remember);
+    if (s.remember) save(s); else forget();
+  });
+}
+
+/* ---------- tabs ---------- */
+function bindTabs() {
+  const tabs = [...document.querySelectorAll('[role="tab"]')];
+  const select = (tab) => tabs.forEach((t) => {
+    const on = t === tab;
+    t.setAttribute('aria-selected', String(on));
+    t.tabIndex = on ? 0 : -1;
+    $(t.getAttribute('aria-controls')).hidden = !on;
+  });
+  tabs.forEach((t, i) => {
+    t.addEventListener('click', () => select(t));
+    t.addEventListener('keydown', (e) => {
+      const d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+      if (!d) return;
+      const next = tabs[(i + d + tabs.length) % tabs.length];
+      select(next);
+      next.focus();
+    });
+  });
+  select(tabs[0]);
+}
+
+/* ---------- direct manipulation of the big number ---------- */
+function bindDrag() {
+  const el = $('bpm');
+  let y0 = null, b0 = 0;
+  el.addEventListener('pointerdown', (e) => { y0 = e.clientY; b0 = s.bpm; el.setPointerCapture(e.pointerId); });
+  el.addEventListener('pointermove', (e) => { if (y0 !== null) setBpm(b0 + Math.round((y0 - e.clientY) / 4)); });
+  const end = () => { y0 = null; };
+  el.addEventListener('pointerup', end);
+  el.addEventListener('pointercancel', end);
+  el.addEventListener('wheel', (e) => { e.preventDefault(); setBpm(s.bpm + (e.deltaY < 0 ? 1 : -1)); }, { passive: false });
+}
+
+/* ---------- press and hold on +/- ---------- */
+function bindNudges() {
+  document.querySelectorAll('.nudge').forEach((b) => {
+    const step = +b.dataset.step;
+    let hold, rep;
+    const stopHold = () => { clearTimeout(hold); clearInterval(rep); };
+    b.addEventListener('pointerdown', (e) => {
+      e.preventDefault();
+      setBpm(s.bpm + step);
+      hold = setTimeout(() => { rep = setInterval(() => setBpm(s.bpm + step), 60); }, 400);
+    });
+    ['pointerup', 'pointerleave', 'pointercancel'].forEach((ev) => b.addEventListener(ev, stopHold));
+    b.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); e.stopPropagation(); setBpm(s.bpm + step); } });
+  });
+}
+
+/* ---------- keyboard ---------- */
+function bindKeys() {
+  document.addEventListener('keydown', (e) => {
+    if (e.target.matches('input[type="number"]') || e.metaKey || e.ctrlKey || e.altKey) return;
+    const onButton = e.target.closest('button');
+    if (e.code === 'Space' && !onButton) { e.preventDefault(); toggle(); }
+    else if (e.key === 'ArrowUp' && !e.target.matches('input[type="range"]')) { e.preventDefault(); setBpm(s.bpm + (e.shiftKey ? 10 : 1)); }
+    else if (e.key === 'ArrowDown' && !e.target.matches('input[type="range"]')) { e.preventDefault(); setBpm(s.bpm - (e.shiftKey ? 10 : 1)); }
+    else if (e.key === 't' || e.key === 'T') tap();
+  });
+}
+
+/* ---------- start ---------- */
+function init() {
+  buildPendulumScale(pendulum);
+  renderSounds();
+  renderStyles();
+  const meters = $('meters');
+  METERS.forEach(([label, n]) => {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.textContent = label;
+    b.dataset.n = n;
+    b.addEventListener('click', () => {
+      s.accents = Array.from({ length: n }, (_, i) => (i === 0 ? 2 : 1));
+      setBeats(n);
+    });
+    meters.appendChild(b);
+  });
+
+  setTheme(s.theme);
+  setSound(s.sound);
+  setSub(s.subdivision);
+  renderBeats();
+  setBpm(s.bpm, { quiet: true });
+
+  $('bpmRange').addEventListener('input', (e) => setBpm(e.target.value));
+  $('play').addEventListener('click', toggle);
+  $('tap').addEventListener('pointerdown', (e) => { e.preventDefault(); tap(); });
+  $('tap').addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); e.stopPropagation(); tap(); } });
+  document.querySelectorAll('[data-beats]').forEach((b) => b.addEventListener('click', () => setBeats(s.beats + +b.dataset.beats)));
+  document.querySelectorAll('#subdiv button').forEach((b) => b.addEventListener('click', () => setSub(+b.dataset.sub)));
+  const vol = $('volume');
+  vol.value = s.volume;
+  const paintVol = () => vol.style.setProperty('--fill', `${s.volume * 100}%`);
+  paintVol();
+  vol.addEventListener('input', () => { s.volume = +vol.value; engine.setVolume(s.volume); paintVol(); persist(); });
+
+  bindTrainer();
+  bindTabs();
+  bindDrag();
+  bindNudges();
+  bindKeys();
+}
+
+init();
