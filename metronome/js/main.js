@@ -1,7 +1,8 @@
 // Da Metronome: wires settings, engine, drawing and controls together.
 import { Engine } from './engine.js';
 import { SOUNDS } from './sounds.js';
-import { THEMES, themeById } from './themes.js';
+import { THEMES, themeById, availableThemes, inSeason } from './themes.js';
+import { startSnow, stopSnow } from './snow.js';
 import { marking, clampBpm, Tapper, MIN_BPM, MAX_BPM } from './tempo.js';
 import { load, save, forget } from './storage.js';
 import { initShare } from './share.js';
@@ -11,7 +12,11 @@ import { visualById } from './visuals/index.js';
 const $ = (id) => document.getElementById(id);
 const root = document.documentElement;
 
-const s = load({ sounds: SOUNDS.map((x) => x.id), themes: THEMES.map((x) => x.id) });
+const THEMES_NOW = availableThemes(new Date(), location.search);
+const SOUNDS_NOW = SOUNDS.filter((x) => inSeason(x.season, new Date(), location.search));
+const s = load({ sounds: SOUNDS_NOW.map((x) => x.id), themes: THEMES_NOW.map((x) => x.id) });
+// In season, the seasonal style is the default for anyone without a saved style.
+if (!s.remember) s.theme = THEMES_NOW.find((t) => t.season)?.id || s.theme;
 const engine = new Engine(s, { onBar: trainerStep });
 const anim = new Animator(engine, s, { stage: $('visual'), beats: $('beats'), barNum: $('barNum') });
 const tapper = new Tapper();
@@ -83,7 +88,7 @@ function setSub(n) {
 /* ---------- sound + style ---------- */
 function renderSounds() {
   const box = $('sounds');
-  SOUNDS.forEach((snd, i) => {
+  SOUNDS_NOW.forEach((snd, i) => {
     const b = document.createElement('button');
     b.type = 'button';
     b.className = 'sound';
@@ -107,12 +112,13 @@ function setSound(id) {
 
 function renderStyles() {
   const box = $('styles');
-  [['colour', 'Colours'], ['shape', 'Shapes']].forEach(([group, title]) => {
+  [['season', 'This season'], ['colour', 'Colours'], ['shape', 'Shapes']].forEach(([group, title]) => {
+    if (!THEMES_NOW.some((t) => t.group === group)) return;
     const h = document.createElement('p');
     h.className = 'styles-title';
     h.textContent = title;
     box.appendChild(h);
-    THEMES.filter((t) => t.group === group).forEach((t) => {
+    THEMES_NOW.filter((t) => t.group === group).forEach((t) => {
       const b = document.createElement('button');
       b.type = 'button';
       b.className = 'style-card';
@@ -136,11 +142,12 @@ function renderStyles() {
 }
 
 function setTheme(id) {
-  const t = themeById(id);
+  const t = THEMES_NOW.find((x) => x.id === id) || themeById('ivory');
   s.theme = t.id;
   root.dataset.theme = t.id;
   root.dataset.vis = t.vis;
   if (anim.vis?.id !== t.vis) anim.mount(t.vis);
+  if (t.snow) startSnow(); else stopSnow();
   document.querySelector('meta[name="theme-color"]').setAttribute('content', t.bar);
   document.querySelectorAll('.style-card').forEach((b) => b.setAttribute('aria-checked', String(b.dataset.id === t.id)));
   persist();

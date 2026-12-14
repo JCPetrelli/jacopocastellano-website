@@ -173,3 +173,17 @@
   --panel-shadow: 0 30px 90px -40px rgba(120,140,255,.25);
 }
 :root[data-theme="orbit"] body { background: radial-gradient(1000px 600px at 50% 0%, #0d1430 0%, #05070f 60%) fixed; }
+
+/* ---------- Season ---------- */
+[data-theme="christmas"] {
+  --bg: #0e2219; --surface: #13291f; --ink: #f6f1e7; --muted: #9fb3a6; --line: #24402f;
+  --accent: #d8433c; --on-accent: #fff8ef;
+  --font-display: 'Fraunces', Georgia, serif; --font-ui: 'Inter', system-ui, sans-serif;
+  --display-weight: 600; --num-weight: 400; --ui-weight: 300;
+  --gold: #e8c46d;
+  --glow-filter: drop-shadow(0 0 6px rgba(216,67,60,.75));
+  --panel-shadow: 0 30px 80px -40px rgba(0,0,0,.7);
+  --play-shadow: 0 12px 36px -12px rgba(216,67,60,.6);
+}
+:root[data-theme="christmas"] body { background: radial-gradient(1100px 650px at 30% 0%, #173527 0%, #0e2219 55%, #0a1a13 100%) fixed; }
+:root[data-theme="christmas"] .bpm { text-shadow: 0 0 24px rgba(232,196,109,.18); }

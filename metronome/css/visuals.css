@@ -119,3 +119,24 @@
 .vis-orbit .station.on { fill: var(--accent); opacity: 1; transition: none; }
 .vis-orbit .tail circle, .vis-orbit .planet { fill: var(--ink); }
 .vis-orbit .planet { filter: var(--glow-filter, none); }
+
+/* tree (Christmas) */
+.vis-tree .snowbank { fill: #f4f7f6; opacity: .92; }
+.vis-tree .trunk { fill: #5b3a24; }
+.vis-tree .layer { fill: #1f5a3c; stroke: #2f7650; stroke-width: 1; }
+.vis-tree .layer:nth-child(2) { fill: #1b5035; }
+.vis-tree .layer:nth-child(3) { fill: #174630; }
+.vis-tree .garland { fill: none; stroke: var(--gold, #e8c46d); stroke-width: 1.2; stroke-dasharray: 1 4; stroke-linecap: round; opacity: .75; }
+.vis-tree .bauble { fill: #f6f1e7; opacity: .35; transition: opacity .45s ease, fill .45s ease, filter .45s ease; }
+.vis-tree .bauble.accent { opacity: .5; }
+.vis-tree .bauble.silent { opacity: .15; }
+.vis-tree .bauble.on { opacity: 1; transition: none; }
+.vis-tree .bauble.on.c0 { fill: var(--accent); filter: drop-shadow(0 0 6px var(--accent)); }
+.vis-tree .bauble.on.c1 { fill: var(--gold, #e8c46d); filter: drop-shadow(0 0 6px var(--gold, #e8c46d)); }
+.vis-tree .bauble.on.c2 { fill: #f6f1e7; filter: drop-shadow(0 0 6px #fff); }
+.vis-tree .star { fill: var(--gold, #e8c46d); }
+.vis-tree .star-glow { fill: var(--gold, #e8c46d); opacity: .12; transform-box: fill-box; transform-origin: center; transition: opacity .6s ease, transform .6s ease; }
+.vis-tree .star-glow.on { opacity: .45; transform: scale(1.25); filter: blur(2px); transition: none; }
+.vis-tree .lights circle { fill: #ffe9b0; animation: twinkle 3s ease-in-out infinite; }
+@keyframes twinkle { 0%, 100% { opacity: .15; } 50% { opacity: .95; } }
+@media (prefers-reduced-motion: reduce) { .vis-tree .lights circle { animation: none; opacity: .6; } }

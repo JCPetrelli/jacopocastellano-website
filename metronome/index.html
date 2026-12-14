@@ -44,8 +44,10 @@
     // Apply the saved look before first paint, so a remembered theme never flashes.
     (function () {
       try {
+        var d = new Date(), xmas = /[?&]christmas\b/.test(location.search) || d.getMonth() === 11 || (d.getMonth() === 0 && d.getDate() <= 6);
         var m = document.cookie.match(/(?:^|; )da_metronome=([^;]*)/);
-        if (m) { var t = JSON.parse(decodeURIComponent(m[1])).theme; if (t) document.documentElement.dataset.theme = t; }
+        var t = m ? JSON.parse(decodeURIComponent(m[1])).theme : (xmas ? 'christmas' : '');
+        if (t && (t !== 'christmas' || xmas)) document.documentElement.dataset.theme = t;
       } catch (e) {}
     })();
   </script>
