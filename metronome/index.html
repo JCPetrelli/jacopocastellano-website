@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Da Metronome: a free online metronome | Jacopo Castellano</title>
+  <meta name="description" content="Da Metronome is a free online metronome for musicians: 20 sounds, 10 styles, accents, subdivisions, tap tempo and a tempo trainer. Works on phone and desktop." />
+  <link rel="canonical" href="https://jacopocastellano.com/metronome/" />
+  <meta name="author" content="Jacopo Castellano" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Jacopo Castellano" />
+  <meta property="og:title" content="Da Metronome" />
+  <meta property="og:description" content="A free metronome for musicians: 20 sounds, 10 styles, accents, subdivisions, tap tempo, tempo trainer." />
+  <meta property="og:url" content="https://jacopocastellano.com/metronome/" />
+  <meta property="og:image" content="https://jacopocastellano.com/metronome/og.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Da Metronome" />
+  <meta name="twitter:description" content="A free metronome for musicians: 20 sounds, 10 styles, accents, subdivisions, tap tempo, tempo trainer." />
+  <meta name="twitter:image" content="https://jacopocastellano.com/metronome/og.png" />
+  <meta name="theme-color" content="#f5f1e8" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="Metronome" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" type="image/svg+xml" href="icon.svg" />
+  <link rel="apple-touch-icon" href="icon-180.png" />
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"WebApplication","name":"Da Metronome","url":"https://jacopocastellano.com/metronome/",
+   "applicationCategory":"MusicApplication","operatingSystem":"Any (web browser)","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},
+   "author":{"@type":"Person","name":"Jacopo Castellano","url":"https://jacopocastellano.com/"},
+   "description":"A free online metronome with 20 sounds, 10 styles, accents, subdivisions, tap tempo and a tempo trainer."}
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/themes.css" />
+  <script>
+    // Apply the saved look before first paint, so a remembered theme never flashes.
+    (function () {
+      try {
+        var m = document.cookie.match(/(?:^|; )da_metronome=([^;]*)/);
+        if (m) { var t = JSON.parse(decodeURIComponent(m[1])).theme; if (t) document.documentElement.dataset.theme = t; }
+      } catch (e) {}
+    })();
+  </script>
+  <!-- Google Analytics (site-wide property) + outbound-click tracking, live domain only -->
+  <script>
+    (function () {
+      if (!/(^|\.)jacopocastellano\.com$/.test(location.hostname)) return;
+      var g = document.createElement('script');
+      g.async = true; g.src = 'https://www.googletagmanager.com/gtag/js?id=G-HQZQ0P6KD5';
+      document.head.appendChild(g);
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function () { dataLayer.push(arguments); };
+      gtag('js', new Date());
+      gtag('config', 'G-HQZQ0P6KD5');
+      document.addEventListener('click', function (event) {
+        var link = event.target.closest && event.target.closest('a[href]');
+        if (!link) return;
+        var url; try { url = new URL(link.href, location.href); } catch (e) { return; }
+        if (!/^https?:$/.test(url.protocol)) return;
+        var host = url.hostname.replace(/^www\./, '');
+        if (host === location.hostname.replace(/^www\./, '')) return;
+        gtag('event', 'outbound_click', { link_url: url.href, link_domain: host,
+          link_text: (link.textContent || '').trim().slice(0, 100), page_path: location.pathname, transport_type: 'beacon' });
+      }, true);
+    })();
+  </script>
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <div class="app">
+    <header class="top">
+      <a class="brand" href="./" aria-label="Da Metronome">
+        <svg class="brand-mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 21h10L13.2 3h-2.4z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><path d="M12 17 16.5 6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+        <span>Da Metronome</span>
+      </a>
+      <a class="by" href="/">Jacopo Castellano</a>
+    </header>
+
+    <main class="stage">
+      <section class="deck" aria-label="Metronome">
+        <div class="visual" aria-hidden="true">
+          <svg class="pendulum" viewBox="0 0 320 200">
+            <path class="scale" d="M 62 62 A 150 150 0 0 1 258 62" />
+            <g class="scale-ticks"></g>
+            <g class="arm">
+              <line x1="160" y1="186" x2="160" y2="28" />
+              <rect class="weight" x="148" y="70" width="24" height="22" rx="3" />
+            </g>
+            <circle class="pivot" cx="160" cy="186" r="5" />
+          </svg>
+          <svg class="ring" viewBox="0 0 220 220"><g class="ring-segs"></g><circle class="ring-pulse" cx="110" cy="110" r="62" /></svg>
+        </div>
+
+        <p class="marking" id="marking">Andante</p>
+
+        <div class="tempo">
+          <button class="nudge" type="button" data-step="-1" aria-label="One beat per minute slower">
+            <svg viewBox="0 0 24 24"><path d="M5 12h14"/></svg>
+          </button>
+          <div class="bpm-wrap">
+            <output class="bpm" id="bpm" aria-live="polite">96</output>
+            <span class="unit">BPM</span>
+          </div>
+          <button class="nudge" type="button" data-step="1" aria-label="One beat per minute faster">
+            <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></svg>
+          </button>
+        </div>
+
+        <input class="slider" id="bpmRange" type="range" min="20" max="300" step="1" value="96" aria-label="Tempo in beats per minute" />
+
+        <div class="beats" id="beats" role="group" aria-label="Beats in the bar. Tap a beat to switch between accent, normal and silent."></div>
+
+        <div class="transport">
+          <button class="ghost" id="tap" type="button" aria-label="Tap tempo">Tap</button>
+          <button class="play" id="play" type="button" aria-pressed="false" aria-label="Start">
+            <svg class="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z"/></svg>
+            <svg class="i-stop" viewBox="0 0 24 24"><rect x="6.5" y="6.5" width="11" height="11" rx="1.5"/></svg>
+          </button>
+          <div class="barcount" aria-live="off"><span id="barNum">1</span><small>bar</small></div>
+        </div>
+      </section>
+
+      <section class="panel" aria-label="Settings">
+        <div class="tabs" role="tablist">
+          <button role="tab" id="t-rhythm" aria-controls="p-rhythm" aria-selected="true">Rhythm</button>
+          <button role="tab" id="t-sound" aria-controls="p-sound" aria-selected="false">Sound</button>
+          <button role="tab" id="t-style" aria-controls="p-style" aria-selected="false">Style</button>
+          <button role="tab" id="t-more" aria-controls="p-more" aria-selected="false">More</button>
+        </div>
+
+        <div class="tabpanel" id="p-rhythm" role="tabpanel" aria-labelledby="t-rhythm">
+          <div class="field">
+            <span class="label">Beats per bar</span>
+            <div class="stepper">
+              <button type="button" data-beats="-1" aria-label="Fewer beats">−</button>
+              <output id="beatsOut">4</output>
+              <button type="button" data-beats="1" aria-label="More beats">+</button>
+            </div>
+          </div>
+          <div class="field col">
+            <span class="label">Time signature</span>
+            <div class="chips" id="meters"></div>
+          </div>
+          <div class="field col">
+            <span class="label">Subdivision</span>
+            <div class="segmented" id="subdiv" role="radiogroup" aria-label="Subdivision">
+              <button role="radio" data-sub="1" aria-label="Quarter notes">
+                <svg viewBox="0 0 32 32"><ellipse cx="12" cy="24" rx="5" ry="3.6" transform="rotate(-20 12 24)"/><path d="M16.4 23V5" class="stem"/></svg>
+              </button>
+              <button role="radio" data-sub="2" aria-label="Eighth notes">
+                <svg viewBox="0 0 32 32"><ellipse cx="8" cy="24" rx="4.2" ry="3" transform="rotate(-20 8 24)"/><ellipse cx="22" cy="24" rx="4.2" ry="3" transform="rotate(-20 22 24)"/><path d="M11.7 23V7M25.7 23V7" class="stem"/><path d="M11.7 7h14" class="beam"/></svg>
+              </button>
+              <button role="radio" data-sub="3" aria-label="Triplets">
+                <svg viewBox="0 0 32 32"><ellipse cx="5" cy="24" rx="3.4" ry="2.5" transform="rotate(-20 5 24)"/><ellipse cx="15" cy="24" rx="3.4" ry="2.5" transform="rotate(-20 15 24)"/><ellipse cx="25" cy="24" rx="3.4" ry="2.5" transform="rotate(-20 25 24)"/><path d="M8 23V9M18 23V9M28 23V9" class="stem"/><path d="M8 9h20" class="beam"/><text x="18" y="6" text-anchor="middle">3</text></svg>
+              </button>
+              <button role="radio" data-sub="4" aria-label="Sixteenth notes">
+                <svg viewBox="0 0 32 32"><g transform="translate(0 0)"><ellipse cx="4" cy="24" rx="2.8" ry="2.1"/><ellipse cx="12" cy="24" rx="2.8" ry="2.1"/><ellipse cx="20" cy="24" rx="2.8" ry="2.1"/><ellipse cx="28" cy="24" rx="2.8" ry="2.1"/></g><path d="M6.6 23V7M14.6 23V7M22.6 23V7M30.4 23V7" class="stem"/><path d="M6.6 7h23.8M6.6 11h23.8" class="beam"/></svg>
+              </button>
+            </div>
+          </div>
+          <p class="hint">Tap a beat above to switch it between accent, normal and silent.</p>
+        </div>
+
+        <div class="tabpanel" id="p-sound" role="tabpanel" aria-labelledby="t-sound" hidden>
+          <div class="sounds" id="sounds" role="radiogroup" aria-label="Sound"></div>
+          <div class="field">
+            <span class="label">Volume</span>
+            <input class="slider small" id="volume" type="range" min="0" max="1" step="0.01" aria-label="Volume" />
+          </div>
+        </div>
+
+        <div class="tabpanel" id="p-style" role="tabpanel" aria-labelledby="t-style" hidden>
+          <div class="styles" id="styles" role="radiogroup" aria-label="Style"></div>
+        </div>
+
+        <div class="tabpanel" id="p-more" role="tabpanel" aria-labelledby="t-more" hidden>
+          <div class="field">
+            <span class="label">Tempo trainer</span>
+            <button class="switch" id="trainerOn" role="switch" aria-checked="false" aria-label="Tempo trainer"><span></span></button>
+          </div>
+          <p class="trainer-line">
+            Add <input type="number" id="trStep" min="1" max="20" inputmode="numeric" aria-label="BPM to add" /> BPM
+            every <input type="number" id="trEvery" min="1" max="64" inputmode="numeric" aria-label="Bars between steps" /> bars,
+            up to <input type="number" id="trTarget" min="20" max="300" inputmode="numeric" aria-label="Target tempo" /> BPM.
+          </p>
+          <div class="field">
+            <span class="label">Remember my settings</span>
+            <button class="switch" id="remember" role="switch" aria-checked="false" aria-label="Remember my settings"><span></span></button>
+          </div>
+          <p class="hint">Turned on, your tempo, sound, style and rhythm stay in one cookie on this device, for next time. Turned off, the cookie is deleted.</p>
+          <div class="keys" aria-label="Keyboard shortcuts">
+            <span><kbd>Space</kbd> start, stop</span>
+            <span><kbd>↑</kbd><kbd>↓</kbd> tempo ±1</span>
+            <span><kbd>Shift</kbd> + <kbd>↑</kbd><kbd>↓</kbd> ±10</span>
+            <span><kbd>T</kbd> tap tempo</span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <span>A free metronome by <a href="/">Jacopo Castellano</a></span>
+      <a href="/portfolio/da-metronome/">About this project</a>
+    </footer>
+  </div>
+</body>
+</html>
