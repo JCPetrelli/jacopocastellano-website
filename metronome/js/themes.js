@@ -1,16 +1,28 @@
-// Ten looks. Colours and type live in css/themes.css under [data-theme]; this list
-// drives the picker, the browser bar colour and which visual (pendulum or ring) shows.
+// Twenty looks. Colours and type live in css/themes.css under [data-theme]; this list
+// drives the picker, the browser bar colour and which visual (js/visuals/) is drawn.
+// group 'colour': the classic pendulum or ring in ten palettes. group 'shape': ten metronome shapes.
 export const THEMES = [
-  { id: 'ivory', name: 'Ivory', note: 'Concert hall', vis: 'pendulum', swatch: ['#f5f1e8', '#9c6b2f', '#1d1a16'] },
-  { id: 'noir', name: 'Noir', note: 'Black and gold', vis: 'pendulum', swatch: ['#0b0b0c', '#c9a45c', '#f3efe6'] },
-  { id: 'bauhaus', name: 'Bauhaus', note: 'Primary forms', vis: 'ring', swatch: ['#f2ede3', '#d6312b', '#1f4e9c'] },
-  { id: 'nordic', name: 'Nordic', note: 'Quiet light', vis: 'ring', swatch: ['#eef1f4', '#5b7a99', '#22303c'] },
-  { id: 'neon', name: 'Neon', note: 'Late night', vis: 'ring', swatch: ['#0a0614', '#ff3fb4', '#3ff0ff'] },
-  { id: 'forest', name: 'Forest', note: 'Moss and brass', vis: 'pendulum', swatch: ['#12231b', '#c8a24a', '#e9e4d4'] },
-  { id: 'terracotta', name: 'Terracotta', note: 'Mediterranean clay', vis: 'pendulum', swatch: ['#efe2d3', '#c0582f', '#3b2219'] },
-  { id: 'ocean', name: 'Ocean', note: 'Deep water', vis: 'ring', swatch: ['#0b1d2e', '#4fd1c5', '#e6f1f7'] },
-  { id: 'paper', name: 'Paper', note: 'Ink on white', vis: 'ring', swatch: ['#ffffff', '#000000', '#777777'] },
-  { id: 'rose', name: 'Rosé', note: 'Blush and plum', vis: 'pendulum', swatch: ['#f6e9e7', '#b24a6b', '#3d1f2b'] },
+  { id: 'ivory', group: 'colour', name: 'Ivory', note: 'Concert hall', vis: 'pendulum', bar: '#f5f1e8' },
+  { id: 'noir', group: 'colour', name: 'Noir', note: 'Black and gold', vis: 'pendulum', bar: '#0b0b0c' },
+  { id: 'bauhaus', group: 'colour', name: 'Bauhaus', note: 'Primary forms', vis: 'ring', bar: '#f2ede3' },
+  { id: 'nordic', group: 'colour', name: 'Nordic', note: 'Quiet light', vis: 'ring', bar: '#eef1f4' },
+  { id: 'neon', group: 'colour', name: 'Neon', note: 'Late night', vis: 'ring', bar: '#0a0614' },
+  { id: 'forest', group: 'colour', name: 'Forest', note: 'Moss and brass', vis: 'pendulum', bar: '#12231b' },
+  { id: 'terracotta', group: 'colour', name: 'Terracotta', note: 'Mediterranean clay', vis: 'pendulum', bar: '#efe2d3' },
+  { id: 'ocean', group: 'colour', name: 'Ocean', note: 'Deep water', vis: 'ring', bar: '#0b1d2e' },
+  { id: 'paper', group: 'colour', name: 'Paper', note: 'Ink on white', vis: 'ring', bar: '#ffffff' },
+  { id: 'rose', group: 'colour', name: 'Rosé', note: 'Blush and plum', vis: 'pendulum', bar: '#f6e9e7' },
+
+  { id: 'walnut', group: 'shape', name: 'Walnut', note: 'Wooden pyramid', vis: 'maelzel', bar: '#211812' },
+  { id: 'oxford', group: 'shape', name: 'Oxford', note: 'Grandfather clock', vis: 'grandfather', bar: '#121a2b' },
+  { id: 'pocket', group: 'shape', name: 'Pocket', note: 'Pocket watch', vis: 'pocket', bar: '#e9e7e2' },
+  { id: 'lcd', group: 'shape', name: 'LCD', note: 'Digital clip-on', vis: 'lcd', bar: '#232527' },
+  { id: 'studio', group: 'shape', name: 'Studio', note: 'LED sweep', vis: 'sweep', bar: '#0c0c0d' },
+  { id: 'bounce', group: 'shape', name: 'Bounce', note: 'Bouncing ball', vis: 'bounce', bar: '#fff3e4' },
+  { id: 'maestro', group: 'shape', name: 'Maestro', note: "Conductor's baton", vis: 'maestro', bar: '#faf7f2' },
+  { id: 'lake', group: 'shape', name: 'Lake', note: 'Water rings', vis: 'ripple', bar: '#dde9e7' },
+  { id: 'vinyl', group: 'shape', name: 'Vinyl', note: 'Turntable', vis: 'vinyl', bar: '#141414' },
+  { id: 'orbit', group: 'shape', name: 'Orbit', note: 'Planet and stations', vis: 'orbit', bar: '#05070f' },
 ];
 
 export const themeById = (id) => THEMES.find((t) => t.id === id) || THEMES[0];

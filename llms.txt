@@ -134,7 +134,7 @@
 - [Automate Your Backups with Bash Scripts](https://jacopocastellano.com/blog/automate-your-backups-with-bash-scripts/): Say goodbye to manual backups! This collection of scripts makes it easy to automate your backups and protect your valuable data. For free.
 
 ## Portfolio
-- [Da Metronome](https://jacopocastellano.com/portfolio/da-metronome/): A free metronome for musicians in the browser: 20 sounds, 10 styles, accents, subdivisions, tap tempo and a tempo trainer, on phone or desktop.
+- [Da Metronome](https://jacopocastellano.com/portfolio/da-metronome/): A free metronome for musicians in the browser: 20 sounds, 20 styles from a wooden pyramid to a turntable, accents, subdivisions, tap tempo and a tempo trainer, on phone or desktop.
 - [Concert Programs](https://jacopocastellano.com/portfolio/concert-programs/): Free listening guides for every concert of the Berliner Philharmoniker, Wiener Philharmoniker, Royal Concertgebouw Orchestra and London Symphony Orchestra.
 - [Loci](https://jacopocastellano.com/portfolio/loci/): A browser game that teaches the method of loci in two 3D memory palaces built in Blender: leave one image at each place along a walk, then walk it again.
 - [Omaggio a Marcello Morandini](https://jacopocastellano.com/portfolio/omaggio-a-marcello-morandini/): Black and white animations inspired by the geometric work of Marcello Morandini.

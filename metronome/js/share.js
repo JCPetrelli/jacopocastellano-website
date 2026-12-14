@@ -1,7 +1,7 @@
 // Share sheet: social networks, messengers, e-mail, copy link, and the device's own share menu.
 const URL_ = 'https://jacopocastellano.com/metronome/';
 const TITLE = 'Da Metronome';
-const TEXT = 'A free metronome for musicians: 20 sounds, 10 styles, accents, subdivisions and a tempo trainer.';
+const TEXT = 'A free metronome for musicians: 20 sounds, 20 styles, accents, subdivisions and a tempo trainer.';
 const IMAGE = 'https://jacopocastellano.com/metronome/og.png';
 
 const e = encodeURIComponent;

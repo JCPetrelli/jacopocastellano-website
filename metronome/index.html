@@ -4,21 +4,21 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>Da Metronome: a free online metronome | Jacopo Castellano</title>
-  <meta name="description" content="Da Metronome is a free online metronome for musicians: 20 sounds, 10 styles, accents, subdivisions, tap tempo and a tempo trainer. Works on phone and desktop." />
+  <meta name="description" content="Da Metronome is a free online metronome for musicians: 20 sounds, 20 styles, accents, subdivisions, tap tempo and a tempo trainer. Works on phone and desktop." />
   <link rel="canonical" href="https://jacopocastellano.com/metronome/" />
   <meta name="author" content="Jacopo Castellano" />
   <meta name="robots" content="index, follow" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Jacopo Castellano" />
   <meta property="og:title" content="Da Metronome" />
-  <meta property="og:description" content="A free metronome for musicians: 20 sounds, 10 styles, accents, subdivisions, tap tempo, tempo trainer." />
+  <meta property="og:description" content="A free metronome for musicians: 20 sounds, 20 styles, accents, subdivisions, tap tempo, tempo trainer." />
   <meta property="og:url" content="https://jacopocastellano.com/metronome/" />
   <meta property="og:image" content="https://jacopocastellano.com/metronome/og.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Da Metronome" />
-  <meta name="twitter:description" content="A free metronome for musicians: 20 sounds, 10 styles, accents, subdivisions, tap tempo, tempo trainer." />
+  <meta name="twitter:description" content="A free metronome for musicians: 20 sounds, 20 styles, accents, subdivisions, tap tempo, tempo trainer." />
   <meta name="twitter:image" content="https://jacopocastellano.com/metronome/og.png" />
   <meta name="theme-color" content="#f5f1e8" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
@@ -32,13 +32,14 @@
   {"@context":"https://schema.org","@type":"WebApplication","name":"Da Metronome","url":"https://jacopocastellano.com/metronome/",
    "applicationCategory":"MusicApplication","operatingSystem":"Any (web browser)","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},
    "author":{"@type":"Person","name":"Jacopo Castellano","url":"https://jacopocastellano.com/"},
-   "description":"A free online metronome with 20 sounds, 10 styles, accents, subdivisions, tap tempo and a tempo trainer."}
+   "description":"A free online metronome with 20 sounds, 20 styles, accents, subdivisions, tap tempo and a tempo trainer."}
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@400;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/base.css" />
   <link rel="stylesheet" href="css/themes.css" />
+  <link rel="stylesheet" href="css/visuals.css" />
   <script>
     // Apply the saved look before first paint, so a remembered theme never flashes.
     (function () {
@@ -91,18 +92,7 @@
 
     <main class="stage">
       <section class="deck" aria-label="Metronome">
-        <div class="visual" aria-hidden="true">
-          <svg class="pendulum" viewBox="0 0 320 200">
-            <path class="scale" d="M 62 62 A 150 150 0 0 1 258 62" />
-            <g class="scale-ticks"></g>
-            <g class="arm">
-              <line x1="160" y1="186" x2="160" y2="28" />
-              <rect class="weight" x="148" y="70" width="24" height="22" rx="3" />
-            </g>
-            <circle class="pivot" cx="160" cy="186" r="5" />
-          </svg>
-          <svg class="ring" viewBox="0 0 220 220"><g class="ring-segs"></g><circle class="ring-pulse" cx="110" cy="110" r="62" /></svg>
-        </div>
+        <div class="visual" id="visual" aria-hidden="true"></div>
 
         <p class="marking" id="marking">Andante</p>
 
@@ -187,26 +177,43 @@
         </div>
 
         <div class="tabpanel" id="p-more" role="tabpanel" aria-labelledby="t-more" hidden>
-          <div class="field">
-            <span class="label">Tempo trainer</span>
+          <div class="opt">
+            <div class="opt-text">
+              <span class="label">Tempo trainer</span>
+              <span class="opt-note">Speeds up on its own while you play.</span>
+            </div>
             <button class="switch" id="trainerOn" role="switch" aria-checked="false" aria-label="Tempo trainer"><span></span></button>
           </div>
-          <p class="trainer-line">
-            Add <input type="number" id="trStep" min="1" max="20" inputmode="numeric" aria-label="BPM to add" /> BPM
-            every <input type="number" id="trEvery" min="1" max="64" inputmode="numeric" aria-label="Bars between steps" /> bars,
-            up to <input type="number" id="trTarget" min="20" max="300" inputmode="numeric" aria-label="Target tempo" /> BPM.
-          </p>
-          <div class="field">
-            <span class="label">Remember my settings</span>
+          <div class="trainer" id="trainer">
+            <div class="tr-cell">
+              <span class="tr-label">Add</span>
+              <div class="stepper"><button type="button" data-tr="step" data-d="-1" aria-label="Add less">−</button><output id="trStep">2</output><button type="button" data-tr="step" data-d="1" aria-label="Add more">+</button></div>
+              <span class="tr-unit">BPM</span>
+            </div>
+            <div class="tr-cell">
+              <span class="tr-label">Every</span>
+              <div class="stepper"><button type="button" data-tr="every" data-d="-1" aria-label="Fewer bars">−</button><output id="trEvery">4</output><button type="button" data-tr="every" data-d="1" aria-label="More bars">+</button></div>
+              <span class="tr-unit">bars</span>
+            </div>
+            <div class="tr-cell">
+              <span class="tr-label">Up to</span>
+              <div class="stepper"><button type="button" data-tr="target" data-d="-1" aria-label="Lower target">−</button><output id="trTarget">140</output><button type="button" data-tr="target" data-d="1" aria-label="Higher target">+</button></div>
+              <span class="tr-unit">BPM</span>
+            </div>
+          </div>
+          <div class="opt">
+            <div class="opt-text">
+              <span class="label">Remember my settings</span>
+              <span class="opt-note">Keeps tempo, rhythm, sound and style in one cookie on this device. Turning it off deletes the cookie.</span>
+            </div>
             <button class="switch" id="remember" role="switch" aria-checked="false" aria-label="Remember my settings"><span></span></button>
           </div>
-          <p class="hint">Turned on, your tempo, sound, style and rhythm stay in one cookie on this device, for next time. Turned off, the cookie is deleted.</p>
-          <div class="keys" aria-label="Keyboard shortcuts">
-            <span><kbd>Space</kbd> start, stop</span>
-            <span><kbd>↑</kbd><kbd>↓</kbd> tempo ±1</span>
-            <span><kbd>Shift</kbd> + <kbd>↑</kbd><kbd>↓</kbd> ±10</span>
-            <span><kbd>T</kbd> tap tempo</span>
-          </div>
+          <dl class="keys" aria-label="Keyboard shortcuts">
+            <dt><kbd>Space</kbd></dt><dd>Start and stop</dd>
+            <dt><kbd>↑</kbd><kbd>↓</kbd></dt><dd>Tempo ±1</dd>
+            <dt><kbd>Shift</kbd><kbd>↑</kbd><kbd>↓</kbd></dt><dd>Tempo ±10</dd>
+            <dt><kbd>T</kbd></dt><dd>Tap tempo</dd>
+          </dl>
         </div>
       </section>
     </main>

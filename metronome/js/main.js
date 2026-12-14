@@ -5,16 +5,15 @@ import { THEMES, themeById } from './themes.js';
 import { marking, clampBpm, Tapper, MIN_BPM, MAX_BPM } from './tempo.js';
 import { load, save, forget } from './storage.js';
 import { initShare } from './share.js';
-import { buildPendulumScale, setWeight, buildRing, Animator } from './visual.js';
+import { Animator } from './visual.js';
+import { visualById } from './visuals/index.js';
 
 const $ = (id) => document.getElementById(id);
 const root = document.documentElement;
 
 const s = load({ sounds: SOUNDS.map((x) => x.id), themes: THEMES.map((x) => x.id) });
 const engine = new Engine(s, { onBar: trainerStep });
-const pendulum = document.querySelector('.pendulum');
-const ring = document.querySelector('.ring');
-const anim = new Animator(engine, { pendulum, ring, beats: $('beats'), barNum: $('barNum') });
+const anim = new Animator(engine, s, { stage: $('visual'), beats: $('beats'), barNum: $('barNum') });
 const tapper = new Tapper();
 
 let saveTimer;
@@ -33,7 +32,7 @@ function setBpm(v, { quiet = false } = {}) {
   const r = $('bpmRange');
   r.value = s.bpm;
   r.style.setProperty('--fill', `${((s.bpm - MIN_BPM) / (MAX_BPM - MIN_BPM)) * 100}%`);
-  setWeight(pendulum, s.bpm);
+  anim.tempo(s.bpm);
   if (!quiet) persist();
 }
 
@@ -62,7 +61,7 @@ function renderBeats() {
     });
     box.appendChild(b);
   });
-  buildRing(ring, s.accents);
+  if (anim.vis) anim.mount();
   $('beatsOut').textContent = s.beats;
   document.querySelectorAll('#meters button').forEach((b) => b.setAttribute('aria-pressed', String(+b.dataset.n === s.beats)));
 }
@@ -108,24 +107,31 @@ function setSound(id) {
 
 function renderStyles() {
   const box = $('styles');
-  THEMES.forEach((t) => {
-    const b = document.createElement('button');
-    b.type = 'button';
-    b.className = 'style-card';
-    b.setAttribute('role', 'radio');
-    b.dataset.id = t.id;
-    const sw = document.createElement('span');
-    sw.className = 'sw';
-    sw.style.background = t.swatch[0];
-    t.swatch.slice(1).forEach((c) => { const i = document.createElement('i'); i.style.background = c; sw.appendChild(i); });
-    const meta = document.createElement('span');
-    meta.className = 'meta';
-    meta.innerHTML = '<b></b><small></small>';
-    meta.firstChild.textContent = t.name;
-    meta.lastChild.textContent = t.note;
-    b.append(sw, meta);
-    b.addEventListener('click', () => setTheme(t.id));
-    box.appendChild(b);
+  [['colour', 'Colours'], ['shape', 'Shapes']].forEach(([group, title]) => {
+    const h = document.createElement('p');
+    h.className = 'styles-title';
+    h.textContent = title;
+    box.appendChild(h);
+    THEMES.filter((t) => t.group === group).forEach((t) => {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'style-card';
+      b.setAttribute('role', 'radio');
+      b.dataset.id = t.id;
+      // A small preview drawn with the style's own colours, type and shape.
+      const pv = document.createElement('span');
+      pv.className = 'preview';
+      pv.dataset.theme = t.id;
+      pv.innerHTML = `<svg class="pv-icon" viewBox="0 0 24 24" aria-hidden="true">${visualById(t.vis).icon}</svg><span class="pv-num">96</span><span class="pv-dots"><i></i><i></i><i></i><i></i></span>`;
+      const meta = document.createElement('span');
+      meta.className = 'meta';
+      meta.innerHTML = '<b></b><small></small>';
+      meta.firstChild.textContent = t.name;
+      meta.lastChild.textContent = t.note;
+      b.append(pv, meta);
+      b.addEventListener('click', () => setTheme(t.id));
+      box.appendChild(b);
+    });
   });
 }
 
@@ -134,7 +140,8 @@ function setTheme(id) {
   s.theme = t.id;
   root.dataset.theme = t.id;
   root.dataset.vis = t.vis;
-  document.querySelector('meta[name="theme-color"]').setAttribute('content', t.swatch[0]);
+  if (anim.vis?.id !== t.vis) anim.mount(t.vis);
+  document.querySelector('meta[name="theme-color"]').setAttribute('content', t.bar);
   document.querySelectorAll('.style-card').forEach((b) => b.setAttribute('aria-checked', String(b.dataset.id === t.id)));
   persist();
 }
@@ -175,21 +182,30 @@ function tap() {
 /* ---------- switches + trainer ---------- */
 function setSwitch(el, on) { el.setAttribute('aria-checked', String(on)); }
 
+const TRAINER_RANGE = { step: [1, 20], every: [1, 64], target: [20, 300] };
+
+function paintTrainer() {
+  const t = s.trainer;
+  $('trStep').textContent = t.step;
+  $('trEvery').textContent = t.every;
+  $('trTarget').textContent = t.target;
+  setSwitch($('trainerOn'), t.on);
+  $('trainer').classList.toggle('off', !t.on);
+}
+
 function bindTrainer() {
   const t = s.trainer;
-  const fields = { trStep: 'step', trEvery: 'every', trTarget: 'target' };
-  Object.entries(fields).forEach(([id, key]) => {
-    const el = $(id);
-    el.value = t[key];
-    el.addEventListener('change', () => {
-      const lo = +el.min, hi = +el.max;
-      t[key] = Math.min(hi, Math.max(lo, Math.round(+el.value || lo)));
-      el.value = t[key];
-      persist();
-    });
+  document.querySelectorAll('[data-tr]').forEach((b) => {
+    const key = b.dataset.tr, d = +b.dataset.d, [lo, hi] = TRAINER_RANGE[key];
+    const bump = () => { t[key] = Math.min(hi, Math.max(lo, t[key] + d)); paintTrainer(); persist(); };
+    let hold, rep;
+    const end = () => { clearTimeout(hold); clearInterval(rep); };
+    b.addEventListener('pointerdown', (e) => { e.preventDefault(); bump(); hold = setTimeout(() => { rep = setInterval(bump, 70); }, 400); });
+    ['pointerup', 'pointerleave', 'pointercancel'].forEach((ev) => b.addEventListener(ev, end));
+    b.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); e.stopPropagation(); bump(); } });
   });
-  setSwitch($('trainerOn'), t.on);
-  $('trainerOn').addEventListener('click', () => { t.on = !t.on; setSwitch($('trainerOn'), t.on); persist(); });
+  $('trainerOn').addEventListener('click', () => { t.on = !t.on; paintTrainer(); persist(); });
+  paintTrainer();
 
   setSwitch($('remember'), s.remember);
   $('remember').addEventListener('click', () => {
@@ -253,7 +269,7 @@ function bindNudges() {
 function bindKeys() {
   document.addEventListener('keydown', (e) => {
     if (document.getElementById('shareDialog').open) return;
-    if (e.target.matches('input[type="number"]') || e.metaKey || e.ctrlKey || e.altKey) return;
+    if (e.metaKey || e.ctrlKey || e.altKey) return;
     const onButton = e.target.closest('button');
     if (e.code === 'Space' && !onButton) { e.preventDefault(); toggle(); }
     else if (e.key === 'ArrowUp' && !e.target.matches('input[type="range"]')) { e.preventDefault(); setBpm(s.bpm + (e.shiftKey ? 10 : 1)); }
@@ -264,7 +280,6 @@ function bindKeys() {
 
 /* ---------- start ---------- */
 function init() {
-  buildPendulumScale(pendulum);
   renderSounds();
   renderStyles();
   const meters = $('meters');
