@@ -51,28 +51,21 @@
       } catch (e) {}
     })();
   </script>
-  <!-- Google Analytics (site-wide property) + outbound-click tracking, live domain only -->
+  <!-- Cookie consent + Google Analytics (site-wide property), shared with jacopocastellano.com: nothing loads from
+       Google before the visitor accepts. /js/consent.js exists only on the live site, so local runs measure nothing. -->
+  <script src="/js/consent.js"></script>
   <script>
-    (function () {
-      if (!/(^|\.)jacopocastellano\.com$/.test(location.hostname)) return;
-      var g = document.createElement('script');
-      g.async = true; g.src = 'https://www.googletagmanager.com/gtag/js?id=G-HQZQ0P6KD5';
-      document.head.appendChild(g);
-      window.dataLayer = window.dataLayer || [];
-      window.gtag = function () { dataLayer.push(arguments); };
-      gtag('js', new Date());
-      gtag('config', 'G-HQZQ0P6KD5');
-      document.addEventListener('click', function (event) {
-        var link = event.target.closest && event.target.closest('a[href]');
-        if (!link) return;
-        var url; try { url = new URL(link.href, location.href); } catch (e) { return; }
-        if (!/^https?:$/.test(url.protocol)) return;
-        var host = url.hostname.replace(/^www\./, '');
-        if (host === location.hostname.replace(/^www\./, '')) return;
-        gtag('event', 'outbound_click', { link_url: url.href, link_domain: host,
-          link_text: (link.textContent || '').trim().slice(0, 100), page_path: location.pathname, transport_type: 'beacon' });
-      }, true);
-    })();
+    // outbound-click tracking through the consent gate (window.jcTrack does nothing without a yes)
+    document.addEventListener('click', function (event) {
+      var link = event.target.closest && event.target.closest('a[href]');
+      if (!link || !window.jcTrack) return;
+      var url; try { url = new URL(link.href, location.href); } catch (e) { return; }
+      if (!/^https?:$/.test(url.protocol)) return;
+      var host = url.hostname.replace(/^www\./, '');
+      if (host === location.hostname.replace(/^www\./, '')) return;
+      window.jcTrack('outbound_click', { link_url: url.href, link_domain: host,
+        link_text: (link.textContent || '').trim().slice(0, 100), page_path: location.pathname, transport_type: 'beacon' });
+    }, true);
   </script>
   <script type="module" src="js/main.js"></script>
 </head>
@@ -225,6 +218,7 @@
       <span class="foot-links">
         <a href="/portfolio/da-metronome/">About this project</a>
         <a href="/services/musicians/">Need a website as a musician?</a>
+        <a href="/privacy/#cookies" data-consent-reset>Cookie preferences</a>
       </span>
     </footer>
   </div>

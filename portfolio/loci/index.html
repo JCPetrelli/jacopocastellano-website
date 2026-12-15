@@ -1,40 +1,265 @@
-<!DOCTYPE html><html lang="en"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="icon" type="image/x-icon" href="/favicon.ico"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><link rel="alternate" type="application/rss+xml" title="Jacopo Castellano Blog" href="/rss.xml"><meta name="color-scheme" content="light dark"><meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)"><!-- Primary Meta Tags --><title>Loci | Jacopo Castellano</title><meta name="title" content="Loci | Jacopo Castellano"><meta name="description" content="A browser game that teaches the method of loci in two 3D memory palaces built in Blender: leave one image at each place along a walk, then walk it again."><meta name="author" content="Jacopo Castellano"><meta name="keywords" content="Code, JavaScript, three.js, Blender, Games"><!-- Canonical --><link rel="canonical" href="https://jacopocastellano.com/portfolio/loci/"><!-- Open Graph / Facebook --><meta property="og:type" content="website"><meta property="og:url" content="https://jacopocastellano.com/portfolio/loci/"><meta property="og:title" content="Loci | Jacopo Castellano"><meta property="og:description" content="A browser game that teaches the method of loci in two 3D memory palaces built in Blender: leave one image at each place along a walk, then walk it again."><meta property="og:image" content="https://jacopocastellano.com/images/portfolio/loci/thumb.jpg"><meta property="og:image:alt" content="A browser game that teaches the method of loci in two 3D memory palaces built in Blender: leave one image at each place along a walk, then walk it again."><meta property="og:site_name" content="Jacopo Castellano"><meta property="og:locale" content="en_US"><!-- Twitter --><meta name="twitter:card" content="summary_large_image"><meta name="twitter:url" content="https://jacopocastellano.com/portfolio/loci/"><meta name="twitter:title" content="Loci | Jacopo Castellano"><meta name="twitter:description" content="A browser game that teaches the method of loci in two 3D memory palaces built in Blender: leave one image at each place along a walk, then walk it again."><meta name="twitter:image" content="https://jacopocastellano.com/images/portfolio/loci/thumb.jpg"><meta name="twitter:creator" content="@vjcastellano"><!-- JSON-LD Structured Data --><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Jacopo Castellano","url":"https://jacopocastellano.com/","author":{"@type":"Person","name":"Jacopo Castellano"}}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Jacopo Castellano","url":"https://jacopocastellano.com/","jobTitle":["Senior Software Engineer","Video Designer"],"sameAs":["https://www.linkedin.com/in/jacopocastellano/","https://github.com/JCPetrelli","https://medium.com/@jacopocastellano","https://vimeo.com/jacopocastellano","https://www.youtube.com/channel/UCiVwuK0LOAPZWaXvhNjIB0g","https://www.instagram.com/jcastellanodesign/","https://twitter.com/vjcastellano"]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://jacopocastellano.com/"},{"@type":"ListItem","position":2,"name":"Portfolio","item":"https://jacopocastellano.com/portfolio/"},{"@type":"ListItem","position":3,"name":"Loci"}]}</script><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet"><script async src="https://www.googletagmanager.com/gtag/js?id=G-HQZQ0P6KD5"></script><script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
-        gtag('config', 'G-HQZQ0P6KD5');
-      </script><script>
-  (function () {
-    function track(event) {
-      var link = event.target.closest && event.target.closest('a[href]');
-      if (!link || typeof gtag !== 'function') return;
-      var url;
-      try { url = new URL(link.href, location.href); } catch (e) { return; }
-      if (!/^https?:$/.test(url.protocol)) return;
-      var host = url.hostname.replace(/^www\./, '');
-      var here = location.hostname.replace(/^www\./, '');
-      if (host === here) return;
+<!DOCTYPE html><html lang="en"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><script>/* Cookie consent + Google Analytics loader for jacopocastellano.com (Google Consent Mode v2, basic mode).
+ *
+ * One plain script, used twice:
+ *  - inlined in <head> by src/components/Consent.astro (every Astro page),
+ *  - served as /js/consent.js (src/pages/js/consent.js.ts) for the static apps in public/ (Da Metronome).
+ *
+ * Nothing is requested from Google until the visitor says yes to Analytics.
+ * Choice: localStorage "jc-consent" = {"v":1,"analytics":true|false,"ts":<ms>}, asked again after 12 months.
+ * API: window.jcTrack(name, params) sends a GA4 event only with consent; window.jcConsent.open() shows the panel;
+ * any element with [data-consent-reset] opens it too. A "jc:consent" event fires on window after each choice.
+ */
+(function () {
+  if (window.jcConsent) return;
+  var GA_ID = 'G-HQZQ0P6KD5';
+  var KEY = 'jc-consent';
+  var VERSION = 1;
+  var MAX_AGE = 365 * 24 * 3600 * 1000;
 
-      var params = {
-        link_url: url.href,
-        link_domain: host,
-        link_text: (link.textContent || '').trim().slice(0, 100),
-        page_path: location.pathname,
-        transport_type: 'beacon'
-      };
-      gtag('event', 'outbound_click', params);
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = window.gtag || function () { window.dataLayer.push(arguments); };
+  var gtag = window.gtag;
+  gtag('consent', 'default', {
+    ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied',
+    analytics_storage: 'denied', wait_for_update: 500
+  });
 
-      if (/(^|\.)gumroad\.com$/.test(host)) {
-        var slug = (url.pathname.match(/\/l\/([^/?#]+)/) || [])[1] || url.pathname;
-        gtag('event', 'store_click', Object.assign({ item_id: slug }, params));
-      }
+  function read() {
+    var raw;
+    try { raw = localStorage.getItem(KEY); } catch (e) { return null; }
+    if (!raw) return null;
+    var c = null;
+    if (raw === 'granted' || raw === 'denied') {
+      // older two-state value: keep the visitor's answer in the new format
+      c = { v: VERSION, analytics: raw === 'granted', ts: Date.now() };
+      write(c);
+    } else {
+      try { c = JSON.parse(raw); } catch (e) { return null; }
     }
-    document.addEventListener('click', track, true);
-    document.addEventListener('auxclick', function (e) { if (e.button === 1) track(e); }, true);
-  })();
-</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Loci","description":"A browser game that teaches the method of loci in two 3D memory palaces built in Blender: leave one image at each place along a walk, then walk it again.","image":"https://jacopocastellano.com/images/portfolio/loci/thumb.jpg","dateCreated":"2026-11-15T00:00:00.000Z","creator":{"@type":"Person","name":"Jacopo Castellano"},"keywords":"Code, JavaScript, three.js, Blender, Games","url":"https://jacopocastellano.com/portfolio/loci/"}</script><style>.pf-count{font-size:12px;opacity:.6}.pj-title{font-size:var(--text-heading-lg)!important;font-weight:400!important;line-height:.9!important}.pj-tags{justify-content:flex-end}@media(max-width:720px){.pj-tags{justify-content:flex-start}}.pj-meta{margin-top:64px;display:grid;grid-template-columns:repeat(4,1fr);gap:34px;border-top:1px solid var(--hairline);padding-top:20px}.pj-meta dd{margin-top:6px;font-size:16px}@media(max-width:720px){.pj-meta{grid-template-columns:1fr 1fr}}.pj-media{margin-top:clamp(48px,7vw,96px)}.pj-media img{display:block;width:100%;height:auto;margin:0 auto}.pj-video{aspect-ratio:16 / 9;background:#000}.pj-video iframe{width:100%;height:100%;border:0;display:block}.pj-body{display:grid;justify-items:center}.pj-gallery{margin-top:clamp(64px,9vw,112px);columns:2;column-gap:14px}.pj-shot{display:block;width:100%;margin:0 0 14px;padding:0;border:0;background:#111;cursor:zoom-in;overflow:hidden;break-inside:avoid}.pj-shot img{width:100%;height:auto;display:block;transition:transform var(--dur-slow) var(--ease)}.pj-shot:hover img{transform:scale(1.04)}@media(max-width:720px){.pj-gallery{columns:1}}.pj-next{margin-top:clamp(96px,14vw,152px)}.pj-next a{display:block}.pj-next h2{margin-top:20px;font-size:var(--text-heading);font-weight:300;line-height:1.05;letter-spacing:-.02em;transition:transform var(--dur-slow) var(--ease)}.pj-next a:hover h2{transform:translate(16px)}.lightbox{position:fixed;inset:0;z-index:50;background:#000000f0;display:grid;place-items:center}.lightbox[hidden]{display:none}.lb-img{max-width:90vw;max-height:86vh;object-fit:contain}.lightbox button{position:absolute;background:transparent;color:#fff;border:1px solid rgba(255,255,255,.3);border-radius:var(--radius-pill);padding:11px 24px;font:inherit;font-size:14px;cursor:pointer}.lb-close{top:18px;right:var(--gutter)}.lb-prev{left:var(--gutter);top:50%;transform:translateY(-50%)}.lb-next{right:var(--gutter);top:50%;transform:translateY(-50%)}
-</style>
-<link rel="stylesheet" href="/_astro/index.FtUFsLXe.css"></head> <body> <a class="skip" href="#main">Skip to content</a> <header class="topbar past-hero"> <a href="/" class="name">Jacopo Castellano</a> <a href="/" class="mark" aria-label="Jacopo Castellano, home">..:::: JC ::::..</a> <nav class="topnav" aria-label="Main"> <a href="/portfolio/" aria-current="page">Work</a><a href="/blog/">Writing</a><a href="/ai-digest/">AI Digest</a><a href="/services/">Services</a><a href="/store/">Store</a><a href="/about/">About</a><a href="/contact/">Contact</a> </nav> <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menu</button> </header> <div class="menu" id="menu" hidden> <nav aria-label="Main"> <a href="/portfolio/" aria-current="page">Work</a><a href="/blog/">Writing</a><a href="/ai-digest/">AI Digest</a><a href="/services/">Services</a><a href="/store/">Store</a><a href="/about/">About</a><a href="/contact/">Contact</a> </nav> <div class="menu-social"><a href="https://www.linkedin.com/in/jacopocastellano/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://github.com/JCPetrelli" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://medium.com/@jacopocastellano" target="_blank" rel="noopener noreferrer">Medium</a><a href="https://www.youtube.com/channel/UCiVwuK0LOAPZWaXvhNjIB0g" target="_blank" rel="noopener noreferrer">YouTube</a><a href="https://vimeo.com/jacopocastellano" target="_blank" rel="noopener noreferrer">Vimeo</a><a href="https://www.instagram.com/jcastellanodesign/" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://x.com/vjcastellano" target="_blank" rel="noopener noreferrer">X</a><a href="https://www.pinterest.de/jcastellanodesign/boards/" target="_blank" rel="noopener noreferrer">Pinterest</a></div> </div> <main id="main">   <article> <header class="pg-hero"> <div class="wrap"> <a href="/portfolio/" class="back">&larr; Work</a> <h1 class="pj-title">Loci</h1> <div class="pg-intro"> <p>A browser game that teaches the method of loci in two 3D memory palaces built in Blender: leave one image at each place along a walk, then walk it again.</p> <div class="tags pj-tags"><span class="tag">Code</span><span class="tag">JavaScript</span><span class="tag">three.js</span><span class="tag">Blender</span><span class="tag">Games</span></div> </div> <dl class="pj-meta"> <div><dt class="label">Date</dt><dd>November 2026</dd></div><div><dt class="label">Category</dt><dd>Software</dd></div><div><dt class="label">Role</dt><dd>Developer, 3D</dd></div> </dl> </div> </header> <div class="wrap pj-media"> <img src="/images/portfolio/loci/thumb.jpg" alt="Loci" width="1200" height="630"> </div> <div class="wrap pg-body pj-body"><div class="prose"><p><a href="/loci/">Play Loci</a> in the browser. No install, no account.</p>
+    if (!c || typeof c.analytics !== 'boolean' || !(c.v >= VERSION) || !(Date.now() - c.ts < MAX_AGE)) return null;
+    return c;
+  }
+  function write(c) { try { localStorage.setItem(KEY, JSON.stringify(c)); } catch (e) {} }
+
+  var loaded = false;
+  function loadGA() {
+    if (loaded) return;
+    loaded = true;
+    gtag('consent', 'update', { analytics_storage: 'granted' });
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
+    document.head.appendChild(s);
+    gtag('js', new Date());
+    gtag('config', GA_ID, { allow_google_signals: false, allow_ad_personalization_signals: false });
+  }
+
+  function dropGaCookies() {
+    var host = location.hostname;
+    var parts = host.split('.');
+    var domains = ['', host, '.' + host];
+    if (parts.length > 2) domains.push('.' + parts.slice(-2).join('.'));
+    else domains.push('.' + host);
+    document.cookie.split(';').forEach(function (kv) {
+      var name = kv.split('=')[0].trim();
+      if (name !== '_ga' && name.indexOf('_ga_') !== 0) return;
+      domains.forEach(function (d) {
+        document.cookie = name + '=; Max-Age=0; path=/' + (d ? '; domain=' + d : '');
+      });
+    });
+  }
+
+  var current = read();
+  if (current && current.analytics) loadGA();
+
+  function choose(analytics) {
+    var was = !!(current && current.analytics);
+    current = { v: VERSION, analytics: !!analytics, ts: Date.now() };
+    write(current);
+    close();
+    try { window.dispatchEvent(new CustomEvent('jc:consent', { detail: { analytics: current.analytics } })); } catch (e) {}
+    if (current.analytics) { loadGA(); return; }
+    if (was || loaded) {
+      gtag('consent', 'update', { analytics_storage: 'denied' });
+      dropGaCookies();
+      location.reload();
+    }
+  }
+
+  function clean(v) {
+    return typeof v === 'string' ? v.replace(/\s+/g, ' ').trim().slice(0, 100) : v;
+  }
+  window.jcTrack = function (name, params) {
+    if (!loaded || !current || !current.analytics) return;
+    var p = {};
+    for (var k in params || {}) if (Object.prototype.hasOwnProperty.call(params, k) && params[k] != null) p[k] = clean(params[k]);
+    gtag('event', name, p);
+  };
+
+  /* ---------- banner ---------- */
+  var T = {
+    en: {
+      title: 'Cookies and statistics',
+      text: 'With your yes, I measure anonymous visit statistics with Google Analytics. Nothing is measured without a yes.',
+      privacy: 'Privacy policy',
+      accept: 'Accept all', reject: 'Reject non-essential', manage: 'Manage preferences', save: 'Save choices',
+      necessary: 'Necessary', necessaryText: 'Always on. Stores only this cookie choice.',
+      analytics: 'Analytics', analyticsText: 'Google Analytics, anonymous visit statistics.',
+      privacyHref: '/privacy/'
+    },
+    it: {
+      title: 'Cookie e statistiche',
+      text: 'Con il tuo sì, misuro statistiche anonime sulle visite con Google Analytics. Senza un sì non viene misurato nulla.',
+      privacy: 'Informativa privacy (in inglese)',
+      accept: 'Accetta tutti', reject: 'Rifiuta non essenziali', manage: 'Gestisci preferenze', save: 'Salva scelte',
+      necessary: 'Necessari', necessaryText: 'Sempre attivi. Salvano solo questa scelta sui cookie.',
+      analytics: 'Statistiche', analyticsText: 'Google Analytics, statistiche anonime sulle visite.',
+      privacyHref: '/privacy/'
+    }
+  };
+
+  var CSS =
+    '.jcc{position:fixed;z-index:2147483000;right:16px;bottom:16px;width:min(440px,calc(100vw - 32px));max-height:calc(100vh - 32px);overflow:auto;box-sizing:border-box;padding:22px 22px 20px;' +
+    '--jcc-bg:var(--bg,#fff);--jcc-ink:var(--text,var(--ink,#000));background:var(--jcc-bg);color:var(--jcc-ink);border:1px solid var(--border,var(--line,currentColor));border-radius:var(--panel-radius,0);font-family:var(--font,var(--font-ui,inherit));font-size:14px;line-height:1.5;letter-spacing:normal;text-align:left;box-shadow:0 12px 40px rgba(0,0,0,.18)}' +
+    '.jcc *{box-sizing:border-box}' +
+    '.jcc:focus{outline:none}' +
+    '.jcc h2{margin:0 0 8px;font:inherit;font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:inherit}' +
+    '.jcc p{margin:0;color:inherit}' +
+    '.jcc a{color:inherit;text-decoration:underline;text-underline-offset:2px}' +
+    '.jcc-prefs{margin:16px 0 0;padding:0;border:0;display:grid;gap:12px}' +
+    '.jcc-prefs[hidden]{display:none}' +
+    '.jcc-row{display:grid;grid-template-columns:1fr auto;gap:2px 16px;align-items:center;padding-top:12px;border-top:1px solid var(--hairline,var(--line,rgba(127,127,127,.3)))}' +
+    '.jcc-row label{font-weight:600;cursor:pointer}' +
+    '.jcc-row small{grid-column:1;font-size:13px;opacity:.75}' +
+    '.jcc-row input{grid-column:2;grid-row:1/span 2;appearance:none;-webkit-appearance:none;margin:0;width:42px;height:24px;border-radius:999px;border:1px solid currentColor;background:transparent;position:relative;cursor:pointer;flex:none}' +
+    '.jcc-row input::after{content:"";position:absolute;top:3px;left:3px;width:16px;height:16px;border-radius:50%;background:currentColor;opacity:.45;transition:transform .2s ease,opacity .2s ease}' +
+    '.jcc-row input:checked{background:var(--jcc-ink)}' +
+    '.jcc-row input:checked::after{transform:translateX(18px);background:var(--jcc-bg);opacity:1}' +
+    '.jcc-row input:disabled{cursor:not-allowed;opacity:.55}' +
+    '.jcc-btns{display:grid;grid-template-columns:1fr;gap:8px;margin-top:18px}' +
+    '.jcc-btns button{appearance:none;-webkit-appearance:none;margin:0;width:100%;min-height:44px;padding:10px 18px;border:1px solid currentColor;border-radius:var(--radius-pill,999px);background:transparent;color:inherit;font:inherit;font-size:14px;font-weight:400;letter-spacing:.01em;cursor:pointer;transition:background-color .2s ease,color .2s ease}' +
+    '.jcc-btns button:hover{background:var(--jcc-ink);color:var(--jcc-bg)}' +
+    '.jcc a:focus-visible,.jcc button:focus-visible,.jcc input:focus-visible{outline:2px solid currentColor;outline-offset:3px}' +
+    '@media (min-width:600px){.jcc-btns{grid-template-columns:1fr 1fr}.jcc-btns button:last-child{grid-column:1/-1}}' +
+    '@media (prefers-reduced-motion:reduce){.jcc-row input::after,.jcc-btns button{transition:none}}' +
+    '@media print{.jcc{display:none}}';
+
+  var box = null, lastFocus = null, reopened = false;
+
+  function el(tag, attrs, text) {
+    var n = document.createElement(tag);
+    for (var k in attrs) n.setAttribute(k, attrs[k]);
+    if (text) n.textContent = text;
+    return n;
+  }
+
+  function build(t) {
+    if (!document.getElementById('jcc-style')) {
+      var st = el('style', { id: 'jcc-style' });
+      st.textContent = CSS;
+      document.head.appendChild(st);
+    }
+    var b = el('div', { 'class': 'jcc', id: 'jcc', role: 'dialog', 'aria-modal': 'false', 'aria-labelledby': 'jcc-title', 'aria-describedby': 'jcc-text', tabindex: '-1' });
+    b.appendChild(el('h2', { id: 'jcc-title' }, t.title));
+    var p = el('p', { id: 'jcc-text' }, t.text + ' ');
+    p.appendChild(el('a', { href: t.privacyHref }, t.privacy));
+    b.appendChild(p);
+
+    var prefs = el('div', { 'class': 'jcc-prefs', id: 'jcc-prefs', role: 'group', 'aria-label': t.manage });
+    prefs.hidden = true;
+    function row(id, label, text, on, disabled) {
+      var r = el('div', { 'class': 'jcc-row' });
+      r.appendChild(el('label', { 'for': id }, label));
+      var i = el('input', { type: 'checkbox', role: 'switch', id: id, 'aria-describedby': id + '-d' });
+      i.checked = on; i.disabled = disabled;
+      i.setAttribute('aria-checked', String(on));
+      i.addEventListener('change', function () { i.setAttribute('aria-checked', String(i.checked)); });
+      r.appendChild(i);
+      r.appendChild(el('small', { id: id + '-d' }, text));
+      return r;
+    }
+    prefs.appendChild(row('jcc-necessary', t.necessary, t.necessaryText, true, true));
+    prefs.appendChild(row('jcc-analytics', t.analytics, t.analyticsText, !!(current && current.analytics), false));
+    b.appendChild(prefs);
+
+    var btns = el('div', { 'class': 'jcc-btns' });
+    var accept = el('button', { type: 'button', 'data-jcc': 'accept' }, t.accept);
+    var reject = el('button', { type: 'button', 'data-jcc': 'reject' }, t.reject);
+    var manage = el('button', { type: 'button', 'data-jcc': 'manage', 'aria-controls': 'jcc-prefs', 'aria-expanded': 'false' }, t.manage);
+    btns.appendChild(accept); btns.appendChild(reject); btns.appendChild(manage);
+    b.appendChild(btns);
+
+    accept.addEventListener('click', function () { choose(true); });
+    reject.addEventListener('click', function () { choose(false); });
+    manage.addEventListener('click', function () {
+      if (prefs.hidden) showPrefs(true);
+      else choose(document.getElementById('jcc-analytics').checked);
+    });
+    b.addEventListener('keydown', function (e) {
+      if (e.key !== 'Escape' || prefs.hidden) return;
+      e.stopPropagation();
+      if (reopened) close();          // the stored choice stays as it was
+      else { showPrefs(false); manage.focus(); }
+    });
+    b._t = t;
+    return b;
+  }
+
+  function showPrefs(on) {
+    var prefs = document.getElementById('jcc-prefs');
+    var manage = box.querySelector('[data-jcc="manage"]');
+    prefs.hidden = !on;
+    manage.textContent = on ? box._t.save : box._t.manage;
+    manage.setAttribute('aria-expanded', String(on));
+    if (on) {
+      var a = document.getElementById('jcc-analytics');
+      a.checked = !!(current && current.analytics);
+      a.setAttribute('aria-checked', String(a.checked));
+      a.focus({ preventScroll: true });
+    }
+  }
+
+  function open(withPrefs) {
+    var lang = (document.documentElement.lang || 'en').slice(0, 2).toLowerCase();
+    if (!box) {
+      box = build(T[lang] || T.en);
+      document.body.appendChild(box);
+    }
+    lastFocus = document.activeElement;
+    reopened = !!withPrefs;
+    showPrefs(!!withPrefs);
+    if (!withPrefs) box.focus({ preventScroll: true });
+  }
+
+  function close() {
+    if (!box) return;
+    box.remove();
+    box = null;
+    if (reopened && lastFocus && lastFocus.focus) lastFocus.focus({ preventScroll: true });
+  }
+
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('[data-consent-reset]');
+    if (!a) return;
+    e.preventDefault();
+    if (box) close();
+    open(true);
+  });
+
+  function boot() { if (!current) open(false); }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
+  else boot();
+
+  window.jcConsent = {
+    get: function () { return current; },
+    open: function () { if (box) close(); open(true); },
+    accept: function () { choose(true); },
+    reject: function () { choose(false); }
+  };
+})();
+</script> <script type="module" src="/_astro/Consent.astro_astro_type_script_index_0_lang.BSVbvmzK.js"></script><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="icon" type="image/x-icon" href="/favicon.ico"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><link rel="alternate" type="application/rss+xml" title="Jacopo Castellano Blog" href="/rss.xml"><meta name="color-scheme" content="light dark"><meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)"><!-- Primary Meta Tags --><title>Loci | Jacopo Castellano</title><meta name="title" content="Loci | Jacopo Castellano"><meta name="description" content="A browser game that teaches the method of loci in two 3D memory palaces built in Blender: leave one image at each place along a walk, then walk it again."><meta name="author" content="Jacopo Castellano"><meta name="keywords" content="Code, JavaScript, three.js, Blender, Games"><!-- Canonical --><link rel="canonical" href="https://jacopocastellano.com/portfolio/loci/"><!-- Open Graph / Facebook --><meta property="og:type" content="website"><meta property="og:url" content="https://jacopocastellano.com/portfolio/loci/"><meta property="og:title" content="Loci | Jacopo Castellano"><meta property="og:description" content="A browser game that teaches the method of loci in two 3D memory palaces built in Blender: leave one image at each place along a walk, then walk it again."><meta property="og:image" content="https://jacopocastellano.com/images/portfolio/loci/thumb.jpg"><meta property="og:image:alt" content="A browser game that teaches the method of loci in two 3D memory palaces built in Blender: leave one image at each place along a walk, then walk it again."><meta property="og:site_name" content="Jacopo Castellano"><meta property="og:locale" content="en_US"><!-- Twitter --><meta name="twitter:card" content="summary_large_image"><meta name="twitter:url" content="https://jacopocastellano.com/portfolio/loci/"><meta name="twitter:title" content="Loci | Jacopo Castellano"><meta name="twitter:description" content="A browser game that teaches the method of loci in two 3D memory palaces built in Blender: leave one image at each place along a walk, then walk it again."><meta name="twitter:image" content="https://jacopocastellano.com/images/portfolio/loci/thumb.jpg"><meta name="twitter:creator" content="@vjcastellano"><!-- JSON-LD Structured Data --><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Jacopo Castellano","url":"https://jacopocastellano.com/","author":{"@type":"Person","name":"Jacopo Castellano"}}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Jacopo Castellano","url":"https://jacopocastellano.com/","jobTitle":["Senior Software Engineer","Video Designer"],"sameAs":["https://www.linkedin.com/in/jacopocastellano/","https://github.com/JCPetrelli","https://medium.com/@jacopocastellano","https://vimeo.com/jacopocastellano","https://www.youtube.com/channel/UCiVwuK0LOAPZWaXvhNjIB0g","https://www.instagram.com/jcastellanodesign/","https://twitter.com/vjcastellano"]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://jacopocastellano.com/"},{"@type":"ListItem","position":2,"name":"Portfolio","item":"https://jacopocastellano.com/portfolio/"},{"@type":"ListItem","position":3,"name":"Loci"}]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Loci","description":"A browser game that teaches the method of loci in two 3D memory palaces built in Blender: leave one image at each place along a walk, then walk it again.","image":"https://jacopocastellano.com/images/portfolio/loci/thumb.jpg","dateCreated":"2026-11-15T00:00:00.000Z","creator":{"@type":"Person","name":"Jacopo Castellano"},"keywords":"Code, JavaScript, three.js, Blender, Games","url":"https://jacopocastellano.com/portfolio/loci/"}</script><link rel="stylesheet" href="/_astro/index.Dhv902py.css">
+<style>.pf-count{font-size:12px;opacity:.6}.pj-title{font-size:var(--text-heading-lg)!important;font-weight:400!important;line-height:.9!important}.pj-tags{justify-content:flex-end}@media(max-width:720px){.pj-tags{justify-content:flex-start}}.pj-meta{margin-top:64px;display:grid;grid-template-columns:repeat(4,1fr);gap:34px;border-top:1px solid var(--hairline);padding-top:20px}.pj-meta dd{margin-top:6px;font-size:16px}@media(max-width:720px){.pj-meta{grid-template-columns:1fr 1fr}}.pj-media{margin-top:clamp(48px,7vw,96px)}.pj-media img{display:block;width:100%;height:auto;margin:0 auto}.pj-video{aspect-ratio:16 / 9;background:#000}.pj-video iframe{width:100%;height:100%;border:0;display:block}.pj-body{display:grid;justify-items:center}.pj-gallery{margin-top:clamp(64px,9vw,112px);columns:2;column-gap:14px}.pj-shot{display:block;width:100%;margin:0 0 14px;padding:0;border:0;background:#111;cursor:zoom-in;overflow:hidden;break-inside:avoid}.pj-shot img{width:100%;height:auto;display:block;transition:transform var(--dur-slow) var(--ease)}.pj-shot:hover img{transform:scale(1.04)}@media(max-width:720px){.pj-gallery{columns:1}}.pj-next{margin-top:clamp(96px,14vw,152px)}.pj-next a{display:block}.pj-next h2{margin-top:20px;font-size:var(--text-heading);font-weight:300;line-height:1.05;letter-spacing:-.02em;transition:transform var(--dur-slow) var(--ease)}.pj-next a:hover h2{transform:translate(16px)}.lightbox{position:fixed;inset:0;z-index:50;background:#000000f0;display:grid;place-items:center}.lightbox[hidden]{display:none}.lb-img{max-width:90vw;max-height:86vh;object-fit:contain}.lightbox button{position:absolute;background:transparent;color:#fff;border:1px solid rgba(255,255,255,.3);border-radius:var(--radius-pill);padding:11px 24px;font:inherit;font-size:14px;cursor:pointer}.lb-close{top:18px;right:var(--gutter)}.lb-prev{left:var(--gutter);top:50%;transform:translateY(-50%)}.lb-next{right:var(--gutter);top:50%;transform:translateY(-50%)}
+</style></head> <body> <a class="skip" href="#main">Skip to content</a> <header class="topbar past-hero"> <a href="/" class="name">Jacopo Castellano</a> <a href="/" class="mark" aria-label="Jacopo Castellano, home">..:::: JC ::::..</a> <nav class="topnav" aria-label="Main"> <a href="/portfolio/" aria-current="page">Work</a><a href="/blog/">Writing</a><a href="/ai-digest/">AI Digest</a><a href="/services/">Services</a><a href="/store/">Store</a><a href="/about/">About</a><a href="/contact/">Contact</a> </nav> <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menu</button> </header> <div class="menu" id="menu" hidden> <nav aria-label="Main"> <a href="/portfolio/" aria-current="page">Work</a><a href="/blog/">Writing</a><a href="/ai-digest/">AI Digest</a><a href="/services/">Services</a><a href="/store/">Store</a><a href="/about/">About</a><a href="/contact/">Contact</a> </nav> <div class="menu-social"><a href="https://www.linkedin.com/in/jacopocastellano/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://github.com/JCPetrelli" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://medium.com/@jacopocastellano" target="_blank" rel="noopener noreferrer">Medium</a><a href="https://www.youtube.com/channel/UCiVwuK0LOAPZWaXvhNjIB0g" target="_blank" rel="noopener noreferrer">YouTube</a><a href="https://vimeo.com/jacopocastellano" target="_blank" rel="noopener noreferrer">Vimeo</a><a href="https://www.instagram.com/jcastellanodesign/" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://x.com/vjcastellano" target="_blank" rel="noopener noreferrer">X</a><a href="https://www.pinterest.de/jcastellanodesign/boards/" target="_blank" rel="noopener noreferrer">Pinterest</a></div> </div> <main id="main">   <article> <header class="pg-hero"> <div class="wrap"> <a href="/portfolio/" class="back">&larr; Work</a> <h1 class="pj-title">Loci</h1> <div class="pg-intro"> <p>A browser game that teaches the method of loci in two 3D memory palaces built in Blender: leave one image at each place along a walk, then walk it again.</p> <div class="tags pj-tags"><span class="tag">Code</span><span class="tag">JavaScript</span><span class="tag">three.js</span><span class="tag">Blender</span><span class="tag">Games</span></div> </div> <dl class="pj-meta"> <div><dt class="label">Date</dt><dd>November 2026</dd></div><div><dt class="label">Category</dt><dd>Software</dd></div><div><dt class="label">Role</dt><dd>Developer, 3D</dd></div> </dl> </div> </header> <div class="wrap pj-media"> <img src="/images/portfolio/loci/thumb.jpg" alt="Loci" width="1200" height="630"> </div> <div class="wrap pg-body pj-body"><div class="prose"><p><a href="/loci/">Play Loci</a> in the browser. No install, no account.</p>
 <p>The method of loci is the memory technique of the ancient orators: you pick a route through a building you know, and you leave one vivid image at each place along it. To recall the list, you walk the route again in your head.</p>
 <p>Loci gives you two palaces to practise on. The Archive is an old two-floor archive hall with 15 places, from the entrance door to an arched door on the gallery. That door leads to the Garden, a walled Japanese garden around a koi pond, with its own 15 places.</p>
 <h2 id="how-a-round-works">How a round works</h2>
@@ -75,7 +300,7 @@
 <li>In Play, the camera finds a viewing pose for each place (on a real floor, at eye height, with a clear line of sight) and plans glides that never pass through a wall.</li>
 <li>Sound is generated with the Web Audio API. Post-processing adds a light bloom, vignette and grain, and switches itself off on slow devices.</li>
 <li>Headless Chromium tests with Playwright and axe-core run every mode in both palaces.</li>
-</ul></div></div> <div class="wrap pj-gallery"> <button class="pj-shot" data-lightbox="0" aria-label="Open image 1"><img src="/images/portfolio/loci/archive-play-explainer-1.jpg" alt="Loci detail" loading="lazy"></button><button class="pj-shot" data-lightbox="1" aria-label="Open image 2"><img src="/images/portfolio/loci/archive-play-encode.jpg" alt="Loci detail" loading="lazy"></button><button class="pj-shot" data-lightbox="2" aria-label="Open image 3"><img src="/images/portfolio/loci/archive-play-results.jpg" alt="Loci detail" loading="lazy"></button><button class="pj-shot" data-lightbox="3" aria-label="Open image 4"><img src="/images/portfolio/loci/garden-menu.jpg" alt="Loci detail" loading="lazy"></button> </div> <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" hidden> <button class="lb-close" aria-label="Close">Close</button> <button class="lb-prev" aria-label="Previous">&larr;</button> <button class="lb-next" aria-label="Next">&rarr;</button> <img class="lb-img" alt=""> </div> </article> <section class="on-dark pj-next"> <a href="/portfolio/omaggio-a-marcello-morandini/" class="wrap"> <span class="label">Next project</span> <h2>Omaggio a Marcello Morandini &rarr;</h2> </a> </section> </main> <footer> <div class="wrap"> <a href="/contact/" class="big">Say hello</a> <div class="cols"> <div><span>Berlin, Germany</span><span>Senior Software Engineer</span><span>Video Designer</span><span>&copy; 2026 Jacopo Castellano</span><a href="/metronome/" class="foot-metro" aria-label="Da Metronome, a free metronome" title="Da Metronome, a free metronome"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 21h10L13.2 3h-2.4z" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"></path><g class="fm-arm"><path d="M12 17.5V5.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"></path><rect x="10.9" y="8.6" width="2.2" height="2" rx=".4" fill="currentColor"></rect></g></svg></a></div> <div><a href="https://www.linkedin.com/in/jacopocastellano/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://github.com/JCPetrelli" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://medium.com/@jacopocastellano" target="_blank" rel="noopener noreferrer">Medium</a><a href="https://www.youtube.com/channel/UCiVwuK0LOAPZWaXvhNjIB0g" target="_blank" rel="noopener noreferrer">YouTube</a><a href="https://vimeo.com/jacopocastellano" target="_blank" rel="noopener noreferrer">Vimeo</a><a href="https://www.instagram.com/jcastellanodesign/" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://x.com/vjcastellano" target="_blank" rel="noopener noreferrer">X</a><a href="https://www.pinterest.de/jcastellanodesign/boards/" target="_blank" rel="noopener noreferrer">Pinterest</a></div> <div><a href="/portfolio/">Work</a><a href="/blog/">Writing</a><a href="/ai-digest/">AI Digest</a><a href="/services/">Services</a><a href="/store/">Store</a><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/rss.xml">RSS</a></div> </div> </div> </footer>  <script>
+</ul></div></div> <div class="wrap pj-gallery"> <button class="pj-shot" data-lightbox="0" aria-label="Open image 1"><img src="/images/portfolio/loci/archive-play-explainer-1.jpg" alt="Loci detail" loading="lazy"></button><button class="pj-shot" data-lightbox="1" aria-label="Open image 2"><img src="/images/portfolio/loci/archive-play-encode.jpg" alt="Loci detail" loading="lazy"></button><button class="pj-shot" data-lightbox="2" aria-label="Open image 3"><img src="/images/portfolio/loci/archive-play-results.jpg" alt="Loci detail" loading="lazy"></button><button class="pj-shot" data-lightbox="3" aria-label="Open image 4"><img src="/images/portfolio/loci/garden-menu.jpg" alt="Loci detail" loading="lazy"></button> </div> <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" hidden> <button class="lb-close" aria-label="Close">Close</button> <button class="lb-prev" aria-label="Previous">&larr;</button> <button class="lb-next" aria-label="Next">&rarr;</button> <img class="lb-img" alt=""> </div> </article> <section class="on-dark pj-next"> <a href="/portfolio/omaggio-a-marcello-morandini/" class="wrap"> <span class="label">Next project</span> <h2>Omaggio a Marcello Morandini &rarr;</h2> </a> </section> </main> <footer> <div class="wrap"> <a href="/contact/" class="big" data-track="cta" data-track-label="Say hello" data-track-location="footer">Say hello</a> <div class="cols"> <div><span>Berlin, Germany</span><span>Senior Software Engineer</span><span>Video Designer</span><span>&copy; 2026 Jacopo Castellano</span><a href="/metronome/" class="foot-metro" aria-label="Da Metronome, a free metronome" title="Da Metronome, a free metronome"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 21h10L13.2 3h-2.4z" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"></path><g class="fm-arm"><path d="M12 17.5V5.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"></path><rect x="10.9" y="8.6" width="2.2" height="2" rx=".4" fill="currentColor"></rect></g></svg></a></div> <div><a href="https://www.linkedin.com/in/jacopocastellano/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://github.com/JCPetrelli" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://medium.com/@jacopocastellano" target="_blank" rel="noopener noreferrer">Medium</a><a href="https://www.youtube.com/channel/UCiVwuK0LOAPZWaXvhNjIB0g" target="_blank" rel="noopener noreferrer">YouTube</a><a href="https://vimeo.com/jacopocastellano" target="_blank" rel="noopener noreferrer">Vimeo</a><a href="https://www.instagram.com/jcastellanodesign/" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://x.com/vjcastellano" target="_blank" rel="noopener noreferrer">X</a><a href="https://www.pinterest.de/jcastellanodesign/boards/" target="_blank" rel="noopener noreferrer">Pinterest</a></div> <div><a href="/portfolio/">Work</a><a href="/blog/">Writing</a><a href="/ai-digest/">AI Digest</a><a href="/services/">Services</a><a href="/store/">Store</a><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/rss.xml">RSS</a><a href="/privacy/">Privacy</a><a href="/privacy/#cookies" data-consent-reset>Cookie preferences</a></div> </div> </div> </footer>  <script>
     (function () {
       var bar = document.querySelector('.topbar');
       var hero = document.querySelector('.hero');
@@ -126,4 +351,4 @@
       });
       a.addEventListener('mouseleave', function () { a.classList.remove('ticking'); clearTimeout(first); clearInterval(timer); });
     })();
-  </script> </body> </html> <script type="module">function u(e=document){e.querySelectorAll(".yt-facade[data-yt]").forEach(c=>{c.addEventListener("click",()=>{const l=document.createElement("iframe");l.src=`https://www.youtube-nocookie.com/embed/${c.dataset.yt}?autoplay=1&rel=0&playsinline=1`,l.title=c.dataset.title??"",l.allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture",l.allowFullscreen=!0,l.className="yt-facade-player",c.replaceWith(l)},{once:!0})})}u();const t=document.getElementById("lightbox"),i=t.querySelector(".lb-img"),s=Array.from(document.querySelectorAll(".pj-shot")),n=s.map(e=>e.querySelector("img").src);let o=0,d=null;const r=e=>{o=(e+n.length)%n.length,i.src=n[o],i.alt=`Image ${o+1} of ${n.length}`,t.hidden&&(d=document.activeElement,t.hidden=!1,t.classList.add("open"),document.body.style.overflow="hidden",t.querySelector(".lb-close")?.focus())},a=()=>{t.classList.remove("open"),t.hidden=!0,document.body.style.overflow="",d?.focus()};s.forEach(e=>e.addEventListener("click",()=>r(Number(e.dataset.lightbox))));t.querySelector(".lb-close")?.addEventListener("click",a);t.querySelector(".lb-prev")?.addEventListener("click",()=>r(o-1));t.querySelector(".lb-next")?.addEventListener("click",()=>r(o+1));t.addEventListener("click",e=>{e.target===t&&a()});document.addEventListener("keydown",e=>{if(t.classList.contains("open")&&(e.key==="Escape"&&a(),e.key==="ArrowLeft"&&r(o-1),e.key==="ArrowRight"&&r(o+1),e.key==="Tab")){const c=Array.from(t.querySelectorAll("button")),l=c.indexOf(document.activeElement);e.preventDefault(),c[(l+(e.shiftKey?-1:1)+c.length)%c.length].focus()}});</script>
+  </script> </body> </html> <script type="module" src="/_astro/_...slug_.astro_astro_type_script_index_0_lang.BCxjJ8gq.js"></script>
