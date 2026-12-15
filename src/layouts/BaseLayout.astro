@@ -2,7 +2,7 @@
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import SEO from '../components/SEO.astro';
-import OutboundTracking from '../components/OutboundTracking.astro';
+import Consent from '../components/Consent.astro';
 import { ogImageFor } from '../utils/ogRoutes';
 import '../styles/global.css';
 
@@ -39,6 +39,7 @@ const shareImage = image ?? (noindex ? '/og/index.png' : await ogImageFor(Astro.
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <Consent />
 
     <!-- Favicons -->
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
@@ -70,15 +71,6 @@ const shareImage = image ?? (noindex ? '/og/index.png' : await ogImageFor(Astro.
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
 
-    <!-- Google Analytics -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-HQZQ0P6KD5"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-HQZQ0P6KD5');
-    </script>
-    <OutboundTracking />
 
     <!-- Additional head content -->
     <slot name="head" />

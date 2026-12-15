@@ -20,7 +20,8 @@ export const TARGETS = [
   { id: 'sms', name: 'Text message', href: `sms:?&body=${e(`${TEXT} ${URL_}`)}` },
 ];
 
-const track = (method) => { if (typeof window.gtag === 'function') window.gtag('event', 'share', { method, content_type: 'page', item_id: 'metronome' }); };
+// consent-gated (see /js/consent.js): without a yes to Analytics nothing is sent
+const track = (method) => { if (typeof window.jcTrack === 'function') window.jcTrack('share', { method, content_type: 'page', item_id: 'metronome' }); };
 
 export function initShare() {
   const dlg = document.getElementById('shareDialog');

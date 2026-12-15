@@ -1,5 +1,7 @@
 // JC-1727 — the store's full-size preview viewer (see PreviewViewer.astro).
 // Large files load only when opened; the grid keeps its small clips.
+// Opening it sends the GA4 event preview_play {item_id: product slug} (consent-gated).
+import { track } from './track';
 
 type Opener = HTMLElement & { dataset: DOMStringMap };
 
@@ -57,6 +59,8 @@ export function initViewer(): void {
     set = visible(el.dataset.open!);
     show(Math.max(0, set.indexOf(el)));
     dlg.showModal();
+    const item = document.querySelector<HTMLElement>('[data-view-item]')?.dataset.viewItem;
+    track('preview_play', { item_id: item || el.dataset.title || el.dataset.open });
   });
   prev.addEventListener('click', () => show(at - 1));
   next.addEventListener('click', () => show(at + 1));

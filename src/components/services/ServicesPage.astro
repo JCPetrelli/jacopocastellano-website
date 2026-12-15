@@ -53,7 +53,7 @@ const site = 'https://jacopocastellano.com';
       <p class="sv-text">{c.recentSites}: {recentSites.map((r, i) => (<>{i > 0 && ', '}<a class="sv-link" href={r.href} target="_blank" rel="noopener">{r.label}</a></>))}.</p>
 
       <div class="sv-cta">
-        <a class="pill" href={t.mails.newSite}>{c.askQuote} &rarr;</a>
+        <a class="pill" href={t.mails.newSite} data-track="cta" data-track-label="Ask for a quote" data-track-location="services_newSite">{c.askQuote} &rarr;</a>
         <span class="label">{c.opensMail} {mail}</span>
       </div>
     </div>
@@ -77,7 +77,7 @@ const site = 'https://jacopocastellano.com';
       <p class="sv-text">{t.care.fee}</p>
 
       <div class="sv-cta">
-        <a class="pill" href={t.mails.care}>{c.askQuote} &rarr;</a>
+        <a class="pill" href={t.mails.care} data-track="cta" data-track-label="Ask for a quote" data-track-location="services_care">{c.askQuote} &rarr;</a>
         <span class="label">{c.opensMail} {mail}</span>
       </div>
     </div>
@@ -106,7 +106,7 @@ const site = 'https://jacopocastellano.com';
       </ul>
 
       <div class="sv-cta">
-        <a class="pill" href={t.mails.migration}>{c.askQuote} &rarr;</a>
+        <a class="pill" href={t.mails.migration} data-track="cta" data-track-label="Ask for a quote" data-track-location="services_migration">{c.askQuote} &rarr;</a>
         <span class="label">{c.opensMail} {mail}</span>
       </div>
     </div>
@@ -130,7 +130,7 @@ const site = 'https://jacopocastellano.com';
       <p class="sv-text">{t.perf.report}</p>
 
       <div class="sv-cta">
-        <a class="pill" href={t.mails.performance}>{c.askQuote} &rarr;</a>
+        <a class="pill" href={t.mails.performance} data-track="cta" data-track-label="Ask for a quote" data-track-location="services_performance">{c.askQuote} &rarr;</a>
         <span class="label">{c.opensMail} {mail}</span>
       </div>
     </div>
@@ -156,7 +156,7 @@ const site = 'https://jacopocastellano.com';
       <p class="sv-price">€29 <span class="label">{t.audit.priceLabel}</span></p>
 
       <div class="sv-cta">
-        <a class="pill" href={t.mails.audit}>{t.audit.order} &rarr;</a>
+        <a class="pill" href={t.mails.audit} data-track="cta" data-track-label="Order audit" data-track-location="services_audit">{t.audit.order} &rarr;</a>
         <span class="label">{t.audit.orderNote.replace('{mail}', mail)}</span>
       </div>
     </div>
@@ -178,7 +178,7 @@ const site = 'https://jacopocastellano.com';
       </div>
 
       <div class="sv-cta">
-        <a class="pill" href={t.mails.video}>{c.askQuote} &rarr;</a>
+        <a class="pill" href={t.mails.video} data-track="cta" data-track-label="Ask for a quote" data-track-location="services_video">{c.askQuote} &rarr;</a>
         <span class="label">{c.opensMail} {mail}</span>
       </div>
     </div>
@@ -204,8 +204,8 @@ const site = 'https://jacopocastellano.com';
       <span class="label">{t.end.label}</span>
       <p class="sv-lead">{t.end.lead}</p>
       <div class="sv-cta">
-        <a class="pill" href={t.mails.general}>{mail}</a>
-        <a class="pill" href={`${P}/contact/`}>{t.end.contactForm}</a>
+        <a class="pill" href={t.mails.general} data-track="cta" data-track-label="Write an e-mail" data-track-location="services_general">{mail}</a>
+        <a class="pill" href={`${P}/contact/`} data-track="cta" data-track-label="Contact form" data-track-location="services_end">{t.end.contactForm}</a>
       </div>
     </div>
   </section>

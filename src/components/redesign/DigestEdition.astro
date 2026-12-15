@@ -19,7 +19,7 @@ const { date, windowLabel, sources, articles, points, isLatest = false } = Astro
         ? <p>Bookmark this page. The most important things happening in AI, synthesized from dozens of sources into a two-minute read.</p>
         : <p>An archived edition. For the current digest, see the <a href={`${P}/ai-digest/`}>latest</a>.</p>}
       <div class="pg-actions">
-        <a class="pill" href={isLatest ? '#newsletter' : `${P}/ai-digest/#newsletter`}>Subscribe by email</a>
+        <a class="pill" href={isLatest ? '#newsletter' : `${P}/ai-digest/#newsletter`} data-track="cta" data-track-label="Subscribe by email" data-track-location="ai_digest_hero">Subscribe by email</a>
         <a class="pill" href="/ai-digest/rss.xml">RSS</a>
       </div>
     </div>
@@ -32,7 +32,7 @@ const { date, windowLabel, sources, articles, points, isLatest = false } = Astro
   </div>
 </section>
 
-<section class="pg-body">
+<section class="pg-body" data-read-id={`ai-digest-${date.toISOString().slice(0, 10)}`}>
   <ol class="wrap dg-list rows">
     {points.map((pt, i) => (
       <li class="dg-item">
@@ -57,7 +57,7 @@ const { date, windowLabel, sources, articles, points, isLatest = false } = Astro
         <h2>Get the digest by email.</h2>
         <p>Every edition, straight to your inbox. No spam, unsubscribe anytime.</p>
       </div>
-      <form class="dg-form" action="https://buttondown.com/api/emails/embed-subscribe/JacopoCastellano" method="post"
+      <form class="dg-form" data-track-location="ai_digest" action="https://buttondown.com/api/emails/embed-subscribe/JacopoCastellano" method="post"
         target="popupwindow" onsubmit="window.open('https://buttondown.com/JacopoCastellano', 'popupwindow')">
         <div class="field"><label for="bd-email">Email</label><input type="email" name="email" id="bd-email" placeholder="you@example.com" required /></div>
         <button type="submit" class="pill">Subscribe</button>

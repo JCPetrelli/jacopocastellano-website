@@ -45,7 +45,7 @@ const productSchema = {
   <script slot="head" type="application/ld+json" set:html={JSON.stringify(productSchema)} />
   <script slot="head" is:inline src="https://gumroad.com/js/gumroad.js" defer></script>
 
-  <section class="pg-hero pp-hero">
+  <section class="pg-hero pp-hero" data-view-item={p.slug} data-item-name={p.title} data-item-category={p.shelfTitle}>
     <div class="wrap pp-hero-grid">
       <div class="pp-hero-text">
         <a href="/store/" class="back">&larr; Store</a>
@@ -55,7 +55,7 @@ const productSchema = {
         <p class="pp-intro" set:html={lead} />
         <div class="pp-buy" id="pp-buy">
           <span class="oi-price">{price(p.price)}</span>
-          <a href={p.gumroadUrl} class="pill pp-cta">Buy now &rarr;</a>
+          <a href={p.gumroadUrl} class="pill pp-cta" data-track="cta" data-track-label="Buy now" data-track-location="product_hero">Buy now &rarr;</a>
           <a href="#gallery" class="pill pp-ghost">See {lottie ? 'them' : model!.count === 1 ? 'it' : 'them'} move</a>
         </div>
         <span class="label pp-small">One payment · instant download · personal and commercial use</span>
@@ -142,7 +142,7 @@ const productSchema = {
     <div class="wrap">
       <h2>{unit}, {price(p.price)}.</h2>
       <div class="oi-end-actions">
-        <a href={p.gumroadUrl} class="pill pp-cta">Buy now &rarr;</a>
+        <a href={p.gumroadUrl} class="pill pp-cta" data-track="cta" data-track-label="Buy now" data-track-location="product_end">Buy now &rarr;</a>
         <a href="#gallery" class="pill">See {lottie ? 'them' : model!.count === 1 ? 'it' : 'them'} again</a>
       </div>
     </div>

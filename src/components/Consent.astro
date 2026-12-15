@@ -1,0 +1,10 @@
+---
+// Cookie consent + Google Analytics (Consent Mode v2, basic mode) + the site's GA4 events.
+// Goes in <head>. gtag.js is requested only after the visitor accepts Analytics.
+// The consent script is the same file served at /js/consent.js for the static apps in public/.
+import consentJs from '../scripts/consent.js?raw';
+---
+<script is:inline set:html={consentJs}></script>
+<script>
+  import '../scripts/siteEvents';
+</script>

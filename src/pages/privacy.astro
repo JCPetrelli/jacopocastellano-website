@@ -1,0 +1,59 @@
+---
+// Privacy policy: cookie choices, Google Analytics (only with consent), the third-party services the site uses.
+// The banner and its storage live in src/scripts/consent.js; keep this page in step with it.
+import SiteLayout from '../layouts/redesign/SiteLayout.astro';
+const updated = 'December 15, 2026';
+---
+<SiteLayout title="Privacy policy" description="What jacopocastellano.com stores and measures, the cookie choices you have, and how to change them."
+  breadcrumbs={[{ name: 'Privacy', url: '' }]}>
+  <section class="pg-hero">
+    <div class="wrap">
+      <span class="label">Privacy</span>
+      <h1>Privacy policy</h1>
+      <div class="pg-intro">
+        <p>What this site stores and measures, and the choices you have. Last updated {updated}.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="pg-body">
+    <div class="wrap">
+      <div class="prose">
+        <h2>Who is responsible</h2>
+        <p>Jacopo Castellano, Berlin, Germany. For any question about your data, write to <a href="mailto:info@jacopocastellano.com">info@jacopocastellano.com</a>.</p>
+
+        <h2 id="cookies">Your cookie choices</h2>
+        <p>On your first visit a small banner asks for your choice. It has three buttons with the same weight:</p>
+        <ul>
+          <li><strong>Accept all</strong>: Necessary storage and Analytics.</li>
+          <li><strong>Reject non-essential</strong>: Necessary storage only. Nothing is measured.</li>
+          <li><strong>Manage preferences</strong>: switch Analytics on or off yourself, then save.</li>
+        </ul>
+        <p>Nothing is loaded from Google and no statistics are collected before you say yes. If you close the page without choosing, that counts as no, and the banner appears again on the next page.</p>
+        <p><strong>Necessary</strong> is always on. It stores only your cookie choice, in your browser's local storage under the name <code>jc-consent</code> (your answer and the date). It is not sent to any server. The site asks again after 12 months.</p>
+        <p><strong>Analytics</strong> is off until you switch it on. It uses Google Analytics 4 to count visits, pages read, clicks on links and buttons, and similar anonymous statistics. Details are below.</p>
+        <p>You can change your choice at any time with the <a href="#cookies" data-consent-reset>Cookie preferences</a> link at the bottom of every page. If you withdraw consent, the Google Analytics cookies are deleted and nothing more is measured.</p>
+
+        <h2>Google Analytics</h2>
+        <p>Only with your consent, this site loads Google Analytics 4, a service of Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland. It sets two cookies, <code>_ga</code> and <code>_ga_&lt;ID&gt;</code>, which keep a random identifier for up to 2 years so that repeat visits can be counted. Google Analytics 4 does not log or store IP addresses; it uses them only briefly to estimate a rough location (country, region, city).</p>
+        <p>Google signals and all advertising features are switched off, and the advertising consent types stay denied. No names, e-mail addresses, phone numbers or form contents are sent to Google Analytics. Google keeps the data for the retention period set in Google Analytics (at most 14 months) and then deletes it.</p>
+        <p>Google may process data in the United States. Google is certified under the EU-US Data Privacy Framework. The legal basis is your consent (Art. 6(1)(a) GDPR and Section 25(1) TDDDG), which you can withdraw at any time with effect for the future.</p>
+
+        <h2>Hosting</h2>
+        <p>The site is hosted on GitHub Pages (GitHub, Inc., USA). When you open a page, GitHub's servers process your IP address and technical request data to deliver it and to keep the service secure. Fonts are served from this site itself, not from Google.</p>
+
+        <h2>Other services, only when you use them</h2>
+        <ul>
+          <li><strong>Contact form</strong>: the messages you send through the contact page are delivered by Formspree (Formspree, Inc., USA). Your name, e-mail and message are used only to answer you.</li>
+          <li><strong>AI Digest newsletter</strong>: if you subscribe, your e-mail address is stored by Buttondown (Buttondown, LLC, USA) to send you the newsletter. Every e-mail has an unsubscribe link.</li>
+          <li><strong>Store</strong>: product pages load Gumroad's checkout script, and purchases are handled by Gumroad (Gumroad, Inc., USA) as the seller of record.</li>
+          <li><strong>YouTube videos</strong>: a still image is shown until you click it. Only then is the video loaded from YouTube's privacy-enhanced domain (youtube-nocookie.com, Google).</li>
+          <li><strong>Da Metronome</strong>: the metronome keeps your settings in a cookie named <code>da_metronome</code> in your browser, so they are there next time. It is not used for statistics.</li>
+        </ul>
+
+        <h2>Your rights</h2>
+        <p>You have the right to access, correct and delete your data, to restrict or object to its processing, to data portability, and to withdraw consent at any time. You can also complain to a data protection authority, for example the Berlin Commissioner for Data Protection and Freedom of Information.</p>
+      </div>
+    </div>
+  </section>
+</SiteLayout>

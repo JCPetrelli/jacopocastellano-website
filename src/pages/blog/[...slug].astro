@@ -19,7 +19,7 @@ const related = (await getCollection('blog', ({ data }) => !data.draft))
 ---
 <SiteLayout title={title} description={description} image={image} type="article" publishedTime={date} tags={tags}
   breadcrumbs={[{ name: 'Blog', url: '/blog/' }, { name: title, url: '' }]}>
-  <article>
+  <article data-read-id={post.id}>
     <header class="pg-hero">
       <div class="wrap">
         <a href={`${P}/blog/`} class="back">&larr; Writing</a>
