@@ -1,0 +1,487 @@
+{
+ "type": "lottie",
+ "name": "Valentine Animated Icons & Stickers: 30 Lottie Animations",
+ "summary": "30 Valentine's Day animated icons and stickers as Lottie JSON and dotLottie files: hearts, love letters, flowers, sweets, gifts, couples and lettering, 400x400, transparent background, seamless loops.",
+ "intro": [
+  "30 looping Valentine's Day animations for websites, apps, newsletters, greeting emails, shop banners and videos. Flat vector style with soft overshoot and squash and stretch, in the same style as the Christmas and New Year packs."
+ ],
+ "notes": [],
+ "inside": [
+  "Hearts: beating heart, heart balloon, cupid's arrow through a heart, bow and arrow, broken heart mending, heart puzzle pieces, heart garland, heart sparkles burst",
+  "Locks and letters: love lock, key and heart lock, love letter opening, winged love mail with a heart seal",
+  "Flowers and sweets: rose blooming, tulip bouquet, box of chocolates, heart-shaped cake",
+  "Drinks and gifts: coffee for two with heart steam, champagne toast, ring box opening, heart gift box",
+  "Characters and scenes: heart-eyes kitten, lovebirds on a branch, teddy bear hugging a heart, candlelit dinner, love potion",
+  "Lettering and extras: LOVE, XOXO, polaroid with a heart, heart like on a phone, kiss lips"
+ ],
+ "formats": [
+  "<code>.json</code>: Lottie (lottie-web, iOS/Android Lottie libraries, site builders and design tools that import Lottie)",
+  "<code>.lottie</code>: dotLottie, smaller, for dotLottie players",
+  "<code>.png</code>: poster frame"
+ ],
+ "specs": [
+  "400x400, 60 fps, transparent background, seamless loops (2 s; the key and the love letter 3 s), 11-46 kB each.",
+  "Vector shapes only: no images, fonts or expressions, so colours are easy to change in any Lottie editor.",
+  "The lettering is drawn as vector shapes, so no font is needed."
+ ],
+ "licence": "Personal and commercial use (websites, apps, games, videos, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.",
+ "tags": [
+  "valentine",
+  "valentines day",
+  "lottie",
+  "animated icons",
+  "stickers",
+  "love",
+  "heart",
+  "romance",
+  "cupid",
+  "rose",
+  "love letter",
+  "chocolates",
+  "ring",
+  "teddy bear",
+  "kiss",
+  "xoxo",
+  "lottie animation",
+  "web animation",
+  "email animation",
+  "seasonal"
+ ],
+ "count": 30,
+ "variants": [],
+ "groups": [
+  "Hearts",
+  "Locks and letters",
+  "Flowers and sweets",
+  "Drinks and gifts",
+  "Characters and scenes",
+  "Lettering and extras"
+ ],
+ "items": [
+  {
+   "title": "Beating Heart",
+   "description": "A big glossy red heart beats lub-dub with squash and stretch; a ring pulses out and beat lines flash at each beat. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Hearts",
+   "media": {
+    "default": {
+     "src": "/store-media/valentine/valentine-beating-heart.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Heart Balloon",
+   "description": "A shiny heart-shaped foil balloon floats up and down and sways while its string waves below. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Hearts",
+   "media": {
+    "default": {
+     "src": "/store-media/valentine/valentine-heart-balloon.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Cupid's Arrow Through a Heart",
+   "description": "An arrow with a heart tip flies through a red heart, the heart takes the hit with a squash and wobble and little hearts float up. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Hearts",
+   "media": {
+    "default": {
+     "src": "/store-media/valentine/valentine-cupid-arrow.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Bow and Arrow",
+   "description": "A golden bow draws back its string, releases a heart-tipped arrow that shoots off with speed streaks, and a new arrow pops onto the string. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Hearts",
+   "media": {
+    "default": {
+     "src": "/store-media/valentine/valentine-bow-and-arrow.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Broken Heart Mending",
+   "description": "A patched heart loses its plaster, cracks into two halves that droop apart, then snaps back together and the plaster pops on again. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Hearts",
+   "media": {
+    "default": {
+     "src": "/store-media/valentine/valentine-broken-heart.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Heart Puzzle Pieces",
+   "description": "A pink puzzle piece swings in on an arc and clicks into a red one to complete a heart, with a ring and sparks at the click. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Hearts",
+   "media": {
+    "default": {
+     "src": "/store-media/valentine/valentine-puzzle-heart.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Heart Garland",
+   "description": "A string of hearts hangs between two pins; the cord sags and lifts and each heart swings on its own beat. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Hearts",
+   "media": {
+    "default": {
+     "src": "/store-media/valentine/valentine-heart-garland.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Heart Sparkles Burst",
+   "description": "A heart squeezes in and bursts out a ring of small hearts and gold twinkles, then breathes until the next burst. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Hearts",
+   "media": {
+    "default": {
+     "src": "/store-media/valentine/valentine-heart-burst.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Love Lock",
+   "description": "A red padlock with an engraved heart clicks shut on a bridge wire and swings to a stop. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Locks and letters",
+   "media": {
+    "default": {
+     "src": "/store-media/valentine/valentine-love-lock.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Key and Heart Lock",
+   "description": "A golden key slides into a heart's keyhole and turns; the heart opens like a locket on a glowing gold heart, closes, and the key returns. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Locks and letters",
+   "media": {
+    "default": {
+     "src": "/store-media/valentine/valentine-heart-key.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Love Letter Opening",
+   "description": "A letter with a heart stands out of an open pink envelope, slides in, the flap closes with a heart seal, the envelope hops, then it opens and the letter springs out again. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Locks and letters",
+   "media": {
+    "default": {
+     "src": "/store-media/valentine/valentine-love-letter.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Winged Love Mail",
+   "description": "A cream envelope sealed with a red heart flies on flapping white wings, trailing small hearts. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Locks and letters",
+   "media": {
+    "default": {
+     "src": "/store-media/valentine/valentine-love-mail.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Rose Blooming",
+   "description": "A long-stemmed red rose folds into a bud, wiggles and blooms open again petal by petal while it sways. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Flowers and sweets",
+   "media": {
+    "default": {
+     "src": "/store-media/valentine/valentine-rose-bloom.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Tulip Bouquet",
+   "description": "A bouquet of pink and red tulips in lilac wrapping paper with a red bow; the flowers sway one after another and hearts float up. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Flowers and sweets",
+   "media": {
+    "default": {
+     "src": "/store-media/valentine/valentine-bouquet.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Box of Chocolates",
+   "description": "The lid of a heart-shaped box hovers above five truffles that bob one after another, closes with a squash and pops open again. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Flowers and sweets",
+   "media": {
+    "default": {
+     "src": "/store-media/valentine/valentine-chocolates.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Heart-Shaped Cake",
+   "description": "A pink heart-shaped cake with icing drips and a candle; the cherry hops up, spins and lands, and the cake squashes. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Flowers and sweets",
+   "media": {
+    "default": {
+     "src": "/store-media/valentine/valentine-heart-cake.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Coffee for Two",
+   "description": "Two mugs with heart prints lean in and clink; their steam rises and draws a heart that floats up. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Drinks and gifts",
+   "media": {
+    "default": {
+     "src": "/store-media/valentine/valentine-coffee-cups.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Champagne Toast",
+   "description": "Two flutes of pink bubbly clink; bubbles rise and three small hearts splash up from the toast. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Drinks and gifts",
+   "media": {
+    "default": {
+     "src": "/store-media/valentine/valentine-champagne-toast.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Ring Box Opening",
+   "description": "A red velvet box shows a gold ring with a diamond, shuts, hops twice and flips open again as the ring springs up with sparkles. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Drinks and gifts",
+   "media": {
+    "default": {
+     "src": "/store-media/valentine/valentine-ring-box.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Heart Gift Box",
+   "description": "A pink gift box shakes, its lid flies off and a red heart springs out on a coil, wobbles, then dives back in. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Drinks and gifts",
+   "media": {
+    "default": {
+     "src": "/store-media/valentine/valentine-gift-box.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Heart-Eyes Kitten",
+   "description": "A cream kitten face with pulsing heart eyes tilts its head, blushes and twitches its whiskers while hearts float up. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Characters and scenes",
+   "media": {
+    "default": {
+     "src": "/store-media/valentine/valentine-heart-eyes-cat.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Lovebirds on a Branch",
+   "description": "A pink bird and a blue bird hop apart on a branch, hop back together and touch beaks under a heart. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Characters and scenes",
+   "media": {
+    "default": {
+     "src": "/store-media/valentine/valentine-lovebirds.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Teddy Bear Hugging a Heart",
+   "description": "A teddy bear sways and squeezes a big red heart in its arms, tilting its head and blinking. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Characters and scenes",
+   "media": {
+    "default": {
+     "src": "/store-media/valentine/valentine-teddy-heart.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Candlelit Dinner",
+   "description": "Two pink candles in gold holders flicker and glow; the flames lean towards each other and a glowing heart appears between them. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Characters and scenes",
+   "media": {
+    "default": {
+     "src": "/store-media/valentine/valentine-candle-dinner.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Love Potion",
+   "description": "A round glass flask of pink potion sloshes and bubbles; the cork pops up and spins and hearts puff out of the neck. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Characters and scenes",
+   "media": {
+    "default": {
+     "src": "/store-media/valentine/valentine-love-potion.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "LOVE Lettering",
+   "description": "The word LOVE in pink with a heart for the O; the letters hop in a wave with squash and stretch, the heart flips and a gold swash redraws. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Lettering and extras",
+   "media": {
+    "default": {
+     "src": "/store-media/valentine/valentine-love-lettering.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "XOXO Lettering",
+   "description": "XOXO in red and pink: each X does a half turn with a pop and each O hops, while small hearts float around. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Lettering and extras",
+   "media": {
+    "default": {
+     "src": "/store-media/valentine/valentine-xoxo.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Polaroid with a Heart",
+   "description": "An instant photo of two hearts over a green hill hangs from a peg; it goes dark, is shaken and develops again. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Lettering and extras",
+   "media": {
+    "default": {
+     "src": "/store-media/valentine/valentine-polaroid.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Heart Like on a Phone",
+   "description": "A phone screen shows a heart with a +1 badge; the heart empties, a tap fills it again with a ripple and small hearts float up. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Lettering and extras",
+   "media": {
+    "default": {
+     "src": "/store-media/valentine/valentine-phone-like.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Kiss Lips",
+   "description": "Red lips pucker, smack with a squash and blow a pink heart kiss that flies up. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Lettering and extras",
+   "media": {
+    "default": {
+     "src": "/store-media/valentine/valentine-kiss-lips.mp4",
+     "bg": "#141933"
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "value": "30",
+   "label": "animations"
+  },
+  {
+   "value": "3",
+   "label": "files each: JSON, dotLottie, PNG"
+  },
+  {
+   "value": "60",
+   "label": "fps, 400 × 400, transparent"
+  },
+  {
+   "value": "1.1",
+   "label": "MB download in all"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I play the files on a website?",
+   "a": "Load lottie-web or a dotLottie player and point it at the .json or .lottie file."
+  },
+  {
+   "q": "Can I change the colours?",
+   "a": "Yes. The files are vector shapes only, so any Lottie editor can recolour them."
+  },
+  {
+   "q": "Can I use them in client work?",
+   "a": "Yes, in your own and your clients' projects. You may not resell or share the files themselves."
+  }
+ ],
+ "hero": "/store-media/valentine/hero.mp4",
+ "heroLarge": "/store-media/valentine/hero.mp4",
+ "card": "/store-media/valentine/card.mp4"
+}

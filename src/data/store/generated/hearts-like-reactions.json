@@ -1,0 +1,438 @@
+{
+ "type": "lottie",
+ "name": "Hearts and Like Reactions: 20 Lottie Animations (Dark + Light)",
+ "summary": "20 animated heart and like reactions for websites and apps (floating hearts, heart split, heartbeat line, heart fill meter, mended heart, like counter, thumbs up, reaction wave, heart jar, liked by, heart flip, jelly heart, love meter, heart line draw, shiny heart, heart orbit, heart rating, hold to like, heart on fire, winged heart) as Lottie JSON and dotLottie files, each in a dark and a light version, 400x400, 60 fps, transparent background.",
+ "intro": [
+  "20 heart and like moments drawn as flat two-tone shapes: a heart button sends a stream of hearts up the screen, a big heart pops into six small ones that fly back together, a heartbeat trace runs across a monitor card, a heart-shaped vessel fills with liquid, a cracked heart is mended with a plaster, a like pill counts from 97 to 100, a thumbs-up snaps up twice, a hover wave runs along a reaction bar, hearts drop into a glass jar, a third avatar joins the people who liked something, a heart badge flips to a thumbs-up, a jelly heart jumps and wobbles, a love meter needle swings to the top, a single line draws a heart, a glossy heart sticker catches the light, small hearts orbit a big one, a five-heart rating fills, a press-and-hold fills a ring around a like button, a heart burns in front of flames, and a winged heart flaps over its shadow. Each one comes in a dark and a light version (40 files). No lettering: the only characters are counter digits drawn as vector shapes.",
+  "Every file is a seamless 3-second loop (180 frames at 60 fps) that starts on a full drawing, so frame 0 works as a still icon. Hearts and badges pop in with a small overshoot, landings squash and stretch, and heartbeats have two beats and a settle."
+ ],
+ "notes": [
+  "All designs are generic: no logos, no social-network reaction icons and no trademarked symbols. Nothing is filled with the background colour, so the files also work on coloured backgrounds. Use the dark versions on dark pages and the light versions on light pages."
+ ],
+ "inside": [
+  "Likes and counts: like counter, liked by, heart rating, hold to like, heart flip, thumbs up, reaction wave",
+  "Heart moments: floating hearts, heart split, heart jar, heart orbit, jelly heart, winged heart, shiny heart",
+  "Meters and drawings: heartbeat line, heart fill meter, love meter, heart line draw, mended heart, heart on fire"
+ ],
+ "formats": [
+  "<code>.json</code>: Lottie, for lottie-web, iOS/Android Lottie libraries, site builders and design tools that import Lottie",
+  "<code>.lottie</code>: dotLottie, smaller, for dotLottie players",
+  "<code>.png</code>: poster frame"
+ ],
+ "specs": [
+  "400x400, 60 fps, seamless 3-second loops (180 frames), transparent background, 7-56 kB per JSON file.",
+  "Vector shapes only: no images, fonts or expressions, so colours are easy to change in any Lottie editor."
+ ],
+ "licence": "Personal and commercial use (websites, apps, games, videos, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.",
+ "tags": [
+  "hearts",
+  "like",
+  "like button",
+  "reactions",
+  "love",
+  "heart animation",
+  "floating hearts",
+  "thumbs up",
+  "like counter",
+  "heartbeat",
+  "rating",
+  "live stream",
+  "social",
+  "lottie",
+  "animated icons",
+  "dark mode",
+  "light mode",
+  "ui animation"
+ ],
+ "count": 20,
+ "variants": [
+  "dark",
+  "light"
+ ],
+ "groups": [
+  "Likes and counts",
+  "Heart moments",
+  "Meters and drawings"
+ ],
+ "items": [
+  {
+   "title": "Floating Hearts",
+   "description": "A heart button sends a stream of hearts in rose, pink, peach, violet, gold and mint up the screen; each pops out, sways as it rises and fades near the top.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Heart moments",
+   "media": {
+    "dark": {
+     "src": "/store-media/hearts-like-reactions/hearts-floating-hearts-dark.mp4",
+     "bg": "#181320"
+    },
+    "light": {
+     "src": "/store-media/hearts-like-reactions/hearts-floating-hearts-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Heart Split",
+   "description": "A big heart winds up and pops into six small hearts that fly out in a ring, hover, then rush back together into the big heart with a squash.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Heart moments",
+   "media": {
+    "dark": {
+     "src": "/store-media/hearts-like-reactions/hearts-heart-split-dark.mp4",
+     "bg": "#181320"
+    },
+    "light": {
+     "src": "/store-media/hearts-like-reactions/hearts-heart-split-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Heartbeat Line",
+   "description": "On a monitor card a rose trace runs across with a glowing tip and draws a heartbeat spike; the heart in the corner beats as the spike passes.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Meters and drawings",
+   "media": {
+    "dark": {
+     "src": "/store-media/hearts-like-reactions/hearts-heartbeat-line-dark.mp4",
+     "bg": "#181320"
+    },
+    "light": {
+     "src": "/store-media/hearts-like-reactions/hearts-heartbeat-line-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Heart Fill Meter",
+   "description": "A heart-shaped vessel fills with rose liquid in three gulps under a rolling wave; when full it bumps with sparkles, then drains.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Meters and drawings",
+   "media": {
+    "dark": {
+     "src": "/store-media/hearts-like-reactions/hearts-heart-fill-meter-dark.mp4",
+     "bg": "#181320"
+    },
+    "light": {
+     "src": "/store-media/hearts-like-reactions/hearts-heart-fill-meter-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Mended Heart",
+   "description": "Two sagging halves of a cracked heart pull together, a plaster flies in and sticks across the crack and the mended heart beats with sparkles.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Meters and drawings",
+   "media": {
+    "dark": {
+     "src": "/store-media/hearts-like-reactions/hearts-mended-heart-dark.mp4",
+     "bg": "#181320"
+    },
+    "light": {
+     "src": "/store-media/hearts-like-reactions/hearts-mended-heart-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Like Counter",
+   "description": "A like pill: the heart pulses and sends a small heart up as the number rolls from 97 to 100; at 100 small hearts burst out, then it rewinds.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Likes and counts",
+   "media": {
+    "dark": {
+     "src": "/store-media/hearts-like-reactions/hearts-like-counter-dark.mp4",
+     "bg": "#181320"
+    },
+    "light": {
+     "src": "/store-media/hearts-like-reactions/hearts-like-counter-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Thumbs Up",
+   "description": "A thumbs-up hand winds back and snaps up twice, flicking out short gold lines and a ring each time, then rests.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Likes and counts",
+   "media": {
+    "dark": {
+     "src": "/store-media/hearts-like-reactions/hearts-thumbs-up-dark.mp4",
+     "bg": "#181320"
+    },
+    "light": {
+     "src": "/store-media/hearts-like-reactions/hearts-thumbs-up-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Reaction Wave",
+   "description": "A reaction bar with heart, thumb, star, flame and sparkle buttons: a hover wave lifts them one by one, then the heart is chosen and jumps big.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Likes and counts",
+   "media": {
+    "dark": {
+     "src": "/store-media/hearts-like-reactions/hearts-reaction-wave-dark.mp4",
+     "bg": "#181320"
+    },
+    "light": {
+     "src": "/store-media/hearts-like-reactions/hearts-reaction-wave-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Heart Jar",
+   "description": "Hearts pop in above an open glass jar and drop in one by one, the jar wobbling as each lands; then the top three pop away.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Heart moments",
+   "media": {
+    "dark": {
+     "src": "/store-media/hearts-like-reactions/hearts-heart-jar-dark.mp4",
+     "bg": "#181320"
+    },
+    "light": {
+     "src": "/store-media/hearts-like-reactions/hearts-heart-jar-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Liked By",
+   "description": "Two avatars with heart badges; a third slides in, its badge pops and the like count rolls from 12 to 13; later it leaves and the count rolls back.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Likes and counts",
+   "media": {
+    "dark": {
+     "src": "/store-media/hearts-like-reactions/hearts-liked-by-dark.mp4",
+     "bg": "#181320"
+    },
+    "light": {
+     "src": "/store-media/hearts-like-reactions/hearts-liked-by-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Heart Flip",
+   "description": "A rose badge with a heart hops and flips over to a violet badge with a thumbs-up, lands with a squash and sparkles, then flips back.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Likes and counts",
+   "media": {
+    "dark": {
+     "src": "/store-media/hearts-like-reactions/hearts-heart-flip-dark.mp4",
+     "bg": "#181320"
+    },
+    "light": {
+     "src": "/store-media/hearts-like-reactions/hearts-heart-flip-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Jelly Heart",
+   "description": "A soft heart squats, jumps, spins once in the air and lands with a big squash, then jiggles like jelly before it settles.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Heart moments",
+   "media": {
+    "dark": {
+     "src": "/store-media/hearts-like-reactions/hearts-jelly-heart-dark.mp4",
+     "bg": "#181320"
+    },
+    "light": {
+     "src": "/store-media/hearts-like-reactions/hearts-jelly-heart-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Love Meter",
+   "description": "A gauge from violet through pink to rose: the needle swings up in three steps and trembles at the top while the heart hub beats and sends hearts up.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Meters and drawings",
+   "media": {
+    "dark": {
+     "src": "/store-media/hearts-like-reactions/hearts-love-meter-dark.mp4",
+     "bg": "#181320"
+    },
+    "light": {
+     "src": "/store-media/hearts-like-reactions/hearts-love-meter-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Heart Line Draw",
+   "description": "A single rose line sweeps in, draws a heart in one stroke and runs out; a filled heart pops in inside it, then the line erases itself.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Meters and drawings",
+   "media": {
+    "dark": {
+     "src": "/store-media/hearts-like-reactions/hearts-heart-line-draw-dark.mp4",
+     "bg": "#181320"
+    },
+    "light": {
+     "src": "/store-media/hearts-like-reactions/hearts-heart-line-draw-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Shiny Heart",
+   "description": "A glossy heart sticker with a thick white border sways while a light band sweeps across it twice and sparkles twinkle around it.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Heart moments",
+   "media": {
+    "dark": {
+     "src": "/store-media/hearts-like-reactions/hearts-shiny-heart-dark.mp4",
+     "bg": "#181320"
+    },
+    "light": {
+     "src": "/store-media/hearts-like-reactions/hearts-shiny-heart-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Heart Orbit",
+   "description": "Three small hearts orbit a beating big heart on a tilted ring, passing behind and in front of it.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Heart moments",
+   "media": {
+    "dark": {
+     "src": "/store-media/hearts-like-reactions/hearts-heart-orbit-dark.mp4",
+     "bg": "#181320"
+    },
+    "light": {
+     "src": "/store-media/hearts-like-reactions/hearts-heart-orbit-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Heart Rating",
+   "description": "A rating card with five hearts: three more fill one by one with a pop, a bounce runs along the row, then they empty again from the right.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Likes and counts",
+   "media": {
+    "dark": {
+     "src": "/store-media/hearts-like-reactions/hearts-heart-rating-dark.mp4",
+     "bg": "#181320"
+    },
+    "light": {
+     "src": "/store-media/hearts-like-reactions/hearts-heart-rating-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Hold to Like",
+   "description": "A pointer holds a round heart button while a rose ring fills around it; when it closes the heart fills and pops with a ring and small hearts.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Likes and counts",
+   "media": {
+    "dark": {
+     "src": "/store-media/hearts-like-reactions/hearts-hold-to-like-dark.mp4",
+     "bg": "#181320"
+    },
+    "light": {
+     "src": "/store-media/hearts-like-reactions/hearts-hold-to-like-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Heart on Fire",
+   "description": "A heart thumps in front of gold and peach flames that lick up behind it while embers drift up.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Meters and drawings",
+   "media": {
+    "dark": {
+     "src": "/store-media/hearts-like-reactions/hearts-heart-on-fire-dark.mp4",
+     "bg": "#181320"
+    },
+    "light": {
+     "src": "/store-media/hearts-like-reactions/hearts-heart-on-fire-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Winged Heart",
+   "description": "A heart with two feathered wings flaps and hovers over its shadow while sparkles twinkle around it.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Heart moments",
+   "media": {
+    "dark": {
+     "src": "/store-media/hearts-like-reactions/hearts-winged-heart-dark.mp4",
+     "bg": "#181320"
+    },
+    "light": {
+     "src": "/store-media/hearts-like-reactions/hearts-winged-heart-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "value": "20",
+   "label": "animations"
+  },
+  {
+   "value": "2",
+   "label": "versions each: dark and light"
+  },
+  {
+   "value": "3",
+   "label": "files each: JSON, dotLottie, PNG"
+  },
+  {
+   "value": "60",
+   "label": "fps, 400 × 400, transparent"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I play the files on a website?",
+   "a": "Load lottie-web or a dotLottie player and point it at the .json or .lottie file."
+  },
+  {
+   "q": "Can I change the colours?",
+   "a": "Yes. The files are vector shapes only, so any Lottie editor can recolour them."
+  },
+  {
+   "q": "Do they work on dark and light pages?",
+   "a": "Yes. Every animation comes in a dark and a light version. Switch between them in the gallery above."
+  },
+  {
+   "q": "Can I use them in client work?",
+   "a": "Yes, in your own and your clients' projects. You may not resell or share the files themselves."
+  }
+ ],
+ "hero": "/store-media/hearts-like-reactions/hero.mp4",
+ "heroLarge": "/store-media/hearts-like-reactions/hero.mp4",
+ "card": "/store-media/hearts-like-reactions/card.mp4"
+}

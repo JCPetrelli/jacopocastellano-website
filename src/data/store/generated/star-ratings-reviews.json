@@ -1,0 +1,436 @@
+{
+ "type": "lottie",
+ "name": "Star Ratings and Reviews: 20 Lottie Animations (Dark + Light)",
+ "summary": "20 animated star rating and review elements for websites and apps (star fill sweep, half star, star tap burst, rating slider, thumb flip vote, review card, review list skeleton, average score gauge, rating histogram, verified badge, helpful vote, speech bubble stars, satisfaction faces, recommend scale 0-10, top rated trophy, star shower, testimonial quote, write a review, star count-up, heart or star toggle) as Lottie JSON and dotLottie files, each in a dark and a light version, 400x400, 60 fps, transparent background.",
+ "intro": [
+  "20 rating and review moments drawn as flat two-tone shapes: a gold fill sweeps through five stars, a half star fills to a whole one, a tapped star bursts, a star knob rolls along a rating slider, a vote button turns its thumb from up to down, a review card writes itself, a review list loads from a skeleton, a gauge needle swings to 4.6, the bars of a rating breakdown grow, a verified seal draws its check, a helpful button counts one more vote, stars pop inside a speech bubble, a choice hops from a sad face to a happy one, a 0-10 recommend scale lands on 9, a trophy with a star hops and lands, stars fall in a shower, a testimonial quote is written under a big quote mark, a pencil writes a review above a row of stars, a review count runs up to 500, and a toggle switches between a heart and a star. Each one comes in a dark and a light version (40 files). No lettering: text is shown as grey lines and the only characters are scores and counts drawn as vector shapes.",
+  "Every file is a seamless 3-second loop (180 frames at 60 fps) that starts on a full drawing, so frame 0 works as a still icon. Stars, badges and cards pop in with a small overshoot, presses and landings squash and stretch, and parts that act in turn are staggered."
+ ],
+ "notes": [
+  "All designs are generic: no logos, no rating widgets of any platform and no trademarked symbols. Nothing is filled with the background colour, so the files also work on coloured backgrounds. Use the dark versions on dark pages and the light versions on light pages."
+ ],
+ "inside": [
+  "Stars: star fill sweep, half star, star tap burst, rating slider, star shower, star count-up, heart or star toggle",
+  "Review page parts: review card, review list skeleton, average score gauge, rating histogram, verified badge, helpful vote, testimonial quote, write a review",
+  "Feedback and surveys: thumb flip vote, satisfaction faces, recommend scale 0-10, speech bubble stars, top rated trophy"
+ ],
+ "formats": [
+  "<code>.json</code>: Lottie, for lottie-web, iOS/Android Lottie libraries, site builders and design tools that import Lottie",
+  "<code>.lottie</code>: dotLottie, smaller, for dotLottie players",
+  "<code>.png</code>: poster frame"
+ ],
+ "specs": [
+  "400x400, 60 fps, seamless 3-second loops (180 frames), transparent background, 10-58 kB per JSON file.",
+  "Vector shapes only: no images, fonts or expressions, so colours are easy to change in any Lottie editor."
+ ],
+ "licence": "Personal and commercial use (websites, apps, games, videos, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.",
+ "tags": [
+  "star rating",
+  "rating",
+  "reviews",
+  "stars",
+  "feedback",
+  "review card",
+  "testimonial",
+  "verified badge",
+  "rating slider",
+  "survey",
+  "satisfaction",
+  "lottie",
+  "animated icons",
+  "dark mode",
+  "light mode",
+  "ui animation"
+ ],
+ "count": 20,
+ "variants": [
+  "dark",
+  "light"
+ ],
+ "groups": [
+  "Stars",
+  "Review page parts",
+  "Feedback and surveys"
+ ],
+ "items": [
+  {
+   "title": "Star Fill Sweep",
+   "description": "Five empty stars: a gold fill sweeps through them from left to right, each star hops as the edge passes its middle, the full row does a wave with sparkles, then the gold drains back out.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Stars",
+   "media": {
+    "dark": {
+     "src": "/store-media/star-ratings-reviews/ratings-star-fill-sweep-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/star-ratings-reviews/ratings-star-fill-sweep-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Half Star",
+   "description": "A big star with its left half gold leans and rocks towards the full side; the right half fills in a sweep, the whole star levels and pops with lines and sparkles, then the right half drains again.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Stars",
+   "media": {
+    "dark": {
+     "src": "/store-media/star-ratings-reviews/ratings-half-star-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/star-ratings-reviews/ratings-half-star-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Star Tap Burst",
+   "description": "A hand pointer taps an empty star: it fills gold with a squash while lines and small coloured stars burst out around it; later it empties for the next tap.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Stars",
+   "media": {
+    "dark": {
+     "src": "/store-media/star-ratings-reviews/ratings-star-tap-burst-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/star-ratings-reviews/ratings-star-tap-burst-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Rating Slider",
+   "description": "A gold star knob rolls along a slider in steps from 2 to 5, the track fills gold behind it and a blue bubble above shows the score; at 5 it pops, then rolls back.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Stars",
+   "media": {
+    "dark": {
+     "src": "/store-media/star-ratings-reviews/ratings-rating-slider-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/star-ratings-reviews/ratings-rating-slider-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Thumb Flip Vote",
+   "description": "A round vote button flips over like a coin: the thumb turns from up to down as the disc goes from teal to coral, with a ring and chevrons, then flips back up.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Feedback and surveys",
+   "media": {
+    "dark": {
+     "src": "/store-media/star-ratings-reviews/ratings-thumb-flip-vote-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/star-ratings-reviews/ratings-thumb-flip-vote-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Review Card",
+   "description": "A review card pops up: an avatar and name, five small stars popping on one after another, three lines of text being written and a teal verified tick; then it pops away and the next one comes.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Review page parts",
+   "media": {
+    "dark": {
+     "src": "/store-media/star-ratings-reviews/ratings-review-card-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/star-ratings-reviews/ratings-review-card-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Review List Skeleton",
+   "description": "A list of three reviews loads: grey skeleton rows with a shimmer turn into rows with avatars, stars and text one by one, hold, then fade back to the skeleton.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Review page parts",
+   "media": {
+    "dark": {
+     "src": "/store-media/star-ratings-reviews/ratings-review-list-skeleton-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/star-ratings-reviews/ratings-review-list-skeleton-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Average Score Gauge",
+   "description": "A half-round gauge from coral to gold to teal: the needle swings up to 4.6 with an overshoot while the score counts up under it, trembles, then swings back down to 1.0.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Review page parts",
+   "media": {
+    "dark": {
+     "src": "/store-media/star-ratings-reviews/ratings-average-score-gauge-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/star-ratings-reviews/ratings-average-score-gauge-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Rating Histogram",
+   "description": "A rating breakdown with rows from five stars down to one: each bar grows from the left with a small overshoot, one after another, then they shrink back and grow again.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Review page parts",
+   "media": {
+    "dark": {
+     "src": "/store-media/star-ratings-reviews/ratings-rating-histogram-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/star-ratings-reviews/ratings-rating-histogram-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Verified Badge",
+   "description": "A teal scalloped seal turns slowly: it pops in, the white check draws itself, a light band sweeps across and a small gold star pops on its shoulder.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Review page parts",
+   "media": {
+    "dark": {
+     "src": "/store-media/star-ratings-reviews/ratings-verified-badge-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/star-ratings-reviews/ratings-verified-badge-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Helpful Vote",
+   "description": "Under three lines of review text a pointer clicks the helpful button: it fills teal, the thumb nods, the count rolls from 12 to 13 and a small thumb floats up; later the vote is taken back.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Review page parts",
+   "media": {
+    "dark": {
+     "src": "/store-media/star-ratings-reviews/ratings-helpful-vote-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/star-ratings-reviews/ratings-helpful-vote-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Speech Bubble Stars",
+   "description": "A speech bubble pops up from its tail; three stars pop in it one after another and hop in a wave, then the bubble shrinks back and pops up again.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Feedback and surveys",
+   "media": {
+    "dark": {
+     "src": "/store-media/star-ratings-reviews/ratings-speech-bubble-stars-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/star-ratings-reviews/ratings-speech-bubble-stars-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Satisfaction Faces",
+   "description": "Sad, neutral and happy faces: the blue choice ring hops from the sad face to the neutral one to the happy one, which grows, bounces and sparkles; then the choice goes back.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Feedback and surveys",
+   "media": {
+    "dark": {
+     "src": "/store-media/star-ratings-reviews/ratings-satisfaction-faces-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/star-ratings-reviews/ratings-satisfaction-faces-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Recommend Scale 0-10",
+   "description": "A 0-10 recommend scale in two rows of cells from coral to gold to teal: the blue frame hops to 5, 8 and lands on 9, which pops up teal with a white digit and a ring; then it clears.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Feedback and surveys",
+   "media": {
+    "dark": {
+     "src": "/store-media/star-ratings-reviews/ratings-recommend-scale-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/star-ratings-reviews/ratings-recommend-scale-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Top Rated Trophy",
+   "description": "A gold trophy with a star on its cup hops, spins the star once in the air and lands with a squash on its plum base while a light band runs over the cup and sparkles twinkle.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Feedback and surveys",
+   "media": {
+    "dark": {
+     "src": "/store-media/star-ratings-reviews/ratings-top-rated-trophy-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/star-ratings-reviews/ratings-top-rated-trophy-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Star Shower",
+   "description": "Gold, blue, teal, coral and plum stars fall in a steady shower: each pops in near the top, turns as it drops on a slight slant and fades near the bottom.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Stars",
+   "media": {
+    "dark": {
+     "src": "/store-media/star-ratings-reviews/ratings-star-shower-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/star-ratings-reviews/ratings-star-shower-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Testimonial Quote",
+   "description": "A big plum quote mark drops in with a squash, three centred lines of the quote are written below it, then the author's avatar and five small stars pop in; it clears and starts again.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Review page parts",
+   "media": {
+    "dark": {
+     "src": "/store-media/star-ratings-reviews/ratings-testimonial-quote-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/star-ratings-reviews/ratings-testimonial-quote-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Write a Review",
+   "description": "A pencil writes two wavy lines on a card above a row of gold stars, its tip always on the line; the stars hop in a wave, the writing is wiped and the pencil starts again.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Review page parts",
+   "media": {
+    "dark": {
+     "src": "/store-media/star-ratings-reviews/ratings-write-a-review-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/star-ratings-reviews/ratings-write-a-review-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Star Count-Up",
+   "description": "A big gold star over a review count that runs from 0 to 500, slowing at the end; the star bumps at each hundred, spins and bursts at 500, holds, then the count rolls back to 0.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Stars",
+   "media": {
+    "dark": {
+     "src": "/store-media/star-ratings-reviews/ratings-star-count-up-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/star-ratings-reviews/ratings-star-count-up-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Heart or Star Toggle",
+   "description": "A two-way toggle with a heart and a star: the white knob slides over with a stretch, the icon it reaches fills with colour and pops while the other dims; then it slides back.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Stars",
+   "media": {
+    "dark": {
+     "src": "/store-media/star-ratings-reviews/ratings-heart-or-star-toggle-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/star-ratings-reviews/ratings-heart-or-star-toggle-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "value": "20",
+   "label": "animations"
+  },
+  {
+   "value": "2",
+   "label": "versions each: dark and light"
+  },
+  {
+   "value": "3",
+   "label": "files each: JSON, dotLottie, PNG"
+  },
+  {
+   "value": "60",
+   "label": "fps, 400 × 400, transparent"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I play the files on a website?",
+   "a": "Load lottie-web or a dotLottie player and point it at the .json or .lottie file."
+  },
+  {
+   "q": "Can I change the colours?",
+   "a": "Yes. The files are vector shapes only, so any Lottie editor can recolour them."
+  },
+  {
+   "q": "Do they work on dark and light pages?",
+   "a": "Yes. Every animation comes in a dark and a light version. Switch between them in the gallery above."
+  },
+  {
+   "q": "Can I use them in client work?",
+   "a": "Yes, in your own and your clients' projects. You may not resell or share the files themselves."
+  }
+ ],
+ "hero": "/store-media/star-ratings-reviews/hero.mp4",
+ "heroLarge": "/store-media/star-ratings-reviews/hero.mp4",
+ "card": "/store-media/star-ratings-reviews/card.mp4"
+}

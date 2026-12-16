@@ -1,0 +1,484 @@
+{
+ "type": "lottie",
+ "name": "Ramadan and Eid Animated Icons & Stickers: 30 Lottie Animations",
+ "summary": "30 Ramadan and Eid animated icons and stickers as Lottie JSON and dotLottie files: crescent moon, lanterns, lights, mosque, iftar food and sweets, prayer items, gifts, family and the Eid sheep, 400x400, transparent background, seamless loops.",
+ "intro": [
+  "30 looping Ramadan and Eid animations for websites, apps, newsletters, greeting emails, shop banners and videos. Flat vector style with soft overshoot and squash and stretch, in the same style as the Christmas, New Year and Valentine packs."
+ ],
+ "notes": [],
+ "inside": [
+  "Night and lights: crescent moon and star, hanging lantern, rotating star lantern, crescent and star bunting, crescent and star string lights, mosque at night, moon phases, sunset to moonrise, arch window, geometric star ornament",
+  "Iftar, sweets and coffee: bowl of dates, lentil soup, ma'amoul cookies, tray of baklava, coffee pot pouring",
+  "Suhoor and prayer: suhoor drum, iftar cannon, prayer beads, prayer mat rolling out, book on a stand, Ramadan calendar, incense burner",
+  "Eid: gift box, balloons, money envelope with coins, family hug, child with a lantern, henna hand, Eid sheep, date palm"
+ ],
+ "formats": [
+  "<code>.json</code>: Lottie (lottie-web, iOS/Android Lottie libraries, dotLottie players, site builders and design tools that import Lottie)",
+  "<code>.lottie</code>: dotLottie, smaller, for dotLottie players",
+  "<code>.png</code>: poster frame"
+ ],
+ "specs": [
+  "400x400, 60 fps, transparent background, seamless 2 s loops, 14-91 kB each.",
+  "Vector shapes only: no images, fonts, text or expressions, so colours are easy to change in any Lottie editor.",
+  "No script or lettering of any kind: the book and the calendar carry ornament only, so the files work in any language.",
+  "The mosque is a generic silhouette, not a real building."
+ ],
+ "licence": "Personal and commercial use (websites, apps, games, videos, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.",
+ "tags": [
+  "ramadan",
+  "eid",
+  "eid mubarak",
+  "ramadan kareem",
+  "eid al-fitr",
+  "eid al-adha",
+  "lottie",
+  "animated icons",
+  "stickers",
+  "crescent moon",
+  "lantern",
+  "fanous",
+  "mosque",
+  "iftar",
+  "dates",
+  "prayer beads",
+  "prayer mat",
+  "lottie animation",
+  "web animation",
+  "seasonal"
+ ],
+ "count": 30,
+ "variants": [],
+ "groups": [
+  "Night and lights",
+  "Iftar, sweets and coffee",
+  "Suhoor and prayer",
+  "Eid"
+ ],
+ "items": [
+  {
+   "title": "Crescent Moon and Star",
+   "description": "A golden crescent moon rocks and floats while a star hanging from its horn swings on a thread; little stars twinkle around it. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Night and lights",
+   "media": {
+    "default": {
+     "src": "/store-media/ramadan-eid/ramadan-crescent-moon.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Hanging Lantern",
+   "description": "A gold fanous lantern with ruby, teal and amber glass swings from a hook while the candle light inside flickers. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Night and lights",
+   "media": {
+    "default": {
+     "src": "/store-media/ramadan-eid/ramadan-hanging-lantern.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Rotating Star Lantern",
+   "description": "A copper table lantern turns: its glowing star and crescent cut-outs slide across the body while specks of light circle round it. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Night and lights",
+   "media": {
+    "default": {
+     "src": "/store-media/ramadan-eid/ramadan-star-lantern.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Crescent and Star Bunting",
+   "description": "A cord of coloured pennants with crescent and star cut-outs sags and lifts while each pennant swings on its own beat. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Night and lights",
+   "media": {
+    "default": {
+     "src": "/store-media/ramadan-eid/ramadan-ramadan-bunting.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Crescent and Star String Lights",
+   "description": "Two swags of wire carry crescent and star bulbs that light up one after another in a chase and glow. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Night and lights",
+   "media": {
+    "default": {
+     "src": "/store-media/ramadan-eid/ramadan-string-lights.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Mosque at Night",
+   "description": "A generic mosque with a teal dome and two minarets: the windows go dark and light up again in a wave, the crescent finial glints and stars twinkle. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Night and lights",
+   "media": {
+    "default": {
+     "src": "/store-media/ramadan-eid/ramadan-mosque-night.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Moon Phases",
+   "description": "Five moons on an arc from a thin crescent to full; a gold ring hops from one to the next and each moon pops as it lands. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Night and lights",
+   "media": {
+    "default": {
+     "src": "/store-media/ramadan-eid/ramadan-moon-phases.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Sunset to Moonrise",
+   "description": "The sun sinks behind sand dunes, a crescent moon and stars pop up at dusk, then the sun bounces back up. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Night and lights",
+   "media": {
+    "default": {
+     "src": "/store-media/ramadan-eid/ramadan-sunset-moonrise.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Arch Window at Night",
+   "description": "A pointed arch window: the wooden shutters swing shut, then burst open again on a crescent moon and a star that bob and twinkle. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Night and lights",
+   "media": {
+    "default": {
+     "src": "/store-media/ramadan-eid/ramadan-arch-window.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Geometric Star Ornament",
+   "description": "An eight-point star ornament: the outer star snaps round in quarter steps, the inner star turns the other way and a ring of dots lights up in a chase. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Night and lights",
+   "media": {
+    "default": {
+     "src": "/store-media/ramadan-eid/ramadan-geometric-star.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Bowl of Dates",
+   "description": "A teal bowl piled with dates; three dates hop out one after another, spin a half turn and land back with a squash. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Iftar, sweets and coffee",
+   "media": {
+    "default": {
+     "src": "/store-media/ramadan-eid/ramadan-dates-bowl.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Bowl of Lentil Soup",
+   "description": "A spoon dips into a steaming bowl of orange lentil soup with a lemon wedge on the rim; the surface ripples and a drop falls back. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Iftar, sweets and coffee",
+   "media": {
+    "default": {
+     "src": "/store-media/ramadan-eid/ramadan-lentil-soup.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Ma'amoul Cookies",
+   "description": "Five domed ma'amoul cookies on a plate hop in a wave with squash and stretch while powdered sugar snows down. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Iftar, sweets and coffee",
+   "media": {
+    "default": {
+     "src": "/store-media/ramadan-eid/ramadan-maamoul.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Tray of Baklava",
+   "description": "A round copper tray of diamond baklava pieces with pistachio tops; a honey dipper swings across and drips syrup while a glint sweeps over the pieces. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Iftar, sweets and coffee",
+   "media": {
+    "default": {
+     "src": "/store-media/ramadan-eid/ramadan-baklava-tray.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Coffee Pot Pouring",
+   "description": "A brass coffee pot with a long beak spout tilts and pours into a small cup that fills and squashes, then rights itself while steam rises from the cup. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Iftar, sweets and coffee",
+   "media": {
+    "default": {
+     "src": "/store-media/ramadan-eid/ramadan-coffee-pot.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Suhoor Drum",
+   "description": "A stick beats a red drum in a dum-dum, dum-tak rhythm; the skin squashes, rays flash at each hit and sound arcs ripple out. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Suhoor and prayer",
+   "media": {
+    "default": {
+     "src": "/store-media/ramadan-eid/ramadan-suhoor-drum.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Iftar Cannon",
+   "description": "An old cannon on a wooden carriage fires at sunset: a flash, a recoil and roll back with a squash, and puffs of smoke that billow up. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Suhoor and prayer",
+   "media": {
+    "default": {
+     "src": "/store-media/ramadan-eid/ramadan-iftar-cannon.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Prayer Beads",
+   "description": "A loop of green prayer beads with a gold separator and tassel clicks round one bead at a time while the tassel swings. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Suhoor and prayer",
+   "media": {
+    "default": {
+     "src": "/store-media/ramadan-eid/ramadan-prayer-beads.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Prayer Mat Rolling Out",
+   "description": "A red prayer mat with an arch motif, borders and fringes rolls up into a tube, hops, and unrolls flat again. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Suhoor and prayer",
+   "media": {
+    "default": {
+     "src": "/store-media/ramadan-eid/ramadan-prayer-mat.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Book on a Stand",
+   "description": "An open book with ornamented pages rests on a crossed wooden stand; a page turns over twice and sparkles rise above it. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Suhoor and prayer",
+   "media": {
+    "default": {
+     "src": "/store-media/ramadan-eid/ramadan-book-stand.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Ramadan Calendar",
+   "description": "A wall calendar of 30 day cells hangs on a nail; gold stars pop onto six more days one after another and a crescent rocks in the header. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Suhoor and prayer",
+   "media": {
+    "default": {
+     "src": "/store-media/ramadan-eid/ramadan-ramadan-calendar.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Incense Burner",
+   "description": "A brass incense burner: the domed lid lifts and settles, embers glow through its holes and smoke curls up. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Suhoor and prayer",
+   "media": {
+    "default": {
+     "src": "/store-media/ramadan-eid/ramadan-incense-burner.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Eid Gift Box",
+   "description": "A teal gift box wiggles, its lid pops off and a crescent and two stars rise out and float, then sink back as the lid drops on. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Eid",
+   "media": {
+    "default": {
+     "src": "/store-media/ramadan-eid/ramadan-eid-gift-box.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Eid Balloons",
+   "description": "A bunch of three balloons (a crescent, a round one and a star) tied to one ribbon bob and sway on their own beats. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Eid",
+   "media": {
+    "default": {
+     "src": "/store-media/ramadan-eid/ramadan-eid-balloons.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Eid Money Envelope",
+   "description": "A green gift envelope flips open, three gold coins jump out, spin and drop back in, and the flap closes with a crescent seal. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Eid",
+   "media": {
+    "default": {
+     "src": "/store-media/ramadan-eid/ramadan-eidi-envelope.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Family Hug",
+   "description": "Two people, one in a headscarf and one in a cap, hug and sway, step apart, hop for joy and rush back into a hug while sparkles pop. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Eid",
+   "media": {
+    "default": {
+     "src": "/store-media/ramadan-eid/ramadan-family-hug.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Child with a Lantern",
+   "description": "A child marches on the spot holding up a stick with a small glowing lantern that swings a beat behind. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Eid",
+   "media": {
+    "default": {
+     "src": "/store-media/ramadan-eid/ramadan-kid-lantern.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Henna Hand",
+   "description": "An open hand with a henna pattern: the pattern fades, then draws on again part by part, rosette, petals, finger dots, fingertips and wrist band. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Eid",
+   "media": {
+    "default": {
+     "src": "/store-media/ramadan-eid/ramadan-henna-hand.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Eid Sheep",
+   "description": "A woolly sheep with a bell crouches, hops with its legs tucked, lands with a squash and a jingle, then chews and flicks its ears. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Eid",
+   "media": {
+    "default": {
+     "src": "/store-media/ramadan-eid/ramadan-eid-sheep.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Date Palm",
+   "description": "A date palm sways in the breeze; one date drops from a cluster, bounces on the sand, fades and pops back. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Eid",
+   "media": {
+    "default": {
+     "src": "/store-media/ramadan-eid/ramadan-date-palm.mp4",
+     "bg": "#141933"
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "value": "30",
+   "label": "animations"
+  },
+  {
+   "value": "3",
+   "label": "files each: JSON, dotLottie, PNG"
+  },
+  {
+   "value": "60",
+   "label": "fps, 400 × 400, transparent"
+  },
+  {
+   "value": "1.4",
+   "label": "MB download in all"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I play the files on a website?",
+   "a": "Load lottie-web or a dotLottie player and point it at the .json or .lottie file."
+  },
+  {
+   "q": "Can I change the colours?",
+   "a": "Yes. The files are vector shapes only, so any Lottie editor can recolour them."
+  },
+  {
+   "q": "Can I use them in client work?",
+   "a": "Yes, in your own and your clients' projects. You may not resell or share the files themselves."
+  }
+ ],
+ "hero": "/store-media/ramadan-eid/hero.mp4",
+ "heroLarge": "/store-media/ramadan-eid/hero.mp4",
+ "card": "/store-media/ramadan-eid/card.mp4"
+}

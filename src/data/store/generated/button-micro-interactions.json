@@ -1,0 +1,615 @@
+{
+ "type": "lottie",
+ "name": "Button Micro-interactions: 30 Lottie Animated Buttons (Dark + Light)",
+ "summary": "30 animated button micro-interactions for websites and apps (press, ripple, progress to done, hold to confirm, magnetic hover, speed dial, slide to confirm, disabled shake, liquid fill and more) as Lottie JSON and dotLottie files, each in a dark and a light version, 400x400, 60 fps, transparent background.",
+ "intro": [
+  "30 buttons that react: a chunky button sinks into its base, a ripple spreads from the click point, a progress fill steps across and turns into a green check, a ring fills while the button is held, a round button leans towards the pointer like a magnet, a pill splits into yes and no. Each one comes in a dark and a light version (60 files).",
+  "The style is tactile flat: every solid button sits on a darker copy of itself and presses down into it. Motion is easeOutExpo with small overshoots on pops and releases, 100 ms staggers, and damped springs for the magnetic, jelly and rubber-band buttons. The accent is violet (#6D5DFC); green marks done, red marks delete, close and not allowed. Labels are drawn as pill bars, not text, so the buttons work in any language; add your own label on top.",
+  "Every file is a seamless 3-second loop (180 frames) that starts and ends on the same state: loop it as a preview or an attention cue, or play it once per click with <code>loop: false</code>."
+ ],
+ "notes": [
+  "Nothing is filled with the background colour (ripples, sheens and fills are clipped with masks), so the files also work on coloured backgrounds."
+ ],
+ "inside": [
+  "Press and tap: chunky 3D press, ripple tap, jelly press, button group, keyboard focus ring",
+  "Loading and done: progress to done, label roll to dots, hold to confirm, cooldown timer, add to cart",
+  "Hover: magnetic hover, arrow nudge loop, shine sweep, hover lift with tooltip, outline to filled, liquid fill, spinning gradient border, attention pulse",
+  "Morphs: split into yes / no, FAB speed dial, FAB to sheet, extended FAB, flip button, rubber band pull, dialog buttons pop in",
+  "States: disabled shake, tap again to delete, slide to confirm, close button, celebrate press (confetti)"
+ ],
+ "formats": [
+  "<code>.json</code>: Lottie, for web players such as lottie-web, the iOS and Android Lottie libraries, site builders and design tools that import Lottie",
+  "<code>.lottie</code>: dotLottie, smaller, for dotLottie players",
+  "<code>.png</code>: poster frame"
+ ],
+ "specs": [
+  "400x400, 60 fps, seamless 3-second loops (180 frames), transparent background, 8-65 kB per JSON file.",
+  "Vector shapes only: no images, fonts or expressions, so colours are easy to change in any Lottie editor."
+ ],
+ "licence": "Personal and commercial use (websites, apps, games, videos, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.",
+ "tags": [
+  "button animation",
+  "animated buttons",
+  "micro interaction",
+  "ui animation",
+  "button hover",
+  "click effect",
+  "ripple",
+  "loading button",
+  "hold to confirm",
+  "slide to confirm",
+  "fab",
+  "speed dial",
+  "magnetic button",
+  "cta button",
+  "lottie",
+  "dotlottie",
+  "dark mode",
+  "light mode",
+  "web design",
+  "app design"
+ ],
+ "count": 30,
+ "variants": [
+  "dark",
+  "light"
+ ],
+ "groups": [
+  "Press and tap",
+  "Loading and done",
+  "Hover",
+  "Morphs",
+  "States"
+ ],
+ "items": [
+  {
+   "title": "Chunky 3D Press",
+   "description": "A chunky button with a deep base is pressed twice: the top sinks onto its base and pops back, with feedback ticks above it.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Press and tap",
+   "media": {
+    "dark": {
+     "src": "/store-media/button-micro-interactions/button-press-3d-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/button-micro-interactions/button-press-3d-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Ripple Tap",
+   "description": "A pointer clicks a pill button off-centre: the button presses a little and a light ripple spreads from the click point, clipped to the pill.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Press and tap",
+   "media": {
+    "dark": {
+     "src": "/store-media/button-micro-interactions/button-ripple-tap-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/button-micro-interactions/button-ripple-tap-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Progress to Done",
+   "description": "Pressed, the label fades and a lighter fill steps across the pill; full, the button turns green and a check draws on, then it resets.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Loading and done",
+   "media": {
+    "dark": {
+     "src": "/store-media/button-micro-interactions/button-progress-done-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/button-micro-interactions/button-progress-done-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Hold to Confirm",
+   "description": "A round button is held down while a ring fills round it; complete, it pops up green with a check and a pulse ring.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Loading and done",
+   "media": {
+    "dark": {
+     "src": "/store-media/button-micro-interactions/button-hold-confirm-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/button-micro-interactions/button-hold-confirm-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Magnetic Hover",
+   "description": "A pointer comes close and the round arrow button leans towards it like a magnet, follows it across and springs back when it leaves.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Hover",
+   "media": {
+    "dark": {
+     "src": "/store-media/button-micro-interactions/button-magnetic-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/button-micro-interactions/button-magnetic-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Split into Yes No",
+   "description": "Pressed, the pill squeezes and splits into two round buttons, a green check and a red cross, then merges back.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Morphs",
+   "media": {
+    "dark": {
+     "src": "/store-media/button-micro-interactions/button-split-choices-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/button-micro-interactions/button-split-choices-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "FAB Speed Dial",
+   "description": "A floating action button opens a speed dial: the plus turns into a cross and three small buttons fan out on an arc, then tuck back in.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Morphs",
+   "media": {
+    "dark": {
+     "src": "/store-media/button-micro-interactions/button-fab-fan-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/button-micro-interactions/button-fab-fan-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "FAB to Sheet",
+   "description": "The floating action button grows into a card whose rows slide in one after another, then shrinks back into the round button.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Morphs",
+   "media": {
+    "dark": {
+     "src": "/store-media/button-micro-interactions/button-fab-sheet-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/button-micro-interactions/button-fab-sheet-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Disabled Shake",
+   "description": "A pointer clicks a grey disabled button with a lock: it shakes no and a red not-allowed badge pops up beside it.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "States",
+   "media": {
+    "dark": {
+     "src": "/store-media/button-micro-interactions/button-disabled-shake-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/button-micro-interactions/button-disabled-shake-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Label Roll to Dots",
+   "description": "Pressed, the label rolls up out of the button and three loading dots roll in and bounce in a wave, then the label rolls back.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Loading and done",
+   "media": {
+    "dark": {
+     "src": "/store-media/button-micro-interactions/button-label-roll-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/button-micro-interactions/button-label-roll-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Arrow Nudge Loop",
+   "description": "On hover the pill lifts and stretches, and the arrow in its round badge shoots out and comes back in from the other side, three times.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Hover",
+   "media": {
+    "dark": {
+     "src": "/store-media/button-micro-interactions/button-arrow-loop-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/button-micro-interactions/button-arrow-loop-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Jelly Press",
+   "description": "A square sparkle button squashes flat when pressed and wobbles like jelly when released; the sparkle turns a quarter.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Press and tap",
+   "media": {
+    "dark": {
+     "src": "/store-media/button-micro-interactions/button-jelly-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/button-micro-interactions/button-jelly-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Shine Sweep",
+   "description": "A soft glow breathes behind the button and a diagonal sheen sweeps across it twice.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Hover",
+   "media": {
+    "dark": {
+     "src": "/store-media/button-micro-interactions/button-shine-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/button-micro-interactions/button-shine-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Attention Pulse",
+   "description": "A call-to-action pill sends out rounded rings that grow and fade while the button breathes.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Hover",
+   "media": {
+    "dark": {
+     "src": "/store-media/button-micro-interactions/button-attention-rings-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/button-micro-interactions/button-attention-rings-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Outline to Filled",
+   "description": "A grey outline button: an accent line traces round its border, then the fill floods in from the left and the label turns white, then drains.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Hover",
+   "media": {
+    "dark": {
+     "src": "/store-media/button-micro-interactions/button-ghost-fill-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/button-micro-interactions/button-ghost-fill-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Add to Cart",
+   "description": "Pressed, the cart rolls in, a box drops into it, the cart drives off and a check pops in as the button turns green.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Loading and done",
+   "media": {
+    "dark": {
+     "src": "/store-media/button-micro-interactions/button-add-to-cart-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/button-micro-interactions/button-add-to-cart-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Slide to Confirm",
+   "description": "The knob of a slide-to-confirm track is dragged across, the track fills behind it, and at the end it pops with a check and turns green.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "States",
+   "media": {
+    "dark": {
+     "src": "/store-media/button-micro-interactions/button-slide-confirm-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/button-micro-interactions/button-slide-confirm-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Tap Again to Delete",
+   "description": "A round delete button widens to ask again; the second tap shrinks it, the lid flies off and it vanishes in a puff, then pops back.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "States",
+   "media": {
+    "dark": {
+     "src": "/store-media/button-micro-interactions/button-tap-again-delete-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/button-micro-interactions/button-tap-again-delete-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Spinning Gradient Border",
+   "description": "A button framed by a gradient border whose violet, pink and teal keep travelling round it, with a soft halo.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Hover",
+   "media": {
+    "dark": {
+     "src": "/store-media/button-micro-interactions/button-spinning-border-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/button-micro-interactions/button-spinning-border-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Celebrate Press",
+   "description": "Pressed, the party button bursts a ring of confetti from behind it that drifts down and fades.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "States",
+   "media": {
+    "dark": {
+     "src": "/store-media/button-micro-interactions/button-celebrate-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/button-micro-interactions/button-celebrate-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Button Group",
+   "description": "Three alignment buttons in a row: the pressed-in violet state moves from left to centre to right and back.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Press and tap",
+   "media": {
+    "dark": {
+     "src": "/store-media/button-micro-interactions/button-button-group-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/button-micro-interactions/button-button-group-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Hover Lift Tooltip",
+   "description": "A pointer hovers a button: it lifts off its base and a tooltip bubble pops up above it, then both settle when the pointer leaves.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Hover",
+   "media": {
+    "dark": {
+     "src": "/store-media/button-micro-interactions/button-hover-tooltip-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/button-micro-interactions/button-hover-tooltip-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Flip Button",
+   "description": "A round plus button hops and flips over like a card to show a green check on its back, then flips back.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Morphs",
+   "media": {
+    "dark": {
+     "src": "/store-media/button-micro-interactions/button-flip-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/button-micro-interactions/button-flip-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Rubber Band Pull",
+   "description": "A hand grabs the end of a button and pulls it thin like rubber; let go, it snaps back and wobbles to rest.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Morphs",
+   "media": {
+    "dark": {
+     "src": "/store-media/button-micro-interactions/button-rubber-pull-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/button-micro-interactions/button-rubber-pull-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Dialog Buttons Pop In",
+   "description": "A primary and a secondary button pop in one after the other with an overshoot, the primary nudges for attention, then both pop out.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Morphs",
+   "media": {
+    "dark": {
+     "src": "/store-media/button-micro-interactions/button-dialog-pop-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/button-micro-interactions/button-dialog-pop-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Keyboard Focus Ring",
+   "description": "The keyboard focus ring stretches from Cancel to Confirm, the confirm button is pressed and the ring pulses, then focus moves back.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Press and tap",
+   "media": {
+    "dark": {
+     "src": "/store-media/button-micro-interactions/button-focus-ring-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/button-micro-interactions/button-focus-ring-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Cooldown Timer",
+   "description": "A round bolt button goes on cooldown after a press: a darker pie unwinds round it; ready again, the bolt pops and a ring pulses out.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Loading and done",
+   "media": {
+    "dark": {
+     "src": "/store-media/button-micro-interactions/button-cooldown-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/button-micro-interactions/button-cooldown-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Extended FAB",
+   "description": "A list scrolls up behind an extended floating action button: the FAB collapses into a round pencil button while it scrolls, wiggles its pencil and widens back out when the list stops.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Morphs",
+   "media": {
+    "dark": {
+     "src": "/store-media/button-micro-interactions/button-extended-fab-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/button-micro-interactions/button-extended-fab-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Close Button",
+   "description": "A pointer hovers a round close button: it turns red and its cross turns; the click sends ticks out, the button shrinks away and pops back.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "States",
+   "media": {
+    "dark": {
+     "src": "/store-media/button-micro-interactions/button-close-x-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/button-micro-interactions/button-close-x-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Liquid Fill",
+   "description": "An outline pill fills with violet liquid from the bottom, its wavy surface rolling; the label turns white, then the liquid drains.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Hover",
+   "media": {
+    "dark": {
+     "src": "/store-media/button-micro-interactions/button-liquid-fill-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/button-micro-interactions/button-liquid-fill-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "value": "30",
+   "label": "animations"
+  },
+  {
+   "value": "2",
+   "label": "versions each: dark and light"
+  },
+  {
+   "value": "3",
+   "label": "files each: JSON, dotLottie, PNG"
+  },
+  {
+   "value": "60",
+   "label": "fps, 400 × 400, transparent"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I play the files on a website?",
+   "a": "Load lottie-web or a dotLottie player and point it at the .json or .lottie file."
+  },
+  {
+   "q": "Can I change the colours?",
+   "a": "Yes. The files are vector shapes only, so any Lottie editor can recolour them."
+  },
+  {
+   "q": "Do they work on dark and light pages?",
+   "a": "Yes. Every animation comes in a dark and a light version. Switch between them in the gallery above."
+  },
+  {
+   "q": "Can I use them in client work?",
+   "a": "Yes, in your own and your clients' projects. You may not resell or share the files themselves."
+  }
+ ],
+ "hero": "/store-media/button-micro-interactions/hero.mp4",
+ "heroLarge": "/store-media/button-micro-interactions/hero.mp4",
+ "card": "/store-media/button-micro-interactions/card.mp4"
+}

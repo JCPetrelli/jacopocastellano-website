@@ -1,0 +1,353 @@
+{
+ "type": "lottie",
+ "name": "Easter Animated Icons & Stickers: 20 Lottie Animations",
+ "summary": "20 Easter animated icons and stickers as Lottie JSON and dotLottie files: painted eggs, egg hunt, bunnies, chick, lamb, spring flowers, wreath and bonnet, 400x400, transparent background, seamless loops.",
+ "intro": [
+  "20 looping Easter animations for websites, apps, newsletters, shop banners, greeting emails and videos. Flat vector style in spring pastels with soft overshoot and squash and stretch, in the same style as the Valentine and Lunar New Year packs. Secular spring Easter: no religious symbols, so the set suits any brand."
+ ],
+ "notes": [],
+ "inside": [
+  "Eggs: wobbling painted eggs, spinning Easter egg, chick hatching, Easter egg basket, egg hunt, egg dyeing, egg-and-spoon race, nest with eggs",
+  "Treats: iced egg cookie, chocolate bunny",
+  "Animals: Easter bunny hop, bunny peeking over an egg, chick in an eggshell hat, spring lamb, butterfly",
+  "Garden and decoration: carrot pulled from the soil, daffodil blooming, tulips sprouting, Easter wreath, Easter bonnet"
+ ],
+ "formats": [
+  "<code>.json</code>: Lottie (lottie-web, iOS/Android Lottie libraries, site builders and design tools that import Lottie)",
+  "<code>.lottie</code>: dotLottie, smaller, for dotLottie players",
+  "<code>.png</code>: poster frame"
+ ],
+ "specs": [
+  "400x400, 60 fps, transparent background, seamless loops (2 to 3 s), 18-105 kB each.",
+  "Vector shapes only: no images, fonts or expressions, so colours are easy to change in any Lottie editor.",
+  "The pastels are chosen to read on white pages as well as on dark backgrounds."
+ ],
+ "licence": "Personal and commercial use (websites, apps, games, videos, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.",
+ "tags": [
+  "easter",
+  "easter egg",
+  "lottie",
+  "animated icons",
+  "stickers",
+  "spring",
+  "bunny",
+  "easter bunny",
+  "chick",
+  "painted eggs",
+  "egg hunt",
+  "basket",
+  "lamb",
+  "tulips",
+  "butterfly",
+  "pastel",
+  "lottie animation",
+  "web animation",
+  "email animation",
+  "seasonal"
+ ],
+ "count": 20,
+ "variants": [],
+ "groups": [
+  "Eggs",
+  "Treats",
+  "Animals",
+  "Garden and decoration"
+ ],
+ "items": [
+  {
+   "title": "Wobbling Painted Eggs",
+   "description": "Three painted Easter eggs on the grass hop one after another with squash and stretch and wobble on their bases. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Eggs",
+   "media": {
+    "default": {
+     "src": "/store-media/easter/easter-painted-eggs.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Spinning Easter Egg",
+   "description": "A blue Easter egg with a star band spins on its tip; its dots and stars turn round it and swooshes circle the base. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Eggs",
+   "media": {
+    "default": {
+     "src": "/store-media/easter/easter-spinning-egg.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Chick Hatching",
+   "description": "A pink dotted egg rocks, cracks, and its top pops off; a yellow chick rises, looks round, chirps and ducks back as the shell closes. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Eggs",
+   "media": {
+    "default": {
+     "src": "/store-media/easter/easter-chick-hatching.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Easter Egg Basket",
+   "description": "A wicker basket with a pink bow is full of painted eggs that hop up one after another; the basket squashes as they land. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Eggs",
+   "media": {
+    "default": {
+     "src": "/store-media/easter/easter-egg-basket.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Egg Hunt",
+   "description": "A painted egg hops behind a flowering bush, the bush shakes, and the egg pops out over the top and lands on the grass with a wobble. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Eggs",
+   "media": {
+    "default": {
+     "src": "/store-media/easter/easter-egg-hunt.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Egg Dyeing",
+   "description": "A wire dipper dips an egg into a cup of pink dye and then into blue; the egg changes colour each time and drips back into the cup. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Eggs",
+   "media": {
+    "default": {
+     "src": "/store-media/easter/easter-egg-dyeing.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Egg-and-Spoon Race",
+   "description": "An egg balances on a spoon that bobs along at a run; it rolls in the bowl, nearly jumps off and lands back. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Eggs",
+   "media": {
+    "default": {
+     "src": "/store-media/easter/easter-egg-and-spoon.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Nest with Eggs",
+   "description": "A twig nest with three painted eggs sits on a swaying branch; the eggs roll with the sway, leaves flutter and a pink feather drifts past. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Eggs",
+   "media": {
+    "default": {
+     "src": "/store-media/easter/easter-nest.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Iced Egg Cookie",
+   "description": "A piping bag ices a zigzag across an egg-shaped cookie and dots it in pastel colours; the cookie hops, turns over to its plain side and the bag comes back. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Treats",
+   "media": {
+    "default": {
+     "src": "/store-media/easter/easter-cookie-icing.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Chocolate Bunny",
+   "description": "A chocolate bunny with a pink bow gets its ear bitten off, shakes as crumbs fall, and the ear pops back with a twinkle. Seamless loop.",
+   "seconds": 2.5,
+   "oneShot": false,
+   "group": "Treats",
+   "media": {
+    "default": {
+     "src": "/store-media/easter/easter-chocolate-bunny.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Easter Bunny Hop",
+   "description": "A lilac-grey bunny with a bow hops along the grass with squash and stretch, its ears trailing, past tufts and a painted egg. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Animals",
+   "media": {
+    "default": {
+     "src": "/store-media/easter/easter-bunny-hop.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Bunny Peeking over an Egg",
+   "description": "A bunny's ears pop up behind a big painted egg, then its head; it holds the top with its paws, looks left and right, twitches an ear and ducks down. Seamless loop.",
+   "seconds": 2.5,
+   "oneShot": false,
+   "group": "Animals",
+   "media": {
+    "default": {
+     "src": "/store-media/easter/easter-bunny-peek.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Chick in an Eggshell Hat",
+   "description": "A round yellow chick wearing half of its lilac eggshell hops and flaps; the shell hat lifts off and lands back a beat late. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Animals",
+   "media": {
+    "default": {
+     "src": "/store-media/easter/easter-chick-hat.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Spring Lamb",
+   "description": "A fluffy lamb with a pink bow and a bell crouches and springs up straight-legged; its wool jiggles and its ears flap on the landing. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Animals",
+   "media": {
+    "default": {
+     "src": "/store-media/easter/easter-lamb.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Carrot Pulled from the Soil",
+   "description": "A carrot tugs in its soil mound, pops out with a full spin, hangs in the air and dives back in with a puff of dust. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Garden and decoration",
+   "media": {
+    "default": {
+     "src": "/store-media/easter/easter-carrot.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Spring Butterfly",
+   "description": "A pink and lilac butterfly with a purple striped body flaps its spotted wings and flies a figure eight over two flowers, leaving a trail of dots. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Animals",
+   "media": {
+    "default": {
+     "src": "/store-media/easter/easter-butterfly.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Daffodil Blooming",
+   "description": "A yellow daffodil sways, folds its six petals round the trumpet, puffs pollen sparkles and opens again petal by petal. Seamless loop.",
+   "seconds": 2.5,
+   "oneShot": false,
+   "group": "Garden and decoration",
+   "media": {
+    "default": {
+     "src": "/store-media/easter/easter-daffodil.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Tulips Sprouting",
+   "description": "Three pastel tulips sway in the soil; one at a time each closes, sinks back and grows up again with a pop, so the bed is never empty. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Garden and decoration",
+   "media": {
+    "default": {
+     "src": "/store-media/easter/easter-tulips.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Easter Wreath",
+   "description": "A round leaf wreath with painted eggs, small flowers and a pink bow swings gently; the eggs wiggle in turn and the bow tails flutter. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Garden and decoration",
+   "media": {
+    "default": {
+     "src": "/store-media/easter/easter-wreath.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Easter Bonnet",
+   "description": "A straw bonnet with a lilac band and bow tips up like a greeting and lands with a squash; its flowers pop one after another and the bow's ribbons flutter on the brim. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Garden and decoration",
+   "media": {
+    "default": {
+     "src": "/store-media/easter/easter-bonnet.mp4",
+     "bg": "#141933"
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "value": "20",
+   "label": "animations"
+  },
+  {
+   "value": "3",
+   "label": "files each: JSON, dotLottie, PNG"
+  },
+  {
+   "value": "60",
+   "label": "fps, 400 × 400, transparent"
+  },
+  {
+   "value": "1.0",
+   "label": "MB download in all"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I play the files on a website?",
+   "a": "Load lottie-web or a dotLottie player and point it at the .json or .lottie file."
+  },
+  {
+   "q": "Can I change the colours?",
+   "a": "Yes. The files are vector shapes only, so any Lottie editor can recolour them."
+  },
+  {
+   "q": "Can I use them in client work?",
+   "a": "Yes, in your own and your clients' projects. You may not resell or share the files themselves."
+  }
+ ],
+ "hero": "/store-media/easter/hero.mp4",
+ "heroLarge": "/store-media/easter/hero.mp4",
+ "card": "/store-media/easter/card.mp4"
+}

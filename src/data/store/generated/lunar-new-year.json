@@ -1,0 +1,356 @@
+{
+ "type": "lottie",
+ "name": "Lunar New Year Animated Icons & Stickers: 20 Lottie Animations",
+ "summary": "20 Lunar New Year animated icons and stickers as Lottie JSON and dotLottie files: red lanterns, red envelope, firecrackers, dragon and lion dance, the 2027 goat, dumplings, mandarins and more, 400x400, transparent background, seamless loops.",
+ "intro": [
+  "20 looping Lunar New Year (Spring Festival) animations for websites, apps, newsletters, greeting emails, shop banners and videos. Ready for the Year of the Goat, 6 February 2027. Flat vector style with soft overshoot and squash and stretch, in the same style as the Valentine, Christmas and New Year packs."
+ ],
+ "notes": [],
+ "inside": [
+  "Decorations: red lantern, lantern string, Chinese knot, paper-cut window flower, firecrackers",
+  "Luck and wealth: red envelope with a gold coin, gold ingot with spinning coins, folding fan, festival drum",
+  "Dances: dragon dance on poles, lion dance head",
+  "Zodiac animals: the 2027 goat, rabbit with a mandarin, mouse with a gold coin",
+  "Food and drink: dumpling steamer, mandarin oranges, tea set",
+  "Nature: plum blossom branch, koi pair, moon and auspicious clouds"
+ ],
+ "formats": [
+  "<code>.json</code>: Lottie (lottie-web, iOS/Android Lottie libraries, site builders and design tools that import Lottie)",
+  "<code>.lottie</code>: dotLottie, smaller, for dotLottie players",
+  "<code>.png</code>: poster frame"
+ ],
+ "specs": [
+  "400x400, 60 fps, transparent background, seamless loops (2 s; the red envelope 2.5 s, the koi and the tea set 3 s), 9-120 kB each.",
+  "Vector shapes only: no images, fonts, text or expressions, so colours are easy to change in any Lottie editor."
+ ],
+ "licence": "Personal and commercial use (websites, apps, games, videos, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.",
+ "tags": [
+  "lunar new year",
+  "chinese new year",
+  "spring festival",
+  "year of the goat",
+  "2027",
+  "lottie",
+  "animated icons",
+  "stickers",
+  "red lantern",
+  "red envelope",
+  "dragon dance",
+  "lion dance",
+  "firecrackers",
+  "dumplings",
+  "zodiac",
+  "lottie animation",
+  "web animation",
+  "email animation",
+  "seasonal",
+  "festive"
+ ],
+ "count": 20,
+ "variants": [],
+ "groups": [
+  "Decorations",
+  "Luck and wealth",
+  "Dances",
+  "Zodiac animals",
+  "Food and drink",
+  "Nature"
+ ],
+ "items": [
+  {
+   "title": "Red Lantern",
+   "description": "A round red Chinese lantern with gold caps sways on its cord, glows softly and its tassel trails behind. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Decorations",
+   "media": {
+    "default": {
+     "src": "/store-media/lunar-new-year/lunar-red-lantern.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Lantern String",
+   "description": "Three red lanterns hang from a sagging cord that lifts and sags; each lantern swings on its own beat. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Decorations",
+   "media": {
+    "default": {
+     "src": "/store-media/lunar-new-year/lunar-lantern-string.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Red Envelope",
+   "description": "A red envelope with a gold seal wiggles, its flap opens, a gold coin springs out and spins, drops back in and the envelope hops shut. Seamless loop.",
+   "seconds": 2.5,
+   "oneShot": false,
+   "group": "Luck and wealth",
+   "media": {
+    "default": {
+     "src": "/store-media/lunar-new-year/lunar-red-envelope.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Firecrackers",
+   "description": "A string of red firecrackers with gold bands sways; a lit fuse sparkles and each bang at the bottom sends a wave up the string. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Decorations",
+   "media": {
+    "default": {
+     "src": "/store-media/lunar-new-year/lunar-firecrackers.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Chinese Knot",
+   "description": "A red lucky knot with looped edges hangs from a gold bead, twists round on its cord and untwists while its tassel swings. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Decorations",
+   "media": {
+    "default": {
+     "src": "/store-media/lunar-new-year/lunar-chinese-knot.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Paper-Cut Window Flower",
+   "description": "A round red paper-cut with a scalloped edge and a cut-out flower pattern turns an eighth of a turn with a squash while gold twinkles pop. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Decorations",
+   "media": {
+    "default": {
+     "src": "/store-media/lunar-new-year/lunar-paper-cut.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Gold Ingot",
+   "description": "A gold ingot crouches, hops and lands with squash and stretch while three square-hole coins spin up out of it. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Luck and wealth",
+   "media": {
+    "default": {
+     "src": "/store-media/lunar-new-year/lunar-gold-ingot.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Folding Fan",
+   "description": "A red folding fan with bamboo ribs and a gold edge folds shut, gives a little shake and snaps open again. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Luck and wealth",
+   "media": {
+    "default": {
+     "src": "/store-media/lunar-new-year/lunar-folding-fan.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Festival Drum",
+   "description": "Two sticks take turns striking a red drum with gold studs; the skin squashes and rings and rays burst at each hit. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Luck and wealth",
+   "media": {
+    "default": {
+     "src": "/store-media/lunar-new-year/lunar-drum.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Moon and Clouds",
+   "description": "A glowing golden moon rocks and breathes softly while two curly auspicious clouds drift past and gold stars twinkle. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Nature",
+   "media": {
+    "default": {
+     "src": "/store-media/lunar-new-year/lunar-moon-and-clouds.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Dragon Dance",
+   "description": "A red and gold dance dragon on three poles ripples its long body in a wave; the head bobs, snaps its jaw and waves its whiskers. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Dances",
+   "media": {
+    "default": {
+     "src": "/store-media/lunar-new-year/lunar-dragon-dance.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Lion Dance",
+   "description": "A lion dance head with white fur, a horn and big eyes bobs and tilts, snaps its jaw twice, flaps its ears and flutters its eyelids. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Dances",
+   "media": {
+    "default": {
+     "src": "/store-media/lunar-new-year/lunar-lion-dance.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Year of the Goat",
+   "description": "The 2027 zodiac goat with curled horns and a gold bell rears up and lands in a playful headbutt, then flicks an ear and blinks. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Zodiac animals",
+   "media": {
+    "default": {
+     "src": "/store-media/lunar-new-year/lunar-year-of-the-goat.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Zodiac Rabbit",
+   "description": "A white rabbit with a red bow holds a mandarin and hops twice; its long ears trail behind and flop on landing. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Zodiac animals",
+   "media": {
+    "default": {
+     "src": "/store-media/lunar-new-year/lunar-zodiac-rabbit.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Zodiac Mouse with a Coin",
+   "description": "A grey mouse holds a gold square-hole coin and nibbles it while gold crumbs fall and its tail curls. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Zodiac animals",
+   "media": {
+    "default": {
+     "src": "/store-media/lunar-new-year/lunar-zodiac-mouse.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Koi Pair",
+   "description": "Two koi, one white and orange and one orange and white, chase each other round a lily pad with a plum blossom, tails wagging, while ripples spread. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Nature",
+   "media": {
+    "default": {
+     "src": "/store-media/lunar-new-year/lunar-koi-pair.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Plum Blossom",
+   "description": "A plum branch sways while its pink blossoms pulse one after another and petals drift down. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Nature",
+   "media": {
+    "default": {
+     "src": "/store-media/lunar-new-year/lunar-plum-blossom.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Dumpling Steamer",
+   "description": "A bamboo steamer lid rattles and pops up; three dumplings hop one after another in the steam before the lid drops back. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Food and drink",
+   "media": {
+    "default": {
+     "src": "/store-media/lunar-new-year/lunar-dumplings.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Mandarin Oranges",
+   "description": "Three mandarins in a stack: the top one with leaves crouches, hops, spins and lands, and the two below squash after it. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Food and drink",
+   "media": {
+    "default": {
+     "src": "/store-media/lunar-new-year/lunar-mandarin-oranges.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Tea Set",
+   "description": "A jade teapot with a blossom tips and pours tea into a cream cup; the cup steams and a puff of steam rises. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Food and drink",
+   "media": {
+    "default": {
+     "src": "/store-media/lunar-new-year/lunar-tea-set.mp4",
+     "bg": "#141933"
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "value": "20",
+   "label": "animations"
+  },
+  {
+   "value": "3",
+   "label": "files each: JSON, dotLottie, PNG"
+  },
+  {
+   "value": "60",
+   "label": "fps, 400 × 400, transparent"
+  },
+  {
+   "value": "1.2",
+   "label": "MB download in all"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I play the files on a website?",
+   "a": "Load lottie-web or a dotLottie player and point it at the .json or .lottie file."
+  },
+  {
+   "q": "Can I change the colours?",
+   "a": "Yes. The files are vector shapes only, so any Lottie editor can recolour them."
+  },
+  {
+   "q": "Can I use them in client work?",
+   "a": "Yes, in your own and your clients' projects. You may not resell or share the files themselves."
+  }
+ ],
+ "hero": "/store-media/lunar-new-year/hero.mp4",
+ "heroLarge": "/store-media/lunar-new-year/hero.mp4",
+ "card": "/store-media/lunar-new-year/card.mp4"
+}

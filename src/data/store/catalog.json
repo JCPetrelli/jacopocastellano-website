@@ -50,6 +50,58 @@
       }
     },
     {
+      "slug": "hearts-like-reactions",
+      "title": "Hearts and Like Reactions",
+      "shelf": "ui",
+      "price": 9,
+      "gumroad": "hearts-like-reactions-lottie",
+      "card": "Floating hearts, like counters, heartbeat lines and love meters for social and app interfaces, in dark and light versions.",
+      "image": "/images/store/hearts_like_reactions_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "hearts-and-like-reactions"
+      }
+    },
+    {
+      "slug": "star-ratings-reviews",
+      "title": "Star Ratings and Reviews",
+      "shelf": "ui",
+      "price": 9,
+      "gumroad": "star-ratings-reviews-lottie",
+      "card": "Star ratings, review cards, score gauges, votes and testimonials for review pages and feedback forms, in dark and light versions.",
+      "image": "/images/store/star_ratings_reviews_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "star-ratings-and-reviews"
+      }
+    },
+    {
+      "slug": "button-micro-interactions",
+      "title": "Button Micro-interactions",
+      "shelf": "ui",
+      "price": 14,
+      "gumroad": "button-micro-interactions-lottie",
+      "card": "30 buttons that press, ripple, load, confirm and morph, for websites and apps, in dark and light versions.",
+      "image": "/images/store/button_micro_interactions_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "button-micro-interactions"
+      }
+    },
+    {
+      "slug": "streamer-alerts",
+      "title": "Streamer Alerts",
+      "shelf": "creator",
+      "price": 14,
+      "gumroad": "streamer-alerts-lottie",
+      "card": "Follower, subscriber, tip, raid and goal alerts for live streams that play in, hold and play out, with no platform logos.",
+      "image": "/images/store/streamer_alerts_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "streamer-alerts"
+      }
+    },
+    {
       "slug": "christmas-loaders",
       "title": "Christmas Loaders",
       "shelf": "seasonal",
@@ -125,6 +177,84 @@
       "source": {
         "type": "lottie",
         "pack": "fireworks-and-bursts"
+      }
+    },
+    {
+      "slug": "valentine",
+      "title": "Valentine Animated Icons & Stickers",
+      "shelf": "seasonal",
+      "price": 14,
+      "gumroad": "valentine-animated-icons",
+      "card": "Hearts, love letters, roses, sweets, gifts and lovebirds for Valentine's Day sites, emails and posts.",
+      "image": "/images/store/valentine_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "valentine"
+      }
+    },
+    {
+      "slug": "lunar-new-year",
+      "title": "Lunar New Year Animated Icons & Stickers",
+      "shelf": "seasonal",
+      "price": 9,
+      "gumroad": "lunar-new-year-animated-icons",
+      "card": "Red lanterns, red envelopes, dragon and lion dance and the 2027 goat for the Spring Festival.",
+      "image": "/images/store/lunar_new_year_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "lunar-new-year"
+      }
+    },
+    {
+      "slug": "carnival",
+      "title": "Carnival Animated Icons & Stickers",
+      "shelf": "seasonal",
+      "price": 7,
+      "gumroad": "carnival-animated-icons",
+      "card": "Masks, jester hats, feathers, beads and a parade float for carnival and Mardi Gras.",
+      "image": "/images/store/carnival_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "carnival"
+      }
+    },
+    {
+      "slug": "ramadan-eid",
+      "title": "Ramadan and Eid Animated Icons & Stickers",
+      "shelf": "seasonal",
+      "price": 14,
+      "gumroad": "ramadan-eid-animated-icons",
+      "card": "Crescent moons, lanterns, iftar food, prayer items and Eid gifts, with no lettering so they work in any language.",
+      "image": "/images/store/ramadan_eid_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "ramadan-and-eid"
+      }
+    },
+    {
+      "slug": "st-patricks-day",
+      "title": "St Patrick's Day Animated Icons & Stickers",
+      "shelf": "seasonal",
+      "price": 7,
+      "gumroad": "st-patricks-day-animated-icons",
+      "card": "Shamrocks, a pot of gold, a rainbow, a harp and a Celtic knot for St Patrick's Day.",
+      "image": "/images/store/st_patricks_day_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "st-patricks-day"
+      }
+    },
+    {
+      "slug": "easter",
+      "title": "Easter Animated Icons & Stickers",
+      "shelf": "seasonal",
+      "price": 9,
+      "gumroad": "easter-animated-icons",
+      "card": "Painted eggs, bunnies, chicks, lambs and spring flowers for a secular spring Easter.",
+      "image": "/images/store/easter_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "easter"
       }
     },
     {

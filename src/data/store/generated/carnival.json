@@ -1,0 +1,222 @@
+{
+ "type": "lottie",
+ "name": "Carnival Animated Icons & Stickers: 10 Lottie Animations",
+ "summary": "10 carnival and Mardi Gras animated icons and stickers as Lottie JSON and dotLottie files: masquerade mask, jester hat, feather headdress, clown, maracas, bead necklaces, king cake, balloon dog, trumpet and a parade float, 400x400, transparent background, seamless loops.",
+ "intro": [
+  "10 looping carnival and Mardi Gras animations for websites, apps, newsletters, event pages, shop banners and videos. Ready for carnival season and Fat Tuesday, February 2027. Flat vector style in purple, green and gold with soft overshoot and squash and stretch, in the same style as the Halloween, Valentine and Lunar New Year packs."
+ ],
+ "notes": [],
+ "inside": [
+  "Costumes: masquerade mask on a stick with a feather plume, jester hat with bells, samba feather headdress, clown face with a curly wig and a honking nose",
+  "Music: maracas, trumpet with music notes",
+  "Parade and party: bead necklaces with a gold doubloon, parade float with a giant crown, balloon dog",
+  "Food: king cake with a hidden crown"
+ ],
+ "formats": [
+  "<code>.json</code>: Lottie (lottie-web, iOS/Android Lottie libraries, site builders and design tools that import Lottie)",
+  "<code>.lottie</code>: dotLottie, smaller, for dotLottie players",
+  "<code>.png</code>: poster frame"
+ ],
+ "specs": [
+  "400x400, 60 fps, transparent background, seamless loops (2 s; the king cake 2.5 s), 37-134 kB each.",
+  "Vector shapes only: no images, fonts, text or expressions, so colours are easy to change in any Lottie editor."
+ ],
+ "licence": "Personal and commercial use (websites, apps, games, videos, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.",
+ "tags": [
+  "carnival",
+  "mardi gras",
+  "carnaval",
+  "fat tuesday",
+  "masquerade",
+  "lottie",
+  "animated icons",
+  "stickers",
+  "masquerade mask",
+  "jester hat",
+  "feather headdress",
+  "king cake",
+  "mardi gras beads",
+  "parade float",
+  "maracas",
+  "trumpet",
+  "clown",
+  "lottie animation",
+  "web animation",
+  "seasonal"
+ ],
+ "count": 10,
+ "variants": [],
+ "groups": [
+  "Costumes",
+  "Music",
+  "Parade and party",
+  "Food"
+ ],
+ "items": [
+  {
+   "title": "Masquerade Mask",
+   "description": "A purple Venetian-style eye mask with gold trim and a feather plume sways on its gold stick; the eyes behind it glance left and right, look up as it hops for a peek and blink, while the feathers trail behind and glints sparkle. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Costumes",
+   "media": {
+    "default": {
+     "src": "/store-media/carnival/carnival-masquerade-mask.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Jester Hat with Bells",
+   "description": "A green, purple and gold jester hat hops twice; its three floppy points whip and flop after each landing and the gold bells jingle. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Costumes",
+   "media": {
+    "default": {
+     "src": "/store-media/carnival/carnival-jester-hat.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Feather Headdress",
+   "description": "A samba headdress of tall magenta, teal, gold, purple and green feathers on a jewelled gold band: a wave ripples through the feathers while it bobs to the beat and the gems sparkle. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Costumes",
+   "media": {
+    "default": {
+     "src": "/store-media/carnival/carnival-feather-headdress.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Clown Face",
+   "description": "A clown with a curly orange wig, a tiny purple top hat and a ruff collar honks its red nose twice; the wig bounces, the hat hops, the brows pop up and it blinks. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Costumes",
+   "media": {
+    "default": {
+     "src": "/store-media/carnival/carnival-clown-face.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Maracas",
+   "description": "A red and a teal maraca with zigzag bands take turns shaking to a four-beat rhythm, each shake with motion lines. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Music",
+   "media": {
+    "default": {
+     "src": "/store-media/carnival/carnival-maracas.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Bead Necklaces",
+   "description": "Purple, green and gold bead necklaces swing from a peg one after another, and a gold doubloon with a star spins on the shortest one. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Parade and party",
+   "media": {
+    "default": {
+     "src": "/store-media/carnival/carnival-bead-necklaces.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "King Cake",
+   "description": "A ring-shaped king cake on a plate, with white icing and purple, green and gold sugar: a slice lifts out to the side, a little gold crown pops up in the gap and the slice drops back. Seamless loop.",
+   "seconds": 2.5,
+   "oneShot": false,
+   "group": "Food",
+   "media": {
+    "default": {
+     "src": "/store-media/carnival/carnival-king-cake.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Balloon Dog",
+   "description": "A shiny magenta balloon dog hops with squash and stretch, then does a little second hop, tilts its head and wags its tail. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Parade and party",
+   "media": {
+    "default": {
+     "src": "/store-media/carnival/carnival-balloon-dog.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Trumpet",
+   "description": "A gold trumpet with a purple and green ribbon blasts twice: the valves press one after another, the bell flares and music notes fly out. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Music",
+   "media": {
+    "default": {
+     "src": "/store-media/carnival/carnival-trumpet.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Parade Float",
+   "description": "A purple parade float with a gold fringe, a scalloped magenta tier and a giant jewelled crown rolls along; its pennants ripple, the bunting swings and the crown bounces. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Parade and party",
+   "media": {
+    "default": {
+     "src": "/store-media/carnival/carnival-parade-float.mp4",
+     "bg": "#141933"
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "value": "10",
+   "label": "animations"
+  },
+  {
+   "value": "3",
+   "label": "files each: JSON, dotLottie, PNG"
+  },
+  {
+   "value": "60",
+   "label": "fps, 400 × 400, transparent"
+  },
+  {
+   "value": "0.7",
+   "label": "MB download in all"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I play the files on a website?",
+   "a": "Load lottie-web or a dotLottie player and point it at the .json or .lottie file."
+  },
+  {
+   "q": "Can I change the colours?",
+   "a": "Yes. The files are vector shapes only, so any Lottie editor can recolour them."
+  },
+  {
+   "q": "Can I use them in client work?",
+   "a": "Yes, in your own and your clients' projects. You may not resell or share the files themselves."
+  }
+ ],
+ "hero": "/store-media/carnival/hero.mp4",
+ "heroLarge": "/store-media/carnival/hero.mp4",
+ "card": "/store-media/carnival/card.mp4"
+}

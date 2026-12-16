@@ -1,0 +1,222 @@
+{
+ "type": "lottie",
+ "name": "St Patrick's Day Animated Icons & Stickers: 10 Lottie Animations",
+ "summary": "10 St Patrick's Day animated icons and stickers as Lottie JSON and dotLottie files: shamrock, four-leaf clover, pot of gold, rainbow, lucky horseshoe, green top hat, harp, Celtic knot, balloons and a parade drum, 400x400, transparent background, seamless loops.",
+ "intro": [
+  "10 looping St Patrick's Day animations for websites, apps, newsletters, event pages, shop banners and videos. Ready for 17 March 2027. Flat vector style in shamrock green and gold with soft overshoot and squash and stretch, in the same style as the Halloween, Carnival and Easter packs. The greens carry a darker shade, so the files read on white pages as well as on dark ones."
+ ],
+ "notes": [],
+ "inside": [
+  "Luck: shamrock that hops and pops its leaves, four-leaf clover that twirls with a gold glow, lucky horseshoe catching falling shamrocks",
+  "Gold: pot of gold with coins flipping out and back in, rainbow that redraws itself from a cloud to a pot of gold",
+  "Tradition: green top hat with a buckle that flips in the air, gold harp with plucked strings and music notes, Celtic trinity knot that draws itself on with over and under crossings",
+  "Parade and party: balloons on strings, parade drum with sticks and shamrock confetti"
+ ],
+ "formats": [
+  "<code>.json</code>: Lottie (lottie-web, iOS/Android Lottie libraries, site builders and design tools that import Lottie)",
+  "<code>.lottie</code>: dotLottie, smaller, for dotLottie players",
+  "<code>.png</code>: poster frame"
+ ],
+ "specs": [
+  "400x400, 60 fps, transparent background, seamless loops (2 s; the rainbow and the Celtic knot 2.5 s), 22-102 kB each.",
+  "Vector shapes only: no images, fonts, text or expressions, so colours are easy to change in any Lottie editor."
+ ],
+ "licence": "Personal and commercial use (websites, apps, games, videos, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.",
+ "tags": [
+  "st patricks day",
+  "saint patrick",
+  "shamrock",
+  "four leaf clover",
+  "irish",
+  "lottie",
+  "animated icons",
+  "stickers",
+  "pot of gold",
+  "rainbow",
+  "lucky horseshoe",
+  "green top hat",
+  "harp",
+  "celtic knot",
+  "good luck",
+  "lottie animation",
+  "web animation",
+  "seasonal",
+  "march",
+  "green"
+ ],
+ "count": 10,
+ "variants": [],
+ "groups": [
+  "Luck",
+  "Gold",
+  "Tradition",
+  "Parade and party"
+ ],
+ "items": [
+  {
+   "title": "Shamrock",
+   "description": "A three-leaf green shamrock crouches, hops with squash and stretch and lands; its leaves pop one after another and gold sparkles twinkle round it. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Luck",
+   "media": {
+    "default": {
+     "src": "/store-media/st-patricks-day/stpatricks-shamrock.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Four-Leaf Clover",
+   "description": "A lucky four-leaf clover with a gold centre twirls round twice in the air, lands with a burst of gold rays and sparkles, and its four leaves pop and flutter. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Luck",
+   "media": {
+    "default": {
+     "src": "/store-media/st-patricks-day/stpatricks-four-leaf-clover.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Pot of Gold",
+   "description": "An iron pot heaped with gold coins and a shamrock on its belly: coins flip up out of the pot one after another and drop back in, the pot bounces and glints sparkle on the gold. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Gold",
+   "media": {
+    "default": {
+     "src": "/store-media/st-patricks-day/stpatricks-pot-of-gold.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Rainbow to a Pot of Gold",
+   "description": "A five-colour rainbow arches from a cloud to a little pot of gold; it wipes away band by band, draws back on with a stagger and the coins in the pot jump when it lands. Seamless loop.",
+   "seconds": 2.5,
+   "oneShot": false,
+   "group": "Gold",
+   "media": {
+    "default": {
+     "src": "/store-media/st-patricks-day/stpatricks-rainbow.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Lucky Horseshoe",
+   "description": "A gold horseshoe with nail holes, open end up, catches little shamrocks falling into it one by one; it dips, squashes and rocks at each catch with a burst of gold rays, then a lucky shine runs round it. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Luck",
+   "media": {
+    "default": {
+     "src": "/store-media/st-patricks-day/stpatricks-lucky-horseshoe.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Green Top Hat",
+   "description": "A green top hat with a gold buckle and a shamrock tucked in its band crouches, jumps, flips once in the air and lands with a puff of dust and gold impact ticks while the shamrock wobbles. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Tradition",
+   "media": {
+    "default": {
+     "src": "/store-media/st-patricks-day/stpatricks-green-top-hat.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Harp",
+   "description": "A gold harp with a shamrock on its pillar sways gently while its strings are plucked in two glissandos, each string vibrating, and music notes float away. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Tradition",
+   "media": {
+    "default": {
+     "src": "/store-media/st-patricks-day/stpatricks-harp.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Celtic Knot",
+   "description": "A green trinity knot inside a slowly turning gold ring draws itself on as one endless line, with real over and under crossings and a gold sparkle as the pen, then pulses and redraws. Seamless loop.",
+   "seconds": 2.5,
+   "oneShot": false,
+   "group": "Tradition",
+   "media": {
+    "default": {
+     "src": "/store-media/st-patricks-day/stpatricks-celtic-knot.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Balloons",
+   "description": "Three balloons in green, gold and orange, two with shamrock prints, float and bob on their strings, tied with a green bow. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Parade and party",
+   "media": {
+    "default": {
+     "src": "/store-media/st-patricks-day/stpatricks-balloons.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Parade Drum",
+   "description": "A green parade drum with gold hoops and cords is struck by two sticks in turn; at every beat the drum squashes and little shamrocks burst out of the head. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "Parade and party",
+   "media": {
+    "default": {
+     "src": "/store-media/st-patricks-day/stpatricks-parade-drum.mp4",
+     "bg": "#141933"
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "value": "10",
+   "label": "animations"
+  },
+  {
+   "value": "3",
+   "label": "files each: JSON, dotLottie, PNG"
+  },
+  {
+   "value": "60",
+   "label": "fps, 400 × 400, transparent"
+  },
+  {
+   "value": "0.4",
+   "label": "MB download in all"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I play the files on a website?",
+   "a": "Load lottie-web or a dotLottie player and point it at the .json or .lottie file."
+  },
+  {
+   "q": "Can I change the colours?",
+   "a": "Yes. The files are vector shapes only, so any Lottie editor can recolour them."
+  },
+  {
+   "q": "Can I use them in client work?",
+   "a": "Yes, in your own and your clients' projects. You may not resell or share the files themselves."
+  }
+ ],
+ "hero": "/store-media/st-patricks-day/hero.mp4",
+ "heroLarge": "/store-media/st-patricks-day/hero.mp4",
+ "card": "/store-media/st-patricks-day/card.mp4"
+}

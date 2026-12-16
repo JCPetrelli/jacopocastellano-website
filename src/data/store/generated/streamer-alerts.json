@@ -1,0 +1,491 @@
+{
+ "type": "lottie",
+ "name": "Streamer Alerts: 30 Lottie Animations",
+ "summary": "30 generic live-stream alerts (new follower, subscriber, tip, raid, cheer, goal, level up and more) as Lottie JSON and dotLottie files that play in, hold and play out in 4 seconds, 400x400, transparent background, no platform logos.",
+ "intro": [
+  "30 alert animations for live streams: the short overlay that plays when someone follows, subscribes, tips, raids or reaches a goal. Every file works the same way: it starts on an empty frame, plays in, holds for about 3 seconds with a small idle motion, and plays out to an empty frame again (4 s in all). Play it once per event.",
+  "The alerts are generic. There are no platform names, logos, colours or icons, so the same file fits any streaming platform. Words are short and generic (NEW FOLLOWER, NEW SUB, TIP, RAID, CHEER, GOAL, LEVEL UP, ...) and drawn as vector shapes, so no font is needed; the alert text from your streaming software (the name and message) goes under or beside the animation.",
+  "Flat vector style with a dark ink outline round every part and the words on dark plates, so each alert reads over bright and over dark gameplay or camera pictures. Bouncy motion: pops with a soft overshoot, squash and stretch on every landing, parts that arrive 100 ms apart."
+ ],
+ "notes": [
+  "Using them on a stream: streaming software can show them as a browser source (a small local HTML page with lottie-web, included as an example in README.txt) or through an alert service that accepts Lottie or web animations. Video editors and motion-graphics apps that import Lottie can place them on a track as well."
+ ],
+ "inside": [
+  "Followers and subscribers: new follower badge, first chat wave, subscriber star seal, heart fill",
+  "Tips and donations: tip jar with coins, cash fan, gem drop, piggy bank, cheer gem pile",
+  "Raids: raid rocket, raid crew under a RAID sign, incoming portal",
+  "Goals and milestones: hype meter, goal reached bar with flag and confetti, 100 milestone laurel, 1K medal, level up, streak flame, crown drop (top fan)",
+  "Gifts and rewards: gift box pop, gift parachute drop, loot chest, prize wheel",
+  "Chat and stream events: poll result donut, emote rain (original emotes), mod shield, timer extend (+5 MIN), sound alert, BRB coffee mug, shout out megaphone"
+ ],
+ "formats": [
+  "<code>.json</code>: Lottie (lottie-web, iOS and Android Lottie libraries, site builders and design tools that import Lottie)",
+  "<code>.lottie</code>: dotLottie, smaller, for dotLottie players",
+  "<code>.png</code>: poster frame"
+ ],
+ "specs": [
+  "400x400, 60 fps, 4 s (240 frames), transparent background, one-shot (<code>loop: false</code>).",
+  "JSON files are 17-97 kB.",
+  "Vector shapes only: no images, fonts or expressions, so colours are easy to change in any Lottie editor."
+ ],
+ "licence": "Personal and commercial use (streams, videos, websites, apps, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.",
+ "tags": [
+  "stream alerts",
+  "streamer",
+  "live stream",
+  "alert overlay",
+  "stream overlay",
+  "new follower",
+  "subscriber alert",
+  "donation alert",
+  "tip alert",
+  "raid alert",
+  "browser source",
+  "lottie",
+  "lottie animation",
+  "json animation",
+  "gaming",
+  "stream graphics",
+  "one shot",
+  "transparent",
+  "animated alerts",
+  "streaming"
+ ],
+ "count": 30,
+ "variants": [],
+ "groups": [
+  "Followers and subscribers",
+  "Tips and donations",
+  "Raids",
+  "Goals and milestones",
+  "Gifts and rewards",
+  "Chat and stream events"
+ ],
+ "items": [
+  {
+   "title": "New Follower Badge",
+   "description": "A blue person badge drops in and squashes, a plus pops on its corner and a NEW FOLLOWER plate unrolls. One-shot alert, 4 s.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Followers and subscribers",
+   "media": {
+    "default": {
+     "src": "/store-media/streamer-alerts/alert-new-follower.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "First Chat Wave",
+   "description": "A speech bubble pops up, a hand waves inside it and HI! bounces in letter by letter. One-shot alert, 4 s.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Followers and subscribers",
+   "media": {
+    "default": {
+     "src": "/store-media/streamer-alerts/alert-first-chat-wave.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Subscriber Star Seal",
+   "description": "A scalloped seal spins in with a white star and ribbon tails, a shine sweeps across, NEW SUB unrolls. One-shot alert, 4 s.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Followers and subscribers",
+   "media": {
+    "default": {
+     "src": "/store-media/streamer-alerts/alert-sub-star-seal.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Heart Fill Supporter",
+   "description": "A big heart fills with wavy pink liquid, beats and sends small hearts floating up. One-shot alert, 4 s.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Followers and subscribers",
+   "media": {
+    "default": {
+     "src": "/store-media/streamer-alerts/alert-heart-fill.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Tip Jar Coins",
+   "description": "Six coins drop into a glass tip jar one after another; the jar squashes on every coin. One-shot alert, 4 s.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Tips and donations",
+   "media": {
+    "default": {
+     "src": "/store-media/streamer-alerts/alert-tip-jar.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Cash Fan Tip",
+   "description": "A stack of banknotes lands and fans out, the notes flutter, a TIP plate pops below. One-shot alert, 4 s.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Tips and donations",
+   "media": {
+    "default": {
+     "src": "/store-media/streamer-alerts/alert-cash-fan.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Gem Drop",
+   "description": "A big cut gem falls, squashes on landing with a burst of rays and floats with a soft glow. One-shot alert, 4 s.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Tips and donations",
+   "media": {
+    "default": {
+     "src": "/store-media/streamer-alerts/alert-gem-drop.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Piggy Bank Coin",
+   "description": "A coin flips above a piggy bank and drops into the slot; the pig hops and hearts float up. One-shot alert, 4 s.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Tips and donations",
+   "media": {
+    "default": {
+     "src": "/store-media/streamer-alerts/alert-piggy-bank.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Raid Rocket",
+   "description": "A rocket lifts off in a cloud of smoke with a flickering flame, a RAID plate pops below. One-shot alert, 4 s.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Raids",
+   "media": {
+    "default": {
+     "src": "/store-media/streamer-alerts/alert-raid-rocket.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Raid Crew",
+   "description": "Three round characters hop in one after another and cheer under a RAID sign. One-shot alert, 4 s.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Raids",
+   "media": {
+    "default": {
+     "src": "/store-media/streamer-alerts/alert-raid-crew.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Incoming Portal",
+   "description": "A swirling portal opens and seven little heads pop out of it, INCOMING unrolls below. One-shot alert, 4 s.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Raids",
+   "media": {
+    "default": {
+     "src": "/store-media/streamer-alerts/alert-incoming-portal.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Cheer Gem Pile",
+   "description": "Six step-cut gems in six colours rain down and stack into a pyramid, CHEER pops in letter by letter. One-shot alert, 4 s.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Tips and donations",
+   "media": {
+    "default": {
+     "src": "/store-media/streamer-alerts/alert-cheer-gem-pile.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Hype Meter",
+   "description": "A five-segment HYPE meter fills step by step with a level badge counting 1 to 5, then shakes and flames up. One-shot alert, 4 s.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Goals and milestones",
+   "media": {
+    "default": {
+     "src": "/store-media/streamer-alerts/alert-hype-meter.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Goal Reached Bar",
+   "description": "A GOAL bar fills from 0 to 100 %, a flag pops up at the end and confetti bursts. One-shot alert, 4 s.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Goals and milestones",
+   "media": {
+    "default": {
+     "src": "/store-media/streamer-alerts/alert-goal-reached.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "100 Milestone Laurel",
+   "description": "A laurel wreath grows leaf by leaf and a big 100 slams into the middle with sparkles. One-shot alert, 4 s.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Goals and milestones",
+   "media": {
+    "default": {
+     "src": "/store-media/streamer-alerts/alert-milestone-100.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "1K Medal Swing",
+   "description": "A gold 1K medal swings in on its ribbon, settles and catches a glint. One-shot alert, 4 s.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Goals and milestones",
+   "media": {
+    "default": {
+     "src": "/store-media/streamer-alerts/alert-milestone-1k-medal.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Gift Box Pop",
+   "description": "A gift box wobbles, its lid pops off and stars burst out, then the lid lands back with a GIFT tag. One-shot alert, 4 s.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Gifts and rewards",
+   "media": {
+    "default": {
+     "src": "/store-media/streamer-alerts/alert-gift-box.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Gift Parachute Drop",
+   "description": "A gift box floats down under a parachute, lands with a squash, the canopy folds away and the box hops up big over a GIFT DROP plate. One-shot alert, 4 s.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Gifts and rewards",
+   "media": {
+    "default": {
+     "src": "/store-media/streamer-alerts/alert-gift-parachute.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Level Up",
+   "description": "Three chevrons shoot up in a stack and LEVEL UP pops in letter by letter. One-shot alert, 4 s.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Goals and milestones",
+   "media": {
+    "default": {
+     "src": "/store-media/streamer-alerts/alert-level-up.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Streak Flame",
+   "description": "A flame grows in three steps while the streak badge counts 5, 6, 7; embers rise. One-shot alert, 4 s.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Goals and milestones",
+   "media": {
+    "default": {
+     "src": "/store-media/streamer-alerts/alert-streak-flame.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Poll Result Donut",
+   "description": "A donut chart sweeps in, the winning slice pops out and a check lands in the middle. One-shot alert, 4 s.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Chat and stream events",
+   "media": {
+    "default": {
+     "src": "/store-media/streamer-alerts/alert-poll-result.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Emote Rain",
+   "description": "Twelve original round emotes (laugh, wow, love, wink, stars, hearts) rain down and pile up. One-shot alert, 4 s.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Chat and stream events",
+   "media": {
+    "default": {
+     "src": "/store-media/streamer-alerts/alert-emote-rain.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Mod Shield",
+   "description": "A shield slams in with an impact burst and a check mark draws on it, MOD pops below. One-shot alert, 4 s.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Chat and stream events",
+   "media": {
+    "default": {
+     "src": "/store-media/streamer-alerts/alert-mod-shield.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Timer Extend",
+   "description": "A clock hand spins a full turn forward under a curved arrow and a +5 MIN plate pops. One-shot alert, 4 s.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Chat and stream events",
+   "media": {
+    "default": {
+     "src": "/store-media/streamer-alerts/alert-timer-extend.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Sound Alert",
+   "description": "A speaker thumps to the beat, sound waves pulse out and music notes float away. One-shot alert, 4 s.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Chat and stream events",
+   "media": {
+    "default": {
+     "src": "/store-media/streamer-alerts/alert-sound-alert.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "BRB Coffee Mug",
+   "description": "A BRB coffee mug slides in onto its saucer with a squash; steam curls up. One-shot alert, 4 s.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Chat and stream events",
+   "media": {
+    "default": {
+     "src": "/store-media/streamer-alerts/alert-brb-mug.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Shout Out Megaphone",
+   "description": "A megaphone blasts three times with recoil and bursts, HEY! jumps with every blast. One-shot alert, 4 s.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Chat and stream events",
+   "media": {
+    "default": {
+     "src": "/store-media/streamer-alerts/alert-shoutout-megaphone.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Crown Drop",
+   "description": "A gold crown drops onto a cushion with a squash, its jewels twinkle and TOP FAN unrolls above. One-shot alert, 4 s.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Goals and milestones",
+   "media": {
+    "default": {
+     "src": "/store-media/streamer-alerts/alert-crown-drop.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Loot Chest",
+   "description": "A treasure chest shakes, the lid flips open in a golden glow and coins and gems float out. One-shot alert, 4 s.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Gifts and rewards",
+   "media": {
+    "default": {
+     "src": "/store-media/streamer-alerts/alert-loot-chest.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Prize Wheel",
+   "description": "A prize wheel spins three turns and slows, the pointer ticks on every peg, the winner flashes and WIN pops. One-shot alert, 4 s.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Gifts and rewards",
+   "media": {
+    "default": {
+     "src": "/store-media/streamer-alerts/alert-prize-wheel.mp4",
+     "bg": "#141933"
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "value": "30",
+   "label": "animations"
+  },
+  {
+   "value": "3",
+   "label": "files each: JSON, dotLottie, PNG"
+  },
+  {
+   "value": "60",
+   "label": "fps, 400 × 400, transparent"
+  },
+  {
+   "value": "1.7",
+   "label": "MB download in all"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I play the files on a website?",
+   "a": "Load lottie-web or a dotLottie player and point it at the .json or .lottie file."
+  },
+  {
+   "q": "Can I change the colours?",
+   "a": "Yes. The files are vector shapes only, so any Lottie editor can recolour them."
+  },
+  {
+   "q": "Can I use them in client work?",
+   "a": "Yes, in your own and your clients' projects. You may not resell or share the files themselves."
+  }
+ ],
+ "hero": "/store-media/streamer-alerts/hero.mp4",
+ "heroLarge": "/store-media/streamer-alerts/hero.mp4",
+ "card": "/store-media/streamer-alerts/card.mp4"
+}
