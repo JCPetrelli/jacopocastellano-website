@@ -1,0 +1,314 @@
+<!DOCTYPE html><html lang="en"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><script>/* Cookie consent + Google Analytics loader for jacopocastellano.com (Google Consent Mode v2, basic mode).
+ *
+ * One plain script, used twice:
+ *  - inlined in <head> by src/components/Consent.astro (every Astro page),
+ *  - served as /js/consent.js (src/pages/js/consent.js.ts) for the static apps in public/ (Da Metronome).
+ *
+ * Nothing is requested from Google until the visitor says yes to Analytics.
+ * Choice: localStorage "jc-consent" = {"v":1,"analytics":true|false,"ts":<ms>}, asked again after 12 months.
+ * API: window.jcTrack(name, params) sends a GA4 event only with consent; window.jcConsent.open() shows the panel;
+ * any element with [data-consent-reset] opens it too. A "jc:consent" event fires on window after each choice.
+ */
+(function () {
+  if (window.jcConsent) return;
+  var GA_ID = 'G-HQZQ0P6KD5';
+  var KEY = 'jc-consent';
+  var VERSION = 1;
+  var MAX_AGE = 365 * 24 * 3600 * 1000;
+
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = window.gtag || function () { window.dataLayer.push(arguments); };
+  var gtag = window.gtag;
+  gtag('consent', 'default', {
+    ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied',
+    analytics_storage: 'denied', wait_for_update: 500
+  });
+
+  function read() {
+    var raw;
+    try { raw = localStorage.getItem(KEY); } catch (e) { return null; }
+    if (!raw) return null;
+    var c = null;
+    if (raw === 'granted' || raw === 'denied') {
+      // older two-state value: keep the visitor's answer in the new format
+      c = { v: VERSION, analytics: raw === 'granted', ts: Date.now() };
+      write(c);
+    } else {
+      try { c = JSON.parse(raw); } catch (e) { return null; }
+    }
+    if (!c || typeof c.analytics !== 'boolean' || !(c.v >= VERSION) || !(Date.now() - c.ts < MAX_AGE)) return null;
+    return c;
+  }
+  function write(c) { try { localStorage.setItem(KEY, JSON.stringify(c)); } catch (e) {} }
+
+  var loaded = false;
+  function loadGA() {
+    if (loaded) return;
+    loaded = true;
+    gtag('consent', 'update', { analytics_storage: 'granted' });
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
+    document.head.appendChild(s);
+    gtag('js', new Date());
+    gtag('config', GA_ID, { allow_google_signals: false, allow_ad_personalization_signals: false });
+  }
+
+  function dropGaCookies() {
+    var host = location.hostname;
+    var parts = host.split('.');
+    var domains = ['', host, '.' + host];
+    if (parts.length > 2) domains.push('.' + parts.slice(-2).join('.'));
+    else domains.push('.' + host);
+    document.cookie.split(';').forEach(function (kv) {
+      var name = kv.split('=')[0].trim();
+      if (name !== '_ga' && name.indexOf('_ga_') !== 0) return;
+      domains.forEach(function (d) {
+        document.cookie = name + '=; Max-Age=0; path=/' + (d ? '; domain=' + d : '');
+      });
+    });
+  }
+
+  var current = read();
+  if (current && current.analytics) loadGA();
+
+  function choose(analytics) {
+    var was = !!(current && current.analytics);
+    current = { v: VERSION, analytics: !!analytics, ts: Date.now() };
+    write(current);
+    close();
+    try { window.dispatchEvent(new CustomEvent('jc:consent', { detail: { analytics: current.analytics } })); } catch (e) {}
+    if (current.analytics) { loadGA(); return; }
+    if (was || loaded) {
+      gtag('consent', 'update', { analytics_storage: 'denied' });
+      dropGaCookies();
+      location.reload();
+    }
+  }
+
+  function clean(v) {
+    return typeof v === 'string' ? v.replace(/\s+/g, ' ').trim().slice(0, 100) : v;
+  }
+  window.jcTrack = function (name, params) {
+    if (!loaded || !current || !current.analytics) return;
+    var p = {};
+    for (var k in params || {}) if (Object.prototype.hasOwnProperty.call(params, k) && params[k] != null) p[k] = clean(params[k]);
+    gtag('event', name, p);
+  };
+
+  /* ---------- banner ---------- */
+  var T = {
+    en: {
+      title: 'Cookies and statistics',
+      text: 'With your yes, I measure anonymous visit statistics with Google Analytics. Nothing is measured without a yes.',
+      privacy: 'Privacy policy',
+      accept: 'Accept all', reject: 'Reject non-essential', manage: 'Manage preferences', save: 'Save choices',
+      necessary: 'Necessary', necessaryText: 'Always on. Stores only this cookie choice.',
+      analytics: 'Analytics', analyticsText: 'Google Analytics, anonymous visit statistics.',
+      privacyHref: '/privacy/'
+    },
+    it: {
+      title: 'Cookie e statistiche',
+      text: 'Con il tuo sì, misuro statistiche anonime sulle visite con Google Analytics. Senza un sì non viene misurato nulla.',
+      privacy: 'Informativa privacy (in inglese)',
+      accept: 'Accetta tutti', reject: 'Rifiuta non essenziali', manage: 'Gestisci preferenze', save: 'Salva scelte',
+      necessary: 'Necessari', necessaryText: 'Sempre attivi. Salvano solo questa scelta sui cookie.',
+      analytics: 'Statistiche', analyticsText: 'Google Analytics, statistiche anonime sulle visite.',
+      privacyHref: '/privacy/'
+    }
+  };
+
+  var CSS =
+    '.jcc{position:fixed;z-index:2147483000;right:16px;bottom:16px;width:min(440px,calc(100vw - 32px));max-height:calc(100vh - 32px);overflow:auto;box-sizing:border-box;padding:22px 22px 20px;' +
+    '--jcc-bg:var(--bg,#fff);--jcc-ink:var(--text,var(--ink,#000));background:var(--jcc-bg);color:var(--jcc-ink);border:1px solid var(--border,var(--line,currentColor));border-radius:var(--panel-radius,0);font-family:var(--font,var(--font-ui,inherit));font-size:14px;line-height:1.5;letter-spacing:normal;text-align:left;box-shadow:0 12px 40px rgba(0,0,0,.18)}' +
+    '.jcc *{box-sizing:border-box}' +
+    '.jcc:focus{outline:none}' +
+    '.jcc h2{margin:0 0 8px;font:inherit;font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:inherit}' +
+    '.jcc p{margin:0;color:inherit}' +
+    '.jcc a{color:inherit;text-decoration:underline;text-underline-offset:2px}' +
+    '.jcc-prefs{margin:16px 0 0;padding:0;border:0;display:grid;gap:12px}' +
+    '.jcc-prefs[hidden]{display:none}' +
+    '.jcc-row{display:grid;grid-template-columns:1fr auto;gap:2px 16px;align-items:center;padding-top:12px;border-top:1px solid var(--hairline,var(--line,rgba(127,127,127,.3)))}' +
+    '.jcc-row label{font-weight:600;cursor:pointer}' +
+    '.jcc-row small{grid-column:1;font-size:13px;opacity:.75}' +
+    '.jcc-row input{grid-column:2;grid-row:1/span 2;appearance:none;-webkit-appearance:none;margin:0;width:42px;height:24px;border-radius:999px;border:1px solid currentColor;background:transparent;position:relative;cursor:pointer;flex:none}' +
+    '.jcc-row input::after{content:"";position:absolute;top:3px;left:3px;width:16px;height:16px;border-radius:50%;background:currentColor;opacity:.45;transition:transform .2s ease,opacity .2s ease}' +
+    '.jcc-row input:checked{background:var(--jcc-ink)}' +
+    '.jcc-row input:checked::after{transform:translateX(18px);background:var(--jcc-bg);opacity:1}' +
+    '.jcc-row input:disabled{cursor:not-allowed;opacity:.55}' +
+    '.jcc-btns{display:grid;grid-template-columns:1fr;gap:8px;margin-top:18px}' +
+    '.jcc-btns button{appearance:none;-webkit-appearance:none;margin:0;width:100%;min-height:44px;padding:10px 18px;border:1px solid currentColor;border-radius:var(--radius-pill,999px);background:transparent;color:inherit;font:inherit;font-size:14px;font-weight:400;letter-spacing:.01em;cursor:pointer;transition:background-color .2s ease,color .2s ease}' +
+    '.jcc-btns button:hover{background:var(--jcc-ink);color:var(--jcc-bg)}' +
+    '.jcc a:focus-visible,.jcc button:focus-visible,.jcc input:focus-visible{outline:2px solid currentColor;outline-offset:3px}' +
+    '@media (min-width:600px){.jcc-btns{grid-template-columns:1fr 1fr}.jcc-btns button:last-child{grid-column:1/-1}}' +
+    '@media (prefers-reduced-motion:reduce){.jcc-row input::after,.jcc-btns button{transition:none}}' +
+    '@media print{.jcc{display:none}}';
+
+  var box = null, lastFocus = null, reopened = false;
+
+  function el(tag, attrs, text) {
+    var n = document.createElement(tag);
+    for (var k in attrs) n.setAttribute(k, attrs[k]);
+    if (text) n.textContent = text;
+    return n;
+  }
+
+  function build(t) {
+    if (!document.getElementById('jcc-style')) {
+      var st = el('style', { id: 'jcc-style' });
+      st.textContent = CSS;
+      document.head.appendChild(st);
+    }
+    var b = el('div', { 'class': 'jcc', id: 'jcc', role: 'dialog', 'aria-modal': 'false', 'aria-labelledby': 'jcc-title', 'aria-describedby': 'jcc-text', tabindex: '-1' });
+    b.appendChild(el('h2', { id: 'jcc-title' }, t.title));
+    var p = el('p', { id: 'jcc-text' }, t.text + ' ');
+    p.appendChild(el('a', { href: t.privacyHref }, t.privacy));
+    b.appendChild(p);
+
+    var prefs = el('div', { 'class': 'jcc-prefs', id: 'jcc-prefs', role: 'group', 'aria-label': t.manage });
+    prefs.hidden = true;
+    function row(id, label, text, on, disabled) {
+      var r = el('div', { 'class': 'jcc-row' });
+      r.appendChild(el('label', { 'for': id }, label));
+      var i = el('input', { type: 'checkbox', role: 'switch', id: id, 'aria-describedby': id + '-d' });
+      i.checked = on; i.disabled = disabled;
+      i.setAttribute('aria-checked', String(on));
+      i.addEventListener('change', function () { i.setAttribute('aria-checked', String(i.checked)); });
+      r.appendChild(i);
+      r.appendChild(el('small', { id: id + '-d' }, text));
+      return r;
+    }
+    prefs.appendChild(row('jcc-necessary', t.necessary, t.necessaryText, true, true));
+    prefs.appendChild(row('jcc-analytics', t.analytics, t.analyticsText, !!(current && current.analytics), false));
+    b.appendChild(prefs);
+
+    var btns = el('div', { 'class': 'jcc-btns' });
+    var accept = el('button', { type: 'button', 'data-jcc': 'accept' }, t.accept);
+    var reject = el('button', { type: 'button', 'data-jcc': 'reject' }, t.reject);
+    var manage = el('button', { type: 'button', 'data-jcc': 'manage', 'aria-controls': 'jcc-prefs', 'aria-expanded': 'false' }, t.manage);
+    btns.appendChild(accept); btns.appendChild(reject); btns.appendChild(manage);
+    b.appendChild(btns);
+
+    accept.addEventListener('click', function () { choose(true); });
+    reject.addEventListener('click', function () { choose(false); });
+    manage.addEventListener('click', function () {
+      if (prefs.hidden) showPrefs(true);
+      else choose(document.getElementById('jcc-analytics').checked);
+    });
+    b.addEventListener('keydown', function (e) {
+      if (e.key !== 'Escape' || prefs.hidden) return;
+      e.stopPropagation();
+      if (reopened) close();          // the stored choice stays as it was
+      else { showPrefs(false); manage.focus(); }
+    });
+    b._t = t;
+    return b;
+  }
+
+  function showPrefs(on) {
+    var prefs = document.getElementById('jcc-prefs');
+    var manage = box.querySelector('[data-jcc="manage"]');
+    prefs.hidden = !on;
+    manage.textContent = on ? box._t.save : box._t.manage;
+    manage.setAttribute('aria-expanded', String(on));
+    if (on) {
+      var a = document.getElementById('jcc-analytics');
+      a.checked = !!(current && current.analytics);
+      a.setAttribute('aria-checked', String(a.checked));
+      a.focus({ preventScroll: true });
+    }
+  }
+
+  function open(withPrefs) {
+    var lang = (document.documentElement.lang || 'en').slice(0, 2).toLowerCase();
+    if (!box) {
+      box = build(T[lang] || T.en);
+      document.body.appendChild(box);
+    }
+    lastFocus = document.activeElement;
+    reopened = !!withPrefs;
+    showPrefs(!!withPrefs);
+    if (!withPrefs) box.focus({ preventScroll: true });
+  }
+
+  function close() {
+    if (!box) return;
+    box.remove();
+    box = null;
+    if (reopened && lastFocus && lastFocus.focus) lastFocus.focus({ preventScroll: true });
+  }
+
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('[data-consent-reset]');
+    if (!a) return;
+    e.preventDefault();
+    if (box) close();
+    open(true);
+  });
+
+  function boot() { if (!current) open(false); }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
+  else boot();
+
+  window.jcConsent = {
+    get: function () { return current; },
+    open: function () { if (box) close(); open(true); },
+    accept: function () { choose(true); },
+    reject: function () { choose(false); }
+  };
+})();
+</script> <script type="module" src="/_astro/Consent.astro_astro_type_script_index_0_lang.BSVbvmzK.js"></script><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="icon" type="image/x-icon" href="/favicon.ico"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><link rel="alternate" type="application/rss+xml" title="Jacopo Castellano Blog" href="/rss.xml"><meta name="color-scheme" content="light dark"><meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)"><!-- Primary Meta Tags --><title>St Patrick&#39;s Day Animated Icons &amp; Stickers: 10 Lottie animations | Jacopo Castellano</title><meta name="title" content="St Patrick's Day Animated Icons &#38; Stickers: 10 Lottie animations | Jacopo Castellano"><meta name="description" content="10 St Patrick's Day animated icons and stickers as Lottie JSON and dotLottie files: shamrock, four-leaf clover, pot of gold, rainbow, lucky horseshoe, green top hat, harp, Celtic knot, balloons and a parade drum, 400x400, transparent background, seamless loops."><meta name="author" content="Jacopo Castellano"><!-- Canonical --><link rel="canonical" href="https://jacopocastellano.com/store/st-patricks-day/"><!-- Open Graph / Facebook --><meta property="og:type" content="website"><meta property="og:url" content="https://jacopocastellano.com/store/st-patricks-day/"><meta property="og:title" content="St Patrick's Day Animated Icons &#38; Stickers: 10 Lottie animations | Jacopo Castellano"><meta property="og:description" content="10 St Patrick's Day animated icons and stickers as Lottie JSON and dotLottie files: shamrock, four-leaf clover, pot of gold, rainbow, lucky horseshoe, green top hat, harp, Celtic knot, balloons and a parade drum, 400x400, transparent background, seamless loops."><meta property="og:image" content="https://jacopocastellano.com/images/store/st_patricks_day_lottie.jpg"><meta property="og:image:alt" content="10 St Patrick's Day animated icons and stickers as Lottie JSON and dotLottie files: shamrock, four-leaf clover, pot of gold, rainbow, lucky horseshoe, green top hat, harp, Celtic knot, balloons and a parade drum, 400x400, transparent background, seamless loops."><meta property="og:site_name" content="Jacopo Castellano"><meta property="og:locale" content="en_US"><!-- Twitter --><meta name="twitter:card" content="summary_large_image"><meta name="twitter:url" content="https://jacopocastellano.com/store/st-patricks-day/"><meta name="twitter:title" content="St Patrick's Day Animated Icons &#38; Stickers: 10 Lottie animations | Jacopo Castellano"><meta name="twitter:description" content="10 St Patrick's Day animated icons and stickers as Lottie JSON and dotLottie files: shamrock, four-leaf clover, pot of gold, rainbow, lucky horseshoe, green top hat, harp, Celtic knot, balloons and a parade drum, 400x400, transparent background, seamless loops."><meta name="twitter:image" content="https://jacopocastellano.com/images/store/st_patricks_day_lottie.jpg"><meta name="twitter:creator" content="@vjcastellano"><!-- JSON-LD Structured Data --><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Jacopo Castellano","url":"https://jacopocastellano.com/","author":{"@type":"Person","name":"Jacopo Castellano"}}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Jacopo Castellano","url":"https://jacopocastellano.com/","jobTitle":["Senior Software Engineer","Video Designer"],"sameAs":["https://www.linkedin.com/in/jacopocastellano/","https://github.com/JCPetrelli","https://medium.com/@jacopocastellano","https://vimeo.com/jacopocastellano","https://www.youtube.com/channel/UCiVwuK0LOAPZWaXvhNjIB0g","https://www.instagram.com/jcastellanodesign/","https://twitter.com/vjcastellano"]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://jacopocastellano.com/"},{"@type":"ListItem","position":2,"name":"Store","item":"https://jacopocastellano.com/store/"},{"@type":"ListItem","position":3,"name":"St Patrick's Day Animated Icons & Stickers"}]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"St Patrick's Day Animated Icons & Stickers: 10 Lottie animations","description":"10 St Patrick's Day animated icons and stickers as Lottie JSON and dotLottie files: shamrock, four-leaf clover, pot of gold, rainbow, lucky horseshoe, green top hat, harp, Celtic knot, balloons and a parade drum, 400x400, transparent background, seamless loops.","image":"https://jacopocastellano.com/images/store/st_patricks_day_lottie.jpg","brand":{"@type":"Person","name":"Jacopo Castellano"},"offers":{"@type":"Offer","price":"7","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://jacopocastellano.gumroad.com/l/st-patricks-day-animated-icons"}}</script><script src="https://gumroad.com/js/gumroad.js" defer></script><link rel="stylesheet" href="/_astro/index.Dhv902py.css">
+<link rel="stylesheet" href="/_astro/_slug_.DF7GckA4.css">
+<style>.sc{display:flex;flex-direction:column;gap:10px;min-width:0}.sc-media{position:relative;aspect-ratio:16 / 9;background:var(--mat);overflow:hidden}.sc-media img,.sc-media video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .35s,transform .8s var(--ease)}.sc-media video{opacity:0}.sc-media video.ready{opacity:1}.sc:hover .sc-media img{transform:scale(1.02)}.sc-row{display:flex;justify-content:space-between;align-items:baseline;gap:12px}.sc h3{font-size:16px;font-weight:400;line-height:1.3}.sc-price{white-space:nowrap}.sc[hidden]{display:none}
+</style></head> <body> <a class="skip" href="#main">Skip to content</a> <header class="topbar past-hero"> <a href="/" class="name">Jacopo Castellano</a> <a href="/" class="mark" aria-label="Jacopo Castellano, home">..:::: JC ::::..</a> <nav class="topnav" aria-label="Main"> <a href="/portfolio/">Work</a><a href="/blog/">Writing</a><a href="/ai-digest/">AI Digest</a><a href="/services/">Services</a><a href="/store/" aria-current="page">Store</a><a href="/about/">About</a><a href="/contact/">Contact</a> </nav> <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menu</button> </header> <div class="menu" id="menu" hidden> <nav aria-label="Main"> <a href="/portfolio/">Work</a><a href="/blog/">Writing</a><a href="/ai-digest/">AI Digest</a><a href="/services/">Services</a><a href="/store/" aria-current="page">Store</a><a href="/about/">About</a><a href="/contact/">Contact</a> </nav> <div class="menu-social"><a href="https://www.linkedin.com/in/jacopocastellano/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://github.com/JCPetrelli" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://medium.com/@jacopocastellano" target="_blank" rel="noopener noreferrer">Medium</a><a href="https://www.youtube.com/channel/UCiVwuK0LOAPZWaXvhNjIB0g" target="_blank" rel="noopener noreferrer">YouTube</a><a href="https://vimeo.com/jacopocastellano" target="_blank" rel="noopener noreferrer">Vimeo</a><a href="https://www.instagram.com/jcastellanodesign/" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://x.com/vjcastellano" target="_blank" rel="noopener noreferrer">X</a><a href="https://www.pinterest.de/jcastellanodesign/boards/" target="_blank" rel="noopener noreferrer">Pinterest</a></div> </div> <main id="main">    <section class="pg-hero pp-hero" data-view-item="st-patricks-day" data-item-name="St Patrick's Day Animated Icons &#38; Stickers" data-item-category="Seasonal &#38; celebrations"> <div class="wrap pp-hero-grid"> <div class="pp-hero-text"> <a href="/store/" class="back">&larr; Store</a> <span class="label oi-kicker">Lottie animation pack · Seasonal &amp; celebrations</span> <h1 class="oi-title">St Patrick&#39;s Day Animated Icons &amp; Stickers</h1> <p class="pp-tagline">Shamrocks, a pot of gold, a rainbow, a harp and a Celtic knot for St Patrick&#39;s Day.</p> <p class="pp-intro">10 looping St Patrick's Day animations for websites, apps, newsletters, event pages, shop banners and videos. Ready for 17 March 2027. Flat vector style in shamrock green and gold with soft overshoot and squash and stretch, in the same style as the Halloween, Carnival and Easter packs. The greens carry a darker shade, so the files read on white pages as well as on dark ones.</p> <div class="pp-buy" id="pp-buy"> <span class="oi-price">€7</span> <a href="https://jacopocastellano.gumroad.com/l/st-patricks-day-animated-icons" class="pill pp-cta" data-track="cta" data-track-label="Buy now" data-track-location="product_hero">Buy now &rarr;</a> <a href="#gallery" class="pill pp-ghost">See them move</a> </div> <span class="label pp-small">One payment · instant download · personal and commercial use</span> </div> <div class="pp-stage"> <video src="/store-media/st-patricks-day/hero.mp4" poster="/images/store/st_patricks_day_lottie.jpg" muted loop playsinline autoplay preload="metadata"></video> <button type="button" class="pp-open pp-open-stage" data-open="hero" data-kind="video" data-large="/store-media/st-patricks-day/hero.mp4" data-title="St Patrick's Day Animated Icons &#38; Stickers" aria-label="Play the showcase full size"> <span class="pp-open-hint">Full size</span> </button> </div> </div> </section> <section class="oi-facts-band"> <ul class="wrap oi-facts"> <li><strong>10</strong><span class="label">animations</span></li><li><strong>3</strong><span class="label">files each: JSON, dotLottie, PNG</span></li><li><strong>60</strong><span class="label">fps, 400 × 400, transparent</span></li><li><strong>0.4</strong><span class="label">MB download in all</span></li> </ul> </section> <section class="pp-gallery-sec" id="gallery"> <div class="wrap"> <div class="section-head"><h2>All 10, in motion</h2><span class="label">Open any tile full size</span></div> <div class="pp-toolbar"> <nav class="pp-filters" aria-label="Filter"> <button type="button" class="pill is-on" data-filter="all">All <span class="st-count">10</span></button> <button type="button" class="pill" data-filter="Luck">Luck <span class="st-count">3</span></button><button type="button" class="pill" data-filter="Gold">Gold <span class="st-count">2</span></button><button type="button" class="pill" data-filter="Tradition">Tradition <span class="st-count">3</span></button><button type="button" class="pill" data-filter="Parade and party">Parade and party <span class="st-count">2</span></button> </nav>  </div> <ul class="pp-grid" data-variant="default"> <li class="pp-tile" data-group="Luck" style="--tile-bg:#141933" data-media="{&#34;default&#34;:{&#34;src&#34;:&#34;/store-media/st-patricks-day/stpatricks-shamrock.mp4&#34;,&#34;bg&#34;:&#34;#141933&#34;}}"> <div class="pp-tile-anim"><video muted loop playsinline preload="none" data-src="/store-media/st-patricks-day/stpatricks-shamrock.mp4"></video></div> <button type="button" class="pp-open" data-open="gallery" data-kind="tile" data-title="Shamrock" data-caption="A three-leaf green shamrock crouches, hops with squash and stretch and lands; its leaves pop one after another and gold sparkles twinkle round it. Seamless loop." aria-label="Open Shamrock full size"></button> <div class="pp-tile-meta"> <h3>Shamrock</h3> <span class="label">Loop · 2 s</span> </div> <p class="pp-tile-desc">A three-leaf green shamrock crouches, hops with squash and stretch and lands; its leaves pop one after another and gold sparkles twinkle round it. Seamless loop.</p> </li><li class="pp-tile" data-group="Luck" style="--tile-bg:#141933" data-media="{&#34;default&#34;:{&#34;src&#34;:&#34;/store-media/st-patricks-day/stpatricks-four-leaf-clover.mp4&#34;,&#34;bg&#34;:&#34;#141933&#34;}}"> <div class="pp-tile-anim"><video muted loop playsinline preload="none" data-src="/store-media/st-patricks-day/stpatricks-four-leaf-clover.mp4"></video></div> <button type="button" class="pp-open" data-open="gallery" data-kind="tile" data-title="Four-Leaf Clover" data-caption="A lucky four-leaf clover with a gold centre twirls round twice in the air, lands with a burst of gold rays and sparkles, and its four leaves pop and flutter. Seamless loop." aria-label="Open Four-Leaf Clover full size"></button> <div class="pp-tile-meta"> <h3>Four-Leaf Clover</h3> <span class="label">Loop · 2 s</span> </div> <p class="pp-tile-desc">A lucky four-leaf clover with a gold centre twirls round twice in the air, lands with a burst of gold rays and sparkles, and its four leaves pop and flutter. Seamless loop.</p> </li><li class="pp-tile" data-group="Gold" style="--tile-bg:#141933" data-media="{&#34;default&#34;:{&#34;src&#34;:&#34;/store-media/st-patricks-day/stpatricks-pot-of-gold.mp4&#34;,&#34;bg&#34;:&#34;#141933&#34;}}"> <div class="pp-tile-anim"><video muted loop playsinline preload="none" data-src="/store-media/st-patricks-day/stpatricks-pot-of-gold.mp4"></video></div> <button type="button" class="pp-open" data-open="gallery" data-kind="tile" data-title="Pot of Gold" data-caption="An iron pot heaped with gold coins and a shamrock on its belly: coins flip up out of the pot one after another and drop back in, the pot bounces and glints sparkle on the gold. Seamless loop." aria-label="Open Pot of Gold full size"></button> <div class="pp-tile-meta"> <h3>Pot of Gold</h3> <span class="label">Loop · 2 s</span> </div> <p class="pp-tile-desc">An iron pot heaped with gold coins and a shamrock on its belly: coins flip up out of the pot one after another and drop back in, the pot bounces and glints sparkle on the gold. Seamless loop.</p> </li><li class="pp-tile" data-group="Gold" style="--tile-bg:#141933" data-media="{&#34;default&#34;:{&#34;src&#34;:&#34;/store-media/st-patricks-day/stpatricks-rainbow.mp4&#34;,&#34;bg&#34;:&#34;#141933&#34;}}"> <div class="pp-tile-anim"><video muted loop playsinline preload="none" data-src="/store-media/st-patricks-day/stpatricks-rainbow.mp4"></video></div> <button type="button" class="pp-open" data-open="gallery" data-kind="tile" data-title="Rainbow to a Pot of Gold" data-caption="A five-colour rainbow arches from a cloud to a little pot of gold; it wipes away band by band, draws back on with a stagger and the coins in the pot jump when it lands. Seamless loop." aria-label="Open Rainbow to a Pot of Gold full size"></button> <div class="pp-tile-meta"> <h3>Rainbow to a Pot of Gold</h3> <span class="label">Loop · 2.5 s</span> </div> <p class="pp-tile-desc">A five-colour rainbow arches from a cloud to a little pot of gold; it wipes away band by band, draws back on with a stagger and the coins in the pot jump when it lands. Seamless loop.</p> </li><li class="pp-tile" data-group="Luck" style="--tile-bg:#141933" data-media="{&#34;default&#34;:{&#34;src&#34;:&#34;/store-media/st-patricks-day/stpatricks-lucky-horseshoe.mp4&#34;,&#34;bg&#34;:&#34;#141933&#34;}}"> <div class="pp-tile-anim"><video muted loop playsinline preload="none" data-src="/store-media/st-patricks-day/stpatricks-lucky-horseshoe.mp4"></video></div> <button type="button" class="pp-open" data-open="gallery" data-kind="tile" data-title="Lucky Horseshoe" data-caption="A gold horseshoe with nail holes, open end up, catches little shamrocks falling into it one by one; it dips, squashes and rocks at each catch with a burst of gold rays, then a lucky shine runs round it. Seamless loop." aria-label="Open Lucky Horseshoe full size"></button> <div class="pp-tile-meta"> <h3>Lucky Horseshoe</h3> <span class="label">Loop · 2 s</span> </div> <p class="pp-tile-desc">A gold horseshoe with nail holes, open end up, catches little shamrocks falling into it one by one; it dips, squashes and rocks at each catch with a burst of gold rays, then a lucky shine runs round it. Seamless loop.</p> </li><li class="pp-tile" data-group="Tradition" style="--tile-bg:#141933" data-media="{&#34;default&#34;:{&#34;src&#34;:&#34;/store-media/st-patricks-day/stpatricks-green-top-hat.mp4&#34;,&#34;bg&#34;:&#34;#141933&#34;}}"> <div class="pp-tile-anim"><video muted loop playsinline preload="none" data-src="/store-media/st-patricks-day/stpatricks-green-top-hat.mp4"></video></div> <button type="button" class="pp-open" data-open="gallery" data-kind="tile" data-title="Green Top Hat" data-caption="A green top hat with a gold buckle and a shamrock tucked in its band crouches, jumps, flips once in the air and lands with a puff of dust and gold impact ticks while the shamrock wobbles. Seamless loop." aria-label="Open Green Top Hat full size"></button> <div class="pp-tile-meta"> <h3>Green Top Hat</h3> <span class="label">Loop · 2 s</span> </div> <p class="pp-tile-desc">A green top hat with a gold buckle and a shamrock tucked in its band crouches, jumps, flips once in the air and lands with a puff of dust and gold impact ticks while the shamrock wobbles. Seamless loop.</p> </li><li class="pp-tile" data-group="Tradition" style="--tile-bg:#141933" data-media="{&#34;default&#34;:{&#34;src&#34;:&#34;/store-media/st-patricks-day/stpatricks-harp.mp4&#34;,&#34;bg&#34;:&#34;#141933&#34;}}"> <div class="pp-tile-anim"><video muted loop playsinline preload="none" data-src="/store-media/st-patricks-day/stpatricks-harp.mp4"></video></div> <button type="button" class="pp-open" data-open="gallery" data-kind="tile" data-title="Harp" data-caption="A gold harp with a shamrock on its pillar sways gently while its strings are plucked in two glissandos, each string vibrating, and music notes float away. Seamless loop." aria-label="Open Harp full size"></button> <div class="pp-tile-meta"> <h3>Harp</h3> <span class="label">Loop · 2 s</span> </div> <p class="pp-tile-desc">A gold harp with a shamrock on its pillar sways gently while its strings are plucked in two glissandos, each string vibrating, and music notes float away. Seamless loop.</p> </li><li class="pp-tile" data-group="Tradition" style="--tile-bg:#141933" data-media="{&#34;default&#34;:{&#34;src&#34;:&#34;/store-media/st-patricks-day/stpatricks-celtic-knot.mp4&#34;,&#34;bg&#34;:&#34;#141933&#34;}}"> <div class="pp-tile-anim"><video muted loop playsinline preload="none" data-src="/store-media/st-patricks-day/stpatricks-celtic-knot.mp4"></video></div> <button type="button" class="pp-open" data-open="gallery" data-kind="tile" data-title="Celtic Knot" data-caption="A green trinity knot inside a slowly turning gold ring draws itself on as one endless line, with real over and under crossings and a gold sparkle as the pen, then pulses and redraws. Seamless loop." aria-label="Open Celtic Knot full size"></button> <div class="pp-tile-meta"> <h3>Celtic Knot</h3> <span class="label">Loop · 2.5 s</span> </div> <p class="pp-tile-desc">A green trinity knot inside a slowly turning gold ring draws itself on as one endless line, with real over and under crossings and a gold sparkle as the pen, then pulses and redraws. Seamless loop.</p> </li><li class="pp-tile" data-group="Parade and party" style="--tile-bg:#141933" data-media="{&#34;default&#34;:{&#34;src&#34;:&#34;/store-media/st-patricks-day/stpatricks-balloons.mp4&#34;,&#34;bg&#34;:&#34;#141933&#34;}}"> <div class="pp-tile-anim"><video muted loop playsinline preload="none" data-src="/store-media/st-patricks-day/stpatricks-balloons.mp4"></video></div> <button type="button" class="pp-open" data-open="gallery" data-kind="tile" data-title="Balloons" data-caption="Three balloons in green, gold and orange, two with shamrock prints, float and bob on their strings, tied with a green bow. Seamless loop." aria-label="Open Balloons full size"></button> <div class="pp-tile-meta"> <h3>Balloons</h3> <span class="label">Loop · 2 s</span> </div> <p class="pp-tile-desc">Three balloons in green, gold and orange, two with shamrock prints, float and bob on their strings, tied with a green bow. Seamless loop.</p> </li><li class="pp-tile" data-group="Parade and party" style="--tile-bg:#141933" data-media="{&#34;default&#34;:{&#34;src&#34;:&#34;/store-media/st-patricks-day/stpatricks-parade-drum.mp4&#34;,&#34;bg&#34;:&#34;#141933&#34;}}"> <div class="pp-tile-anim"><video muted loop playsinline preload="none" data-src="/store-media/st-patricks-day/stpatricks-parade-drum.mp4"></video></div> <button type="button" class="pp-open" data-open="gallery" data-kind="tile" data-title="Parade Drum" data-caption="A green parade drum with gold hoops and cords is struck by two sticks in turn; at every beat the drum squashes and little shamrocks burst out of the head. Seamless loop." aria-label="Open Parade Drum full size"></button> <div class="pp-tile-meta"> <h3>Parade Drum</h3> <span class="label">Loop · 2 s</span> </div> <p class="pp-tile-desc">A green parade drum with gold hoops and cords is struck by two sticks in turn; at every beat the drum squashes and little shamrocks burst out of the head. Seamless loop.</p> </li> </ul> <p class="pp-note">Previews are videos of the animations. You get the Lottie files.</p> </div> </section><section class="on-dark"> <div class="wrap oi-two"> <div> <span class="label">Every animation comes as</span> <ul class="oi-list"><li><code>.json</code>: Lottie (lottie-web, iOS/Android Lottie libraries, site builders and design tools that import Lottie)</li><li><code>.lottie</code>: dotLottie, smaller, for dotLottie players</li><li><code>.png</code>: poster frame</li></ul> </div> <div> <span class="label">Specs</span> <ul class="oi-list"><li>400x400, 60 fps, transparent background, seamless loops (2 s; the rainbow and the Celtic knot 2.5 s), 22-102 kB each.</li><li>Vector shapes only: no images, fonts, text or expressions, so colours are easy to change in any Lottie editor.</li></ul> </div> </div> </section> <section> <div class="wrap oi-two"> <div><span class="label">Licence</span><p class="oi-text">Personal and commercial use (websites, apps, games, videos, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.</p></div> <div></div> </div> </section><section style="padding-top:0"><div class="wrap"><div class="section-head"><h2>Questions</h2></div><div class="pp-faq"><details><summary>How do I play the files on a website?</summary><p>Load lottie-web or a dotLottie player and point it at the .json or .lottie file.</p></details><details><summary>Can I change the colours?</summary><p>Yes. The files are vector shapes only, so any Lottie editor can recolour them.</p></details><details><summary>Can I use them in client work?</summary><p>Yes, in your own and your clients' projects. You may not resell or share the files themselves.</p></details></div></div></section> <section class="oi-end"> <div class="wrap"> <h2>10 Lottie animations, €7.</h2> <div class="oi-end-actions"> <a href="https://jacopocastellano.gumroad.com/l/st-patricks-day-animated-icons" class="pill pp-cta" data-track="cta" data-track-label="Buy now" data-track-location="product_end">Buy now &rarr;</a> <a href="#gallery" class="pill">See them again</a> </div> </div> </section> <section class="pp-related"> <div class="wrap"> <div class="section-head"><h2>Goes well with</h2><a href="/store/">All products &rarr;</a></div> <div class="pp-rel-grid"><a class="sc" href="/store/christmas-loaders/" data-shelf="seasonal" data-search="christmas loaders festive loading animations for websites and apps in the christmas season. seasonal &#38; celebrations lottie animation pack christmas lottie loader animation xmas holiday preloader winter snowman santa hat gift christmas tree reindeer snowflake lottie animation animated icons web animation ui animation json animation seasonal bouncing christmas bauble wobbling snowman floppy santa hat gift box pop candy cane stripes waving gingerbread man christmas tree lights pulsing christmas star reindeer with glowing nose snow globe shake swinging christmas stocking ringing christmas bell advent candles christmas wreath spinner sleigh glide clapping mittens hot cocoa steam spinning snowflake holly berry bounce string lights chase" data-price="9"> <div class="sc-media"> <img src="/images/store/christmas_loaders_lottie.jpg" alt="" loading="lazy" decoding="async"> <video muted loop playsinline preload="none" data-src="/store-media/christmas-loaders/card.mp4"></video> </div> <div class="sc-row"><h3>Christmas Loaders</h3><span class="sc-price">€9</span></div> <span class="label">Lottie animation pack</span> </a><a class="sc" href="/store/christmas-animated-icons/" data-shelf="seasonal" data-search="christmas animated icons &#38; stickers christmas characters and decorations to animate holiday sites, apps and posts. seasonal &#38; celebrations lottie animation pack christmas lottie animated icons stickers xmas holiday santa elf penguin polar bear nutcracker fireplace advent calendar merry christmas snowfall lottie animation web animation email animation json animation seasonal santa ho ho ho santa waving elf star jump penguin with scarf polar bear sneeze robin on a branch christmas angel nutcracker toy train rocking horse teddy bear hug chimney smoke fireplace snowy house advent calendar door letter to santa north pole sign sack of gifts christmas pudding cookies and milk mulled wine christmas cracker mistletoe poinsettia christmas lantern ice skate snowfall overlay merry christmas lettering december 25 calendar shooting star over the village" data-price="14"> <div class="sc-media"> <img src="/images/store/christmas_icons_lottie.jpg" alt="" loading="lazy" decoding="async"> <video muted loop playsinline preload="none" data-src="/store-media/christmas-animated-icons/card.mp4"></video> </div> <div class="sc-row"><h3>Christmas Animated Icons &amp; Stickers</h3><span class="sc-price">€14</span></div> <span class="label">Lottie animation pack</span> </a><a class="sc" href="/store/new-year/" data-shelf="seasonal" data-search="new year animated icons &#38; stickers fireworks, champagne and countdowns for new year's eve, reusable every year. seasonal &#38; celebrations lottie animation pack new year new years eve lottie animated icons stickers fireworks champagne countdown midnight happy new year cheers party confetti disco ball celebration lottie animation web animation email animation json animation seasonal chrysanthemum firework firework rocket champagne pop glasses clinking clock striking midnight countdown 10 to 1 disco ball party popper balloons party blower party hat sparkler calendar december 31 to january 1 happy new year lettering cheers lettering resolution checklist goal target masquerade mask confetti overlay new year ball drop" data-price="9"> <div class="sc-media"> <img src="/images/store/new_year_lottie.jpg" alt="" loading="lazy" decoding="async"> <video muted loop playsinline preload="none" data-src="/store-media/new-year/card.mp4"></video> </div> <div class="sc-row"><h3>New Year Animated Icons &amp; Stickers</h3><span class="sc-price">€9</span></div> <span class="label">Lottie animation pack</span> </a><a class="sc" href="/store/winter-icons/" data-shelf="seasonal" data-search="winter animated icons &#38; stickers snowy winter scenes with no holiday symbols, good all season long. seasonal &#38; celebrations lottie animation pack winter snow lottie animated icons stickers skiing snowboard sled snowball igloo icicles thermometer cold weather frost northern lights mountains arctic fox snowy owl lottie animation json animation skier downhill snowboarder backflip sled ride snowball splat igloo mountain peak pine forest in the wind icicles dripping thermometer below zero frosted window scarf in the wind bobble hat bounce winter boots stomping hot soup snowplough truck ski lift gondola cabin under the aurora arctic fox asleep snowy owl shivering face" data-price="9"> <div class="sc-media"> <img src="/images/store/winter_lottie.jpg" alt="" loading="lazy" decoding="async"> <video muted loop playsinline preload="none" data-src="/store-media/winter-icons/card.mp4"></video> </div> <div class="sc-row"><h3>Winter Animated Icons &amp; Stickers</h3><span class="sc-price">€9</span></div> <span class="label">Lottie animation pack</span> </a></div> </div> </section> <div class="pp-sticky" id="pp-sticky" aria-hidden="true"> <div class="wrap pp-sticky-in"> <span class="pp-sticky-title">St Patrick&#39;s Day Animated Icons &amp; Stickers <span class="label">10 Lottie animations</span></span> <span class="pp-sticky-buy"><strong>€7</strong><a href="https://jacopocastellano.gumroad.com/l/st-patricks-day-animated-icons" class="pill pp-cta" tabindex="-1" data-track="cta" data-track-label="Buy now" data-track-location="product_sticky_bar">Buy now &rarr;</a></span> </div> </div> <script type="module" src="/_astro/_slug_.astro_astro_type_script_index_0_lang.CLyxPlKy.js"></script> <dialog class="pv" id="pv" aria-label="Preview"> <div class="pv-frame"> <div class="pv-media" id="pv-media"></div> <div class="pv-meta"> <div> <h3 id="pv-title"></h3> <p id="pv-caption"></p> </div> <span class="label" id="pv-count"></span> </div> </div> <button type="button" class="pv-btn pv-prev" id="pv-prev" aria-label="Previous">←</button> <button type="button" class="pv-btn pv-next" id="pv-next" aria-label="Next">→</button> <button type="button" class="pv-btn pv-close" id="pv-close" aria-label="Close">×</button> </dialog> <script type="module" src="/_astro/PreviewViewer.astro_astro_type_script_index_0_lang.Cozemtl1.js"></script>  </main> <footer> <div class="wrap"> <a href="/contact/" class="big" data-track="cta" data-track-label="Say hello" data-track-location="footer">Say hello</a> <div class="cols"> <div><span>Berlin, Germany</span><span>Senior Software Engineer</span><span>Video Designer</span><span>&copy; 2026 Jacopo Castellano</span><a href="/metronome/" class="foot-metro" aria-label="Da Metronome, a free metronome" title="Da Metronome, a free metronome"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 21h10L13.2 3h-2.4z" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"></path><g class="fm-arm"><path d="M12 17.5V5.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"></path><rect x="10.9" y="8.6" width="2.2" height="2" rx=".4" fill="currentColor"></rect></g></svg></a></div> <div><a href="https://www.linkedin.com/in/jacopocastellano/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://github.com/JCPetrelli" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://medium.com/@jacopocastellano" target="_blank" rel="noopener noreferrer">Medium</a><a href="https://www.youtube.com/channel/UCiVwuK0LOAPZWaXvhNjIB0g" target="_blank" rel="noopener noreferrer">YouTube</a><a href="https://vimeo.com/jacopocastellano" target="_blank" rel="noopener noreferrer">Vimeo</a><a href="https://www.instagram.com/jcastellanodesign/" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://x.com/vjcastellano" target="_blank" rel="noopener noreferrer">X</a><a href="https://www.pinterest.de/jcastellanodesign/boards/" target="_blank" rel="noopener noreferrer">Pinterest</a></div> <div><a href="/portfolio/">Work</a><a href="/blog/">Writing</a><a href="/ai-digest/">AI Digest</a><a href="/services/">Services</a><a href="/store/">Store</a><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/rss.xml">RSS</a><a href="/privacy/">Privacy</a><a href="/privacy/#cookies" data-consent-reset>Cookie preferences</a></div> </div> </div> </footer>  <script>
+    (function () {
+      var bar = document.querySelector('.topbar');
+      var hero = document.querySelector('.hero');
+      if (hero) {
+        // top bar: white over the hero, ink once the hero has scrolled past
+        new IntersectionObserver(function (e) { bar.classList.toggle('past-hero', !e[0].isIntersecting); },
+          { rootMargin: '-66px 0px 0px 0px' }).observe(hero);
+      }
+      var btn = document.querySelector('.menu-btn'), menu = document.getElementById('menu');
+      function setMenu(open) {
+        btn.setAttribute('aria-expanded', String(open));
+        btn.textContent = open ? 'Close' : 'Menu';
+        menu.hidden = !open;
+        bar.classList.toggle('menu-open', open);
+        document.body.style.overflow = open ? 'hidden' : '';
+        if (open) menu.querySelector('a').focus();
+      }
+      btn.addEventListener('click', function () { setMenu(menu.hidden); });
+      document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !menu.hidden) { setMenu(false); btn.focus(); } });
+      matchMedia('(min-width: 1080px)').addEventListener('change', function (m) { if (m.matches) setMenu(false); });
+    })();
+  </script> <script>
+    // Footer metronome: on hover the arm swings and plays a soft tic-tac (sound only after the
+    // visitor has interacted with the page once: browsers block audio before that).
+    (function () {
+      var a = document.querySelector('.foot-metro');
+      if (!a || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      var ctx, timer, first, n = 0;
+      function click(hi) {
+        try {
+          ctx = ctx || new (window.AudioContext || window.webkitAudioContext)();
+          if (ctx.state !== 'running') { ctx.resume(); if (ctx.state !== 'running') return; }
+          var t = ctx.currentTime + 0.005, o = ctx.createOscillator(), g = ctx.createGain();
+          o.type = 'triangle';
+          o.frequency.setValueAtTime(hi ? 1250 : 930, t);
+          o.frequency.exponentialRampToValueAtTime(hi ? 1180 : 880, t + 0.03);
+          g.gain.setValueAtTime(0.0001, t);
+          g.gain.linearRampToValueAtTime(0.12, t + 0.002);
+          g.gain.exponentialRampToValueAtTime(0.0001, t + 0.06);
+          o.connect(g); g.connect(ctx.destination); o.start(t); o.stop(t + 0.08);
+        } catch (e) {}
+      }
+      a.addEventListener('mouseenter', function () {
+        n = 0;
+        a.classList.add('ticking');
+        // The swing reaches its first side after a quarter period (250 ms), then every 500 ms.
+        first = setTimeout(function () { click(true); timer = setInterval(function () { click(++n % 2 === 0); }, 500); }, 250);
+      });
+      a.addEventListener('mouseleave', function () { a.classList.remove('ticking'); clearTimeout(first); clearInterval(timer); });
+    })();
+  </script> </body> </html>
