@@ -1,0 +1,16 @@
+---
+// One looping preview clip of the HMI Motion library on its theme's own background.
+interface Props {
+  item: { id: string; title: string; group: string; themeLabel: string; bg: string; dark: boolean; video: string; poster: string };
+  caption?: 'full' | 'theme' | 'none';
+  wide?: boolean;
+}
+const { item, caption = 'full', wide = false } = Astro.props;
+---
+<figure class:list={['hm-tile', { 'hm-wide': wide, 'hm-day': !item.dark }]} style={`--tile-bg:${item.bg}`}>
+  <video src={item.video} poster={item.poster} muted loop playsinline preload="none" data-hm-video aria-label={`${item.title}, ${item.themeLabel} theme`}></video>
+  {caption === 'full' && (
+    <figcaption><span>{item.title}</span><span class="hm-meta">{item.group} · {item.themeLabel}</span></figcaption>
+  )}
+  {caption === 'theme' && <figcaption><span>{item.themeLabel}</span></figcaption>}
+</figure>

@@ -1,0 +1,97 @@
+/* HMI Motion landing page (/store/hmi-motion/). Uses the site tokens; hm- prefix. */
+.hm-cta { display: flex; gap: 14px 18px; flex-wrap: wrap; align-items: center; }
+.hm-sec { padding-top: var(--section-gap); }
+.hm-dark { margin-top: var(--section-gap); padding-bottom: var(--section-gap); }
+.hm-end { padding: var(--section-gap) 0; }
+.hm-end .hm-lead { margin: 24px 0 48px; }
+.hm-lead { max-width: 34ch; font-size: clamp(22px, 2.6vw, 32px); font-weight: 300; line-height: 1.28; letter-spacing: -0.01em; }
+.hm-text { margin-top: 28px; max-width: 62ch; color: var(--text-soft); line-height: 1.55; }
+.on-dark .hm-text { color: var(--inverse-muted); }
+.hm-h3 { margin: 80px 0 28px; font-size: 22px; font-weight: 400; }
+
+.hm-stage { margin-top: clamp(56px, 7vw, 96px); padding: clamp(40px, 6vw, 80px) 0; }
+.hm-facts { margin-top: 48px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+.hm-facts div { border-top: 1px solid var(--inverse-border); padding-top: 18px; }
+.hm-facts dt { font-size: clamp(36px, 4.4vw, 56px); font-weight: 300; letter-spacing: -0.02em; }
+.hm-facts dd { margin: 6px 0 0; color: var(--inverse-muted); font-size: 15px; }
+
+.hm-tile { margin: 0; }
+.hm-tile video { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; background: var(--tile-bg); border-radius: 4px; }
+.hm-wide video { aspect-ratio: 8 / 3; }
+.hm-tile figcaption { margin-top: 12px; display: flex; flex-direction: column; gap: 4px; font-size: 15px; }
+.hm-meta { font-size: 13px; color: var(--muted); }
+.on-dark .hm-meta, .on-dark .hm-tile figcaption { color: var(--inverse-muted); }
+.hm-day video { box-shadow: inset 0 0 0 1px var(--hairline); }
+
+.hm-grid { margin-top: 48px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 36px 20px; }
+.hm-themes { margin-top: 48px; display: grid; grid-template-columns: repeat(6, 1fr); gap: 16px; }
+.hm-themes-8 { grid-template-columns: repeat(8, 1fr); margin-top: 32px; }
+.hm-wide-2 { margin-top: 64px; }
+
+.hm-sets { margin-top: 64px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px 48px; }
+.hm-sets-2 { grid-template-columns: repeat(2, 1fr); margin-top: 48px; }
+.hm-cell { border-top: 1px solid var(--hairline); padding-top: 22px; }
+.on-dark .hm-cell { border-color: var(--inverse-border); }
+.hm-cell h3 { font-size: 20px; font-weight: 400; display: flex; justify-content: space-between; gap: 12px; }
+.hm-cell p { margin-top: 12px; font-size: 16px; line-height: 1.55; color: var(--text-soft); }
+.on-dark .hm-cell p { color: var(--inverse-muted); }
+
+.hm-two { margin-top: 48px; display: grid; grid-template-columns: 7fr 5fr; gap: 48px; align-items: start; }
+.hm-list { list-style: none; padding: 0; }
+.hm-list li { padding: 14px 0; border-top: 1px solid var(--hairline); font-size: 16px; line-height: 1.5; }
+.hm-list li:last-child { border-bottom: 1px solid var(--hairline); }
+.hm-players { width: 100%; border-collapse: collapse; font-size: 15px; }
+.hm-players th { text-align: left; font-weight: 400; color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: 0.06em; padding-bottom: 10px; }
+.hm-players td { padding: 14px 0; border-top: 1px solid var(--hairline); }
+.hm-players td:last-child { color: var(--text-soft); }
+
+.hm-tiers { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.hm-tiers-2 { grid-template-columns: repeat(2, 1fr); max-width: 66%; }
+.hm-tier { display: flex; flex-direction: column; gap: 18px; padding: 28px; border: 1px solid var(--inverse-border); border-radius: 4px; }
+.hm-tier-hl { border-color: var(--inverse-text); }
+.hm-tier h3 { font-size: 24px; font-weight: 400; }
+.hm-who { min-height: 2.9em; margin-top: 6px; color: var(--inverse-muted); font-size: 15px; }
+.hm-price { font-size: 34px; font-weight: 300; letter-spacing: -0.02em; display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+.hm-tier ul { list-style: none; padding: 0; flex: 1; }
+.hm-tier li { padding: 10px 0; border-top: 1px solid var(--inverse-border); font-size: 15px; line-height: 1.45; color: var(--inverse-muted); }
+.hm-tier-cta { align-self: flex-start; }
+.hm-soon { opacity: 0.5; cursor: default; }
+
+.hm-faq { margin-top: 40px; max-width: 80ch; }
+.hm-faq details { border-top: 1px solid var(--hairline); padding: 20px 0; }
+.hm-faq details:last-child { border-bottom: 1px solid var(--hairline); }
+.hm-faq summary { cursor: pointer; font-size: 18px; list-style: none; }
+.hm-faq summary::-webkit-details-marker { display: none; }
+.hm-faq summary::after { content: '+'; float: right; color: var(--muted); }
+.hm-faq details[open] summary::after { content: '\2212'; }
+.hm-faq p { margin-top: 12px; color: var(--text-soft); line-height: 1.55; }
+
+.hm-full { margin-top: 32px; }
+.hm-full details { border-top: 1px solid var(--hairline); }
+.hm-full details:last-child { border-bottom: 1px solid var(--hairline); }
+.hm-full summary { cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: baseline; padding: 18px 0; font-size: 18px; }
+.hm-full summary::-webkit-details-marker { display: none; }
+.hm-full summary span:first-child::after { content: ' +'; color: var(--muted); }
+.hm-full details[open] summary span:first-child::after { content: ' \2212'; }
+.hm-full-col { padding: 0 0 24px; }
+.hm-full-col h4 { font-size: 13px; font-weight: 400; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); margin: 8px 0 6px; }
+.hm-full-col ul { list-style: none; padding: 0; }
+.hm-full-col li { display: grid; grid-template-columns: 14rem 1fr 4rem; gap: 16px; padding: 9px 0; border-top: 1px solid var(--hairline); font-size: 15px; }
+.hm-full-text { color: var(--text-soft); }
+.hm-full-type { color: var(--muted); font-size: 13px; text-align: right; }
+
+@media (max-width: 900px) {
+  .hm-grid { grid-template-columns: repeat(3, 1fr); }
+  .hm-themes { grid-template-columns: repeat(3, 1fr); }
+  .hm-themes-8 { grid-template-columns: repeat(4, 1fr); }
+  .hm-sets, .hm-tiers { grid-template-columns: 1fr 1fr; }
+  .hm-tiers-2 { max-width: none; }
+  .hm-two { grid-template-columns: 1fr; }
+  .hm-facts { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 620px) {
+  .hm-full-col li { grid-template-columns: 1fr auto; }
+  .hm-full-text { grid-column: 1 / -1; grid-row: 2; font-size: 14px; }
+  .hm-grid, .hm-themes { grid-template-columns: 1fr 1fr; }
+  .hm-sets, .hm-sets-2, .hm-tiers, .hm-tiers-2 { grid-template-columns: 1fr; }
+}

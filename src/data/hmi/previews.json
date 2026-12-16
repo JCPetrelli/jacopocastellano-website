@@ -1,0 +1,362 @@
+{
+  "grid": [
+    {
+      "id": "hmi-fast-charge-lumen",
+      "title": "Fast Charge",
+      "group": "EV and energy",
+      "theme": "lumen",
+      "themeLabel": "Lumen",
+      "bg": "#05070A",
+      "dark": true,
+      "video": "/store-media/hmi-motion/hmi-fast-charge-lumen.mp4",
+      "poster": "/store-media/hmi-motion/hmi-fast-charge-lumen.jpg"
+    },
+    {
+      "id": "hmi-gauge-startup-graphite",
+      "title": "Gauge Startup",
+      "group": "Startup",
+      "theme": "graphite",
+      "themeLabel": "Graphite",
+      "bg": "#0B0D10",
+      "dark": true,
+      "video": "/store-media/hmi-motion/hmi-gauge-startup-graphite.mp4",
+      "poster": "/store-media/hmi-motion/hmi-gauge-startup-graphite.jpg"
+    },
+    {
+      "id": "hmi-voice-listening-lumen",
+      "title": "Voice Listening",
+      "group": "Voice assistant",
+      "theme": "lumen",
+      "themeLabel": "Lumen",
+      "bg": "#05070A",
+      "dark": true,
+      "video": "/store-media/hmi-motion/hmi-voice-listening-lumen.mp4",
+      "poster": "/store-media/hmi-motion/hmi-voice-listening-lumen.jpg"
+    },
+    {
+      "id": "hmi-incoming-call-atelier",
+      "title": "Incoming Call",
+      "group": "Notifications",
+      "theme": "atelier",
+      "themeLabel": "Atelier",
+      "bg": "#0E0C0A",
+      "dark": true,
+      "video": "/store-media/hmi-motion/hmi-incoming-call-atelier.mp4",
+      "poster": "/store-media/hmi-motion/hmi-incoming-call-atelier.jpg"
+    },
+    {
+      "id": "hmi-lock-graphite-day",
+      "title": "Lock",
+      "group": "Phone app",
+      "theme": "graphite-day",
+      "themeLabel": "Graphite Day",
+      "bg": "#F3F4F6",
+      "dark": false,
+      "video": "/store-media/hmi-motion/hmi-lock-graphite-day.mp4",
+      "poster": "/store-media/hmi-motion/hmi-lock-graphite-day.jpg"
+    },
+    {
+      "id": "hmi-key-pairing-atelier-day",
+      "title": "Key Pairing",
+      "group": "Digital key",
+      "theme": "atelier-day",
+      "themeLabel": "Atelier Day",
+      "bg": "#F6F1E8",
+      "dark": false,
+      "video": "/store-media/hmi-motion/hmi-key-pairing-atelier-day.mp4",
+      "poster": "/store-media/hmi-motion/hmi-key-pairing-atelier-day.jpg"
+    },
+    {
+      "id": "hmi-adaptive-cruise-graphite",
+      "title": "Adaptive Cruise",
+      "group": "Drive and ADAS",
+      "theme": "graphite",
+      "themeLabel": "Graphite",
+      "bg": "#0B0D10",
+      "dark": true,
+      "video": "/store-media/hmi-motion/hmi-adaptive-cruise-graphite.mp4",
+      "poster": "/store-media/hmi-motion/hmi-adaptive-cruise-graphite.jpg"
+    },
+    {
+      "id": "hmi-turn-arrow-lumen",
+      "title": "Turn Arrow",
+      "group": "Navigation",
+      "theme": "lumen",
+      "themeLabel": "Lumen",
+      "bg": "#05070A",
+      "dark": true,
+      "video": "/store-media/hmi-motion/hmi-turn-arrow-lumen.mp4",
+      "poster": "/store-media/hmi-motion/hmi-turn-arrow-lumen.jpg"
+    },
+    {
+      "id": "hmi-seat-heat-atelier",
+      "title": "Seat Heat",
+      "group": "Climate",
+      "theme": "atelier",
+      "themeLabel": "Atelier",
+      "bg": "#0E0C0A",
+      "dark": true,
+      "video": "/store-media/hmi-motion/hmi-seat-heat-atelier.mp4",
+      "poster": "/store-media/hmi-motion/hmi-seat-heat-atelier.jpg"
+    },
+    {
+      "id": "hmi-lean-angle-lumen",
+      "title": "Lean Angle",
+      "group": "Motorcycle",
+      "theme": "lumen",
+      "themeLabel": "Lumen",
+      "bg": "#05070A",
+      "dark": true,
+      "video": "/store-media/hmi-motion/hmi-lean-angle-lumen.mp4",
+      "poster": "/store-media/hmi-motion/hmi-lean-angle-lumen.jpg"
+    },
+    {
+      "id": "hmi-trailer-connected-graphite",
+      "title": "Trailer Connected",
+      "group": "Truck",
+      "theme": "graphite",
+      "themeLabel": "Graphite",
+      "bg": "#0B0D10",
+      "dark": true,
+      "video": "/store-media/hmi-motion/hmi-trailer-connected-graphite.mp4",
+      "poster": "/store-media/hmi-motion/hmi-trailer-connected-graphite.jpg"
+    },
+    {
+      "id": "hmi-delivery-done-graphite-day",
+      "title": "Delivery Done",
+      "group": "Fleet app",
+      "theme": "graphite-day",
+      "themeLabel": "Graphite Day",
+      "bg": "#F3F4F6",
+      "dark": false,
+      "video": "/store-media/hmi-motion/hmi-delivery-done-graphite-day.mp4",
+      "poster": "/store-media/hmi-motion/hmi-delivery-done-graphite-day.jpg"
+    },
+    {
+      "id": "hmi-welcome-light-lumen",
+      "title": "Welcome Light",
+      "group": "Lighting",
+      "theme": "lumen",
+      "themeLabel": "Lumen",
+      "bg": "#05070A",
+      "dark": true,
+      "video": "/store-media/hmi-motion/hmi-welcome-light-lumen.mp4",
+      "poster": "/store-media/hmi-motion/hmi-welcome-light-lumen.jpg"
+    },
+    {
+      "id": "hmi-auto-park-graphite",
+      "title": "Auto Park",
+      "group": "Parking",
+      "theme": "graphite",
+      "themeLabel": "Graphite",
+      "bg": "#0B0D10",
+      "dark": true,
+      "video": "/store-media/hmi-motion/hmi-auto-park-graphite.mp4",
+      "poster": "/store-media/hmi-motion/hmi-auto-park-graphite.jpg"
+    },
+    {
+      "id": "hmi-hud-turn-hint-atelier",
+      "title": "HUD Turn Hint",
+      "group": "Head-up display",
+      "theme": "atelier",
+      "themeLabel": "Atelier",
+      "bg": "#0E0C0A",
+      "dark": true,
+      "video": "/store-media/hmi-motion/hmi-hud-turn-hint-atelier.mp4",
+      "poster": "/store-media/hmi-motion/hmi-hud-turn-hint-atelier.jpg"
+    },
+    {
+      "id": "hmi-sentry-on-lumen",
+      "title": "Sentry On",
+      "group": "Security",
+      "theme": "lumen",
+      "themeLabel": "Lumen",
+      "bg": "#05070A",
+      "dark": true,
+      "video": "/store-media/hmi-motion/hmi-sentry-on-lumen.mp4",
+      "poster": "/store-media/hmi-motion/hmi-sentry-on-lumen.jpg"
+    }
+  ],
+  "themes": [
+    {
+      "id": "hmi-charging-ring-graphite",
+      "title": "Charging Ring",
+      "group": "EV and energy",
+      "theme": "graphite",
+      "themeLabel": "Graphite",
+      "bg": "#0B0D10",
+      "dark": true,
+      "video": "/store-media/hmi-motion/hmi-charging-ring-graphite.mp4",
+      "poster": "/store-media/hmi-motion/hmi-charging-ring-graphite.jpg"
+    },
+    {
+      "id": "hmi-charging-ring-lumen",
+      "title": "Charging Ring",
+      "group": "EV and energy",
+      "theme": "lumen",
+      "themeLabel": "Lumen",
+      "bg": "#05070A",
+      "dark": true,
+      "video": "/store-media/hmi-motion/hmi-charging-ring-lumen.mp4",
+      "poster": "/store-media/hmi-motion/hmi-charging-ring-lumen.jpg"
+    },
+    {
+      "id": "hmi-charging-ring-atelier",
+      "title": "Charging Ring",
+      "group": "EV and energy",
+      "theme": "atelier",
+      "themeLabel": "Atelier",
+      "bg": "#0E0C0A",
+      "dark": true,
+      "video": "/store-media/hmi-motion/hmi-charging-ring-atelier.mp4",
+      "poster": "/store-media/hmi-motion/hmi-charging-ring-atelier.jpg"
+    },
+    {
+      "id": "hmi-charging-ring-graphite-day",
+      "title": "Charging Ring",
+      "group": "EV and energy",
+      "theme": "graphite-day",
+      "themeLabel": "Graphite Day",
+      "bg": "#F3F4F6",
+      "dark": false,
+      "video": "/store-media/hmi-motion/hmi-charging-ring-graphite-day.mp4",
+      "poster": "/store-media/hmi-motion/hmi-charging-ring-graphite-day.jpg"
+    },
+    {
+      "id": "hmi-charging-ring-lumen-day",
+      "title": "Charging Ring",
+      "group": "EV and energy",
+      "theme": "lumen-day",
+      "themeLabel": "Lumen Day",
+      "bg": "#EEF5F7",
+      "dark": false,
+      "video": "/store-media/hmi-motion/hmi-charging-ring-lumen-day.mp4",
+      "poster": "/store-media/hmi-motion/hmi-charging-ring-lumen-day.jpg"
+    },
+    {
+      "id": "hmi-charging-ring-atelier-day",
+      "title": "Charging Ring",
+      "group": "EV and energy",
+      "theme": "atelier-day",
+      "themeLabel": "Atelier Day",
+      "bg": "#F6F1E8",
+      "dark": false,
+      "video": "/store-media/hmi-motion/hmi-charging-ring-atelier-day.mp4",
+      "poster": "/store-media/hmi-motion/hmi-charging-ring-atelier-day.jpg"
+    }
+  ],
+  "gradients": [
+    {
+      "id": "hmi-charging-ring-nocturne",
+      "title": "Charging Ring",
+      "group": "EV and energy",
+      "theme": "nocturne",
+      "themeLabel": "Nocturne",
+      "bg": "#0A0C12",
+      "dark": true,
+      "video": "/store-media/hmi-motion/hmi-charging-ring-nocturne.mp4",
+      "poster": "/store-media/hmi-motion/hmi-charging-ring-nocturne.jpg"
+    },
+    {
+      "id": "hmi-charging-ring-aurora",
+      "title": "Charging Ring",
+      "group": "EV and energy",
+      "theme": "aurora",
+      "themeLabel": "Aurora",
+      "bg": "#07090F",
+      "dark": true,
+      "video": "/store-media/hmi-motion/hmi-charging-ring-aurora.mp4",
+      "poster": "/store-media/hmi-motion/hmi-charging-ring-aurora.jpg"
+    },
+    {
+      "id": "hmi-charging-ring-copper",
+      "title": "Charging Ring",
+      "group": "EV and energy",
+      "theme": "copper",
+      "themeLabel": "Copper",
+      "bg": "#0E0B0A",
+      "dark": true,
+      "video": "/store-media/hmi-motion/hmi-charging-ring-copper.mp4",
+      "poster": "/store-media/hmi-motion/hmi-charging-ring-copper.jpg"
+    },
+    {
+      "id": "hmi-charging-ring-glacier",
+      "title": "Charging Ring",
+      "group": "EV and energy",
+      "theme": "glacier",
+      "themeLabel": "Glacier",
+      "bg": "#0B0D0F",
+      "dark": true,
+      "video": "/store-media/hmi-motion/hmi-charging-ring-glacier.mp4",
+      "poster": "/store-media/hmi-motion/hmi-charging-ring-glacier.jpg"
+    },
+    {
+      "id": "hmi-charging-ring-halo",
+      "title": "Charging Ring",
+      "group": "EV and energy",
+      "theme": "halo",
+      "themeLabel": "Halo",
+      "bg": "#0B0813",
+      "dark": true,
+      "video": "/store-media/hmi-motion/hmi-charging-ring-halo.mp4",
+      "poster": "/store-media/hmi-motion/hmi-charging-ring-halo.jpg"
+    },
+    {
+      "id": "hmi-charging-ring-dusk",
+      "title": "Charging Ring",
+      "group": "EV and energy",
+      "theme": "dusk",
+      "themeLabel": "Dusk",
+      "bg": "#11131A",
+      "dark": true,
+      "video": "/store-media/hmi-motion/hmi-charging-ring-dusk.mp4",
+      "poster": "/store-media/hmi-motion/hmi-charging-ring-dusk.jpg"
+    },
+    {
+      "id": "hmi-charging-ring-ocean",
+      "title": "Charging Ring",
+      "group": "EV and energy",
+      "theme": "ocean",
+      "themeLabel": "Ocean",
+      "bg": "#050B14",
+      "dark": true,
+      "video": "/store-media/hmi-motion/hmi-charging-ring-ocean.mp4",
+      "poster": "/store-media/hmi-motion/hmi-charging-ring-ocean.jpg"
+    },
+    {
+      "id": "hmi-charging-ring-sunset",
+      "title": "Charging Ring",
+      "group": "EV and energy",
+      "theme": "sunset",
+      "themeLabel": "Sunset",
+      "bg": "#120A10",
+      "dark": true,
+      "video": "/store-media/hmi-motion/hmi-charging-ring-sunset.mp4",
+      "poster": "/store-media/hmi-motion/hmi-charging-ring-sunset.jpg"
+    }
+  ],
+  "wide": [
+    {
+      "id": "hmi-cluster-startup-wide-1920-lumen",
+      "title": "Cluster startup",
+      "group": "Wide cluster",
+      "theme": "lumen",
+      "themeLabel": "Lumen",
+      "bg": "#05070A",
+      "dark": true,
+      "video": "/store-media/hmi-motion/hmi-cluster-startup-wide-1920-lumen.mp4",
+      "poster": "/store-media/hmi-motion/hmi-cluster-startup-wide-1920-lumen.jpg"
+    },
+    {
+      "id": "hmi-ev-charge-wide-1920-graphite",
+      "title": "EV charging",
+      "group": "Wide cluster",
+      "theme": "graphite",
+      "themeLabel": "Graphite",
+      "bg": "#0B0D10",
+      "dark": true,
+      "video": "/store-media/hmi-motion/hmi-ev-charge-wide-1920-graphite.mp4",
+      "poster": "/store-media/hmi-motion/hmi-ev-charge-wide-1920-graphite.jpg"
+    }
+  ]
+}

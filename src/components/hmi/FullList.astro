@@ -1,0 +1,25 @@
+---
+// Every moment of the HMI Motion library, grouped like the page (src/data/hmi/catalog.json, written by
+// hmi_motion/tools/site_catalog.py). One <details> per group, so the page stays short until opened.
+import catalog from '../../data/hmi/catalog.json';
+---
+<div class="hm-full">
+  {catalog.groups.map((g) => {
+    const n = g.collections.reduce((s, c) => s + c.moments.length, 0);
+    return (
+      <details>
+        <summary><span>{g.title}</span><span class="label">{n}</span></summary>
+        {g.collections.map((c) => (
+          <div class="hm-full-col">
+            <h4>{c.title}</h4>
+            <ul>
+              {c.moments.map((m) => (
+                <li><span>{m.title}</span><span class="hm-full-text">{m.text}</span><span class="hm-full-type">{m.loop === null ? '' : m.loop ? 'Loop' : 'Once'}</span></li>
+              ))}
+            </ul>
+          </div>
+        ))}
+      </details>
+    );
+  })}
+</div>

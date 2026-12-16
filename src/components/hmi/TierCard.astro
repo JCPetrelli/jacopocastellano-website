@@ -1,0 +1,17 @@
+---
+// One licence tier of the HMI Motion offer (self-serve or on quote).
+import type { Tier } from '../../data/hmi/offer';
+interface Props { tier: Tier }
+const { tier } = Astro.props;
+---
+<article class:list={['hm-tier', { 'hm-tier-hl': tier.highlight }]} id={`licence-${tier.id}`}>
+  <header>
+    <h3>{tier.name}</h3>
+    <p class="hm-who">{tier.who}</p>
+  </header>
+  <p class="hm-price">{tier.price}{tier.priceNote && <span class="label">{tier.priceNote}</span>}</p>
+  <ul>{tier.items.map((i) => <li>{i}</li>)}</ul>
+  {tier.cta.href
+    ? <a class="pill hm-tier-cta" href={tier.cta.href}>{tier.cta.label} &rarr;</a>
+    : <span class="pill hm-tier-cta hm-soon" aria-disabled="true">{tier.cta.label}</span>}
+</article>

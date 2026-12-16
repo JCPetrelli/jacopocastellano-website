@@ -1,0 +1,1265 @@
+{
+  "total": 214,
+  "groups": [
+    {
+      "title": "Foundations",
+      "collections": [
+        {
+          "title": "Loaders",
+          "moments": [
+            {
+              "title": "Spinner",
+              "text": "Arc chasing round a track",
+              "loop": null
+            },
+            {
+              "title": "Progress Ring",
+              "text": "Ring fills to full and resets",
+              "loop": null
+            },
+            {
+              "title": "Dots Loader",
+              "text": "Three dots in a wave",
+              "loop": null
+            },
+            {
+              "title": "Progress Bar Indeterminate",
+              "text": "A short bar slides across the track",
+              "loop": null
+            },
+            {
+              "title": "Skeleton Shimmer",
+              "text": "Light sweeps placeholder lines",
+              "loop": null
+            },
+            {
+              "title": "Software Update",
+              "text": "Arrow drops into a turning ring",
+              "loop": null
+            }
+          ]
+        },
+        {
+          "title": "Connectivity",
+          "moments": [
+            {
+              "title": "Wifi Searching",
+              "text": "Arcs light outwards in turn",
+              "loop": true
+            },
+            {
+              "title": "Device Connecting",
+              "text": "Link dot travels between two rings",
+              "loop": true
+            },
+            {
+              "title": "Signal Bars",
+              "text": "Four bars climb to full",
+              "loop": true
+            },
+            {
+              "title": "GPS Searching",
+              "text": "Arc sweeps round a crosshair",
+              "loop": true
+            },
+            {
+              "title": "Connected",
+              "text": "Two rings join, one ripple",
+              "loop": false
+            },
+            {
+              "title": "Connection Lost",
+              "text": "Arcs fall dark, amber slash",
+              "loop": false
+            }
+          ]
+        },
+        {
+          "title": "Feedback States",
+          "moments": [
+            {
+              "title": "Success",
+              "text": "Ring, filled disc, check, ripple",
+              "loop": false
+            },
+            {
+              "title": "Error",
+              "text": "Red ring, cross, gentle shake",
+              "loop": false
+            },
+            {
+              "title": "Info",
+              "text": "Blue ring, dot and bar",
+              "loop": false
+            },
+            {
+              "title": "Saved",
+              "text": "Bookmark draws and fills",
+              "loop": false
+            },
+            {
+              "title": "Retry",
+              "text": "Circular arrow turns once",
+              "loop": false
+            },
+            {
+              "title": "Empty State",
+              "text": "Dotted card floats over an open tray",
+              "loop": true
+            }
+          ]
+        },
+        {
+          "title": "Micro-interactions",
+          "moments": [
+            {
+              "title": "Toggle On",
+              "text": "Knob slides right, track fills",
+              "loop": null
+            },
+            {
+              "title": "Toggle Off",
+              "text": "Knob slides left, track empties",
+              "loop": null
+            },
+            {
+              "title": "Button Press",
+              "text": "Button sinks, ripple, springs back",
+              "loop": null
+            },
+            {
+              "title": "Checkbox",
+              "text": "Box fills, check draws",
+              "loop": null
+            },
+            {
+              "title": "Tab Select",
+              "text": "Underline slides and stretches",
+              "loop": null
+            },
+            {
+              "title": "Favourite",
+              "text": "Star draws, fills, pops, sparks",
+              "loop": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Car cockpit",
+      "collections": [
+        {
+          "title": "Cockpit Startup",
+          "moments": [
+            {
+              "title": "Horizon Wake",
+              "text": "A light line draws out from the centre: the first moment of a cockpit startup",
+              "loop": false
+            },
+            {
+              "title": "Gauge Startup",
+              "text": "Gauge draw-in and needle sweep",
+              "loop": false
+            },
+            {
+              "title": "Dual Gauge Startup",
+              "text": "Two gauges wake up one after the other",
+              "loop": false
+            },
+            {
+              "title": "Side Bars Startup",
+              "text": "Side arcs fill and settle at their levels",
+              "loop": false
+            },
+            {
+              "title": "Ready To Drive",
+              "text": "Power symbol and closing ring: the car is ready",
+              "loop": false
+            },
+            {
+              "title": "Ambient Idle",
+              "text": "Horizon line with a travelling light, parked",
+              "loop": true
+            },
+            {
+              "title": "Shutdown",
+              "text": "Gauge shuts down to a fading point",
+              "loop": false
+            },
+            {
+              "title": "Standby",
+              "text": "A breathing point of light: the car is asleep",
+              "loop": true
+            }
+          ]
+        },
+        {
+          "title": "EV Charging",
+          "moments": [
+            {
+              "title": "Plug In",
+              "text": "Charging cable connected: plug slides in, contact ring closes",
+              "loop": false
+            },
+            {
+              "title": "Charge Handshake",
+              "text": "Connecting and authorising before charging starts",
+              "loop": true
+            },
+            {
+              "title": "Charging Ring",
+              "text": "AC charging progress ring with a bolt",
+              "loop": true
+            },
+            {
+              "title": "Charging Cell",
+              "text": "Battery view: segments fill and shimmer",
+              "loop": true
+            },
+            {
+              "title": "Fast Charge",
+              "text": "DC fast charging: faster ring and rising chevrons",
+              "loop": true
+            },
+            {
+              "title": "Range Gain",
+              "text": "Range being added, tick by tick along a road arc",
+              "loop": true
+            },
+            {
+              "title": "Charge Complete",
+              "text": "Ring closes, check lands, then holds",
+              "loop": false
+            },
+            {
+              "title": "Charge Paused",
+              "text": "Charging paused: dimmed arc, breathing pause bars",
+              "loop": true
+            },
+            {
+              "title": "Charge Scheduled",
+              "text": "Waiting for the timed charging window",
+              "loop": true
+            },
+            {
+              "title": "Battery Preconditioning",
+              "text": "Battery warming before fast charging",
+              "loop": true
+            },
+            {
+              "title": "Charge Error",
+              "text": "Charging fault: shake, warning badge, edge pulse, hold",
+              "loop": false
+            },
+            {
+              "title": "Unplug",
+              "text": "Ready to unplug: lock opens, plug eases out",
+              "loop": false
+            }
+          ]
+        },
+        {
+          "title": "Voice Assistant",
+          "moments": [
+            {
+              "title": "Voice Idle",
+              "text": "Voice assistant at rest: the ring breathes",
+              "loop": true
+            },
+            {
+              "title": "Voice Prompt",
+              "text": "Cue to speak: the ring lights and pulses once",
+              "loop": false
+            },
+            {
+              "title": "Voice Listening",
+              "text": "Radial bars move like a live audio level",
+              "loop": true
+            },
+            {
+              "title": "Voice Processing",
+              "text": "Two arcs turn: the assistant thinks",
+              "loop": true
+            },
+            {
+              "title": "Voice Speaking",
+              "text": "Waves leave the ring: the assistant talks",
+              "loop": true
+            },
+            {
+              "title": "Voice End",
+              "text": "The ring folds into a point: the session ends",
+              "loop": false
+            }
+          ]
+        },
+        {
+          "title": "Notifications",
+          "moments": [
+            {
+              "title": "Incoming Call",
+              "text": "Handset rocks, ring arcs, soft edge glow",
+              "loop": true
+            },
+            {
+              "title": "Message Received",
+              "text": "Bubble pops in, three dots type",
+              "loop": false
+            },
+            {
+              "title": "Notification Banner",
+              "text": "Banner slides in, timer runs out, banner leaves",
+              "loop": false
+            },
+            {
+              "title": "Edge Glow Info",
+              "text": "Screen edge breathes in info blue",
+              "loop": true
+            },
+            {
+              "title": "Warning Alert",
+              "text": "Amber triangle draws, mark drops, one pulse",
+              "loop": false
+            },
+            {
+              "title": "Critical Alert",
+              "text": "Red disc, mark, two red edge pulses",
+              "loop": false
+            },
+            {
+              "title": "Call Ended",
+              "text": "Handset tips down and fades",
+              "loop": false
+            },
+            {
+              "title": "Do Not Disturb",
+              "text": "Moon draws, quiet ring closes",
+              "loop": false
+            }
+          ]
+        },
+        {
+          "title": "Drive Modes and ADAS",
+          "moments": [
+            {
+              "title": "Drive Mode Select",
+              "text": "Selector slides over three stops",
+              "loop": false
+            },
+            {
+              "title": "Mode Eco",
+              "text": "A wave calms into a line",
+              "loop": false
+            },
+            {
+              "title": "Mode Comfort",
+              "text": "Two waves settle into one",
+              "loop": false
+            },
+            {
+              "title": "Mode Sport",
+              "text": "Chevrons charge up, arc snaps full",
+              "loop": false
+            },
+            {
+              "title": "ADAS Ready",
+              "text": "Lanes draw in, car lands, check",
+              "loop": false
+            },
+            {
+              "title": "Lane Keep",
+              "text": "Car drifts, the line lights, back to centre",
+              "loop": true
+            },
+            {
+              "title": "Adaptive Cruise",
+              "text": "Gap bars hold the distance",
+              "loop": true
+            },
+            {
+              "title": "Blind Spot",
+              "text": "A car behind, the side zone pulses",
+              "loop": false
+            },
+            {
+              "title": "Collision Warning",
+              "text": "Red chevrons and edge pulses",
+              "loop": false
+            },
+            {
+              "title": "ADAS Off",
+              "text": "Lanes dim, slash over a ring",
+              "loop": false
+            }
+          ]
+        },
+        {
+          "title": "Media and Calls",
+          "moments": [
+            {
+              "title": "Now Playing",
+              "text": "Equaliser bars under a soft arc",
+              "loop": true
+            },
+            {
+              "title": "Play Pause",
+              "text": "Play morphs into pause",
+              "loop": false
+            },
+            {
+              "title": "Track Skip",
+              "text": "Cover cards slide, chevrons flash",
+              "loop": false
+            },
+            {
+              "title": "Volume",
+              "text": "Level rises, waves appear",
+              "loop": false
+            },
+            {
+              "title": "Mute",
+              "text": "Waves fold away, slash",
+              "loop": false
+            },
+            {
+              "title": "Call Active",
+              "text": "Handset with a running timer ring",
+              "loop": true
+            },
+            {
+              "title": "Call End",
+              "text": "Handset tips down on a red disc",
+              "loop": false
+            },
+            {
+              "title": "Media To Cluster",
+              "text": "A card flies up into the cluster",
+              "loop": false
+            }
+          ]
+        },
+        {
+          "title": "Climate and Comfort",
+          "moments": [
+            {
+              "title": "Fan Speed",
+              "text": "Fan spins up, speed bars fill",
+              "loop": false
+            },
+            {
+              "title": "Temp Warm",
+              "text": "Dial turns warm, heat waves rise",
+              "loop": false
+            },
+            {
+              "title": "Temp Cool",
+              "text": "Dial turns cool, a snow star draws",
+              "loop": false
+            },
+            {
+              "title": "Seat Heat",
+              "text": "Seat with rising heat waves",
+              "loop": true
+            },
+            {
+              "title": "Defrost",
+              "text": "Warm air rises through the windscreen",
+              "loop": true
+            },
+            {
+              "title": "Air Recirculate",
+              "text": "An arrow circles inside the cabin",
+              "loop": true
+            }
+          ]
+        },
+        {
+          "title": "Navigation",
+          "moments": [
+            {
+              "title": "Route Calculating",
+              "text": "Route draws and clears to the pin",
+              "loop": true
+            },
+            {
+              "title": "Turn Arrow",
+              "text": "Turn arrow draws, distance bar shrinks",
+              "loop": false
+            },
+            {
+              "title": "Arrival",
+              "text": "Pin drops, ring ripples",
+              "loop": false
+            },
+            {
+              "title": "Recenter",
+              "text": "Grid slides, arrow returns to centre",
+              "loop": false
+            },
+            {
+              "title": "Compass",
+              "text": "Needle swings either side of north",
+              "loop": true
+            },
+            {
+              "title": "Charger On Route",
+              "text": "Charger pin pops up, range fills",
+              "loop": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Wide cluster",
+      "collections": [
+        {
+          "title": "Wide cluster",
+          "moments": [
+            {
+              "title": "Cluster Startup",
+              "text": "1920x720 and 3840x720",
+              "loop": false
+            },
+            {
+              "title": "Cluster Shutdown",
+              "text": "1920x720 and 3840x720",
+              "loop": false
+            },
+            {
+              "title": "Horizon Idle",
+              "text": "1920x720 and 3840x720",
+              "loop": true
+            },
+            {
+              "title": "Ambient Sweep",
+              "text": "1920x720 and 3840x720",
+              "loop": true
+            },
+            {
+              "title": "Edge Alert",
+              "text": "1920x720 and 3840x720",
+              "loop": false
+            },
+            {
+              "title": "EV Charge Wide",
+              "text": "1920x720 and 3840x720",
+              "loop": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Parking and body",
+      "collections": [
+        {
+          "title": "Parking",
+          "moments": [
+            {
+              "title": "Parking Sensors",
+              "text": "Distance zones draw in, an obstacle nears the rear: green, amber, red",
+              "loop": false
+            },
+            {
+              "title": "Park Assist Search",
+              "text": "The car scans the kerb side and finds a free slot",
+              "loop": false
+            },
+            {
+              "title": "Auto Park",
+              "text": "The car follows its path into the bay and settles",
+              "loop": false
+            },
+            {
+              "title": "Surround View",
+              "text": "A sweep draws rings round the car, cameras light",
+              "loop": false
+            },
+            {
+              "title": "Park Engaged",
+              "text": "The car settles, corner marks close in, a check lands",
+              "loop": false
+            },
+            {
+              "title": "Remote Park",
+              "text": "A phone signals, the car drives out of its slot",
+              "loop": false
+            },
+            {
+              "title": "Kerb Warning",
+              "text": "The front wheel nears the kerb, two amber pulses",
+              "loop": false
+            },
+            {
+              "title": "Parking Saved",
+              "text": "A pin drops on a map beside the parked car",
+              "loop": false
+            }
+          ]
+        },
+        {
+          "title": "Body",
+          "moments": [
+            {
+              "title": "Door Open",
+              "text": "A door swings open about its hinge and lights amber",
+              "loop": false
+            },
+            {
+              "title": "Trunk Open",
+              "text": "The tailgate lifts about its hinge at the roof",
+              "loop": false
+            },
+            {
+              "title": "Frunk Open",
+              "text": "The front lid lifts about its hinge",
+              "loop": false
+            },
+            {
+              "title": "Charge Port Open",
+              "text": "The flap swings open, the socket glows",
+              "loop": false
+            },
+            {
+              "title": "Mirrors Fold",
+              "text": "Both mirrors fold in, then out again",
+              "loop": false
+            },
+            {
+              "title": "Sunroof",
+              "text": "The roof panel slides back, sky light opens",
+              "loop": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Lighting and wellbeing",
+      "collections": [
+        {
+          "title": "Lighting",
+          "moments": [
+            {
+              "title": "Welcome Light",
+              "text": "Ground halo and door puddle lights open",
+              "loop": false
+            },
+            {
+              "title": "Auto Headlights",
+              "text": "Dusk falls, the beam fans out, auto ring",
+              "loop": false
+            },
+            {
+              "title": "High Beam Assist",
+              "text": "Long beam dips for oncoming lights",
+              "loop": false
+            },
+            {
+              "title": "Ambient Colour",
+              "text": "Picker ring, the cabin strip changes colour",
+              "loop": false
+            },
+            {
+              "title": "Interior Light",
+              "text": "Roof light on, a soft pool over the seats",
+              "loop": false
+            },
+            {
+              "title": "Light Show",
+              "text": "A chain of lights runs round the parked car",
+              "loop": true
+            }
+          ]
+        },
+        {
+          "title": "Wellbeing",
+          "moments": [
+            {
+              "title": "Break Reminder",
+              "text": "A cup with rising steam and a soft pulse",
+              "loop": false
+            },
+            {
+              "title": "Breathing Guide",
+              "text": "A ring breathes in and out, 5 s",
+              "loop": true
+            },
+            {
+              "title": "Seat Massage",
+              "text": "Waves travel up the backrest",
+              "loop": true
+            },
+            {
+              "title": "Fragrance",
+              "text": "Soft particles drift up from a diffuser",
+              "loop": true
+            },
+            {
+              "title": "Focus Mode",
+              "text": "Notifications fade, a quiet ring closes",
+              "loop": false
+            },
+            {
+              "title": "Rest Stop",
+              "text": "Route to a stop pin with an arrival pulse",
+              "loop": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Head-up display and security",
+      "collections": [
+        {
+          "title": "Head-up Display",
+          "moments": [
+            {
+              "title": "HUD Startup",
+              "text": "Horizon opens, the frame corners travel out",
+              "loop": false
+            },
+            {
+              "title": "HUD Turn Hint",
+              "text": "Perspective chevrons flow into the turn",
+              "loop": false
+            },
+            {
+              "title": "HUD Lane Hint",
+              "text": "Lane lines and the car's path light up",
+              "loop": false
+            },
+            {
+              "title": "HUD Follow Distance",
+              "text": "A perspective bar holds the gap to the car ahead",
+              "loop": true
+            },
+            {
+              "title": "HUD Notification",
+              "text": "A small card slides up into the frame",
+              "loop": false
+            },
+            {
+              "title": "HUD Speed Zone",
+              "text": "A ring pulses once at a zone change",
+              "loop": false
+            }
+          ]
+        },
+        {
+          "title": "Security and Parked States",
+          "moments": [
+            {
+              "title": "Sentry On",
+              "text": "A watch beam sweeps round the parked car",
+              "loop": true
+            },
+            {
+              "title": "Intrusion Recorded",
+              "text": "Motion by the car, the zone turns amber, a record dot pulses",
+              "loop": false
+            },
+            {
+              "title": "Alarm Armed",
+              "text": "A shield closes round a lock",
+              "loop": false
+            },
+            {
+              "title": "Alarm Triggered",
+              "text": "Corner lights flash, red rings leave the car",
+              "loop": false
+            },
+            {
+              "title": "Valet Mode",
+              "text": "A key with a capped arc",
+              "loop": false
+            },
+            {
+              "title": "Vehicle Located",
+              "text": "A pin drops on a map grid with a ripple",
+              "loop": false
+            },
+            {
+              "title": "Child Lock",
+              "text": "A lock closes on the rear door",
+              "loop": false
+            },
+            {
+              "title": "Pet Mode",
+              "text": "A pet rests in the cabin inside a steady comfort ring",
+              "loop": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Connected apps",
+      "collections": [
+        {
+          "title": "App Remote Control",
+          "moments": [
+            {
+              "title": "Lock",
+              "text": "Shackle drops, ring closes: car locked",
+              "loop": false
+            },
+            {
+              "title": "Unlock",
+              "text": "Shackle lifts, ring lets go: car unlocked",
+              "loop": false
+            },
+            {
+              "title": "Climate On",
+              "text": "Fan turns in a warming ring: cabin preconditioning",
+              "loop": true
+            },
+            {
+              "title": "Honk And Flash",
+              "text": "Headlights flash twice with sound arcs",
+              "loop": false
+            },
+            {
+              "title": "Find Car",
+              "text": "Pin bobs, radar rings spread",
+              "loop": true
+            },
+            {
+              "title": "Command Sending",
+              "text": "Signal arcs leave the phone",
+              "loop": true
+            },
+            {
+              "title": "Command Confirmed",
+              "text": "Disc, check and ripple",
+              "loop": false
+            },
+            {
+              "title": "Vehicle Waking",
+              "text": "Car outline brightens, headlights on",
+              "loop": false
+            },
+            {
+              "title": "Windows Closing",
+              "text": "Glass rises until closed",
+              "loop": false
+            },
+            {
+              "title": "Vehicle Asleep",
+              "text": "Dimmed car, breathing point of light",
+              "loop": true
+            }
+          ]
+        },
+        {
+          "title": "App Charging",
+          "moments": [
+            {
+              "title": "Charge Progress Bar",
+              "text": "Capsule bar with flowing stripes",
+              "loop": true
+            },
+            {
+              "title": "Charge Limit Set",
+              "text": "Knob slides to the target, marker sets",
+              "loop": false
+            },
+            {
+              "title": "Find Charger",
+              "text": "Pin with a bolt, nearby chargers pop up",
+              "loop": true
+            },
+            {
+              "title": "Charge Started Push",
+              "text": "Bolt badge pops on a phone",
+              "loop": false
+            },
+            {
+              "title": "Charge Schedule Set",
+              "text": "Charge window draws on a clock",
+              "loop": false
+            },
+            {
+              "title": "Session Summary",
+              "text": "Energy bars rise, total line draws",
+              "loop": false
+            }
+          ]
+        },
+        {
+          "title": "App Digital Key",
+          "moments": [
+            {
+              "title": "Key Pairing",
+              "text": "Phone and car exchange dots: pairing",
+              "loop": true
+            },
+            {
+              "title": "Key Received",
+              "text": "Key drops in, ring closes",
+              "loop": false
+            },
+            {
+              "title": "Key Share",
+              "text": "Key arcs from one person to another",
+              "loop": false
+            },
+            {
+              "title": "NFC Tap",
+              "text": "Phone taps a reader, waves and a check",
+              "loop": false
+            },
+            {
+              "title": "Proximity Unlock",
+              "text": "Phone nears, rings reach the lock, it opens",
+              "loop": false
+            },
+            {
+              "title": "Key Revoked",
+              "text": "Key dims, a red stroke strikes it",
+              "loop": false
+            }
+          ]
+        },
+        {
+          "title": "Software Updates",
+          "moments": [
+            {
+              "title": "Update Available",
+              "text": "Arrow drops into a tray, badge pops",
+              "loop": false
+            },
+            {
+              "title": "Update Downloading",
+              "text": "Ring fills, arrow bobs",
+              "loop": true
+            },
+            {
+              "title": "Update Installing",
+              "text": "Two gears turn",
+              "loop": true
+            },
+            {
+              "title": "Update Complete",
+              "text": "Gears fold into a check",
+              "loop": false
+            },
+            {
+              "title": "Update Failed",
+              "text": "Fill stops red, cross, shake",
+              "loop": false
+            }
+          ]
+        },
+        {
+          "title": "Onboarding and States",
+          "moments": [
+            {
+              "title": "Welcome Car",
+              "text": "Car draws in, lights come up",
+              "loop": false
+            },
+            {
+              "title": "Add Vehicle",
+              "text": "Plus turns into the car",
+              "loop": false
+            },
+            {
+              "title": "Vehicle Asleep",
+              "text": "Dim lights, rising dots",
+              "loop": true
+            },
+            {
+              "title": "Waking Vehicle",
+              "text": "Dots fall, lights come up",
+              "loop": false
+            },
+            {
+              "title": "No Connection",
+              "text": "Dashed link breaks, gap blinks",
+              "loop": true
+            },
+            {
+              "title": "Location Permission",
+              "text": "Pin draws, ring pulses, check",
+              "loop": false
+            }
+          ]
+        },
+        {
+          "title": "Widgets and Watch",
+          "moments": [
+            {
+              "title": "Widget Charge",
+              "text": "Charge ring with a passing glint",
+              "loop": true
+            },
+            {
+              "title": "Widget Lock",
+              "text": "Locked still, shackle tick on refresh",
+              "loop": false
+            },
+            {
+              "title": "Watch Complication",
+              "text": "Four segments, one breathes",
+              "loop": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Motorcycle",
+      "collections": [
+        {
+          "title": "Motorcycle Cluster",
+          "moments": [
+            {
+              "title": "Riding Mode Select",
+              "text": "Selector slides to the next mode",
+              "loop": false
+            },
+            {
+              "title": "Lean Angle",
+              "text": "Bike leans, marker follows",
+              "loop": true
+            },
+            {
+              "title": "Traction Control",
+              "text": "Wheel spins, marks flicker",
+              "loop": false
+            },
+            {
+              "title": "ABS Active",
+              "text": "Brake disc pulses amber",
+              "loop": false
+            },
+            {
+              "title": "Quickshift Up",
+              "text": "Revs drop a step, chevron pops",
+              "loop": false
+            },
+            {
+              "title": "Shift Light",
+              "text": "Lights fill, red, flash",
+              "loop": true
+            },
+            {
+              "title": "TFT Startup",
+              "text": "Frame, gauge sweep, gear slot",
+              "loop": false
+            },
+            {
+              "title": "Tyre Check",
+              "text": "Two tyres draw, two checks",
+              "loop": false
+            },
+            {
+              "title": "Fuel Low",
+              "text": "Level falls, drop turns amber",
+              "loop": false
+            },
+            {
+              "title": "Cornering Light",
+              "text": "Beam fans into the curve",
+              "loop": false
+            },
+            {
+              "title": "Heated Grips",
+              "text": "Heat rises from the grip",
+              "loop": true
+            },
+            {
+              "title": "Cruise On",
+              "text": "Arc fills, ring locks the mark",
+              "loop": false
+            }
+          ]
+        },
+        {
+          "title": "Motorcycle App",
+          "moments": [
+            {
+              "title": "Ride Recording",
+              "text": "Track draws behind a dot, rec blinks",
+              "loop": true
+            },
+            {
+              "title": "Crash Alert",
+              "text": "Bike tips, red pulses, call button",
+              "loop": false
+            },
+            {
+              "title": "Bike Located",
+              "text": "Pin drops over the bike",
+              "loop": false
+            },
+            {
+              "title": "Helmet Pairing",
+              "text": "Dots travel, check",
+              "loop": false
+            },
+            {
+              "title": "Service Due",
+              "text": "Wrench turns, amber badge",
+              "loop": false
+            },
+            {
+              "title": "Ride Summary",
+              "text": "Three bars grow, check",
+              "loop": false
+            },
+            {
+              "title": "E-Moto Charging",
+              "text": "Charge bar under the bike",
+              "loop": true
+            },
+            {
+              "title": "Anti-Theft",
+              "text": "Lock with red pulses",
+              "loop": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Truck and fleet",
+      "collections": [
+        {
+          "title": "Truck Cluster",
+          "moments": [
+            {
+              "title": "Driving Time",
+              "text": "Ring counts down, last quarter amber",
+              "loop": true
+            },
+            {
+              "title": "Break Due",
+              "text": "Ring empties, pause mark pulses",
+              "loop": false
+            },
+            {
+              "title": "Trailer Connected",
+              "text": "Tractor couples, link lights, check",
+              "loop": false
+            },
+            {
+              "title": "Axle Load",
+              "text": "Load arrows, three axle bars",
+              "loop": false
+            },
+            {
+              "title": "Retarder Active",
+              "text": "Wheel with pulsing back chevrons",
+              "loop": true
+            },
+            {
+              "title": "Turn Assist",
+              "text": "Cyclist beside the cab, side zone pulses",
+              "loop": false
+            },
+            {
+              "title": "Card Inserted",
+              "text": "Card slides into the slot, ring",
+              "loop": false
+            },
+            {
+              "title": "Tyre Pressure Axles",
+              "text": "Six tyres light, one amber",
+              "loop": false
+            },
+            {
+              "title": "Exhaust Fluid Low",
+              "text": "Level falls, tank turns amber",
+              "loop": false
+            },
+            {
+              "title": "Hill Hold",
+              "text": "Bracket holds the rear wheel on a slope",
+              "loop": false
+            },
+            {
+              "title": "Platooning",
+              "text": "Two trucks linked, gap bars breathe",
+              "loop": true
+            },
+            {
+              "title": "Load Secured",
+              "text": "Straps draw over the box, check",
+              "loop": false
+            }
+          ]
+        },
+        {
+          "title": "Fleet App",
+          "moments": [
+            {
+              "title": "Vehicle On Route",
+              "text": "Marker runs along the route",
+              "loop": true
+            },
+            {
+              "title": "Geofence Enter",
+              "text": "Marker enters the zone, check",
+              "loop": false
+            },
+            {
+              "title": "Geofence Exit",
+              "text": "Marker leaves, boundary pulses",
+              "loop": false
+            },
+            {
+              "title": "Delivery Done",
+              "text": "Parcel drops in, flaps close, check",
+              "loop": false
+            },
+            {
+              "title": "Fleet Charging",
+              "text": "Three batteries charging",
+              "loop": true
+            },
+            {
+              "title": "Maintenance Due",
+              "text": "Gear turns, amber badge",
+              "loop": false
+            },
+            {
+              "title": "Driver Assigned",
+              "text": "Driver slides onto the vehicle card",
+              "loop": false
+            },
+            {
+              "title": "Energy Report",
+              "text": "Chart draws, last point pulses",
+              "loop": false
+            },
+            {
+              "title": "Idle Alert",
+              "text": "Clock hand ticks, amber pulse",
+              "loop": true
+            },
+            {
+              "title": "Cargo Temperature",
+              "text": "Level holds in the band, star breathes",
+              "loop": true
+            },
+            {
+              "title": "Dispatch Sent",
+              "text": "Job card flies to the vehicle",
+              "loop": false
+            },
+            {
+              "title": "Route Optimised",
+              "text": "Zig-zag straightens, check",
+              "loop": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

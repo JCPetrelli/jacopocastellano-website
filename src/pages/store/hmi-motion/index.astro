@@ -1,0 +1,153 @@
+---
+// HMI Motion landing page (published 2026-12-16; indexed, not linked from the store or llms.txt yet).
+// Copy: src/data/hmi/offer.ts. Clips: src/data/hmi/previews.json (hmi_motion/tools/site_previews.py).
+import SiteLayout from '../../../layouts/redesign/SiteLayout.astro';
+import MotionTile from '../../../components/hmi/MotionTile.astro';
+import TierCard from '../../../components/hmi/TierCard.astro';
+import FullList from '../../../components/hmi/FullList.astro';
+import catalog from '../../../data/hmi/catalog.json';
+import previews from '../../../data/hmi/previews.json';
+import { meta, hero, facts, sets, themes, runtime, formats, selfServe, enterprise, addOns, procurement, faq, end, hmiMail } from '../../../data/hmi/offer';
+import '../../../styles/redesign/hmi.css';
+---
+<SiteLayout title={meta.title} description={meta.description} image="/images/store/hmi_motion_share.jpg">
+
+  <section class="pg-hero">
+    <div class="wrap">
+      <span class="label">{hero.label}</span>
+      <h1>{hero.h1}</h1>
+      <div class="pg-intro">
+        <p>{hero.intro}</p>
+        <div class="hm-cta">
+          <a class="pill" href={hero.ctaPrimary.href}>{hero.ctaPrimary.label} &rarr;</a>
+          <a class="pill" href={hero.ctaSecondary.href}>{hero.ctaSecondary.label}</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="on-dark hm-stage">
+    <div class="wrap">
+      <MotionTile item={previews.wide[0]} wide caption="none" />
+      <dl class="hm-facts">
+        {facts.map((f) => (<div><dt>{f.n}</dt><dd>{f.label}</dd></div>))}
+      </dl>
+    </div>
+  </section>
+
+  <section class="hm-sec">
+    <div class="wrap">
+      <div class="section-head"><h2>What is in the library</h2><span class="label">214 moments</span></div>
+      <div class="hm-grid">
+        {previews.grid.map((p) => <MotionTile item={p} />)}
+      </div>
+      <h3 class="hm-h3">Every moment</h3>
+      <p class="hm-text">The full list, with what each moment shows and whether it plays once and holds or loops. Every one ships in all {themes.core.length + themes.extended.length + 8} themes, night and day.</p>
+      <FullList />
+      <div class="hm-sets">
+        {sets.map((s) => (
+          <div class="hm-cell">
+            <h3>{s.title} <span class="label">{s.count}</span></h3>
+            <p>{s.text}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="on-dark hm-sec hm-dark">
+    <div class="wrap">
+      <div class="section-head"><h2>{themes.title}</h2><span class="label">38 looks</span></div>
+      <p class="hm-lead">{themes.text}</p>
+      <div class="hm-themes">
+        {previews.themes.map((p) => <MotionTile item={p} caption="theme" />)}
+      </div>
+      <h3 class="hm-h3">{themes.gradientTitle}</h3>
+      <p class="hm-text">{themes.gradientText}</p>
+      <div class="hm-themes hm-themes-8">
+        {previews.gradients.map((p) => <MotionTile item={p} caption="theme" />)}
+      </div>
+      <p class="hm-text">Also in the library: {themes.extended.join(', ')}, each with its own day twin.</p>
+      <p class="hm-text">{themes.recolour}</p>
+      <div class="hm-wide-2">
+        <MotionTile item={previews.wide[1]} wide />
+      </div>
+    </div>
+  </section>
+
+  <section class="hm-sec">
+    <div class="wrap">
+      <div class="section-head"><h2>{runtime.title}</h2><span class="label">Runtime</span></div>
+      <p class="hm-lead">{runtime.text}</p>
+      <div class="hm-two">
+        <ul class="hm-list">{runtime.rules.map((r) => <li>{r}</li>)}</ul>
+        <table class="hm-players">
+          <thead><tr><th>Player</th><th>Status</th></tr></thead>
+          <tbody>{runtime.players.map((p) => <tr><td>{p.name}</td><td>{p.status}</td></tr>)}</tbody>
+        </table>
+      </div>
+      <h3 class="hm-h3">Six formats per animation</h3>
+      <div class="hm-sets">
+        {formats.map((f) => (<div class="hm-cell"><h3>{f.title}</h3><p>{f.text}</p></div>))}
+      </div>
+    </div>
+  </section>
+
+  <section class="on-dark hm-sec hm-dark" id="licences">
+    <div class="wrap">
+      <div class="section-head"><h2>Licences</h2><span class="label">From one designer to a carmaker</span></div>
+      <p class="hm-lead">Designers and studios buy online. Companies that ship the animations in a vehicle or its apps get a contract, an invoice and unlimited units.</p>
+
+      <h3 class="hm-h3">For designers and studios</h3>
+      <div class="hm-tiers hm-tiers-2">{selfServe.map((t) => <TierCard tier={t} />)}</div>
+
+      <h3 class="hm-h3">For carmakers, Tier 1 suppliers and HMI teams</h3>
+      <div class="hm-tiers">{enterprise.map((t) => <TierCard tier={t} />)}</div>
+
+      <h3 class="hm-h3">On top of a company licence</h3>
+      <div class="hm-sets">
+        {addOns.map((a) => (<div class="hm-cell"><h3>{a.title}</h3><p>{a.text}</p></div>))}
+      </div>
+    </div>
+  </section>
+
+  <section class="hm-sec">
+    <div class="wrap">
+      <div class="section-head"><h2>{procurement.title}</h2><span class="label">Procurement</span></div>
+      <div class="hm-sets hm-sets-2">
+        {procurement.items.map((p) => (<div class="hm-cell"><h3>{p.title}</h3><p>{p.text}</p></div>))}
+      </div>
+    </div>
+  </section>
+
+  <section class="hm-sec">
+    <div class="wrap">
+      <div class="section-head"><h2>Questions</h2></div>
+      <div class="hm-faq">
+        {faq.map((f) => (<details><summary>{f.q}</summary><p>{f.a}</p></details>))}
+      </div>
+    </div>
+  </section>
+
+  <section class="hm-end">
+    <div class="wrap">
+      <span class="label">{end.label}</span>
+      <p class="hm-lead">{end.lead}</p>
+      <div class="hm-cta">
+        <a class="pill" href={end.cta.href}>{end.cta.label} &rarr;</a>
+        <span class="label">Opens an e-mail to {hmiMail}</span>
+      </div>
+    </div>
+  </section>
+</SiteLayout>
+
+<script>
+  // Play each clip only while it is on screen.
+  const io = new IntersectionObserver((entries) => {
+    for (const e of entries) {
+      const v = e.target as HTMLVideoElement;
+      if (e.isIntersecting) { v.preload = 'auto'; v.play().catch(() => {}); } else v.pause();
+    }
+  }, { rootMargin: '120px' });
+  document.querySelectorAll<HTMLVideoElement>('[data-hm-video]').forEach((v) => io.observe(v));
+</script>
