@@ -1,5 +1,6 @@
 // Twenty metronome voices, all synthesized with the Web Audio API (no samples to load).
-// Every voice is play(ctx, out, time, kind): kind is 'accent', 'beat' or 'sub'.
+// Every voice is play(ctx, out, time, kind, rr): kind is 'accent', 'beat' or 'sub'; rr is the beat length in seconds.
+import { systole } from './cardio.js';
 
 const LEVEL = { accent: 1, beat: 0.72, sub: 0.42 };
 
@@ -175,6 +176,22 @@ export const SOUNDS = [
   {
     id: 'blip', name: '8-Bit Blip',
     play(ctx, out, t, k) { tone(ctx, out, t, { type: 'square', freq: pick(k, 880, 660, 520), to: pick(k, 1760, 1320, 1040), glide: 0.04, gain: 0.13 * LEVEL[k], decay: 0.06 }); },
+  },
+  {
+    id: 'heart', name: 'Heartbeat',
+    // S1 ("lub", mitral and tricuspid closing) on the beat; S2 ("dub", aortic and pulmonary valves) at the end of
+    // systole, so the lub-dub gap follows the tempo like a real heart. Overtones keep it audible on phone speakers.
+    play(ctx, out, t, k, rr = 1) {
+      const L = LEVEL[k];
+      tone(ctx, out, t, { freq: 72, to: 46, glide: 0.07, gain: 0.95 * L, attack: 0.008, decay: 0.15 });
+      tone(ctx, out, t, { type: 'triangle', freq: 150, to: 96, glide: 0.05, gain: 0.26 * L, attack: 0.006, decay: 0.08 });
+      noise(ctx, out, t, { filter: 'lowpass', freq: 240, q: 0.7, gain: 0.45 * L, attack: 0.004, decay: 0.06 });
+      if (k === 'sub') return;
+      const t2 = t + systole(rr);
+      tone(ctx, out, t2, { freq: 98, to: 70, glide: 0.05, gain: 0.6 * L, attack: 0.005, decay: 0.09 });
+      tone(ctx, out, t2, { type: 'triangle', freq: 200, to: 145, glide: 0.04, gain: 0.2 * L, attack: 0.004, decay: 0.05 });
+      noise(ctx, out, t2, { filter: 'bandpass', freq: 320, q: 0.9, gain: 0.28 * L, attack: 0.003, decay: 0.035 });
+    },
   },
   {
     id: 'sleighbells', name: 'Sleigh Bells', season: 'christmas',

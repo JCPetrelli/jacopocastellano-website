@@ -1,6 +1,7 @@
 // Twenty looks. Colours and type live in css/themes.css under [data-theme]; this list
 // drives the picker, the browser bar colour and which visual (js/visuals/) is drawn.
 // group 'colour': the classic pendulum or ring in ten palettes. group 'shape': ten metronome shapes.
+// group 'clinic': Cardio, a beating 3D heart with ECG, its own heart sound and clinical rate labels.
 export const THEMES = [
   { id: 'ivory', group: 'colour', name: 'Ivory', note: 'Concert hall', vis: 'pendulum', bar: '#f5f1e8' },
   { id: 'noir', group: 'colour', name: 'Noir', note: 'Black and gold', vis: 'pendulum', bar: '#0b0b0c' },
@@ -24,6 +25,8 @@ export const THEMES = [
   { id: 'vinyl', group: 'shape', name: 'Vinyl', note: 'Turntable', vis: 'vinyl', bar: '#141414' },
   { id: 'orbit', group: 'shape', name: 'Orbit', note: 'Planet and stations', vis: 'orbit', bar: '#05070f' },
 
+  { id: 'cardio', group: 'clinic', name: 'Cardio', note: 'Beating heart', vis: 'heart', bar: '#0a0d12', sound: 'heart', clinical: true },
+
   { id: 'christmas', group: 'season', season: 'christmas', name: 'Christmas', note: 'Snow and lights', vis: 'tree', bar: '#0e2219', snow: true },
 ];
 
@@ -37,5 +40,20 @@ export function inSeason(season, date = new Date(), search = '') {
 
 /** The themes offered right now. */
 export const availableThemes = (date, search) => THEMES.filter((t) => inSeason(t.season, date, search));
+
+/** The style a direct link asks for: `?style=<id>` for any style on offer, or the short `?cardio`. */
+/** The style a direct link asks for: ?style=<id>, or the short ?<id> (?cardio, ?neon...). */
+export function linkedTheme(search = '', themes = THEMES) {
+  const p = new URLSearchParams(search);
+  const asked = [p.get('style'), ...[...p.keys()].filter((k) => k !== 'style')].filter(Boolean);
+  for (const id of asked) {
+    const t = themes.find((x) => x.id === id.toLowerCase());
+    if (t) return t;
+  }
+  return null;
+}
+
+/** The direct link to a style: the short ?<id>, or the bare page for the default style. */
+export const styleLink = (base, id) => (id && id !== THEMES[0].id ? `${base}?${id}` : base);
 
 export const themeById = (id) => THEMES.find((t) => t.id === id) || THEMES[0];
