@@ -287,3 +287,5 @@ kbd { display: inline-grid; place-items: center; min-width: 24px; height: 24px; 
 /* seasonal snow: a fixed canvas behind everything */
 .snow { position: fixed; inset: 0; width: 100vw; height: 100vh; pointer-events: none; z-index: 0; }
 .app { position: relative; z-index: 1; }
+.cardio-credit { display: none; flex-basis: 100%; font-size: .78rem; color: var(--muted); }
+:root[data-theme="cardio"] .cardio-credit { display: block; }

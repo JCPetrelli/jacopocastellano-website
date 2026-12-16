@@ -1,12 +1,15 @@
 // Share sheet: social networks, messengers, e-mail, copy link, and the device's own share menu.
-const URL_ = 'https://jacopocastellano.com/metronome/';
+import { styleLink } from './themes.js';
+
+const BASE = 'https://jacopocastellano.com/metronome/';
+const pageUrl = () => styleLink(BASE, document.documentElement.dataset.theme);   // the style on screen
 const TITLE = 'Da Metronome';
 const TEXT = 'A free metronome for musicians: 20 sounds, 20 styles, accents, subdivisions and a tempo trainer.';
 const IMAGE = 'https://jacopocastellano.com/metronome/og.png';
 
 const e = encodeURIComponent;
 
-export const TARGETS = [
+export const targets = (URL_) => [
   { id: 'whatsapp', name: 'WhatsApp', href: `https://wa.me/?text=${e(`${TEXT} ${URL_}`)}` },
   { id: 'telegram', name: 'Telegram', href: `https://t.me/share/url?url=${e(URL_)}&text=${e(TEXT)}` },
   { id: 'facebook', name: 'Facebook', href: `https://www.facebook.com/sharer/sharer.php?u=${e(URL_)}` },
@@ -28,27 +31,31 @@ export function initShare() {
   const list = dlg.querySelector('.share-list');
   const copyBtn = dlg.querySelector('.share-copy');
   const native = dlg.querySelector('.share-native');
-  dlg.querySelector('.share-url').textContent = URL_.replace('https://', '');
-
   const touch = matchMedia('(pointer: coarse)').matches;
-  TARGETS.filter((t) => touch || t.id !== 'sms').forEach((t) => {
-    const a = document.createElement('a');
-    a.href = t.href;
-    a.textContent = t.name;
-    a.className = 'share-item';
-    if (!/^(mailto|sms):/.test(t.href)) { a.target = '_blank'; a.rel = 'noopener noreferrer'; }
-    a.addEventListener('click', () => track(t.id));
-    list.appendChild(a);
-  });
+  // filled each time the sheet opens, so every link points at the style on screen
+  const fill = () => {
+    const url = pageUrl();
+    dlg.querySelector('.share-url').textContent = url.replace('https://', '');
+    list.replaceChildren();
+    targets(url).filter((t) => touch || t.id !== 'sms').forEach((t) => {
+      const a = document.createElement('a');
+      a.href = t.href;
+      a.textContent = t.name;
+      a.className = 'share-item';
+      if (!/^(mailto|sms):/.test(t.href)) { a.target = '_blank'; a.rel = 'noopener noreferrer'; }
+      a.addEventListener('click', () => track(t.id));
+      list.appendChild(a);
+    });
+  };
 
   const canNative = typeof navigator.share === 'function';
   native.hidden = !canNative;
   native.addEventListener('click', async () => {
-    try { await navigator.share({ title: TITLE, text: TEXT, url: URL_ }); track('native'); dlg.close(); } catch { /* cancelled */ }
+    try { await navigator.share({ title: TITLE, text: TEXT, url: pageUrl() }); track('native'); dlg.close(); } catch { /* cancelled */ }
   });
 
   copyBtn.addEventListener('click', async () => {
-    try { await navigator.clipboard.writeText(URL_); }
+    try { await navigator.clipboard.writeText(pageUrl()); }
     catch {
       const r = document.createRange(); r.selectNodeContents(dlg.querySelector('.share-url'));
       const sel = getSelection(); sel.removeAllRanges(); sel.addRange(r); document.execCommand('copy');
@@ -61,9 +68,10 @@ export function initShare() {
   document.getElementById('shareBtn').addEventListener('click', async () => {
     // Phones and tablets: straight to the system share sheet (Messages, WhatsApp, AirDrop, Instagram...).
     if (canNative && matchMedia('(pointer: coarse)').matches) {
-      try { await navigator.share({ title: TITLE, text: TEXT, url: URL_ }); track('native'); return; }
+      try { await navigator.share({ title: TITLE, text: TEXT, url: pageUrl() }); track('native'); return; }
       catch (err) { if (err && err.name === 'AbortError') return; }
     }
+    fill();
     dlg.showModal();
     copyBtn.focus({ focusVisible: false });
   });

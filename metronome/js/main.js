@@ -1,7 +1,8 @@
 // Da Metronome: wires settings, engine, drawing and controls together.
 import { Engine } from './engine.js';
 import { SOUNDS } from './sounds.js';
-import { THEMES, themeById, availableThemes, inSeason } from './themes.js';
+import { THEMES, themeById, availableThemes, inSeason, linkedTheme, styleLink } from './themes.js';
+import { heartMarking } from './cardio.js';
 import { startSnow, stopSnow } from './snow.js';
 import { marking, clampBpm, Tapper, MIN_BPM, MAX_BPM } from './tempo.js';
 import { load, save, forget } from './storage.js';
@@ -17,6 +18,10 @@ const SOUNDS_NOW = SOUNDS.filter((x) => inSeason(x.season, new Date(), location.
 const s = load({ sounds: SOUNDS_NOW.map((x) => x.id), themes: THEMES_NOW.map((x) => x.id) });
 // In season, the seasonal style is the default for anyone without a saved style.
 if (!s.remember) s.theme = THEMES_NOW.find((t) => t.season)?.id || s.theme;
+// A direct link to a style (?style=cardio, or the short ?cardio) wins over both, and brings the style's own sound.
+const LINKED = linkedTheme(location.search, THEMES_NOW);
+if (LINKED) { s.theme = LINKED.id; if (LINKED.sound) s.sound = LINKED.sound; }
+let soundBefore = null; // the sound to return to when leaving a style that brought its own
 const engine = new Engine(s, { onBar: trainerStep });
 const anim = new Animator(engine, s, { stage: $('visual'), beats: $('beats'), barNum: $('barNum') });
 const tapper = new Tapper();
@@ -33,7 +38,7 @@ const METERS = [['2/4', 2], ['3/4', 3], ['4/4', 4], ['5/4', 5], ['6/8', 6], ['7/
 function setBpm(v, { quiet = false } = {}) {
   s.bpm = clampBpm(v);
   $('bpm').textContent = s.bpm;
-  $('marking').textContent = marking(s.bpm);
+  $('marking').textContent = themeById(s.theme).clinical ? heartMarking(s.bpm) : marking(s.bpm);
   const r = $('bpmRange');
   r.value = s.bpm;
   r.style.setProperty('--fill', `${((s.bpm - MIN_BPM) / (MAX_BPM - MIN_BPM)) * 100}%`);
@@ -104,15 +109,15 @@ function renderSounds() {
   });
 }
 
-function setSound(id) {
+function setSound(id, { quiet = false } = {}) {
   s.sound = id;
   document.querySelectorAll('.sound').forEach((b) => b.setAttribute('aria-checked', String(b.dataset.id === id)));
-  persist();
+  if (!quiet) persist();
 }
 
 function renderStyles() {
   const box = $('styles');
-  [['season', 'This season'], ['colour', 'Colours'], ['shape', 'Shapes']].forEach(([group, title]) => {
+  [['season', 'This season'], ['clinic', 'Medicine'], ['colour', 'Colours'], ['shape', 'Shapes']].forEach(([group, title]) => {
     if (!THEMES_NOW.some((t) => t.group === group)) return;
     const h = document.createElement('p');
     h.className = 'styles-title';
@@ -135,14 +140,20 @@ function renderStyles() {
       meta.firstChild.textContent = t.name;
       meta.lastChild.textContent = t.note;
       b.append(pv, meta);
-      b.addEventListener('click', () => setTheme(t.id));
+      b.addEventListener('click', () => setTheme(t.id, { picked: true }));
       box.appendChild(b);
     });
   });
 }
 
-function setTheme(id) {
+function setTheme(id, { picked = false, quiet = false } = {}) {
+  const prev = themeById(s.theme);
   const t = THEMES_NOW.find((x) => x.id === id) || themeById('ivory');
+  // Picking a style with its own sound switches to it; leaving it gives the previous sound back.
+  if (picked && t.id !== prev.id) {
+    if (t.sound && s.sound !== t.sound) { soundBefore = s.sound; setSound(t.sound); }
+    else if (prev.sound && s.sound === prev.sound) { setSound(soundBefore || 'woodblock'); soundBefore = null; }
+  }
   s.theme = t.id;
   root.dataset.theme = t.id;
   root.dataset.vis = t.vis;
@@ -150,7 +161,15 @@ function setTheme(id) {
   if (t.snow) startSnow(); else stopSnow();
   document.querySelector('meta[name="theme-color"]').setAttribute('content', t.bar);
   document.querySelectorAll('.style-card').forEach((b) => b.setAttribute('aria-checked', String(b.dataset.id === t.id)));
-  persist();
+  $('marking').textContent = t.clinical ? heartMarking(s.bpm) : marking(s.bpm);
+  if (!quiet) persist();
+  if (picked) {   // the address bar always holds the direct link to the style on screen
+    const p = new URLSearchParams(location.search);
+    [...p.keys()].filter((k) => k === 'style' || THEMES.some((x) => x.id === k.toLowerCase())).forEach((k) => p.delete(k));
+    const rest = p.toString();
+    const link = styleLink(location.pathname, t.id);
+    history.replaceState(null, '', link + (rest ? (link.includes('?') ? '&' : '?') + rest : '') + location.hash);
+  }
 }
 
 /* ---------- transport ---------- */
@@ -302,8 +321,8 @@ function init() {
     meters.appendChild(b);
   });
 
-  setTheme(s.theme);
-  setSound(s.sound);
+  setTheme(s.theme, { quiet: !!LINKED });
+  setSound(s.sound, { quiet: !!LINKED });
   setSub(s.subdivision);
   renderBeats();
   setBpm(s.bpm, { quiet: true });

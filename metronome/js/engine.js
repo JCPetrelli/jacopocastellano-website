@@ -83,7 +83,7 @@ export class Engine {
   preview(id, kind = 'accent') {
     this.ensureContext();
     if (this.ctx.state !== 'running') this.ctx.resume();
-    soundById(id).play(this.ctx, this.master, this.ctx.currentTime + 0.01, kind);
+    soundById(id).play(this.ctx, this.master, this.ctx.currentTime + 0.01, kind, 60 / this.s.bpm);
   }
 
   schedule() {
@@ -95,7 +95,7 @@ export class Engine {
       const s = this.s;
       if (this.beat >= s.beats) this.beat = 0;
       const kind = pulseKind(s.accents, this.beat, this.sub);
-      if (kind) soundById(s.sound).play(ctx, this.master, this.next, kind);
+      if (kind) soundById(s.sound).play(ctx, this.master, this.next, kind, 60 / s.bpm);
       this.queue.push({ time: this.next, beat: this.beat, sub: this.sub, dur: 60 / s.bpm });
       this.next += 60 / s.bpm / s.subdivision;
       this.sub++;

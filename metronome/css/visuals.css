@@ -140,3 +140,16 @@
 .vis-tree .lights circle { fill: #ffe9b0; animation: twinkle 3s ease-in-out infinite; }
 @keyframes twinkle { 0%, 100% { opacity: .15; } 50% { opacity: .95; } }
 @media (prefers-reduced-motion: reduce) { .vis-tree .lights circle { animation: none; opacity: .6; } }
+
+/* heart: WebGL heart above an ECG monitor sweep */
+.heart-wrap { position: absolute; inset: 0; }
+.heart-gl { position: absolute; left: -15%; top: -2%; width: 130%; height: 82%; pointer-events: none; animation: fade .45s ease; }
+.heart-gl { transition: opacity .6s ease; }
+.loading .heart-gl, .no-gl .heart-gl { opacity: 0; }
+.vis-heart { pointer-events: none; }
+.vis-heart .heart-flat { display: none; fill: var(--accent); transform-box: fill-box; transform-origin: center; }
+.no-gl .vis-heart .heart-flat { display: block; }
+.vis-heart .ecg-grid line { stroke: var(--ecg, #3ddc84); stroke-width: .5; opacity: .1; }
+.vis-heart .ecg-lead { fill: var(--ecg, #3ddc84); opacity: .55; font: 600 8px var(--font-num, monospace); }
+.vis-heart .ecg-trace { fill: none; stroke: var(--ecg, #3ddc84); stroke-width: 1.5; stroke-linejoin: round; stroke-linecap: round; filter: drop-shadow(0 0 3px rgba(61,220,132,.6)); }
+.vis-heart .ecg-pen { fill: #d9ffe9; filter: drop-shadow(0 0 4px var(--ecg, #3ddc84)); }
