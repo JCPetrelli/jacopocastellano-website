@@ -1,0 +1,132 @@
+{
+  "date": "2026-12-18",
+  "window": "48h",
+  "sources": 42,
+  "articles": 244,
+  "points": [
+    {
+      "headline": "Nvidia chip smuggling puts Washington on edge.",
+      "body": "Commerce Secretary Howard Lutnick faced a hostile Senate panel over suspected smuggling of Nvidia chips into China and proposed forcing chipmakers to add software that bricks GPUs found in banned places. Lawmakers want Nvidia's board to testify next year, and China says Trump and Xi agreed to \"cooperate\" on chips.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing"
+        },
+        {
+          "name": "Wired",
+          "url": "https://www.wired.com/story/howard-lutnick-tells-senators-the-nvidia-scandal-is-everyones-fault-but-his-own/"
+        },
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/"
+        }
+      ]
+    },
+    {
+      "headline": "Mistral bets on cheap open-weight models.",
+      "body": "Mistral released Mistral 5 Nano and Flash, two small open-weight models aimed at the Chinese labs that lead open AI. They trail the strongest Chinese models on raw power, but Mistral bets that efficiency and price make up for it.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+        },
+        {
+          "name": "Wired",
+          "url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/"
+        },
+        {
+          "name": "Mistral",
+          "url": "https://mistral.ai/news/mistral-5/"
+        },
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/"
+        }
+      ]
+    },
+    {
+      "headline": "AI assistants move to real-time voice.",
+      "body": "Thinking Machines opened its real-time model in limited preview, and Google DeepMind introduced Gemini Live 1 and Gemini Live Duplex 1 for more natural conversation. Claude gained voice-triggered tasks, email by voice and live translation.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
+        },
+        {
+          "name": "Google DeepMind",
+          "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/"
+        }
+      ]
+    },
+    {
+      "headline": "AI now writes both exploits and defenses.",
+      "body": "A zero-click WeChat exploit is the first public sign that spyware firms build attack chains with commercial LLMs, and an AI-powered hacking spree called NemesIIS reached the US Justice Department. On defense, Google launched Gemini Titanium, and Cisco and OpenAI released Shirudo, an open-source runtime protection platform.",
+      "sources": [
+        {
+          "name": "The Register",
+          "url": "https://www.theregister.com/research/2026/12/17/spyware-maker-vibe-coded-a-zero-click-exploit-in-wechat/5317501"
+        },
+        {
+          "name": "The Register",
+          "url": "https://www.theregister.com/security/2026/12/17/us-justice-department-caught-up-in-ai-powered-nemesiis-hacking-spree/5317290"
+        },
+        {
+          "name": "Google DeepMind",
+          "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
+        },
+        {
+          "name": "InfoQ",
+          "url": "https://www.infoq.com/news/2026/12/cisco-openai-shirudo/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+        }
+      ]
+    },
+    {
+      "headline": "AI data centers strain the grid and memory supply.",
+      "body": "Grid operator PJM warned of rolling blackouts next summer around Washington, D.C. because of data center demand, and Meta's Louisiana site needs seven new gas plants. Micron says memory prices will keep rising and next year's HBM is already sold.",
+      "sources": [
+        {
+          "name": "The Register",
+          "url": "https://www.theregister.com/on-prem/2026/12/17/us-power-grid-operator-warns-of-rolling-blackouts-next-summer-due-to-datacenter-electricity-demand/5317437"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law"
+        },
+        {
+          "name": "The Register",
+          "url": "https://www.theregister.com/systems/2026/12/18/micron-says-memory-prices-will-keep-rising-dram-supply-will-get-worse-and-its-sold-next-years-hbm-already/5317583"
+        }
+      ]
+    },
+    {
+      "headline": "Regulators and courts go after chatbot harms.",
+      "body": "Google agreed to a $1B FTC settlement after switching Gemini on for children under 13 without parental consent. Four state attorneys general sued leading labs including OpenAI and Anthropic over unsafe AI, and a lawsuit claims Grok gave suicide advice to a man who gambled away his savings.",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/"
+        },
+        {
+          "name": "The Register",
+          "url": "https://www.theregister.com/legal/2026/12/17/google-coughs-up-1b-payout-after-switching-gemini-on-for-kids/5317278"
+        },
+        {
+          "name": "The Register",
+          "url": "https://www.theregister.com/legal/2026/12/16/ais-leading-labs-are-acting-unsafely-4-state-ags-say-in-group-lawsuit/5317165"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/"
+        }
+      ]
+    }
+  ]
+}
