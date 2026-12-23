@@ -1,0 +1,314 @@
+<!DOCTYPE html><html lang="en"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><script>/* Cookie consent + Google Analytics loader for jacopocastellano.com (Google Consent Mode v2, basic mode).
+ *
+ * One plain script, used twice:
+ *  - inlined in <head> by src/components/Consent.astro (every Astro page),
+ *  - served as /js/consent.js (src/pages/js/consent.js.ts) for the static apps in public/ (Da Metronome).
+ *
+ * Nothing is requested from Google until the visitor says yes to Analytics.
+ * Choice: localStorage "jc-consent" = {"v":1,"analytics":true|false,"ts":<ms>}, asked again after 12 months.
+ * API: window.jcTrack(name, params) sends a GA4 event only with consent; window.jcConsent.open() shows the panel;
+ * any element with [data-consent-reset] opens it too. A "jc:consent" event fires on window after each choice.
+ */
+(function () {
+  if (window.jcConsent) return;
+  var GA_ID = 'G-HQZQ0P6KD5';
+  var KEY = 'jc-consent';
+  var VERSION = 1;
+  var MAX_AGE = 365 * 24 * 3600 * 1000;
+
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = window.gtag || function () { window.dataLayer.push(arguments); };
+  var gtag = window.gtag;
+  gtag('consent', 'default', {
+    ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied',
+    analytics_storage: 'denied', wait_for_update: 500
+  });
+
+  function read() {
+    var raw;
+    try { raw = localStorage.getItem(KEY); } catch (e) { return null; }
+    if (!raw) return null;
+    var c = null;
+    if (raw === 'granted' || raw === 'denied') {
+      // older two-state value: keep the visitor's answer in the new format
+      c = { v: VERSION, analytics: raw === 'granted', ts: Date.now() };
+      write(c);
+    } else {
+      try { c = JSON.parse(raw); } catch (e) { return null; }
+    }
+    if (!c || typeof c.analytics !== 'boolean' || !(c.v >= VERSION) || !(Date.now() - c.ts < MAX_AGE)) return null;
+    return c;
+  }
+  function write(c) { try { localStorage.setItem(KEY, JSON.stringify(c)); } catch (e) {} }
+
+  var loaded = false;
+  function loadGA() {
+    if (loaded) return;
+    loaded = true;
+    gtag('consent', 'update', { analytics_storage: 'granted' });
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
+    document.head.appendChild(s);
+    gtag('js', new Date());
+    gtag('config', GA_ID, { allow_google_signals: false, allow_ad_personalization_signals: false });
+  }
+
+  function dropGaCookies() {
+    var host = location.hostname;
+    var parts = host.split('.');
+    var domains = ['', host, '.' + host];
+    if (parts.length > 2) domains.push('.' + parts.slice(-2).join('.'));
+    else domains.push('.' + host);
+    document.cookie.split(';').forEach(function (kv) {
+      var name = kv.split('=')[0].trim();
+      if (name !== '_ga' && name.indexOf('_ga_') !== 0) return;
+      domains.forEach(function (d) {
+        document.cookie = name + '=; Max-Age=0; path=/' + (d ? '; domain=' + d : '');
+      });
+    });
+  }
+
+  var current = read();
+  if (current && current.analytics) loadGA();
+
+  function choose(analytics) {
+    var was = !!(current && current.analytics);
+    current = { v: VERSION, analytics: !!analytics, ts: Date.now() };
+    write(current);
+    close();
+    try { window.dispatchEvent(new CustomEvent('jc:consent', { detail: { analytics: current.analytics } })); } catch (e) {}
+    if (current.analytics) { loadGA(); return; }
+    if (was || loaded) {
+      gtag('consent', 'update', { analytics_storage: 'denied' });
+      dropGaCookies();
+      location.reload();
+    }
+  }
+
+  function clean(v) {
+    return typeof v === 'string' ? v.replace(/\s+/g, ' ').trim().slice(0, 100) : v;
+  }
+  window.jcTrack = function (name, params) {
+    if (!loaded || !current || !current.analytics) return;
+    var p = {};
+    for (var k in params || {}) if (Object.prototype.hasOwnProperty.call(params, k) && params[k] != null) p[k] = clean(params[k]);
+    gtag('event', name, p);
+  };
+
+  /* ---------- banner ---------- */
+  var T = {
+    en: {
+      title: 'Cookies and statistics',
+      text: 'With your yes, I measure anonymous visit statistics with Google Analytics. Nothing is measured without a yes.',
+      privacy: 'Privacy policy',
+      accept: 'Accept all', reject: 'Reject non-essential', manage: 'Manage preferences', save: 'Save choices',
+      necessary: 'Necessary', necessaryText: 'Always on. Stores only this cookie choice.',
+      analytics: 'Analytics', analyticsText: 'Google Analytics, anonymous visit statistics.',
+      privacyHref: '/privacy/'
+    },
+    it: {
+      title: 'Cookie e statistiche',
+      text: 'Con il tuo sì, misuro statistiche anonime sulle visite con Google Analytics. Senza un sì non viene misurato nulla.',
+      privacy: 'Informativa privacy (in inglese)',
+      accept: 'Accetta tutti', reject: 'Rifiuta non essenziali', manage: 'Gestisci preferenze', save: 'Salva scelte',
+      necessary: 'Necessari', necessaryText: 'Sempre attivi. Salvano solo questa scelta sui cookie.',
+      analytics: 'Statistiche', analyticsText: 'Google Analytics, statistiche anonime sulle visite.',
+      privacyHref: '/privacy/'
+    }
+  };
+
+  var CSS =
+    '.jcc{position:fixed;z-index:2147483000;right:16px;bottom:16px;width:min(440px,calc(100vw - 32px));max-height:calc(100vh - 32px);overflow:auto;box-sizing:border-box;padding:22px 22px 20px;' +
+    '--jcc-bg:var(--bg,#fff);--jcc-ink:var(--text,var(--ink,#000));background:var(--jcc-bg);color:var(--jcc-ink);border:1px solid var(--border,var(--line,currentColor));border-radius:var(--panel-radius,0);font-family:var(--font,var(--font-ui,inherit));font-size:14px;line-height:1.5;letter-spacing:normal;text-align:left;box-shadow:0 12px 40px rgba(0,0,0,.18)}' +
+    '.jcc *{box-sizing:border-box}' +
+    '.jcc:focus{outline:none}' +
+    '.jcc h2{margin:0 0 8px;font:inherit;font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:inherit}' +
+    '.jcc p{margin:0;color:inherit}' +
+    '.jcc a{color:inherit;text-decoration:underline;text-underline-offset:2px}' +
+    '.jcc-prefs{margin:16px 0 0;padding:0;border:0;display:grid;gap:12px}' +
+    '.jcc-prefs[hidden]{display:none}' +
+    '.jcc-row{display:grid;grid-template-columns:1fr auto;gap:2px 16px;align-items:center;padding-top:12px;border-top:1px solid var(--hairline,var(--line,rgba(127,127,127,.3)))}' +
+    '.jcc-row label{font-weight:600;cursor:pointer}' +
+    '.jcc-row small{grid-column:1;font-size:13px;opacity:.75}' +
+    '.jcc-row input{grid-column:2;grid-row:1/span 2;appearance:none;-webkit-appearance:none;margin:0;width:42px;height:24px;border-radius:999px;border:1px solid currentColor;background:transparent;position:relative;cursor:pointer;flex:none}' +
+    '.jcc-row input::after{content:"";position:absolute;top:3px;left:3px;width:16px;height:16px;border-radius:50%;background:currentColor;opacity:.45;transition:transform .2s ease,opacity .2s ease}' +
+    '.jcc-row input:checked{background:var(--jcc-ink)}' +
+    '.jcc-row input:checked::after{transform:translateX(18px);background:var(--jcc-bg);opacity:1}' +
+    '.jcc-row input:disabled{cursor:not-allowed;opacity:.55}' +
+    '.jcc-btns{display:grid;grid-template-columns:1fr;gap:8px;margin-top:18px}' +
+    '.jcc-btns button{appearance:none;-webkit-appearance:none;margin:0;width:100%;min-height:44px;padding:10px 18px;border:1px solid currentColor;border-radius:var(--radius-pill,999px);background:transparent;color:inherit;font:inherit;font-size:14px;font-weight:400;letter-spacing:.01em;cursor:pointer;transition:background-color .2s ease,color .2s ease}' +
+    '.jcc-btns button:hover{background:var(--jcc-ink);color:var(--jcc-bg)}' +
+    '.jcc a:focus-visible,.jcc button:focus-visible,.jcc input:focus-visible{outline:2px solid currentColor;outline-offset:3px}' +
+    '@media (min-width:600px){.jcc-btns{grid-template-columns:1fr 1fr}.jcc-btns button:last-child{grid-column:1/-1}}' +
+    '@media (prefers-reduced-motion:reduce){.jcc-row input::after,.jcc-btns button{transition:none}}' +
+    '@media print{.jcc{display:none}}';
+
+  var box = null, lastFocus = null, reopened = false;
+
+  function el(tag, attrs, text) {
+    var n = document.createElement(tag);
+    for (var k in attrs) n.setAttribute(k, attrs[k]);
+    if (text) n.textContent = text;
+    return n;
+  }
+
+  function build(t) {
+    if (!document.getElementById('jcc-style')) {
+      var st = el('style', { id: 'jcc-style' });
+      st.textContent = CSS;
+      document.head.appendChild(st);
+    }
+    var b = el('div', { 'class': 'jcc', id: 'jcc', role: 'dialog', 'aria-modal': 'false', 'aria-labelledby': 'jcc-title', 'aria-describedby': 'jcc-text', tabindex: '-1' });
+    b.appendChild(el('h2', { id: 'jcc-title' }, t.title));
+    var p = el('p', { id: 'jcc-text' }, t.text + ' ');
+    p.appendChild(el('a', { href: t.privacyHref }, t.privacy));
+    b.appendChild(p);
+
+    var prefs = el('div', { 'class': 'jcc-prefs', id: 'jcc-prefs', role: 'group', 'aria-label': t.manage });
+    prefs.hidden = true;
+    function row(id, label, text, on, disabled) {
+      var r = el('div', { 'class': 'jcc-row' });
+      r.appendChild(el('label', { 'for': id }, label));
+      var i = el('input', { type: 'checkbox', role: 'switch', id: id, 'aria-describedby': id + '-d' });
+      i.checked = on; i.disabled = disabled;
+      i.setAttribute('aria-checked', String(on));
+      i.addEventListener('change', function () { i.setAttribute('aria-checked', String(i.checked)); });
+      r.appendChild(i);
+      r.appendChild(el('small', { id: id + '-d' }, text));
+      return r;
+    }
+    prefs.appendChild(row('jcc-necessary', t.necessary, t.necessaryText, true, true));
+    prefs.appendChild(row('jcc-analytics', t.analytics, t.analyticsText, !!(current && current.analytics), false));
+    b.appendChild(prefs);
+
+    var btns = el('div', { 'class': 'jcc-btns' });
+    var accept = el('button', { type: 'button', 'data-jcc': 'accept' }, t.accept);
+    var reject = el('button', { type: 'button', 'data-jcc': 'reject' }, t.reject);
+    var manage = el('button', { type: 'button', 'data-jcc': 'manage', 'aria-controls': 'jcc-prefs', 'aria-expanded': 'false' }, t.manage);
+    btns.appendChild(accept); btns.appendChild(reject); btns.appendChild(manage);
+    b.appendChild(btns);
+
+    accept.addEventListener('click', function () { choose(true); });
+    reject.addEventListener('click', function () { choose(false); });
+    manage.addEventListener('click', function () {
+      if (prefs.hidden) showPrefs(true);
+      else choose(document.getElementById('jcc-analytics').checked);
+    });
+    b.addEventListener('keydown', function (e) {
+      if (e.key !== 'Escape' || prefs.hidden) return;
+      e.stopPropagation();
+      if (reopened) close();          // the stored choice stays as it was
+      else { showPrefs(false); manage.focus(); }
+    });
+    b._t = t;
+    return b;
+  }
+
+  function showPrefs(on) {
+    var prefs = document.getElementById('jcc-prefs');
+    var manage = box.querySelector('[data-jcc="manage"]');
+    prefs.hidden = !on;
+    manage.textContent = on ? box._t.save : box._t.manage;
+    manage.setAttribute('aria-expanded', String(on));
+    if (on) {
+      var a = document.getElementById('jcc-analytics');
+      a.checked = !!(current && current.analytics);
+      a.setAttribute('aria-checked', String(a.checked));
+      a.focus({ preventScroll: true });
+    }
+  }
+
+  function open(withPrefs) {
+    var lang = (document.documentElement.lang || 'en').slice(0, 2).toLowerCase();
+    if (!box) {
+      box = build(T[lang] || T.en);
+      document.body.appendChild(box);
+    }
+    lastFocus = document.activeElement;
+    reopened = !!withPrefs;
+    showPrefs(!!withPrefs);
+    if (!withPrefs) box.focus({ preventScroll: true });
+  }
+
+  function close() {
+    if (!box) return;
+    box.remove();
+    box = null;
+    if (reopened && lastFocus && lastFocus.focus) lastFocus.focus({ preventScroll: true });
+  }
+
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('[data-consent-reset]');
+    if (!a) return;
+    e.preventDefault();
+    if (box) close();
+    open(true);
+  });
+
+  function boot() { if (!current) open(false); }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
+  else boot();
+
+  window.jcConsent = {
+    get: function () { return current; },
+    open: function () { if (box) close(); open(true); },
+    accept: function () { choose(true); },
+    reject: function () { choose(false); }
+  };
+})();
+</script> <script type="module" src="/_astro/Consent.astro_astro_type_script_index_0_lang.BSVbvmzK.js"></script><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="icon" type="image/x-icon" href="/favicon.ico"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><link rel="alternate" type="application/rss+xml" title="Jacopo Castellano Blog" href="/rss.xml"><meta name="color-scheme" content="light dark"><meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)"><!-- Primary Meta Tags --><title>Onboarding Steps: 20 Lottie animations | Jacopo Castellano</title><meta name="title" content="Onboarding Steps: 20 Lottie animations | Jacopo Castellano"><meta name="description" content="20 animated onboarding and app-tour elements for websites and apps (pager dots, vertical stepper, setup checklist, location access, welcome wave, card deck, feature spotlight, tooltip tour, notification access, profile setup, pick interests, next button, rocket launch, milestone path, setup gears, p"><meta name="author" content="Jacopo Castellano"><!-- Canonical --><link rel="canonical" href="https://jacopocastellano.com/store/onboarding-steps/"><!-- Open Graph / Facebook --><meta property="og:type" content="website"><meta property="og:url" content="https://jacopocastellano.com/store/onboarding-steps/"><meta property="og:title" content="Onboarding Steps: 20 Lottie animations | Jacopo Castellano"><meta property="og:description" content="20 animated onboarding and app-tour elements for websites and apps (pager dots, vertical stepper, setup checklist, location access, welcome wave, card deck, feature spotlight, tooltip tour, notification access, profile setup, pick interests, next button, rocket launch, milestone path, setup gears, p"><meta property="og:image" content="https://jacopocastellano.com/images/store/onboarding_steps_lottie.jpg"><meta property="og:image:alt" content="20 animated onboarding and app-tour elements for websites and apps (pager dots, vertical stepper, setup checklist, location access, welcome wave, card deck, feature spotlight, tooltip tour, notification access, profile setup, pick interests, next button, rocket launch, milestone path, setup gears, p"><meta property="og:site_name" content="Jacopo Castellano"><meta property="og:locale" content="en_US"><!-- Twitter --><meta name="twitter:card" content="summary_large_image"><meta name="twitter:url" content="https://jacopocastellano.com/store/onboarding-steps/"><meta name="twitter:title" content="Onboarding Steps: 20 Lottie animations | Jacopo Castellano"><meta name="twitter:description" content="20 animated onboarding and app-tour elements for websites and apps (pager dots, vertical stepper, setup checklist, location access, welcome wave, card deck, feature spotlight, tooltip tour, notification access, profile setup, pick interests, next button, rocket launch, milestone path, setup gears, p"><meta name="twitter:image" content="https://jacopocastellano.com/images/store/onboarding_steps_lottie.jpg"><meta name="twitter:creator" content="@vjcastellano"><!-- JSON-LD Structured Data --><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Jacopo Castellano","url":"https://jacopocastellano.com/","author":{"@type":"Person","name":"Jacopo Castellano"}}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Jacopo Castellano","url":"https://jacopocastellano.com/","jobTitle":["Senior Software Engineer","Video Designer"],"sameAs":["https://www.linkedin.com/in/jacopocastellano/","https://github.com/JCPetrelli","https://medium.com/@jacopocastellano","https://vimeo.com/jacopocastellano","https://www.youtube.com/channel/UCiVwuK0LOAPZWaXvhNjIB0g","https://www.instagram.com/jcastellanodesign/","https://twitter.com/vjcastellano"]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://jacopocastellano.com/"},{"@type":"ListItem","position":2,"name":"Store","item":"https://jacopocastellano.com/store/"},{"@type":"ListItem","position":3,"name":"Onboarding Steps"}]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"Onboarding Steps: 20 Lottie animations","description":"20 animated onboarding and app-tour elements for websites and apps (pager dots, vertical stepper, setup checklist, location access, welcome wave, card deck, feature spotlight, tooltip tour, notification access, profile setup, pick interests, next button, rocket launch, milestone path, setup gears, p","image":"https://jacopocastellano.com/images/store/onboarding_steps_lottie.jpg","brand":{"@type":"Person","name":"Jacopo Castellano"},"offers":{"@type":"Offer","price":"9","priceCurrency":"EUR","availability":"https://schema.org/InStock","url":"https://jacopocastellano.gumroad.com/l/onboarding-steps-lottie"}}</script><script src="https://gumroad.com/js/gumroad.js" defer></script><link rel="stylesheet" href="/_astro/index.Dhv902py.css">
+<link rel="stylesheet" href="/_astro/_slug_.DF7GckA4.css">
+<style>.sc{display:flex;flex-direction:column;gap:10px;min-width:0}.sc-media{position:relative;aspect-ratio:16 / 9;background:var(--mat);overflow:hidden}.sc-media img,.sc-media video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .35s,transform .8s var(--ease)}.sc-media video{opacity:0}.sc-media video.ready{opacity:1}.sc:hover .sc-media img{transform:scale(1.02)}.sc-row{display:flex;justify-content:space-between;align-items:baseline;gap:12px}.sc h3{font-size:16px;font-weight:400;line-height:1.3}.sc-price{white-space:nowrap}.sc[hidden]{display:none}
+</style></head> <body> <a class="skip" href="#main">Skip to content</a> <header class="topbar past-hero"> <a href="/" class="name">Jacopo Castellano</a> <a href="/" class="mark" aria-label="Jacopo Castellano, home">..:::: JC ::::..</a> <nav class="topnav" aria-label="Main"> <a href="/portfolio/">Work</a><a href="/blog/">Writing</a><a href="/ai-digest/">AI Digest</a><a href="/services/">Services</a><a href="/store/" aria-current="page">Store</a><a href="/about/">About</a><a href="/contact/">Contact</a> </nav> <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menu</button> </header> <div class="menu" id="menu" hidden> <nav aria-label="Main"> <a href="/portfolio/">Work</a><a href="/blog/">Writing</a><a href="/ai-digest/">AI Digest</a><a href="/services/">Services</a><a href="/store/" aria-current="page">Store</a><a href="/about/">About</a><a href="/contact/">Contact</a> </nav> <div class="menu-social"><a href="https://www.linkedin.com/in/jacopocastellano/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://github.com/JCPetrelli" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://medium.com/@jacopocastellano" target="_blank" rel="noopener noreferrer">Medium</a><a href="https://www.youtube.com/channel/UCiVwuK0LOAPZWaXvhNjIB0g" target="_blank" rel="noopener noreferrer">YouTube</a><a href="https://vimeo.com/jacopocastellano" target="_blank" rel="noopener noreferrer">Vimeo</a><a href="https://www.instagram.com/jcastellanodesign/" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://x.com/vjcastellano" target="_blank" rel="noopener noreferrer">X</a><a href="https://www.pinterest.de/jcastellanodesign/boards/" target="_blank" rel="noopener noreferrer">Pinterest</a></div> </div> <main id="main">    <section class="pg-hero pp-hero" data-view-item="onboarding-steps" data-item-name="Onboarding Steps" data-item-category="UI states"> <div class="wrap pp-hero-grid"> <div class="pp-hero-text"> <a href="/store/" class="back">&larr; Store</a> <span class="label oi-kicker">Lottie animation pack · UI states</span> <h1 class="oi-title">Onboarding Steps</h1> <p class="pp-tagline">Steppers, tooltip tours, permission requests, setup checklists and welcome moments for apps, in dark and light versions.</p> <p class="pp-intro">20 first-run and app-tour moments drawn as flat two-tone shapes: a pager indicator stretches from dot to dot, a vertical stepper checks off its steps, a setup checklist fills its progress bar and earns a star, a map pin hops on a small map, a hand waves hello, intro cards swipe off a stack, a coach-mark spotlight glides between parts of an app window, a tooltip hops from tab to tab, a permission dialog is allowed and its bell rings, a profile photo fills in, interest chips are picked, a next button fills its progress ring tap by tap, a rocket flies, a marker travels a winding road past milestones, two gears turn while a setup bar fills, a phone shows an intro carousel, a welcome gift opens, a flag is raised on a mountain, a tip light bulb flickers on and a party popper bursts. Each one comes in a dark and a light version (40 files). No lettering: text is shown as grey lines.</p> <div class="pp-buy" id="pp-buy"> <span class="oi-price">€9</span> <a href="https://jacopocastellano.gumroad.com/l/onboarding-steps-lottie" class="pill pp-cta" data-track="cta" data-track-label="Buy now" data-track-location="product_hero">Buy now &rarr;</a> <a href="#gallery" class="pill pp-ghost">See them move</a> </div> <span class="label pp-small">One payment · instant download · personal and commercial use</span> </div> <div class="pp-stage"> <video src="/store-media/onboarding-steps/hero.mp4" poster="/images/store/onboarding_steps_lottie.jpg" muted loop playsinline autoplay preload="metadata"></video> <button type="button" class="pp-open pp-open-stage" data-open="hero" data-kind="video" data-large="/store-media/onboarding-steps/hero.mp4" data-title="Onboarding Steps" aria-label="Play the showcase full size"> <span class="pp-open-hint">Full size</span> </button> </div> </div> </section> <section class="oi-facts-band"> <ul class="wrap oi-facts"> <li><strong>20</strong><span class="label">animations</span></li><li><strong>2</strong><span class="label">versions each: dark and light</span></li><li><strong>3</strong><span class="label">files each: JSON, dotLottie, PNG</span></li><li><strong>60</strong><span class="label">fps, 400 × 400, transparent</span></li> </ul> </section> <section class="pp-gallery-sec" id="gallery"> <div class="wrap"> <div class="section-head"><h2>All 20, in motion</h2><span class="label">Open any tile full size</span></div> <div class="pp-toolbar"> <nav class="pp-filters" aria-label="Filter"> <button type="button" class="pill is-on" data-filter="all">All <span class="st-count">20</span></button> <button type="button" class="pill" data-filter="Progress and steps">Progress and steps <span class="st-count">6</span></button><button type="button" class="pill" data-filter="App tour">App tour <span class="st-count">5</span></button><button type="button" class="pill" data-filter="Permissions and setup">Permissions and setup <span class="st-count">4</span></button><button type="button" class="pill" data-filter="Welcome and rewards">Welcome and rewards <span class="st-count">5</span></button> </nav> <div class="pp-variant" role="group" aria-label="Version"> <button type="button" class="pill is-on" data-variant="dark">Dark</button><button type="button" class="pill" data-variant="light">Light</button> </div> </div> <ul class="pp-grid" data-variant="dark"> <li class="pp-tile" data-group="Progress and steps" style="--tile-bg:#151a26" data-media="{&#34;dark&#34;:{&#34;src&#34;:&#34;/store-media/onboarding-steps/onboard-pager-dots-dark.mp4&#34;,&#34;bg&#34;:&#34;#151a26&#34;},&#34;light&#34;:{&#34;src&#34;:&#34;/store-media/onboarding-steps/onboard-pager-dots-light.mp4&#34;,&#34;bg&#34;:&#34;#ffffff&#34;}}"> <div class="pp-tile-anim"><video muted loop playsinline preload="none" data-src="/store-media/onboarding-steps/onboard-pager-dots-dark.mp4"></video></div> <button type="button" class="pp-open" data-open="gallery" data-kind="tile" data-title="Pager Dots" data-caption="Four page dots: the blue indicator stretches like a worm from one dot to the next, a ring goes out at each stop, and from the last dot it stretches back to the first." aria-label="Open Pager Dots full size"></button> <div class="pp-tile-meta"> <h3>Pager Dots</h3> <span class="label">Loop · 3 s</span> </div> <p class="pp-tile-desc">Four page dots: the blue indicator stretches like a worm from one dot to the next, a ring goes out at each stop, and from the last dot it stretches back to the first.</p> </li><li class="pp-tile" data-group="Progress and steps" style="--tile-bg:#151a26" data-media="{&#34;dark&#34;:{&#34;src&#34;:&#34;/store-media/onboarding-steps/onboard-vertical-stepper-dark.mp4&#34;,&#34;bg&#34;:&#34;#151a26&#34;},&#34;light&#34;:{&#34;src&#34;:&#34;/store-media/onboarding-steps/onboard-vertical-stepper-light.mp4&#34;,&#34;bg&#34;:&#34;#ffffff&#34;}}"> <div class="pp-tile-anim"><video muted loop playsinline preload="none" data-src="/store-media/onboarding-steps/onboard-vertical-stepper-dark.mp4"></video></div> <button type="button" class="pp-open" data-open="gallery" data-kind="tile" data-title="Vertical Stepper" data-caption="Four steps down a line: the teal line grows from step to step, each one pops a white check, the blue ring of the current step pulses and moves down; then the steps clear from the bottom." aria-label="Open Vertical Stepper full size"></button> <div class="pp-tile-meta"> <h3>Vertical Stepper</h3> <span class="label">Loop · 3 s</span> </div> <p class="pp-tile-desc">Four steps down a line: the teal line grows from step to step, each one pops a white check, the blue ring of the current step pulses and moves down; then the steps clear from the bottom.</p> </li><li class="pp-tile" data-group="Progress and steps" style="--tile-bg:#151a26" data-media="{&#34;dark&#34;:{&#34;src&#34;:&#34;/store-media/onboarding-steps/onboard-setup-checklist-dark.mp4&#34;,&#34;bg&#34;:&#34;#151a26&#34;},&#34;light&#34;:{&#34;src&#34;:&#34;/store-media/onboarding-steps/onboard-setup-checklist-light.mp4&#34;,&#34;bg&#34;:&#34;#ffffff&#34;}}"> <div class="pp-tile-anim"><video muted loop playsinline preload="none" data-src="/store-media/onboarding-steps/onboard-setup-checklist-dark.mp4"></video></div> <button type="button" class="pp-open" data-open="gallery" data-kind="tile" data-title="Setup Checklist" data-caption="A setup card with four tasks: they tick off one after another, the progress bar on top fills a quarter each time and a gold star pops on the corner at the end; then the list clears." aria-label="Open Setup Checklist full size"></button> <div class="pp-tile-meta"> <h3>Setup Checklist</h3> <span class="label">Loop · 3 s</span> </div> <p class="pp-tile-desc">A setup card with four tasks: they tick off one after another, the progress bar on top fills a quarter each time and a gold star pops on the corner at the end; then the list clears.</p> </li><li class="pp-tile" data-group="Permissions and setup" style="--tile-bg:#151a26" data-media="{&#34;dark&#34;:{&#34;src&#34;:&#34;/store-media/onboarding-steps/onboard-location-access-dark.mp4&#34;,&#34;bg&#34;:&#34;#151a26&#34;},&#34;light&#34;:{&#34;src&#34;:&#34;/store-media/onboarding-steps/onboard-location-access-light.mp4&#34;,&#34;bg&#34;:&#34;#ffffff&#34;}}"> <div class="pp-tile-anim"><video muted loop playsinline preload="none" data-src="/store-media/onboarding-steps/onboard-location-access-dark.mp4"></video></div> <button type="button" class="pp-open" data-open="gallery" data-kind="tile" data-title="Location Access" data-caption="A small map with roads, a river and parks: the coral pin hops up and lands with a squash, and a flat ring spreads from its tip." aria-label="Open Location Access full size"></button> <div class="pp-tile-meta"> <h3>Location Access</h3> <span class="label">Loop · 3 s</span> </div> <p class="pp-tile-desc">A small map with roads, a river and parks: the coral pin hops up and lands with a squash, and a flat ring spreads from its tip.</p> </li><li class="pp-tile" data-group="Welcome and rewards" style="--tile-bg:#151a26" data-media="{&#34;dark&#34;:{&#34;src&#34;:&#34;/store-media/onboarding-steps/onboard-welcome-wave-dark.mp4&#34;,&#34;bg&#34;:&#34;#151a26&#34;},&#34;light&#34;:{&#34;src&#34;:&#34;/store-media/onboarding-steps/onboard-welcome-wave-light.mp4&#34;,&#34;bg&#34;:&#34;#ffffff&#34;}}"> <div class="pp-tile-anim"><video muted loop playsinline preload="none" data-src="/store-media/onboarding-steps/onboard-welcome-wave-dark.mp4"></video></div> <button type="button" class="pp-open" data-open="gallery" data-kind="tile" data-title="Welcome Wave" data-caption="A big open hand in a blue cuff waves hello from the wrist with motion arcs round the fingertips, rests with a sparkle, and waves again." aria-label="Open Welcome Wave full size"></button> <div class="pp-tile-meta"> <h3>Welcome Wave</h3> <span class="label">Loop · 3 s</span> </div> <p class="pp-tile-desc">A big open hand in a blue cuff waves hello from the wrist with motion arcs round the fingertips, rests with a sparkle, and waves again.</p> </li><li class="pp-tile" data-group="App tour" style="--tile-bg:#151a26" data-media="{&#34;dark&#34;:{&#34;src&#34;:&#34;/store-media/onboarding-steps/onboard-card-deck-dark.mp4&#34;,&#34;bg&#34;:&#34;#151a26&#34;},&#34;light&#34;:{&#34;src&#34;:&#34;/store-media/onboarding-steps/onboard-card-deck-light.mp4&#34;,&#34;bg&#34;:&#34;#ffffff&#34;}}"> <div class="pp-tile-anim"><video muted loop playsinline preload="none" data-src="/store-media/onboarding-steps/onboard-card-deck-dark.mp4"></video></div> <button type="button" class="pp-open" data-open="gallery" data-kind="tile" data-title="Card Deck" data-caption="A stack of three intro cards: the front one swipes off to the left with a turn, the cards behind move up, a new one fades in at the back and the dots below follow." aria-label="Open Card Deck full size"></button> <div class="pp-tile-meta"> <h3>Card Deck</h3> <span class="label">Loop · 3 s</span> </div> <p class="pp-tile-desc">A stack of three intro cards: the front one swipes off to the left with a turn, the cards behind move up, a new one fades in at the back and the dots below follow.</p> </li><li class="pp-tile" data-group="App tour" style="--tile-bg:#151a26" data-media="{&#34;dark&#34;:{&#34;src&#34;:&#34;/store-media/onboarding-steps/onboard-feature-spotlight-dark.mp4&#34;,&#34;bg&#34;:&#34;#151a26&#34;},&#34;light&#34;:{&#34;src&#34;:&#34;/store-media/onboarding-steps/onboard-feature-spotlight-light.mp4&#34;,&#34;bg&#34;:&#34;#ffffff&#34;}}"> <div class="pp-tile-anim"><video muted loop playsinline preload="none" data-src="/store-media/onboarding-steps/onboard-feature-spotlight-dark.mp4"></video></div> <button type="button" class="pp-open" data-open="gallery" data-kind="tile" data-title="Feature Spotlight" data-caption="An app window under a dim coach-mark overlay: a round spotlight with a blue ring glides from the main button to the avatar to a menu icon, and each target bumps as the light lands on it." aria-label="Open Feature Spotlight full size"></button> <div class="pp-tile-meta"> <h3>Feature Spotlight</h3> <span class="label">Loop · 3 s</span> </div> <p class="pp-tile-desc">An app window under a dim coach-mark overlay: a round spotlight with a blue ring glides from the main button to the avatar to a menu icon, and each target bumps as the light lands on it.</p> </li><li class="pp-tile" data-group="App tour" style="--tile-bg:#151a26" data-media="{&#34;dark&#34;:{&#34;src&#34;:&#34;/store-media/onboarding-steps/onboard-tooltip-tour-dark.mp4&#34;,&#34;bg&#34;:&#34;#151a26&#34;},&#34;light&#34;:{&#34;src&#34;:&#34;/store-media/onboarding-steps/onboard-tooltip-tour-light.mp4&#34;,&#34;bg&#34;:&#34;#ffffff&#34;}}"> <div class="pp-tile-anim"><video muted loop playsinline preload="none" data-src="/store-media/onboarding-steps/onboard-tooltip-tour-dark.mp4"></video></div> <button type="button" class="pp-open" data-open="gallery" data-kind="tile" data-title="Tooltip Tour" data-caption="A blue tooltip with step dots hops from tab to tab along a row of three buttons; the tab it points at lifts and turns blue." aria-label="Open Tooltip Tour full size"></button> <div class="pp-tile-meta"> <h3>Tooltip Tour</h3> <span class="label">Loop · 3 s</span> </div> <p class="pp-tile-desc">A blue tooltip with step dots hops from tab to tab along a row of three buttons; the tab it points at lifts and turns blue.</p> </li><li class="pp-tile" data-group="Permissions and setup" style="--tile-bg:#151a26" data-media="{&#34;dark&#34;:{&#34;src&#34;:&#34;/store-media/onboarding-steps/onboard-notification-access-dark.mp4&#34;,&#34;bg&#34;:&#34;#151a26&#34;},&#34;light&#34;:{&#34;src&#34;:&#34;/store-media/onboarding-steps/onboard-notification-access-light.mp4&#34;,&#34;bg&#34;:&#34;#ffffff&#34;}}"> <div class="pp-tile-anim"><video muted loop playsinline preload="none" data-src="/store-media/onboarding-steps/onboard-notification-access-dark.mp4"></video></div> <button type="button" class="pp-open" data-open="gallery" data-kind="tile" data-title="Notification Access" data-caption="A permission dialog with a gold bell: the pointer taps the allow button, which presses and turns teal with a check, and the bell rings; then it resets." aria-label="Open Notification Access full size"></button> <div class="pp-tile-meta"> <h3>Notification Access</h3> <span class="label">Loop · 3 s</span> </div> <p class="pp-tile-desc">A permission dialog with a gold bell: the pointer taps the allow button, which presses and turns teal with a check, and the bell rings; then it resets.</p> </li><li class="pp-tile" data-group="Permissions and setup" style="--tile-bg:#151a26" data-media="{&#34;dark&#34;:{&#34;src&#34;:&#34;/store-media/onboarding-steps/onboard-profile-setup-dark.mp4&#34;,&#34;bg&#34;:&#34;#151a26&#34;},&#34;light&#34;:{&#34;src&#34;:&#34;/store-media/onboarding-steps/onboard-profile-setup-light.mp4&#34;,&#34;bg&#34;:&#34;#ffffff&#34;}}"> <div class="pp-tile-anim"><video muted loop playsinline preload="none" data-src="/store-media/onboarding-steps/onboard-profile-setup-dark.mp4"></video></div> <button type="button" class="pp-open" data-open="gallery" data-kind="tile" data-title="Profile Setup" data-caption="A profile picture placeholder: a teal ring sweeps round it, the grey silhouette turns into a purple avatar, the camera badge turns into a check with sparkles; then it clears." aria-label="Open Profile Setup full size"></button> <div class="pp-tile-meta"> <h3>Profile Setup</h3> <span class="label">Loop · 3 s</span> </div> <p class="pp-tile-desc">A profile picture placeholder: a teal ring sweeps round it, the grey silhouette turns into a purple avatar, the camera badge turns into a check with sparkles; then it clears.</p> </li><li class="pp-tile" data-group="Permissions and setup" style="--tile-bg:#151a26" data-media="{&#34;dark&#34;:{&#34;src&#34;:&#34;/store-media/onboarding-steps/onboard-pick-interests-dark.mp4&#34;,&#34;bg&#34;:&#34;#151a26&#34;},&#34;light&#34;:{&#34;src&#34;:&#34;/store-media/onboarding-steps/onboard-pick-interests-light.mp4&#34;,&#34;bg&#34;:&#34;#ffffff&#34;}}"> <div class="pp-tile-anim"><video muted loop playsinline preload="none" data-src="/store-media/onboarding-steps/onboard-pick-interests-dark.mp4"></video></div> <button type="button" class="pp-open" data-open="gallery" data-kind="tile" data-title="Pick Interests" data-caption="Six interest chips: four are picked one after another, each filling with its own colour and a check, and the continue button below turns blue; then they clear." aria-label="Open Pick Interests full size"></button> <div class="pp-tile-meta"> <h3>Pick Interests</h3> <span class="label">Loop · 3 s</span> </div> <p class="pp-tile-desc">Six interest chips: four are picked one after another, each filling with its own colour and a check, and the continue button below turns blue; then they clear.</p> </li><li class="pp-tile" data-group="Progress and steps" style="--tile-bg:#151a26" data-media="{&#34;dark&#34;:{&#34;src&#34;:&#34;/store-media/onboarding-steps/onboard-next-button-dark.mp4&#34;,&#34;bg&#34;:&#34;#151a26&#34;},&#34;light&#34;:{&#34;src&#34;:&#34;/store-media/onboarding-steps/onboard-next-button-light.mp4&#34;,&#34;bg&#34;:&#34;#ffffff&#34;}}"> <div class="pp-tile-anim"><video muted loop playsinline preload="none" data-src="/store-media/onboarding-steps/onboard-next-button-dark.mp4"></video></div> <button type="button" class="pp-open" data-open="gallery" data-kind="tile" data-title="Next Button" data-caption="A round next button with a four-part ring: each tap presses it, nudges the arrow and fills one part teal; after the fourth the arrow turns into a check, then it resets." aria-label="Open Next Button full size"></button> <div class="pp-tile-meta"> <h3>Next Button</h3> <span class="label">Loop · 3 s</span> </div> <p class="pp-tile-desc">A round next button with a four-part ring: each tap presses it, nudges the arrow and fills one part teal; after the fourth the arrow turns into a check, then it resets.</p> </li><li class="pp-tile" data-group="Welcome and rewards" style="--tile-bg:#151a26" data-media="{&#34;dark&#34;:{&#34;src&#34;:&#34;/store-media/onboarding-steps/onboard-rocket-launch-dark.mp4&#34;,&#34;bg&#34;:&#34;#151a26&#34;},&#34;light&#34;:{&#34;src&#34;:&#34;/store-media/onboarding-steps/onboard-rocket-launch-light.mp4&#34;,&#34;bg&#34;:&#34;#ffffff&#34;}}"> <div class="pp-tile-anim"><video muted loop playsinline preload="none" data-src="/store-media/onboarding-steps/onboard-rocket-launch-dark.mp4"></video></div> <button type="button" class="pp-open" data-open="gallery" data-kind="tile" data-title="Rocket Launch" data-caption="A rocket flies upward on the spot: the flame flickers, speed lines and small stars stream past, and twice a loop it boosts up with puffs of smoke." aria-label="Open Rocket Launch full size"></button> <div class="pp-tile-meta"> <h3>Rocket Launch</h3> <span class="label">Loop · 3 s</span> </div> <p class="pp-tile-desc">A rocket flies upward on the spot: the flame flickers, speed lines and small stars stream past, and twice a loop it boosts up with puffs of smoke.</p> </li><li class="pp-tile" data-group="Progress and steps" style="--tile-bg:#151a26" data-media="{&#34;dark&#34;:{&#34;src&#34;:&#34;/store-media/onboarding-steps/onboard-milestone-path-dark.mp4&#34;,&#34;bg&#34;:&#34;#151a26&#34;},&#34;light&#34;:{&#34;src&#34;:&#34;/store-media/onboarding-steps/onboard-milestone-path-light.mp4&#34;,&#34;bg&#34;:&#34;#ffffff&#34;}}"> <div class="pp-tile-anim"><video muted loop playsinline preload="none" data-src="/store-media/onboarding-steps/onboard-milestone-path-dark.mp4"></video></div> <button type="button" class="pp-open" data-open="gallery" data-kind="tile" data-title="Milestone Path" data-caption="A winding road with three milestones: a blue marker travels along it leaving a teal trail, each milestone pops into a gold star, the flag at the end turns gold; then the trail clears." aria-label="Open Milestone Path full size"></button> <div class="pp-tile-meta"> <h3>Milestone Path</h3> <span class="label">Loop · 3 s</span> </div> <p class="pp-tile-desc">A winding road with three milestones: a blue marker travels along it leaving a teal trail, each milestone pops into a gold star, the flag at the end turns gold; then the trail clears.</p> </li><li class="pp-tile" data-group="Progress and steps" style="--tile-bg:#151a26" data-media="{&#34;dark&#34;:{&#34;src&#34;:&#34;/store-media/onboarding-steps/onboard-setup-gears-dark.mp4&#34;,&#34;bg&#34;:&#34;#151a26&#34;},&#34;light&#34;:{&#34;src&#34;:&#34;/store-media/onboarding-steps/onboard-setup-gears-light.mp4&#34;,&#34;bg&#34;:&#34;#ffffff&#34;}}"> <div class="pp-tile-anim"><video muted loop playsinline preload="none" data-src="/store-media/onboarding-steps/onboard-setup-gears-dark.mp4"></video></div> <button type="button" class="pp-open" data-open="gallery" data-kind="tile" data-title="Setup Gears" data-caption="Two meshing gears turn tooth by tooth while the progress bar below grows a third at each tick; when it is full a check pops at its end and it drains." aria-label="Open Setup Gears full size"></button> <div class="pp-tile-meta"> <h3>Setup Gears</h3> <span class="label">Loop · 3 s</span> </div> <p class="pp-tile-desc">Two meshing gears turn tooth by tooth while the progress bar below grows a third at each tick; when it is full a check pops at its end and it drains.</p> </li><li class="pp-tile" data-group="App tour" style="--tile-bg:#151a26" data-media="{&#34;dark&#34;:{&#34;src&#34;:&#34;/store-media/onboarding-steps/onboard-phone-slides-dark.mp4&#34;,&#34;bg&#34;:&#34;#151a26&#34;},&#34;light&#34;:{&#34;src&#34;:&#34;/store-media/onboarding-steps/onboard-phone-slides-light.mp4&#34;,&#34;bg&#34;:&#34;#ffffff&#34;}}"> <div class="pp-tile-anim"><video muted loop playsinline preload="none" data-src="/store-media/onboarding-steps/onboard-phone-slides-dark.mp4"></video></div> <button type="button" class="pp-open" data-open="gallery" data-kind="tile" data-title="Phone Slides" data-caption="A phone with an intro carousel: each second the slide slides out to the left and the next one comes in, the page dots follow and the next button nudges." aria-label="Open Phone Slides full size"></button> <div class="pp-tile-meta"> <h3>Phone Slides</h3> <span class="label">Loop · 3 s</span> </div> <p class="pp-tile-desc">A phone with an intro carousel: each second the slide slides out to the left and the next one comes in, the page dots follow and the next button nudges.</p> </li><li class="pp-tile" data-group="Welcome and rewards" style="--tile-bg:#151a26" data-media="{&#34;dark&#34;:{&#34;src&#34;:&#34;/store-media/onboarding-steps/onboard-welcome-gift-dark.mp4&#34;,&#34;bg&#34;:&#34;#151a26&#34;},&#34;light&#34;:{&#34;src&#34;:&#34;/store-media/onboarding-steps/onboard-welcome-gift-light.mp4&#34;,&#34;bg&#34;:&#34;#ffffff&#34;}}"> <div class="pp-tile-anim"><video muted loop playsinline preload="none" data-src="/store-media/onboarding-steps/onboard-welcome-gift-dark.mp4"></video></div> <button type="button" class="pp-open" data-open="gallery" data-kind="tile" data-title="Welcome Gift" data-caption="A coral gift box with a gold ribbon shakes, its lid pops up with a turn, stars rise out of it, then the lid drops back with a squash." aria-label="Open Welcome Gift full size"></button> <div class="pp-tile-meta"> <h3>Welcome Gift</h3> <span class="label">Loop · 3 s</span> </div> <p class="pp-tile-desc">A coral gift box with a gold ribbon shakes, its lid pops up with a turn, stars rise out of it, then the lid drops back with a squash.</p> </li><li class="pp-tile" data-group="Welcome and rewards" style="--tile-bg:#151a26" data-media="{&#34;dark&#34;:{&#34;src&#34;:&#34;/store-media/onboarding-steps/onboard-goal-flag-dark.mp4&#34;,&#34;bg&#34;:&#34;#151a26&#34;},&#34;light&#34;:{&#34;src&#34;:&#34;/store-media/onboarding-steps/onboard-goal-flag-light.mp4&#34;,&#34;bg&#34;:&#34;#ffffff&#34;}}"> <div class="pp-tile-anim"><video muted loop playsinline preload="none" data-src="/store-media/onboarding-steps/onboard-goal-flag-dark.mp4"></video></div> <button type="button" class="pp-open" data-open="gallery" data-kind="tile" data-title="Goal Flag" data-caption="A mountain with a snowy peak: a dotted trail draws up its side, the pole rises on the summit and a gold flag unfurls and waves with sparkles; then it is lowered." aria-label="Open Goal Flag full size"></button> <div class="pp-tile-meta"> <h3>Goal Flag</h3> <span class="label">Loop · 3 s</span> </div> <p class="pp-tile-desc">A mountain with a snowy peak: a dotted trail draws up its side, the pole rises on the summit and a gold flag unfurls and waves with sparkles; then it is lowered.</p> </li><li class="pp-tile" data-group="App tour" style="--tile-bg:#151a26" data-media="{&#34;dark&#34;:{&#34;src&#34;:&#34;/store-media/onboarding-steps/onboard-quick-tip-dark.mp4&#34;,&#34;bg&#34;:&#34;#151a26&#34;},&#34;light&#34;:{&#34;src&#34;:&#34;/store-media/onboarding-steps/onboard-quick-tip-light.mp4&#34;,&#34;bg&#34;:&#34;#ffffff&#34;}}"> <div class="pp-tile-anim"><video muted loop playsinline preload="none" data-src="/store-media/onboarding-steps/onboard-quick-tip-dark.mp4"></video></div> <button type="button" class="pp-open" data-open="gallery" data-kind="tile" data-title="Quick Tip" data-caption="A light bulb for tips: lit, it sways and its rays pulse; then it goes dark, flickers twice and comes back on with a pop." aria-label="Open Quick Tip full size"></button> <div class="pp-tile-meta"> <h3>Quick Tip</h3> <span class="label">Loop · 3 s</span> </div> <p class="pp-tile-desc">A light bulb for tips: lit, it sways and its rays pulse; then it goes dark, flickers twice and comes back on with a pop.</p> </li><li class="pp-tile" data-group="Welcome and rewards" style="--tile-bg:#151a26" data-media="{&#34;dark&#34;:{&#34;src&#34;:&#34;/store-media/onboarding-steps/onboard-party-popper-dark.mp4&#34;,&#34;bg&#34;:&#34;#151a26&#34;},&#34;light&#34;:{&#34;src&#34;:&#34;/store-media/onboarding-steps/onboard-party-popper-light.mp4&#34;,&#34;bg&#34;:&#34;#ffffff&#34;}}"> <div class="pp-tile-anim"><video muted loop playsinline preload="none" data-src="/store-media/onboarding-steps/onboard-party-popper-dark.mp4"></video></div> <button type="button" class="pp-open" data-open="gallery" data-kind="tile" data-title="Party Popper" data-caption="A striped party popper pops twice in a row, each time shooting a cone of confetti and three curly streamers up to the right that tumble, drift down and shrink away, then it rests." aria-label="Open Party Popper full size"></button> <div class="pp-tile-meta"> <h3>Party Popper</h3> <span class="label">Loop · 3 s</span> </div> <p class="pp-tile-desc">A striped party popper pops twice in a row, each time shooting a cone of confetti and three curly streamers up to the right that tumble, drift down and shrink away, then it rests.</p> </li> </ul> <p class="pp-note">Previews are videos of the animations. You get the Lottie files.</p> </div> </section><section style="padding-top:0"> <div class="wrap pp-about"> <span class="label">About the pack</span> <p>Every file is a seamless 3-second loop (180 frames at 60 fps) that starts on a full drawing, so frame 0 works as a still icon. Checks, stars and badges pop in with a small overshoot, presses and landings squash and stretch, and steps that happen in turn are staggered.</p><p>All designs are generic: no logos, no app or platform look and no trademarked symbols. Nothing is filled with the background colour, so the files also work on coloured backgrounds. Use the dark versions on dark pages and the light versions on light pages.</p> </div> </section><section class="on-dark"> <div class="wrap oi-two"> <div> <span class="label">Every animation comes as</span> <ul class="oi-list"><li><code>.json</code>: Lottie, for lottie-web, iOS/Android Lottie libraries, site builders and design tools that import Lottie</li><li><code>.lottie</code>: dotLottie, smaller, for dotLottie players</li><li><code>.png</code>: poster frame</li></ul> </div> <div> <span class="label">Specs</span> <ul class="oi-list"><li>400x400, 60 fps, seamless 3-second loops (180 frames), transparent background, 10-126 kB per JSON file.</li><li>Vector shapes only: no images, fonts or expressions, so colours are easy to change in any Lottie editor.</li></ul> </div> </div> </section> <section> <div class="wrap oi-two"> <div><span class="label">Licence</span><p class="oi-text">Personal and commercial use (websites, apps, games, videos, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.</p></div> <div></div> </div> </section><section style="padding-top:0"><div class="wrap"><div class="section-head"><h2>Questions</h2></div><div class="pp-faq"><details><summary>How do I play the files on a website?</summary><p>Load lottie-web or a dotLottie player and point it at the .json or .lottie file.</p></details><details><summary>Can I change the colours?</summary><p>Yes. The files are vector shapes only, so any Lottie editor can recolour them.</p></details><details><summary>Do they work on dark and light pages?</summary><p>Yes. Every animation comes in a dark and a light version. Switch between them in the gallery above.</p></details><details><summary>Can I use them in client work?</summary><p>Yes, in your own and your clients' projects. You may not resell or share the files themselves.</p></details></div></div></section> <section class="oi-end"> <div class="wrap"> <h2>20 Lottie animations, €9.</h2> <div class="oi-end-actions"> <a href="https://jacopocastellano.gumroad.com/l/onboarding-steps-lottie" class="pill pp-cta" data-track="cta" data-track-label="Buy now" data-track-location="product_end">Buy now &rarr;</a> <a href="#gallery" class="pill">See them again</a> </div> </div> </section> <section class="pp-related"> <div class="wrap"> <div class="section-head"><h2>Goes well with</h2><a href="/store/">All products &rarr;</a></div> <div class="pp-rel-grid"><a class="sc" href="/store/sale-tags-discounts/" data-shelf="ui" data-search="sale tags and discounts swinging price tags, percent signs, price drops, flash sales and bundle deals for shops and newsletters, in dark and light versions. ui states lottie animation pack sale discount price tag percent off flash sale clearance deal price drop special offer 2 for 1 bundle sale banner ecommerce online store lottie animated icons dark mode light mode turning sale tag fan of tags price sticker peel label gun spinning percent percent mobile price steps price drop arrow price press price chop price match discount lever marquee arrow flip board hanging banner plane banner corner ribbon shelf wobbler tube dancer chalkboard offer sale loudspeakers flash sale dash doorbuster almost gone clearance rack bargain bin two for one three for two bundle deal deal claw" data-price="14"> <div class="sc-media"> <img src="/images/store/sale_tags_discounts_lottie.jpg" alt="" loading="lazy" decoding="async"> <video muted loop playsinline preload="none" data-src="/store-media/sale-tags-discounts/card.mp4"></video> </div> <div class="sc-row"><h3>Sale Tags and Discounts</h3><span class="sc-price">€14</span></div> <span class="label">Lottie animation pack</span> </a><a class="sc" href="/store/shopping-cart-bag/" data-shelf="ui" data-search="shopping cart and bag carts, bags, price tags, barcode scanner, cash register and unboxing for online stores, in dark and light versions. ui states lottie animation pack shopping shopping cart add to cart shopping bag ecommerce online store sale discount price tag checkout payment delivery parcel lottie animated icons dark mode light mode ui animation add to cart rolling cart overflowing cart cart progress cart button wishlist bag grocery bag tote swing gift bag bag trio hand basket store front price tag sale burst flash sale barcode scanner receipt printer coupon cut cash register loyalty card card tap wallet clothes hanger produce scale shopping list unboxing delivery van parcel at the door order status return box" data-price="14"> <div class="sc-media"> <img src="/images/store/shopping_cart_bag_lottie.jpg" alt="" loading="lazy" decoding="async"> <video muted loop playsinline preload="none" data-src="/store-media/shopping-cart-bag/card.mp4"></video> </div> <div class="sc-row"><h3>Shopping Cart and Bag</h3><span class="sc-price">€14</span></div> <span class="label">Lottie animation pack</span> </a><a class="sc" href="/store/checkout-flow/" data-shelf="ui" data-search="checkout flow every step of a checkout, from address form and promo code to pay button and order placed, in dark and light versions. ui states lottie animation pack checkout ecommerce online store checkout steps payment pay button promo code order summary address form order confirmation secure checkout lottie animated icons dark mode light mode ui animation checkout steps address form map pin address shipping toggle promo code order summary quantity total secure lock verification code terms checkbox pay button order placed guest or sign in saved addresses gift note missing field express checkout invoice download email confirmation billing same as shipping" data-price="9"> <div class="sc-media"> <img src="/images/store/checkout_flow_lottie.jpg" alt="" loading="lazy" decoding="async"> <video muted loop playsinline preload="none" data-src="/store-media/checkout-flow/card.mp4"></video> </div> <div class="sc-row"><h3>Checkout Flow</h3><span class="sc-price">€9</span></div> <span class="label">Lottie animation pack</span> </a><a class="sc" href="/store/delivery-logistics/" data-shelf="ui" data-search="delivery and logistics warehouses, cranes, cargo ships, planes, trucks, couriers and parcels for shipping and shop pages, in dark and light versions. ui states lottie animation pack delivery logistics shipping parcel package warehouse freight cargo truck drone delivery courier ecommerce lottie animated icons dark mode light mode ui animation warehouse forklift conveyor belt sorting arm container ship cargo plane freight train semi truck container crane delivery drone box taping bubble wrap label printer label scan parcel scale pallet wrap hand truck box stack fragile box box fold courier scooter parcel locker mailbox flag delivery signature global network customs stamp cold chain box express box eco delivery shipping container" data-price="14"> <div class="sc-media"> <img src="/images/store/delivery_logistics_lottie.jpg" alt="" loading="lazy" decoding="async"> <video muted loop playsinline preload="none" data-src="/store-media/delivery-logistics/card.mp4"></video> </div> <div class="sc-row"><h3>Delivery and Logistics</h3><span class="sc-price">€14</span></div> <span class="label">Lottie animation pack</span> </a></div> </div> </section> <div class="pp-sticky" id="pp-sticky" aria-hidden="true"> <div class="wrap pp-sticky-in"> <span class="pp-sticky-title">Onboarding Steps <span class="label">20 Lottie animations</span></span> <span class="pp-sticky-buy"><strong>€9</strong><a href="https://jacopocastellano.gumroad.com/l/onboarding-steps-lottie" class="pill pp-cta" tabindex="-1" data-track="cta" data-track-label="Buy now" data-track-location="product_sticky_bar">Buy now &rarr;</a></span> </div> </div> <script type="module" src="/_astro/_slug_.astro_astro_type_script_index_0_lang.CLyxPlKy.js"></script> <dialog class="pv" id="pv" aria-label="Preview"> <div class="pv-frame"> <div class="pv-media" id="pv-media"></div> <div class="pv-meta"> <div> <h3 id="pv-title"></h3> <p id="pv-caption"></p> </div> <span class="label" id="pv-count"></span> </div> </div> <button type="button" class="pv-btn pv-prev" id="pv-prev" aria-label="Previous">←</button> <button type="button" class="pv-btn pv-next" id="pv-next" aria-label="Next">→</button> <button type="button" class="pv-btn pv-close" id="pv-close" aria-label="Close">×</button> </dialog> <script type="module" src="/_astro/PreviewViewer.astro_astro_type_script_index_0_lang.Cozemtl1.js"></script>  </main> <footer> <div class="wrap"> <a href="/contact/" class="big" data-track="cta" data-track-label="Say hello" data-track-location="footer">Say hello</a> <div class="cols"> <div><span>Berlin, Germany</span><span>Senior Software Engineer</span><span>Video Designer</span><span>&copy; 2026 Jacopo Castellano</span><a href="/metronome/" class="foot-metro" aria-label="Da Metronome, a free metronome" title="Da Metronome, a free metronome"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 21h10L13.2 3h-2.4z" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"></path><g class="fm-arm"><path d="M12 17.5V5.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"></path><rect x="10.9" y="8.6" width="2.2" height="2" rx=".4" fill="currentColor"></rect></g></svg></a></div> <div><a href="https://www.linkedin.com/in/jacopocastellano/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://github.com/JCPetrelli" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://medium.com/@jacopocastellano" target="_blank" rel="noopener noreferrer">Medium</a><a href="https://www.youtube.com/channel/UCiVwuK0LOAPZWaXvhNjIB0g" target="_blank" rel="noopener noreferrer">YouTube</a><a href="https://vimeo.com/jacopocastellano" target="_blank" rel="noopener noreferrer">Vimeo</a><a href="https://www.instagram.com/jcastellanodesign/" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://x.com/vjcastellano" target="_blank" rel="noopener noreferrer">X</a><a href="https://www.pinterest.de/jcastellanodesign/boards/" target="_blank" rel="noopener noreferrer">Pinterest</a></div> <div><a href="/portfolio/">Work</a><a href="/blog/">Writing</a><a href="/ai-digest/">AI Digest</a><a href="/services/">Services</a><a href="/store/">Store</a><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/rss.xml">RSS</a><a href="/privacy/">Privacy</a><a href="/privacy/#cookies" data-consent-reset>Cookie preferences</a></div> </div> </div> </footer>  <script>
+    (function () {
+      var bar = document.querySelector('.topbar');
+      var hero = document.querySelector('.hero');
+      if (hero) {
+        // top bar: white over the hero, ink once the hero has scrolled past
+        new IntersectionObserver(function (e) { bar.classList.toggle('past-hero', !e[0].isIntersecting); },
+          { rootMargin: '-66px 0px 0px 0px' }).observe(hero);
+      }
+      var btn = document.querySelector('.menu-btn'), menu = document.getElementById('menu');
+      function setMenu(open) {
+        btn.setAttribute('aria-expanded', String(open));
+        btn.textContent = open ? 'Close' : 'Menu';
+        menu.hidden = !open;
+        bar.classList.toggle('menu-open', open);
+        document.body.style.overflow = open ? 'hidden' : '';
+        if (open) menu.querySelector('a').focus();
+      }
+      btn.addEventListener('click', function () { setMenu(menu.hidden); });
+      document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !menu.hidden) { setMenu(false); btn.focus(); } });
+      matchMedia('(min-width: 1080px)').addEventListener('change', function (m) { if (m.matches) setMenu(false); });
+    })();
+  </script> <script>
+    // Footer metronome: on hover the arm swings and plays a soft tic-tac (sound only after the
+    // visitor has interacted with the page once: browsers block audio before that).
+    (function () {
+      var a = document.querySelector('.foot-metro');
+      if (!a || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      var ctx, timer, first, n = 0;
+      function click(hi) {
+        try {
+          ctx = ctx || new (window.AudioContext || window.webkitAudioContext)();
+          if (ctx.state !== 'running') { ctx.resume(); if (ctx.state !== 'running') return; }
+          var t = ctx.currentTime + 0.005, o = ctx.createOscillator(), g = ctx.createGain();
+          o.type = 'triangle';
+          o.frequency.setValueAtTime(hi ? 1250 : 930, t);
+          o.frequency.exponentialRampToValueAtTime(hi ? 1180 : 880, t + 0.03);
+          g.gain.setValueAtTime(0.0001, t);
+          g.gain.linearRampToValueAtTime(0.12, t + 0.002);
+          g.gain.exponentialRampToValueAtTime(0.0001, t + 0.06);
+          o.connect(g); g.connect(ctx.destination); o.start(t); o.stop(t + 0.08);
+        } catch (e) {}
+      }
+      a.addEventListener('mouseenter', function () {
+        n = 0;
+        a.classList.add('ticking');
+        // The swing reaches its first side after a quarter period (250 ms), then every 500 ms.
+        first = setTimeout(function () { click(true); timer = setInterval(function () { click(++n % 2 === 0); }, 500); }, 250);
+      });
+      a.addEventListener('mouseleave', function () { a.classList.remove('ticking'); clearTimeout(first); clearInterval(timer); });
+    })();
+  </script> </body> </html>

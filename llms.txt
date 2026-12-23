@@ -14,6 +14,16 @@
 
 ## Store
 - [Musical Instruments (Lottie animation pack, €14)](https://jacopocastellano.com/store/musical-instruments/): 30 instruments that play themselves: strummed guitars, a bowed violin, piano keys, brass, woodwinds, drums and percussion, in dark and light versions.
+- [Sale Tags and Discounts (Lottie animation pack, €14)](https://jacopocastellano.com/store/sale-tags-discounts/): Swinging price tags, percent signs, price drops, flash sales and bundle deals for shops and newsletters, in dark and light versions.
+- [Shopping Cart and Bag (Lottie animation pack, €14)](https://jacopocastellano.com/store/shopping-cart-bag/): Carts, bags, price tags, barcode scanner, cash register and unboxing for online stores, in dark and light versions.
+- [Checkout Flow (Lottie animation pack, €9)](https://jacopocastellano.com/store/checkout-flow/): Every step of a checkout, from address form and promo code to pay button and order placed, in dark and light versions.
+- [Payments and Cards (Lottie animation pack, €14)](https://jacopocastellano.com/store/payments-cards/): Card taps, PIN pads, refunds, split bills, QR payments and receipts for apps and online stores, in dark and light versions.
+- [Wallets and Transfers (Lottie animation pack, €9)](https://jacopocastellano.com/store/wallets-transfers/): Phone wallets, bank transfers, top-ups, savings pots and salary days for finance apps, in dark and light versions.
+- [Delivery and Logistics (Lottie animation pack, €14)](https://jacopocastellano.com/store/delivery-logistics/): Warehouses, cranes, cargo ships, planes, trucks, couriers and parcels for shipping and shop pages, in dark and light versions.
+- [Order Tracking (Lottie animation pack, €9)](https://jacopocastellano.com/store/order-tracking/): Live maps, arrival times, delays, missed deliveries and pickup points for order status pages and e-mails, in dark and light versions.
+- [Onboarding Steps (Lottie animation pack, €9)](https://jacopocastellano.com/store/onboarding-steps/): Steppers, tooltip tours, permission requests, setup checklists and welcome moments for apps, in dark and light versions.
+- [Number Counters and Stats (Lottie animation pack, €9)](https://jacopocastellano.com/store/number-counters-stats/): KPI cards, goal rings, follower counts, scoreboards and milestones that count up, in dark and light versions.
+- [Stopwatches and Hourglasses (Lottie animation pack, €7)](https://jacopocastellano.com/store/stopwatches-hourglasses/): Stopwatches, sand timers, a tomato timer and a melting clock for waiting, deadlines and focus time, in dark and light versions.
 - [Hearts and Like Reactions (Lottie animation pack, €9)](https://jacopocastellano.com/store/hearts-like-reactions/): Floating hearts, like counters, heartbeat lines and love meters for social and app interfaces, in dark and light versions.
 - [Star Ratings and Reviews (Lottie animation pack, €9)](https://jacopocastellano.com/store/star-ratings-reviews/): Star ratings, review cards, score gauges, votes and testimonials for review pages and feedback forms, in dark and light versions.
 - [Button Micro-interactions (Lottie animation pack, €14)](https://jacopocastellano.com/store/button-micro-interactions/): 30 buttons that press, ripple, load, confirm and morph, for websites and apps, in dark and light versions.
