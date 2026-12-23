@@ -1,0 +1,612 @@
+{
+ "type": "lottie",
+ "name": "Sale Tags and Discounts: 30 Lottie Animations (Dark + Light)",
+ "summary": "30 animated sale and discount icons for online stores, landing pages, newsletters and videos (turning sale tag, fan of tags, price sticker peel, label gun, spinning percent, percent mobile, price steps, price drop arrow, price press, price chop, price match, discount lever, marquee arrow, flip board, hanging banner, plane banner, corner ribbon, shelf wobbler, tube dancer, chalkboard offer, loudspeakers, flash sale dash, doorbuster, almost gone, clearance rack, bargain bin, two for one, three for two, bundle deal, deal claw) as Lottie JSON and dotLottie files, each in a dark and a light version, 400x400, 60 fps, transparent background.",
+ "intro": [
+  "30 ways to say that something costs less, drawn as flat two-tone icons. Tags and percent signs: a SALE tag untwists on its string to show 50 % OFF on its back, four tags fan out on a ring, a price sticker peels off a lower price, a label gun marks cartons on a belt, a giant percent sign whips round and a ceiling mobile turns in the air. Prices go down: a tag hops down four price steps, an arrow slams down from 99 to 59, a press squeezes 100 to 60, a cleaver cuts 80 in two halves of 40, a tag is reeled down to match its neighbour and a lever is pulled from -10% to -70%. Signs and banners: light bulbs chase round a big arrow, a split-flap board turns from SALE to -50%, a banner rolls down letter by letter, a little plane tows another one, a ribbon wraps the corner of a product card, a shelf sign wobbles on its strip, an air tube dancer whips about, chalk writes an offer on a pavement board and two loudspeakers announce the sale. Flash sale and clearance: a tag races by, shop doors burst open, the last items sell out on a stock bar, garments are snapped off a clothes rail and goods jump out of a bargain bin. Deals: two mugs for one, three bottles for two, a ribbon round a bundle and a claw machine full of deals. Nothing is tied to a season, so the set works all year. Each one comes in a dark and a light version (60 files). Prices and words are vector outlines, not fonts.",
+  "Every file is a seamless 3-second loop (180 frames at 60 fps) that starts on a full drawing, so frame 0 works as a still icon. Falls land with weight, landings squash and stretch, signs swing and settle, and every story goes back to its first state inside the loop."
+ ],
+ "notes": [
+  "All designs are generic: no logos, no store marks and no trademarked symbols. The prices are plain example numbers without a currency sign. Nothing is filled with the background colour, so the files also work on coloured backgrounds. Use the dark versions on dark pages and the light versions on light pages."
+ ],
+ "inside": [
+  "Tags and percent signs: turning sale tag, fan of tags, price sticker peel, label gun, spinning percent, percent mobile",
+  "Price drops: price steps, price drop arrow, price press, price chop, price match, discount lever",
+  "Signs and banners: marquee arrow, flip board, hanging banner, plane banner, corner ribbon, shelf wobbler, tube dancer, chalkboard offer, loudspeakers",
+  "Flash sale and clearance: flash sale dash, doorbuster, almost gone, clearance rack, bargain bin",
+  "Deals: two for one, three for two, bundle deal, deal claw"
+ ],
+ "formats": [
+  "<code>.json</code>: Lottie, for lottie-web, iOS/Android Lottie libraries, site builders and design tools that import Lottie",
+  "<code>.lottie</code>: dotLottie, smaller, for dotLottie players",
+  "<code>.png</code>: poster frame"
+ ],
+ "specs": [
+  "400x400, 60 fps, seamless 3-second loops (180 frames), transparent background, 20-130 kB per JSON file.",
+  "Vector shapes only: no images, fonts or expressions, so colours are easy to change in any Lottie editor."
+ ],
+ "licence": "Personal and commercial use (websites, apps, games, videos, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.",
+ "tags": [
+  "sale",
+  "discount",
+  "price tag",
+  "percent off",
+  "flash sale",
+  "clearance",
+  "deal",
+  "price drop",
+  "special offer",
+  "2 for 1",
+  "bundle",
+  "sale banner",
+  "ecommerce",
+  "online store",
+  "lottie",
+  "animated icons",
+  "dark mode",
+  "light mode"
+ ],
+ "count": 30,
+ "variants": [
+  "dark",
+  "light"
+ ],
+ "groups": [
+  "Tags and percent signs",
+  "Price drops",
+  "Signs and banners",
+  "Flash sale and clearance",
+  "Deals"
+ ],
+ "items": [
+  {
+   "title": "Turning Sale Tag",
+   "description": "A tall coral SALE tag on a string untwists in three quick half turns and settles on its gold back, 50 % OFF, then winds back; it swings gently all the time.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Tags and percent signs",
+   "media": {
+    "dark": {
+     "src": "/store-media/sale-tags-discounts/sale-sale-tag-turn-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/sale-tags-discounts/sale-sale-tag-turn-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Fan of Tags",
+   "description": "Four tags on one ring, -10 to -40 %: a ripple runs through the open fan, it closes into one deck and springs open again tag by tag.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Tags and percent signs",
+   "media": {
+    "dark": {
+     "src": "/store-media/sale-tags-discounts/sale-tag-fan-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/sale-tags-discounts/sale-tag-fan-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Price Sticker Peel",
+   "description": "A gold price sticker marked 59 peels off along its diagonal and flies away: under it is a coral 39, which bumps with sparkles; then a fresh sticker is slapped on.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Tags and percent signs",
+   "media": {
+    "dark": {
+     "src": "/store-media/sale-tags-discounts/sale-price-peel-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/sale-tags-discounts/sale-price-peel-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Label Gun",
+   "description": "A price label gun works along a belt of cartons: it swings down, the trigger is squeezed, a -20% label stays on the carton and the line moves on.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Tags and percent signs",
+   "media": {
+    "dark": {
+     "src": "/store-media/sale-tags-discounts/sale-label-gun-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/sale-tags-discounts/sale-label-gun-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Spinning Percent",
+   "description": "A giant percent sign winds up and whips round half a turn, its two rings flung out and springing back, so coral and gold swap places.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Tags and percent signs",
+   "media": {
+    "dark": {
+     "src": "/store-media/sale-tags-discounts/sale-percent-spin-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/sale-tags-discounts/sale-percent-spin-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Percent Mobile",
+   "description": "A shop ceiling mobile: two swaying arms carry a -50% disc, a -20% hexagon and a -30% star that whirl round on their threads one after another.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Tags and percent signs",
+   "media": {
+    "dark": {
+     "src": "/store-media/sale-tags-discounts/sale-percent-mobile-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/sale-tags-discounts/sale-percent-mobile-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Price Steps",
+   "description": "A gold percent tag hops down four steps marked 80, 60, 40 and 20; each landing lights the step coral, then the tag somersaults back to the top.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Price drops",
+   "media": {
+    "dark": {
+     "src": "/store-media/sale-tags-discounts/sale-price-steps-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/sale-tags-discounts/sale-price-steps-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Price Drop Arrow",
+   "description": "A fat coral arrow holding a price rears up and slams down on its tip: the ground jumps and the price tumbles from 99 to 59.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Price drops",
+   "media": {
+    "dark": {
+     "src": "/store-media/sale-tags-discounts/sale-price-drop-arrow-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/sale-tags-discounts/sale-price-drop-arrow-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Price Press",
+   "description": "A press rams a tall block marked 100 flat to a wide 60; the block slides off and the next tall one slides in under the plate.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Price drops",
+   "media": {
+    "dark": {
+     "src": "/store-media/sale-tags-discounts/sale-price-press-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/sale-tags-discounts/sale-price-press-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Price Chop",
+   "description": "A cleaver chops a price tag of 80 in two on a wooden board: the halves jump apart as 40 and 40, then close up again.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Price drops",
+   "media": {
+    "dark": {
+     "src": "/store-media/sale-tags-discounts/sale-price-chop-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/sale-tags-discounts/sale-price-chop-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Price Match",
+   "description": "Two tags hang at the height of their price: the right one is reeled down from 60 to 45, level with the left, and a teal equals sign pops between them.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Price drops",
+   "media": {
+    "dark": {
+     "src": "/store-media/sale-tags-discounts/sale-price-match-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/sale-tags-discounts/sale-price-match-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Discount Lever",
+   "description": "A machine lever is pulled notch by notch along a scale that lights up while the display goes from -10% to -70%; then it springs back.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Price drops",
+   "media": {
+    "dark": {
+     "src": "/store-media/sale-tags-discounts/sale-discount-lever-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/sale-tags-discounts/sale-discount-lever-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Marquee Arrow",
+   "description": "A big plum arrow sign on a post with OFFER on it: light bulbs chase round its edge, it nudges to the right on every beat and the letters hop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Signs and banners",
+   "media": {
+    "dark": {
+     "src": "/store-media/sale-tags-discounts/sale-marquee-arrow-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/sale-tags-discounts/sale-marquee-arrow-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Flip Board",
+   "description": "A split-flap board reads SALE; its flaps turn over one after another to -50% and back.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Signs and banners",
+   "media": {
+    "dark": {
+     "src": "/store-media/sale-tags-discounts/sale-flip-board-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/sale-tags-discounts/sale-flip-board-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Hanging Banner",
+   "description": "A tall teal shop banner rolls down from its rod letter by letter, D E A L; its swallowtail drops free and sways, then it rolls back up.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Signs and banners",
+   "media": {
+    "dark": {
+     "src": "/store-media/sale-tags-discounts/sale-hanging-banner-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/sale-tags-discounts/sale-hanging-banner-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Plane Banner",
+   "description": "A little propeller plane tows a rippling gold -40% banner across the sky, clouds sliding past.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Signs and banners",
+   "media": {
+    "dark": {
+     "src": "/store-media/sale-tags-discounts/sale-plane-banner-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/sale-tags-discounts/sale-plane-banner-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Corner Ribbon",
+   "description": "A product card with an armchair: a coral -25% ribbon shoots across its corner, the old price is struck out and the new one pops.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Signs and banners",
+   "media": {
+    "dark": {
+     "src": "/store-media/sale-tags-discounts/sale-corner-ribbon-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/sale-tags-discounts/sale-corner-ribbon-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Shelf Wobbler",
+   "description": "A round -30% sign on a springy strip whips left and right over a shop shelf of goods until the swings die out, then it is flicked again.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Signs and banners",
+   "media": {
+    "dark": {
+     "src": "/store-media/sale-tags-discounts/sale-shelf-wobbler-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/sale-tags-discounts/sale-shelf-wobbler-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Tube Dancer",
+   "description": "An air tube dancer with SALE down its body whips and folds over its fan, arms flailing and hair fluttering.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Signs and banners",
+   "media": {
+    "dark": {
+     "src": "/store-media/sale-tags-discounts/sale-tube-dancer-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/sale-tags-discounts/sale-tube-dancer-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Chalkboard Offer",
+   "description": "A stick of chalk writes -20% on a pavement board and underlines it; a sponge wipes it clean.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Signs and banners",
+   "media": {
+    "dark": {
+     "src": "/store-media/sale-tags-discounts/sale-chalkboard-offer-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/sale-tags-discounts/sale-chalkboard-offer-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Sale Loudspeakers",
+   "description": "Two horn loudspeakers on a pole announce the sale in turn: each kicks, sound arcs roll out and percent signs fly off.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Signs and banners",
+   "media": {
+    "dark": {
+     "src": "/store-media/sale-tags-discounts/sale-loudspeakers-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/sale-tags-discounts/sale-loudspeakers-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Flash Sale Dash",
+   "description": "A coral SALE tag with a gold bolt crouches, shoots forward with ghost trails and brakes over speed lines and road dashes.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Flash sale and clearance",
+   "media": {
+    "dark": {
+     "src": "/store-media/sale-tags-discounts/sale-flash-sale-dash-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/sale-tags-discounts/sale-flash-sale-dash-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Doorbuster",
+   "description": "Two shop doors bulge twice, then burst open and a gold -60% star leaps out; it pulls back inside and the doors slam.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Flash sale and clearance",
+   "media": {
+    "dark": {
+     "src": "/store-media/sale-tags-discounts/sale-doorbuster-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/sale-tags-discounts/sale-doorbuster-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Almost Gone",
+   "description": "A deal card with a sneaker counts 4, 3, 2, 1 LEFT; with every sale the stock bar jumps on, the flame at its tip flares and the sneaker hops.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Flash sale and clearance",
+   "media": {
+    "dark": {
+     "src": "/store-media/sale-tags-discounts/sale-almost-gone-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/sale-tags-discounts/sale-almost-gone-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Clearance Rack",
+   "description": "A clothes rail with a CLEARANCE sign: four garments are snapped up one by one; each empty hanger swings and new stock drops onto it.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Flash sale and clearance",
+   "media": {
+    "dark": {
+     "src": "/store-media/sale-tags-discounts/sale-clearance-rack-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/sale-tags-discounts/sale-clearance-rack-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Bargain Bin",
+   "description": "A -70% bargain bin: a rubber duck, a ball, a mug, a cap and a sneaker jump out of the heap in turn, spin and dive back.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Flash sale and clearance",
+   "media": {
+    "dark": {
+     "src": "/store-media/sale-tags-discounts/sale-bargain-bin-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/sale-tags-discounts/sale-bargain-bin-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Two for One",
+   "description": "One mug shivers and a second one pops out of it; the two clink twice over a 2 FOR 1 label, then become one again.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Deals",
+   "media": {
+    "dark": {
+     "src": "/store-media/sale-tags-discounts/sale-two-for-one-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/sale-tags-discounts/sale-two-for-one-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Three for Two",
+   "description": "Three bottles on a shelf, priced 5, 5 and FREE: each is taken in turn and a new one drops into its place; a gold star pops on the third and they hop in a row.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Deals",
+   "media": {
+    "dark": {
+     "src": "/store-media/sale-tags-discounts/sale-three-for-two-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/sale-tags-discounts/sale-three-for-two-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Bundle Deal",
+   "description": "A book, a carton and a can squeeze together, a gold ribbon wraps round them, its bow pops and a -35% tag swings out; then they part again.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Deals",
+   "media": {
+    "dark": {
+     "src": "/store-media/sale-tags-discounts/sale-bundle-deal-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/sale-tags-discounts/sale-bundle-deal-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Deal Claw",
+   "description": "A claw machine full of deal balls: the claw grabs the gold percent ball, swings it over the chute and lets go; the prize door flaps.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Deals",
+   "media": {
+    "dark": {
+     "src": "/store-media/sale-tags-discounts/sale-deal-claw-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/sale-tags-discounts/sale-deal-claw-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "value": "30",
+   "label": "animations"
+  },
+  {
+   "value": "2",
+   "label": "versions each: dark and light"
+  },
+  {
+   "value": "3",
+   "label": "files each: JSON, dotLottie, PNG"
+  },
+  {
+   "value": "60",
+   "label": "fps, 400 × 400, transparent"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I play the files on a website?",
+   "a": "Load lottie-web or a dotLottie player and point it at the .json or .lottie file."
+  },
+  {
+   "q": "Can I change the colours?",
+   "a": "Yes. The files are vector shapes only, so any Lottie editor can recolour them."
+  },
+  {
+   "q": "Do they work on dark and light pages?",
+   "a": "Yes. Every animation comes in a dark and a light version. Switch between them in the gallery above."
+  },
+  {
+   "q": "Can I use them in client work?",
+   "a": "Yes, in your own and your clients' projects. You may not resell or share the files themselves."
+  }
+ ],
+ "hero": "/store-media/sale-tags-discounts/hero.mp4",
+ "heroLarge": "/store-media/sale-tags-discounts/hero.mp4",
+ "card": "/store-media/sale-tags-discounts/card.mp4"
+}

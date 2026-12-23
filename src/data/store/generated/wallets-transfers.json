@@ -1,0 +1,438 @@
+{
+ "type": "lottie",
+ "name": "Wallets and Transfers: 20 Lottie Animations (Dark + Light)",
+ "summary": "20 animated wallet and money transfer icons for banking and finance apps, fintech sites and videos (phone wallet passes, send money, request money, bank transfer, international transfer, move between accounts, top up, withdraw to bank, balance reveal, transaction list, money pot, scheduled transfer, account number copy, QR receive, phone bump, pocket money, salary arrived, round-up savings, fingerprint lock, transfer tracker) as Lottie JSON and dotLottie files, each in a dark and a light version, 400x400, 60 fps, transparent background.",
+ "intro": [
+  "20 moments of keeping and moving money, drawn as flat two-tone icons. In the wallet: passes slide up out of a phone one by one, an eye button reveals the balance, an activity list fills with incoming and outgoing amounts, a fingerprint on the wallet's clasp opens it, money moves between a main and a savings account, a balance is topped up with a + button and money is withdrawn to the bank. Between people: a coin flies from one contact to another, a money request waits in a speech bubble until it is paid, three friends fill a shared money pot, two phones bump to pass a coin, a QR code on a phone receives a payment, a kid gets weekly pocket money and a salary notification arrives. Between accounts: a transfer arc fills between two banks, a coin crosses a globe and changes from euro to dollar, a transfer leaves a calendar on its date, an account number is copied, a transfer tracker goes from sent to arrived and the spare change of a purchase rounds up into a savings jar. Each one comes in a dark and a light version (40 files). Digits and words are vector outlines, not fonts.",
+  "Every file is a seamless 3-second loop (180 frames at 60 fps) that starts on a full drawing, so frame 0 works as a still icon. Landings and presses squash and stretch, badges, checks and amounts pop in with a small overshoot, coins ride along their arcs with an ease, and every story goes back to its first state inside the loop."
+ ],
+ "notes": [
+  "All designs are generic: no logos, no wallet app, bank or payment network marks and no trademarked symbols; the account number is a made-up example. Nothing is filled with the background colour, so the files also work on coloured backgrounds. Use the dark versions on dark pages and the light versions on light pages."
+ ],
+ "inside": [
+  "Wallet: phone wallet passes, balance reveal, transaction list, fingerprint lock, move between accounts, top up, withdraw to bank",
+  "Between people: send money, request money, money pot, phone bump, QR receive, pocket money, salary arrived",
+  "Between accounts: bank transfer, international transfer, scheduled transfer, account number copy, transfer tracker, round-up savings"
+ ],
+ "formats": [
+  "<code>.json</code>: Lottie, for lottie-web, iOS/Android Lottie libraries, site builders and design tools that import Lottie",
+  "<code>.lottie</code>: dotLottie, smaller, for dotLottie players",
+  "<code>.png</code>: poster frame"
+ ],
+ "specs": [
+  "400x400, 60 fps, seamless 3-second loops (180 frames), transparent background, 18-95 kB per JSON file.",
+  "Vector shapes only: no images, fonts or expressions, so colours are easy to change in any Lottie editor."
+ ],
+ "licence": "Personal and commercial use (websites, apps, games, videos, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.",
+ "tags": [
+  "digital wallet",
+  "money transfer",
+  "send money",
+  "bank transfer",
+  "international transfer",
+  "top up",
+  "request money",
+  "qr code",
+  "balance",
+  "transactions",
+  "savings",
+  "pocket money",
+  "fintech",
+  "mobile banking",
+  "lottie",
+  "animated icons",
+  "dark mode",
+  "light mode"
+ ],
+ "count": 20,
+ "variants": [
+  "dark",
+  "light"
+ ],
+ "groups": [
+  "Wallet",
+  "Between people",
+  "Between accounts"
+ ],
+ "items": [
+  {
+   "title": "Phone Wallet Passes",
+   "description": "A phone holds three passes of three shapes (a blue bank card, a plum ticket with notched sides, a portrait teal member pass) fanned down its screen; in turn each one slides up out of the phone, grows, tilts, holds and drops back into place.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Wallet",
+   "media": {
+    "dark": {
+     "src": "/store-media/wallets-transfers/wallet-phone-passes-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/wallets-transfers/wallet-phone-passes-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Send Money",
+   "description": "A gold coin leaves one contact, flips over as it flies along a dotted arc to another contact; the arc lights teal behind it, the receiver bumps, a check pops and +€20 / -€20 show under them.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Between people",
+   "media": {
+    "dark": {
+     "src": "/store-media/wallets-transfers/wallet-send-money-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/wallets-transfers/wallet-send-money-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Request Money",
+   "description": "A contact asks for €15 in a speech bubble with three waiting dots; a teal PAID pill with a check pops in, the bubble bumps and a coin drops into the contact; the bubble pops away.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Between people",
+   "media": {
+    "dark": {
+     "src": "/store-media/wallets-transfers/wallet-request-money-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/wallets-transfers/wallet-request-money-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Bank Transfer",
+   "description": "Two banks joined by a dotted arc: a blue progress arc grows over it in three steps with a gold coin on its tip; the second bank squashes and a teal check pops in its pediment with a ring.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Between accounts",
+   "media": {
+    "dark": {
+     "src": "/store-media/wallets-transfers/wallet-bank-transfer-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/wallets-transfers/wallet-bank-transfer-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "International Transfer",
+   "description": "A turning globe (its land masses turn with the grid) with two map pins: a silver euro coin leaves one pin on a dotted route, flips over at the top into a gold dollar coin and lands in the other pin, which bounces with a ring.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Between accounts",
+   "media": {
+    "dark": {
+     "src": "/store-media/wallets-transfers/wallet-international-transfer-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/wallets-transfers/wallet-international-transfer-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Move Between Accounts",
+   "description": "Two accounts, Main and Savings: a coin runs down the right arrow into Savings while the balances count (€1,200 to €1,000, €300 to €500) and a check pops, then another runs back up the left arrow.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Wallet",
+   "media": {
+    "dark": {
+     "src": "/store-media/wallets-transfers/wallet-move-between-accounts-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/wallets-transfers/wallet-move-between-accounts-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Top Up",
+   "description": "A hand taps the round + button of a balance card: a gold +€50 chip rises to the balance, which counts from €20 to €70 while the level bar fills; then the card drops away and a fresh one at €20 slides into its place.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Wallet",
+   "media": {
+    "dark": {
+     "src": "/store-media/wallets-transfers/wallet-top-up-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/wallets-transfers/wallet-top-up-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Withdraw to Bank",
+   "description": "A banknote slides out of the bottom of a wallet card while its balance counts down from €480 to €380, chevrons point the way, the note drops into a bank, which squashes, and a check pops; then the card drops away and a fresh one at €480 slides into its place.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Wallet",
+   "media": {
+    "dark": {
+     "src": "/store-media/wallets-transfers/wallet-withdraw-to-bank-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/wallets-transfers/wallet-withdraw-to-bank-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Balance Reveal",
+   "description": "A pointer taps the eye button of a balance card: the eye opens, the dots drop away and the digits of €2,480.50 roll up one after another; tapped again, the eye closes and the dots return.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Wallet",
+   "media": {
+    "dark": {
+     "src": "/store-media/wallets-transfers/wallet-balance-reveal-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/wallets-transfers/wallet-balance-reveal-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Transaction List",
+   "description": "An activity list: four transactions slide in one after another (+€40 from a contact, -€12 at a shop, +€250 from a bank, -€8 for a bag) with teal and coral amounts; then they slide away.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Wallet",
+   "media": {
+    "dark": {
+     "src": "/store-media/wallets-transfers/wallet-transaction-list-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/wallets-transfers/wallet-transaction-list-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Money Pot",
+   "description": "Three friends over a shared pot: each one hops and drops a gold coin in, the pot squashes, the total counts €30, €60, €90 and its bar fills; when full a gold star pops.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Between people",
+   "media": {
+    "dark": {
+     "src": "/store-media/wallets-transfers/wallet-money-pot-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/wallets-transfers/wallet-money-pot-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Scheduled Transfer",
+   "description": "A calendar with a date circled in gold and a clock badge whose hands run: on the day the date fills plum, a coin shoots out along a dotted arc and a teal check pops.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Between accounts",
+   "media": {
+    "dark": {
+     "src": "/store-media/wallets-transfers/wallet-scheduled-transfer-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/wallets-transfers/wallet-scheduled-transfer-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Account Number Copy",
+   "description": "An account card with an IBAN number: a pointer clicks the copy button, the number lights blue, the copy mark flips to a teal check and a Copied toast pops up under the card.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Between accounts",
+   "media": {
+    "dark": {
+     "src": "/store-media/wallets-transfers/wallet-account-number-copy-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/wallets-transfers/wallet-account-number-copy-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "QR Receive",
+   "description": "A phone shows a QR code to receive €25, its corner brackets breathing: a gold coin flies in onto the code, which pops away into a teal check with +€25; then the code comes back.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Between people",
+   "media": {
+    "dark": {
+     "src": "/store-media/wallets-transfers/wallet-qr-receive-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/wallets-transfers/wallet-qr-receive-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Phone Bump",
+   "description": "Two wallet phones lean in until their tops touch: a gold flash and rings burst from the contact, a €10 coin hops from one screen to the other, whose balance goes from €20 to €30 with a check and +€10, and the phones move apart.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Between people",
+   "media": {
+    "dark": {
+     "src": "/store-media/wallets-transfers/wallet-phone-bump-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/wallets-transfers/wallet-phone-bump-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Pocket Money",
+   "description": "A kid in a cap under a week strip: the days light up one by one, on the last one a gold coin drops onto the kid, who hops, +€5 pops and the balance goes from €15 to €20.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Between people",
+   "media": {
+    "dark": {
+     "src": "/store-media/wallets-transfers/wallet-pocket-money-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/wallets-transfers/wallet-pocket-money-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Salary Arrived",
+   "description": "A notification banner with a briefcase drops in, the amount counts up to +€2,400 and three gold coins pop out over it in a fan and bob; then the banner slides away.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Between people",
+   "media": {
+    "dark": {
+     "src": "/store-media/wallets-transfers/wallet-salary-arrived-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/wallets-transfers/wallet-salary-arrived-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Round-Up Savings",
+   "description": "A €3.60 purchase rounds up to €4.00: the spare change splits off as a gold coin, tumbles into a savings jar, the coins inside rise and +€0.40 pops.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Between accounts",
+   "media": {
+    "dark": {
+     "src": "/store-media/wallets-transfers/wallet-round-up-savings-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/wallets-transfers/wallet-round-up-savings-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Fingerprint Lock",
+   "description": "A wallet with a fingerprint pad on its clasp: a touch sends rings out, the ridges light teal from the centre, the padlock flips open and two cards rise out; then it locks again.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Wallet",
+   "media": {
+    "dark": {
+     "src": "/store-media/wallets-transfers/wallet-fingerprint-lock-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/wallets-transfers/wallet-fingerprint-lock-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Transfer Tracker",
+   "description": "A transfer in three steps (sent, processing, arrived): a gold coin runs down the line, each node fills teal with a check as it passes and the line turns teal behind it; then it resets.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Between accounts",
+   "media": {
+    "dark": {
+     "src": "/store-media/wallets-transfers/wallet-transfer-tracker-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/wallets-transfers/wallet-transfer-tracker-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "value": "20",
+   "label": "animations"
+  },
+  {
+   "value": "2",
+   "label": "versions each: dark and light"
+  },
+  {
+   "value": "3",
+   "label": "files each: JSON, dotLottie, PNG"
+  },
+  {
+   "value": "60",
+   "label": "fps, 400 × 400, transparent"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I play the files on a website?",
+   "a": "Load lottie-web or a dotLottie player and point it at the .json or .lottie file."
+  },
+  {
+   "q": "Can I change the colours?",
+   "a": "Yes. The files are vector shapes only, so any Lottie editor can recolour them."
+  },
+  {
+   "q": "Do they work on dark and light pages?",
+   "a": "Yes. Every animation comes in a dark and a light version. Switch between them in the gallery above."
+  },
+  {
+   "q": "Can I use them in client work?",
+   "a": "Yes, in your own and your clients' projects. You may not resell or share the files themselves."
+  }
+ ],
+ "hero": "/store-media/wallets-transfers/hero.mp4",
+ "heroLarge": "/store-media/wallets-transfers/hero.mp4",
+ "card": "/store-media/wallets-transfers/card.mp4"
+}

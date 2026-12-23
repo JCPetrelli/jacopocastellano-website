@@ -19,6 +19,9 @@ PRESETS = {
     # Lottie animations: the source MP4s are 800 px, so one 800 px file serves the grid and the viewer.
     # crf 30 looks the same as 27 on these flat shapes and is ~20% smaller (checked 2026-12-10).
     'lottie': dict(width=800, crf=30, fps=30, tune='animation'),
+    # New packs from 2026-12-23 (catalog source "preset": "lottie_compact"): ~19% smaller, keeps store-media in budget
+    # without re-encoding the older packs (every re-encode stays in the git history).
+    'lottie_compact': dict(width=800, crf=33, fps=30, tune='animation'),
     'lottie_hero': dict(width=1600, crf=27, tune='animation'),       # pack showcase: hero and viewer
     'lottie_card': dict(width=720, crf=28, tune='animation'),        # store card hover clip
     'turntable': dict(width=720, crf=27),                            # Orchestra grid tile

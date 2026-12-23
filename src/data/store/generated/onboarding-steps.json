@@ -1,0 +1,438 @@
+{
+ "type": "lottie",
+ "name": "Onboarding Steps: 20 Lottie Animations (Dark + Light)",
+ "summary": "20 animated onboarding and app-tour elements for websites and apps (pager dots, vertical stepper, setup checklist, location access, welcome wave, card deck, feature spotlight, tooltip tour, notification access, profile setup, pick interests, next button, rocket launch, milestone path, setup gears, phone slides, welcome gift, goal flag, quick tip, party popper) as Lottie JSON and dotLottie files, each in a dark and a light version, 400x400, 60 fps, transparent background.",
+ "intro": [
+  "20 first-run and app-tour moments drawn as flat two-tone shapes: a pager indicator stretches from dot to dot, a vertical stepper checks off its steps, a setup checklist fills its progress bar and earns a star, a map pin hops on a small map, a hand waves hello, intro cards swipe off a stack, a coach-mark spotlight glides between parts of an app window, a tooltip hops from tab to tab, a permission dialog is allowed and its bell rings, a profile photo fills in, interest chips are picked, a next button fills its progress ring tap by tap, a rocket flies, a marker travels a winding road past milestones, two gears turn while a setup bar fills, a phone shows an intro carousel, a welcome gift opens, a flag is raised on a mountain, a tip light bulb flickers on and a party popper bursts. Each one comes in a dark and a light version (40 files). No lettering: text is shown as grey lines.",
+  "Every file is a seamless 3-second loop (180 frames at 60 fps) that starts on a full drawing, so frame 0 works as a still icon. Checks, stars and badges pop in with a small overshoot, presses and landings squash and stretch, and steps that happen in turn are staggered."
+ ],
+ "notes": [
+  "All designs are generic: no logos, no app or platform look and no trademarked symbols. Nothing is filled with the background colour, so the files also work on coloured backgrounds. Use the dark versions on dark pages and the light versions on light pages."
+ ],
+ "inside": [
+  "Progress and steps: pager dots, vertical stepper, setup checklist, next button, milestone path, setup gears",
+  "App tour: feature spotlight, tooltip tour, card deck, phone slides, quick tip",
+  "Permissions and setup: location access, notification access, profile setup, pick interests",
+  "Welcome and rewards: welcome wave, rocket launch, welcome gift, goal flag, party popper"
+ ],
+ "formats": [
+  "<code>.json</code>: Lottie, for lottie-web, iOS/Android Lottie libraries, site builders and design tools that import Lottie",
+  "<code>.lottie</code>: dotLottie, smaller, for dotLottie players",
+  "<code>.png</code>: poster frame"
+ ],
+ "specs": [
+  "400x400, 60 fps, seamless 3-second loops (180 frames), transparent background, 10-126 kB per JSON file.",
+  "Vector shapes only: no images, fonts or expressions, so colours are easy to change in any Lottie editor."
+ ],
+ "licence": "Personal and commercial use (websites, apps, games, videos, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.",
+ "tags": [
+  "onboarding",
+  "app tour",
+  "walkthrough",
+  "first run",
+  "stepper",
+  "progress",
+  "tooltip",
+  "coach mark",
+  "permission",
+  "welcome",
+  "checklist",
+  "lottie",
+  "animated icons",
+  "dark mode",
+  "light mode",
+  "ui animation"
+ ],
+ "count": 20,
+ "variants": [
+  "dark",
+  "light"
+ ],
+ "groups": [
+  "Progress and steps",
+  "App tour",
+  "Permissions and setup",
+  "Welcome and rewards"
+ ],
+ "items": [
+  {
+   "title": "Pager Dots",
+   "description": "Four page dots: the blue indicator stretches like a worm from one dot to the next, a ring goes out at each stop, and from the last dot it stretches back to the first.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Progress and steps",
+   "media": {
+    "dark": {
+     "src": "/store-media/onboarding-steps/onboard-pager-dots-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/onboarding-steps/onboard-pager-dots-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Vertical Stepper",
+   "description": "Four steps down a line: the teal line grows from step to step, each one pops a white check, the blue ring of the current step pulses and moves down; then the steps clear from the bottom.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Progress and steps",
+   "media": {
+    "dark": {
+     "src": "/store-media/onboarding-steps/onboard-vertical-stepper-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/onboarding-steps/onboard-vertical-stepper-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Setup Checklist",
+   "description": "A setup card with four tasks: they tick off one after another, the progress bar on top fills a quarter each time and a gold star pops on the corner at the end; then the list clears.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Progress and steps",
+   "media": {
+    "dark": {
+     "src": "/store-media/onboarding-steps/onboard-setup-checklist-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/onboarding-steps/onboard-setup-checklist-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Location Access",
+   "description": "A small map with roads, a river and parks: the coral pin hops up and lands with a squash, and a flat ring spreads from its tip.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Permissions and setup",
+   "media": {
+    "dark": {
+     "src": "/store-media/onboarding-steps/onboard-location-access-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/onboarding-steps/onboard-location-access-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Welcome Wave",
+   "description": "A big open hand in a blue cuff waves hello from the wrist with motion arcs round the fingertips, rests with a sparkle, and waves again.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Welcome and rewards",
+   "media": {
+    "dark": {
+     "src": "/store-media/onboarding-steps/onboard-welcome-wave-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/onboarding-steps/onboard-welcome-wave-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Card Deck",
+   "description": "A stack of three intro cards: the front one swipes off to the left with a turn, the cards behind move up, a new one fades in at the back and the dots below follow.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "App tour",
+   "media": {
+    "dark": {
+     "src": "/store-media/onboarding-steps/onboard-card-deck-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/onboarding-steps/onboard-card-deck-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Feature Spotlight",
+   "description": "An app window under a dim coach-mark overlay: a round spotlight with a blue ring glides from the main button to the avatar to a menu icon, and each target bumps as the light lands on it.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "App tour",
+   "media": {
+    "dark": {
+     "src": "/store-media/onboarding-steps/onboard-feature-spotlight-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/onboarding-steps/onboard-feature-spotlight-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Tooltip Tour",
+   "description": "A blue tooltip with step dots hops from tab to tab along a row of three buttons; the tab it points at lifts and turns blue.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "App tour",
+   "media": {
+    "dark": {
+     "src": "/store-media/onboarding-steps/onboard-tooltip-tour-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/onboarding-steps/onboard-tooltip-tour-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Notification Access",
+   "description": "A permission dialog with a gold bell: the pointer taps the allow button, which presses and turns teal with a check, and the bell rings; then it resets.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Permissions and setup",
+   "media": {
+    "dark": {
+     "src": "/store-media/onboarding-steps/onboard-notification-access-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/onboarding-steps/onboard-notification-access-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Profile Setup",
+   "description": "A profile picture placeholder: a teal ring sweeps round it, the grey silhouette turns into a purple avatar, the camera badge turns into a check with sparkles; then it clears.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Permissions and setup",
+   "media": {
+    "dark": {
+     "src": "/store-media/onboarding-steps/onboard-profile-setup-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/onboarding-steps/onboard-profile-setup-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Pick Interests",
+   "description": "Six interest chips: four are picked one after another, each filling with its own colour and a check, and the continue button below turns blue; then they clear.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Permissions and setup",
+   "media": {
+    "dark": {
+     "src": "/store-media/onboarding-steps/onboard-pick-interests-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/onboarding-steps/onboard-pick-interests-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Next Button",
+   "description": "A round next button with a four-part ring: each tap presses it, nudges the arrow and fills one part teal; after the fourth the arrow turns into a check, then it resets.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Progress and steps",
+   "media": {
+    "dark": {
+     "src": "/store-media/onboarding-steps/onboard-next-button-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/onboarding-steps/onboard-next-button-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Rocket Launch",
+   "description": "A rocket flies upward on the spot: the flame flickers, speed lines and small stars stream past, and twice a loop it boosts up with puffs of smoke.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Welcome and rewards",
+   "media": {
+    "dark": {
+     "src": "/store-media/onboarding-steps/onboard-rocket-launch-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/onboarding-steps/onboard-rocket-launch-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Milestone Path",
+   "description": "A winding road with three milestones: a blue marker travels along it leaving a teal trail, each milestone pops into a gold star, the flag at the end turns gold; then the trail clears.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Progress and steps",
+   "media": {
+    "dark": {
+     "src": "/store-media/onboarding-steps/onboard-milestone-path-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/onboarding-steps/onboard-milestone-path-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Setup Gears",
+   "description": "Two meshing gears turn tooth by tooth while the progress bar below grows a third at each tick; when it is full a check pops at its end and it drains.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Progress and steps",
+   "media": {
+    "dark": {
+     "src": "/store-media/onboarding-steps/onboard-setup-gears-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/onboarding-steps/onboard-setup-gears-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Phone Slides",
+   "description": "A phone with an intro carousel: each second the slide slides out to the left and the next one comes in, the page dots follow and the next button nudges.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "App tour",
+   "media": {
+    "dark": {
+     "src": "/store-media/onboarding-steps/onboard-phone-slides-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/onboarding-steps/onboard-phone-slides-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Welcome Gift",
+   "description": "A coral gift box with a gold ribbon shakes, its lid pops up with a turn, stars rise out of it, then the lid drops back with a squash.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Welcome and rewards",
+   "media": {
+    "dark": {
+     "src": "/store-media/onboarding-steps/onboard-welcome-gift-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/onboarding-steps/onboard-welcome-gift-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Goal Flag",
+   "description": "A mountain with a snowy peak: a dotted trail draws up its side, the pole rises on the summit and a gold flag unfurls and waves with sparkles; then it is lowered.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Welcome and rewards",
+   "media": {
+    "dark": {
+     "src": "/store-media/onboarding-steps/onboard-goal-flag-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/onboarding-steps/onboard-goal-flag-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Quick Tip",
+   "description": "A light bulb for tips: lit, it sways and its rays pulse; then it goes dark, flickers twice and comes back on with a pop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "App tour",
+   "media": {
+    "dark": {
+     "src": "/store-media/onboarding-steps/onboard-quick-tip-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/onboarding-steps/onboard-quick-tip-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Party Popper",
+   "description": "A striped party popper pops twice in a row, each time shooting a cone of confetti and three curly streamers up to the right that tumble, drift down and shrink away, then it rests.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Welcome and rewards",
+   "media": {
+    "dark": {
+     "src": "/store-media/onboarding-steps/onboard-party-popper-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/onboarding-steps/onboard-party-popper-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "value": "20",
+   "label": "animations"
+  },
+  {
+   "value": "2",
+   "label": "versions each: dark and light"
+  },
+  {
+   "value": "3",
+   "label": "files each: JSON, dotLottie, PNG"
+  },
+  {
+   "value": "60",
+   "label": "fps, 400 × 400, transparent"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I play the files on a website?",
+   "a": "Load lottie-web or a dotLottie player and point it at the .json or .lottie file."
+  },
+  {
+   "q": "Can I change the colours?",
+   "a": "Yes. The files are vector shapes only, so any Lottie editor can recolour them."
+  },
+  {
+   "q": "Do they work on dark and light pages?",
+   "a": "Yes. Every animation comes in a dark and a light version. Switch between them in the gallery above."
+  },
+  {
+   "q": "Can I use them in client work?",
+   "a": "Yes, in your own and your clients' projects. You may not resell or share the files themselves."
+  }
+ ],
+ "hero": "/store-media/onboarding-steps/hero.mp4",
+ "heroLarge": "/store-media/onboarding-steps/hero.mp4",
+ "card": "/store-media/onboarding-steps/card.mp4"
+}

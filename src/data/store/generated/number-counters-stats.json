@@ -1,0 +1,441 @@
+{
+ "type": "lottie",
+ "name": "Number Counters and Stats: 20 Lottie Animations (Dark + Light)",
+ "summary": "20 animated number counters and stat elements for websites, apps and videos (tally clicker, KPI card, goal ring, big number sparkline, follower count, download counter, views eye, stat trio, 1K milestone, live viewers, step counter, heart rate, calories flame, scoreboard, XP level, percent bubble bar, rank badge, abacus counter, number stepper, receipt total) as Lottie JSON and dotLottie files, each in a dark and a light version, 400x400, 60 fps, transparent background.",
+ "intro": [
+  "20 counting and statistics moments drawn as flat two-tone shapes: a hand tally clicker rolls its drums with a carry, a KPI card counts up and pops a trend chip, a ring of ticks lights up to 87 %, a big number counts over a sparkline, avatars join a follower count, an arrow drops into a download tray, an eye watches its view count climb, three stat tiles count together, a count turns into a gold 1K with confetti, a live viewer number moves up and down, a sneaker steps to 10,000, a heart beats over a pulse line, a flame grows with the calories, a scoreboard changes score, an XP bar levels up a badge, a label bubble rides a progress bar, a medal climbs from #4 to #1, an abacus slides its beads, a stepper is tapped up and down and a receipt adds up its total. Each one comes in a dark and a light version (40 files). The digits are vector outlines, not fonts.",
+  "Every file is a seamless 3-second loop (180 frames at 60 fps) that starts on a full drawing, so frame 0 works as a still icon. Counts ease out and land softly, chips, tiles and badges pop in with a small overshoot, presses and landings squash and stretch, and every count goes back to its first value inside the loop with its own move."
+ ],
+ "notes": [
+  "All designs are generic: no logos, no app or platform look and no trademarked symbols. Nothing is filled with the background colour, so the files also work on coloured backgrounds. Use the dark versions on dark pages and the light versions on light pages."
+ ],
+ "inside": [
+  "Dashboard numbers: KPI card, big number sparkline, stat trio, goal ring, percent bubble bar",
+  "Social and media: follower count, views eye, live viewers, download counter, 1K milestone",
+  "Fitness and health: step counter, heart rate, calories flame",
+  "Games and scores: scoreboard, XP level, rank badge",
+  "Counting tools: tally clicker, abacus counter, number stepper, receipt total"
+ ],
+ "formats": [
+  "<code>.json</code>: Lottie, for lottie-web, iOS/Android Lottie libraries, site builders and design tools that import Lottie",
+  "<code>.lottie</code>: dotLottie, smaller, for dotLottie players",
+  "<code>.png</code>: poster frame"
+ ],
+ "specs": [
+  "400x400, 60 fps, seamless 3-second loops (180 frames), transparent background, 24-126 kB per JSON file.",
+  "Vector shapes only: no images, fonts or expressions, so colours are easy to change in any Lottie editor."
+ ],
+ "licence": "Personal and commercial use (websites, apps, games, videos, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.",
+ "tags": [
+  "counter",
+  "number",
+  "statistics",
+  "stats",
+  "kpi",
+  "dashboard",
+  "count up",
+  "percentage",
+  "followers",
+  "milestone",
+  "scoreboard",
+  "step counter",
+  "lottie",
+  "animated icons",
+  "dark mode",
+  "light mode",
+  "ui animation"
+ ],
+ "count": 20,
+ "variants": [
+  "dark",
+  "light"
+ ],
+ "groups": [
+  "Dashboard numbers",
+  "Social and media",
+  "Fitness and health",
+  "Games and scores",
+  "Counting tools"
+ ],
+ "items": [
+  {
+   "title": "Tally Clicker",
+   "description": "A hand tally counter: the coral button clicks three times and the drums roll from 0197 to 0200, the carry turning three drums one after another; then the reset knob turns and every drum rolls back.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Counting tools",
+   "media": {
+    "dark": {
+     "src": "/store-media/number-counters-stats/counters-tally-clicker-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/number-counters-stats/counters-tally-clicker-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "KPI Card",
+   "description": "A metric card counts up to 8,420, a teal trend chip with an up arrow and 12 % pops out over its corner and the arrow nudges up; then the chip tucks away, the card turns all the way over, showing its blue back, to the next period and it counts again.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Dashboard numbers",
+   "media": {
+    "dark": {
+     "src": "/store-media/number-counters-stats/counters-kpi-card-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/number-counters-stats/counters-kpi-card-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Goal Ring",
+   "description": "A ring of 30 ticks lights up one by one from blue to teal while the percentage in the middle counts to 87 %; the lit ticks ripple outward, then switch off backwards.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Dashboard numbers",
+   "media": {
+    "dark": {
+     "src": "/store-media/number-counters-stats/counters-goal-ring-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/number-counters-stats/counters-goal-ring-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Big Number Sparkline",
+   "description": "A big number counts up to 24,816 while a sparkline draws under it with a dot riding its tip and the area fades in; then the line is wiped from the left and it starts again.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Dashboard numbers",
+   "media": {
+    "dark": {
+     "src": "/store-media/number-counters-stats/counters-big-number-sparkline-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/number-counters-stats/counters-big-number-sparkline-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Follower Count",
+   "description": "A row of avatars: every 0.67 s a new one pops in on the left, the row slides over, a blue +1 floats up and the count under them ticks up by one; at the end the count rewinds tick by tick.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Social and media",
+   "media": {
+    "dark": {
+     "src": "/store-media/number-counters-stats/counters-follower-count-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/number-counters-stats/counters-follower-count-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Download Counter",
+   "description": "A teal arrow drops into a tray twice a loop while a progress bar on the tray fills; the tray dips, the count above ticks up by one with a pop and the next arrow slides down from under it; at the end the count rolls up out of its window and the first value rolls in from below.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Social and media",
+   "media": {
+    "dark": {
+     "src": "/store-media/number-counters-stats/counters-download-counter-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/number-counters-stats/counters-download-counter-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Views Eye",
+   "description": "A big lashed eye looks left and right and blinks while the view count under it keeps ticking up; at the end the number blinks shut with the eye and opens on its first value.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Social and media",
+   "media": {
+    "dark": {
+     "src": "/store-media/number-counters-stats/counters-views-eye-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/number-counters-stats/counters-views-eye-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Stat Trio",
+   "description": "Three stat tiles, each with its own icon, hop in a wave; at the top of its hop each number drops to 0 and from the landing it counts up again to 48, 92 % and 3.6K.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Dashboard numbers",
+   "media": {
+    "dark": {
+     "src": "/store-media/number-counters-stats/counters-stat-trio-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/number-counters-stats/counters-stat-trio-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "1K Milestone",
+   "description": "A count ticks 997, 998, 999, then a big gold 1K bursts in with confetti, a ring and a ribbon under it; it holds with sparkles and shrinks away.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Social and media",
+   "media": {
+    "dark": {
+     "src": "/store-media/number-counters-stats/counters-milestone-1k-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/number-counters-stats/counters-milestone-1k-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Live Viewers",
+   "description": "A live viewer count: a red dot pulses on a person icon, the number goes up and down by a few every few tenths of a second and activity bars rise and fall under it.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Social and media",
+   "media": {
+    "dark": {
+     "src": "/store-media/number-counters-stats/counters-live-viewers-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/number-counters-stats/counters-live-viewers-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Step Counter",
+   "description": "A coral sneaker steps on the spot, heel up, swing, heel strike; each landing adds a step, 9,997, 9,998, 9,999, 10,000, and a teal check pops beside the goal.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Fitness and health",
+   "media": {
+    "dark": {
+     "src": "/store-media/number-counters-stats/counters-step-counter-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/number-counters-stats/counters-step-counter-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Heart Rate",
+   "description": "A heart beats four times a loop while a bright trace runs along a pulse line, peaking at each beat; the BPM number beside the heart changes with every beat.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Fitness and health",
+   "media": {
+    "dark": {
+     "src": "/store-media/number-counters-stats/counters-heart-rate-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/number-counters-stats/counters-heart-rate-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Calories Flame",
+   "description": "A two-tone flame flickers and grows as the calorie count rises to 420 kcal; later the count burns back down to 0 and the flame shrinks.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Fitness and health",
+   "media": {
+    "dark": {
+     "src": "/store-media/number-counters-stats/counters-calories-flame-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/number-counters-stats/counters-calories-flame-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Scoreboard",
+   "description": "A scoreboard on two posts with one big seven-segment digit per team: the home score blinks from 2 to 3 while its lamp flashes, later the away score goes from 1 to 2; then both blink back to 2 : 1.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Games and scores",
+   "media": {
+    "dark": {
+     "src": "/store-media/number-counters-stats/counters-scoreboard-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/number-counters-stats/counters-scoreboard-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "XP Level",
+   "description": "A purple level badge over an XP bar: three +50 gains fill the bar in steps; when it is full the badge pops, its number rolls from 4 to 5 and the bar empties, then the badge flips over.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Games and scores",
+   "media": {
+    "dark": {
+     "src": "/store-media/number-counters-stats/counters-xp-level-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/number-counters-stats/counters-xp-level-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Percent Bubble Bar",
+   "description": "A progress bar fills in three pushes, 30 %, 72 %, 100 %, with a blue label bubble riding the tip and leaning as it moves; at 100 % the bubble turns teal and bounces, then the bar drains.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Dashboard numbers",
+   "media": {
+    "dark": {
+     "src": "/store-media/number-counters-stats/counters-percent-bubble-bar-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/number-counters-stats/counters-percent-bubble-bar-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Rank Badge",
+   "description": "A medal on a ribbon climbs the ranks, #4, #3, #2, #1, the number rolling up as the medal turns grey, bronze, silver and gold; a light band sweeps it with sparkles, then it rolls back to #4.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Games and scores",
+   "media": {
+    "dark": {
+     "src": "/store-media/number-counters-stats/counters-rank-badge-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/number-counters-stats/counters-rank-badge-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Abacus Counter",
+   "description": "An abacus counts: the gold beads of the bottom rod slide left one by one with a click and the number above follows from 120 to 124; then the beads slide back.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Counting tools",
+   "media": {
+    "dark": {
+     "src": "/store-media/number-counters-stats/counters-abacus-counter-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/number-counters-stats/counters-abacus-counter-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Number Stepper",
+   "description": "A minus / plus stepper: the pointer taps plus three times and the value rolls up from 3 to 6, then glides over and taps minus three times back down to 3.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Counting tools",
+   "media": {
+    "dark": {
+     "src": "/store-media/number-counters-stats/counters-number-stepper-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/number-counters-stats/counters-number-stepper-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Receipt Total",
+   "description": "A receipt prints three lines one after another, each price adding to the total at the bottom up to 48.60; a teal paid stamp lands with a squash, then the lines clear.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Counting tools",
+   "media": {
+    "dark": {
+     "src": "/store-media/number-counters-stats/counters-receipt-total-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/number-counters-stats/counters-receipt-total-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "value": "20",
+   "label": "animations"
+  },
+  {
+   "value": "2",
+   "label": "versions each: dark and light"
+  },
+  {
+   "value": "3",
+   "label": "files each: JSON, dotLottie, PNG"
+  },
+  {
+   "value": "60",
+   "label": "fps, 400 × 400, transparent"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I play the files on a website?",
+   "a": "Load lottie-web or a dotLottie player and point it at the .json or .lottie file."
+  },
+  {
+   "q": "Can I change the colours?",
+   "a": "Yes. The files are vector shapes only, so any Lottie editor can recolour them."
+  },
+  {
+   "q": "Do they work on dark and light pages?",
+   "a": "Yes. Every animation comes in a dark and a light version. Switch between them in the gallery above."
+  },
+  {
+   "q": "Can I use them in client work?",
+   "a": "Yes, in your own and your clients' projects. You may not resell or share the files themselves."
+  }
+ ],
+ "hero": "/store-media/number-counters-stats/hero.mp4",
+ "heroLarge": "/store-media/number-counters-stats/hero.mp4",
+ "card": "/store-media/number-counters-stats/card.mp4"
+}

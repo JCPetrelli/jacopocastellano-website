@@ -1,0 +1,610 @@
+{
+ "type": "lottie",
+ "name": "Shopping Cart and Bag: 30 Lottie Animations (Dark + Light)",
+ "summary": "30 animated shopping icons for online stores, apps and videos (add to cart, rolling cart, overflowing cart, cart progress, cart button, wishlist bag, grocery bag, tote, gift bag, bag trio, hand basket, store front, price tag, sale burst, flash sale, barcode scanner, receipt printer, coupon cut, cash register, loyalty card, card tap, wallet, clothes hanger, produce scale, shopping list, unboxing, delivery van, parcel at the door, order status, return box) as Lottie JSON and dotLottie files, each in a dark and a light version, 400x400, 60 fps, transparent background.",
+ "intro": [
+  "30 shopping moments drawn as flat two-tone shapes with a soft offset shade. Goods drop into a cart while its badge counts up, a two-wheeled trolley is pulled over a bump, a pile of boxes sways on a flatbed trolley when a gift lands on top, a small trolley of parcels pushes a progress bar and a round cart button counts its taps. A heart fills on a boutique bag, groceries drop into a paper bag, a tote swings on a peg, tissue paper puffs out of a gift bag and three bags hop in a wave. In the shop, a basket is filled and lifted, an awning ripples over an OPEN sign, a price tag drops from 29.99 to 19.99, a -50% sticker punches out, a lightning bolt strikes for a flash sale, a scanner beeps on a barcode, a printer feeds a receipt, scissors cut a coupon, a register drawer slides out and a loyalty card is stamped up to a free gift. Then a card taps a payment terminal, cards rise out of a wallet, a shirt swings on a rail, apples land on a scale, a shopping list is ticked off and its page torn away, a box opens on a new sweater, a van carries a parcel, the parcel lands at the door, an order status card fills step by step and a return arrow circles a box. Each one comes in a dark and a light version (60 files). Prices and labels are vector outlines, not fonts.",
+  "Every file is a seamless 3-second loop (180 frames at 60 fps) that starts on a full drawing, so frame 0 works as a still icon. Pops land with a small overshoot, goods fall with weight and bounce, landings and presses squash and stretch, and every story goes back to its start inside the loop with its own move."
+ ],
+ "notes": [
+  "All designs are generic: no logos, no store or card network marks and no trademarked symbols. Nothing is filled with the background colour, so the files also work on coloured backgrounds. Use the dark versions on dark pages and the light versions on light pages."
+ ],
+ "inside": [
+  "Carts: add to cart, rolling cart, overflowing cart, cart progress, cart button",
+  "Bags: wishlist bag, grocery bag, tote swing, gift bag, bag trio",
+  "In the shop: hand basket, store front, price tag, sale burst, flash sale, barcode scanner, receipt printer, coupon cut, cash register, loyalty card",
+  "Paying and delivery: card tap, wallet, clothes hanger, produce scale, shopping list, unboxing, delivery van, parcel at the door, order status, return box"
+ ],
+ "formats": [
+  "<code>.json</code>: Lottie, for lottie-web, iOS/Android Lottie libraries, site builders and design tools that import Lottie",
+  "<code>.lottie</code>: dotLottie, smaller, for dotLottie players",
+  "<code>.png</code>: poster frame"
+ ],
+ "specs": [
+  "400x400, 60 fps, seamless 3-second loops (180 frames), transparent background, 8-45 kB per JSON file.",
+  "Vector shapes only: no images, fonts or expressions, so colours are easy to change in any Lottie editor."
+ ],
+ "licence": "Personal and commercial use (websites, apps, games, videos, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.",
+ "tags": [
+  "shopping",
+  "shopping cart",
+  "add to cart",
+  "shopping bag",
+  "ecommerce",
+  "online store",
+  "sale",
+  "discount",
+  "price tag",
+  "checkout",
+  "payment",
+  "delivery",
+  "parcel",
+  "lottie",
+  "animated icons",
+  "dark mode",
+  "light mode",
+  "ui animation"
+ ],
+ "count": 30,
+ "variants": [
+  "dark",
+  "light"
+ ],
+ "groups": [
+  "Carts",
+  "Bags",
+  "In the shop",
+  "Paying and delivery"
+ ],
+ "items": [
+  {
+   "title": "Add to Cart",
+   "description": "A box, an apple and a bottle drop into a shopping cart one after another; the cart dips at each landing and the coral badge counts 1, 2, 3, then the goods sink away and the count starts again.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Carts",
+   "media": {
+    "dark": {
+     "src": "/store-media/shopping-cart-bag/shopping-add-to-cart-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/shopping-cart-bag/shopping-add-to-cart-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Rolling Cart",
+   "description": "A two-wheeled shopping trolley with a baguette and greens in its soft bag is pulled along, leaning on its turning wheel and bouncing with every step; once a loop it hops a bump and the goods jiggle.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Carts",
+   "media": {
+    "dark": {
+     "src": "/store-media/shopping-cart-bag/shopping-rolling-cart-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/shopping-cart-bag/shopping-rolling-cart-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Overflowing Cart",
+   "description": "A flatbed trolley piled high with boxes and goods; a gift box lands on top, the pile squashes and sways with a lag up the stack, then the gift hops off.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Carts",
+   "media": {
+    "dark": {
+     "src": "/store-media/shopping-cart-bag/shopping-overflowing-cart-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/shopping-cart-bag/shopping-overflowing-cart-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Cart Progress",
+   "description": "A small flatbed trolley with three parcels rides a progress bar and pushes it to 35, 70 and 100 %, casters turning and the load rocking with each push; a teal check pops at the end, then the bar drains and the trolley rolls back.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Carts",
+   "media": {
+    "dark": {
+     "src": "/store-media/shopping-cart-bag/shopping-cart-progress-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/shopping-cart-bag/shopping-cart-progress-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Cart Button",
+   "description": "A round cart button is tapped three times: it presses in with a ripple, a +1 floats up and the coral badge counts 1, 2, 3; then the badge pops away and counts again.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Carts",
+   "media": {
+    "dark": {
+     "src": "/store-media/shopping-cart-bag/shopping-cart-button-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/shopping-cart-bag/shopping-cart-button-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Wishlist Bag",
+   "description": "A coral boutique bag with a cut-out handle and a heart outline: the heart fills with a pop, beats twice and small hearts float up from the bag; then it empties back to the outline.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Bags",
+   "media": {
+    "dark": {
+     "src": "/store-media/shopping-cart-bag/shopping-wishlist-bag-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/shopping-cart-bag/shopping-wishlist-bag-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Grocery Bag",
+   "description": "A kraft paper grocery bag: a baguette, greens and a milk carton drop in one by one with a squash each, then sink in as the bag hops and fills again.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Bags",
+   "media": {
+    "dark": {
+     "src": "/store-media/shopping-cart-bag/shopping-grocery-bag-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/shopping-cart-bag/shopping-grocery-bag-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Tote Swing",
+   "description": "A canvas tote hangs from a peg by its straps and swings, with greens and a baguette peeking out of the top and lagging behind.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Bags",
+   "media": {
+    "dark": {
+     "src": "/store-media/shopping-cart-bag/shopping-tote-swing-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/shopping-cart-bag/shopping-tote-swing-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Gift Bag",
+   "description": "A plum gift bag with a gold bow: the pink tissue paper puffs up and settles, the bow wobbles and sparkles twinkle round it.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Bags",
+   "media": {
+    "dark": {
+     "src": "/store-media/shopping-cart-bag/shopping-gift-bag-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/shopping-cart-bag/shopping-gift-bag-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Bag Trio",
+   "description": "Three shopping bags of different sizes and colours hop in a wave, each crouching, jumping with a stretch and landing with a squash.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Bags",
+   "media": {
+    "dark": {
+     "src": "/store-media/shopping-cart-bag/shopping-bag-trio-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/shopping-cart-bag/shopping-bag-trio-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Hand Basket",
+   "description": "A coral hand basket with slotted sides sets down and folds its handle; an apple, a can and a baguette drop in, then the handle flips up and the basket is lifted.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "In the shop",
+   "media": {
+    "dark": {
+     "src": "/store-media/shopping-cart-bag/shopping-hand-basket-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/shopping-cart-bag/shopping-hand-basket-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Store Front",
+   "description": "A little shop with a striped awning: the awning ripples, the OPEN sign swings on the door, the door bell rings and the goods in the window twinkle.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "In the shop",
+   "media": {
+    "dark": {
+     "src": "/store-media/shopping-cart-bag/shopping-store-front-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/shopping-cart-bag/shopping-store-front-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Price Tag",
+   "description": "A gold price tag swings from a pin; a coral line strikes through 29.99, the old price drops away and 19.99 pops in, then it swings back to the old price.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "In the shop",
+   "media": {
+    "dark": {
+     "src": "/store-media/shopping-cart-bag/shopping-price-tag-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/shopping-cart-bag/shopping-price-tag-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Sale Burst",
+   "description": "A coral starburst sticker with -50% turns slowly and punches out twice a loop with a squash, a ring and a bump of its label.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "In the shop",
+   "media": {
+    "dark": {
+     "src": "/store-media/shopping-cart-bag/shopping-sale-burst-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/shopping-cart-bag/shopping-sale-burst-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Flash Sale",
+   "description": "A gold lightning bolt slams down with a squash, a white flash, a ring and sparks from its tip, glows, then winds up and strikes again.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "In the shop",
+   "media": {
+    "dark": {
+     "src": "/store-media/shopping-cart-bag/shopping-flash-sale-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/shopping-cart-bag/shopping-flash-sale-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Barcode Scanner",
+   "description": "A handheld scanner tilts towards a barcode label; the red laser sweeps the bars, turns teal with a beep and a check pops on the label.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "In the shop",
+   "media": {
+    "dark": {
+     "src": "/store-media/shopping-cart-bag/shopping-barcode-scanner-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/shopping-cart-bag/shopping-barcode-scanner-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Receipt Printer",
+   "description": "A receipt printer feeds a slip up out of its slot in four short pushes, a line at a time; the slip is torn off with a hop and flies away.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "In the shop",
+   "media": {
+    "dark": {
+     "src": "/store-media/shopping-cart-bag/shopping-receipt-printer-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/shopping-cart-bag/shopping-receipt-printer-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Coupon Cut",
+   "description": "Scissors snip down the dashed line of a gold percent coupon; the stub drops away with a turn and slides back in, whole again.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "In the shop",
+   "media": {
+    "dark": {
+     "src": "/store-media/shopping-cart-bag/shopping-coupon-cut-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/shopping-cart-bag/shopping-coupon-cut-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Cash Register",
+   "description": "Keys are pressed and the gold total on a cash register climbs to 12.50; the drawer slides out with a ding, showing coins and notes, then closes and the screen clears.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "In the shop",
+   "media": {
+    "dark": {
+     "src": "/store-media/shopping-cart-bag/shopping-cash-register-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/shopping-cart-bag/shopping-cash-register-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Loyalty Card",
+   "description": "A plum stamp comes down five times on a loyalty card, each spot getting a coral star; at ten a gold gift pops with sparkles, then the stamps clear in a wave.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "In the shop",
+   "media": {
+    "dark": {
+     "src": "/store-media/shopping-cart-bag/shopping-loyalty-card-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/shopping-cart-bag/shopping-loyalty-card-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Card Tap",
+   "description": "A plum card swoops onto a payment terminal and taps it; contactless arcs ripple out, the terminal dips and its screen turns teal with a check. No card network marks.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Paying and delivery",
+   "media": {
+    "dark": {
+     "src": "/store-media/shopping-cart-bag/shopping-card-tap-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/shopping-cart-bag/shopping-card-tap-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Wallet",
+   "description": "A brown wallet: the flap lifts, three cards rise out of it fanned, then sink back in and the flap snaps shut on its clasp.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Paying and delivery",
+   "media": {
+    "dark": {
+     "src": "/store-media/shopping-cart-bag/shopping-wallet-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/shopping-cart-bag/shopping-wallet-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Clothes Hanger",
+   "description": "A shirt on a hanger is pushed along a rail and swings to a stop, its price tag flapping a beat later; then it slides back.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Paying and delivery",
+   "media": {
+    "dark": {
+     "src": "/store-media/shopping-cart-bag/shopping-clothes-hanger-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/shopping-cart-bag/shopping-clothes-hanger-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Produce Scale",
+   "description": "Three apples drop onto a shop scale one after another; the pan dips and the needle swings further each time, then the apples roll off and the needle returns.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Paying and delivery",
+   "media": {
+    "dark": {
+     "src": "/store-media/shopping-cart-bag/shopping-produce-scale-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/shopping-cart-bag/shopping-produce-scale-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Shopping List",
+   "description": "A pencil ticks the boxes of a shopping list on a spiral notepad, striking each line through; then the done page is torn off and flies away, and the list starts fresh.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Paying and delivery",
+   "media": {
+    "dark": {
+     "src": "/store-media/shopping-cart-bag/shopping-shopping-list-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/shopping-cart-bag/shopping-shopping-list-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Unboxing",
+   "description": "A kraft box opens its flaps and a plum sweater pops up out of it with sparkles; then it sinks back, the flaps close and the box hops.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Paying and delivery",
+   "media": {
+    "dark": {
+     "src": "/store-media/shopping-cart-bag/shopping-unboxing-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/shopping-cart-bag/shopping-unboxing-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Delivery Van",
+   "description": "A delivery van drives along with turning wheels, road dashes and wind lines; at a bump the parcel on its roof rack bounces.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Paying and delivery",
+   "media": {
+    "dark": {
+     "src": "/store-media/shopping-cart-bag/shopping-delivery-van-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/shopping-cart-bag/shopping-delivery-van-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Parcel at the Door",
+   "description": "A parcel drops onto the doormat with a squash and a puff, a coral badge pops on the door; then the door swings open and the parcel is taken in.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Paying and delivery",
+   "media": {
+    "dark": {
+     "src": "/store-media/shopping-cart-bag/shopping-parcel-at-the-door-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/shopping-cart-bag/shopping-parcel-at-the-door-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Order Status",
+   "description": "An order status card: a teal line fills down a timeline and each step (ordered, packed, shipped, delivered) pops a check and lights its row, then the card resets.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Paying and delivery",
+   "media": {
+    "dark": {
+     "src": "/store-media/shopping-cart-bag/shopping-order-status-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/shopping-cart-bag/shopping-order-status-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Return Box",
+   "description": "A parcel with a return label: a teal arrow runs round it in a circle twice a loop, and each time the box tips back with a hop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Paying and delivery",
+   "media": {
+    "dark": {
+     "src": "/store-media/shopping-cart-bag/shopping-return-box-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/shopping-cart-bag/shopping-return-box-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "value": "30",
+   "label": "animations"
+  },
+  {
+   "value": "2",
+   "label": "versions each: dark and light"
+  },
+  {
+   "value": "3",
+   "label": "files each: JSON, dotLottie, PNG"
+  },
+  {
+   "value": "60",
+   "label": "fps, 400 × 400, transparent"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I play the files on a website?",
+   "a": "Load lottie-web or a dotLottie player and point it at the .json or .lottie file."
+  },
+  {
+   "q": "Can I change the colours?",
+   "a": "Yes. The files are vector shapes only, so any Lottie editor can recolour them."
+  },
+  {
+   "q": "Do they work on dark and light pages?",
+   "a": "Yes. Every animation comes in a dark and a light version. Switch between them in the gallery above."
+  },
+  {
+   "q": "Can I use them in client work?",
+   "a": "Yes, in your own and your clients' projects. You may not resell or share the files themselves."
+  }
+ ],
+ "hero": "/store-media/shopping-cart-bag/hero.mp4",
+ "heroLarge": "/store-media/shopping-cart-bag/hero.mp4",
+ "card": "/store-media/shopping-cart-bag/card.mp4"
+}

@@ -1,0 +1,609 @@
+{
+ "type": "lottie",
+ "name": "Payments and Cards: 30 Lottie Animations (Dark + Light)",
+ "summary": "30 animated payment icons for apps, banking and finance sites, online stores and videos (card flip, chip glow, contactless wave, card insert, PIN pad, declined then approved, card swipe, card fan, card freeze, virtual card, card renewal, card number mask, split payment, tip selection, subscription cycle, refund, invoice paid stamp, payment pending, payment failed retry, installments, QR code payment, cashback, receipt on phone, bank, cheque signing, gift card, budget limit, currency card, payment methods, spending limit) as Lottie JSON and dotLottie files, each in a dark and a light version, 400x400, 60 fps, transparent background.",
+ "intro": [
+  "30 moments of paying by card, drawn as flat two-tone icons: a card flips over to its security code, a chip glows, contactless waves leave a card, a card goes into a terminal and the screen turns to a check, a hand taps a PIN on a keypad, a card is declined and then approved, a card is swiped through a reader, four cards fan out like a hand of cards, a card freezes over and thaws, a virtual card appears on a phone, an expired card is renewed, the card number is hidden behind dots, and a spending limit is dragged up on a slider. Then the ways to pay: a bill split between three people, a tip chosen, a subscription charged every cycle, four installments, a QR code scanned at a table stand, a choice of payment methods, a cheque signed, a gift card with a swinging tag and a card that converts its currency. And after paying: a refund coming back to the card, an invoice stamped PAID, a pending payment clock, a failed payment tried again, a receipt rising out of a phone, cashback landing on a coin stack, a monthly budget passing its limit and a bank. Each one comes in a dark and a light version (60 files). Digits and words are vector outlines, not fonts.",
+  "Every file is a seamless 3-second loop (180 frames at 60 fps) that starts on a full drawing, so frame 0 works as a still icon. Presses and landings squash and stretch, badges, checks and amounts pop in with a small overshoot, and every story goes back to its first state inside the loop."
+ ],
+ "notes": [
+  "All designs are generic: no logos, no card network marks, bank, wallet or app look and no trademarked symbols; the cards carry a plain gold chip and a three-arc contactless mark. Nothing is filled with the background colour, so the files also work on coloured backgrounds. Use the dark versions on dark pages and the light versions on light pages."
+ ],
+ "inside": [
+  "Cards: card flip, chip glow, contactless wave, card insert, PIN pad, declined then approved, card swipe, card fan",
+  "Card controls: card freeze, virtual card, card renewal, card number mask, spending limit",
+  "Ways to pay: split payment, tip selection, subscription cycle, installments, QR code payment, payment methods, cheque signing, gift card, currency card",
+  "After paying: refund, invoice paid stamp, payment pending, payment failed retry, receipt on phone, cashback, budget limit, bank"
+ ],
+ "formats": [
+  "<code>.json</code>: Lottie, for lottie-web, iOS/Android Lottie libraries, site builders and design tools that import Lottie",
+  "<code>.lottie</code>: dotLottie, smaller, for dotLottie players",
+  "<code>.png</code>: poster frame"
+ ],
+ "specs": [
+  "400x400, 60 fps, seamless 3-second loops (180 frames), transparent background, 15-62 kB per JSON file.",
+  "Vector shapes only: no images, fonts or expressions, so colours are easy to change in any Lottie editor."
+ ],
+ "licence": "Personal and commercial use (websites, apps, games, videos, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.",
+ "tags": [
+  "payment",
+  "credit card",
+  "debit card",
+  "contactless",
+  "card payment",
+  "pin pad",
+  "qr code payment",
+  "refund",
+  "invoice",
+  "subscription",
+  "cashback",
+  "fintech",
+  "banking",
+  "lottie",
+  "animated icons",
+  "dark mode",
+  "light mode"
+ ],
+ "count": 30,
+ "variants": [
+  "dark",
+  "light"
+ ],
+ "groups": [
+  "Cards",
+  "Card controls",
+  "Ways to pay",
+  "After paying"
+ ],
+ "items": [
+  {
+   "title": "Card Flip",
+   "description": "A blue payment card lifts and flips over to its back (magnetic stripe, signature strip, the security code with a gold ring pulsing round it), tilting in perspective so its edge shows mid-turn, then flips back and lands with a squash.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Cards",
+   "media": {
+    "dark": {
+     "src": "/store-media/payments-cards/payment-card-flip-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/payments-cards/payment-card-flip-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Chip Glow",
+   "description": "A close-up of a blue card held at an angle: light runs along the contacts of its big gold chip, the chip lights up with a soft halo, short rays and a spreading ring, once a second.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Cards",
+   "media": {
+    "dark": {
+     "src": "/store-media/payments-cards/payment-chip-glow-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/payments-cards/payment-chip-glow-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Contactless Wave",
+   "description": "A plum card held upright nods forward twice a loop; each nod sends three waves of contactless arcs out to the right while the mark on the card lights gold.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Cards",
+   "media": {
+    "dark": {
+     "src": "/store-media/payments-cards/payment-contactless-wave-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/payments-cards/payment-contactless-wave-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Card Insert",
+   "description": "A card goes chip first into the slot of a card terminal, which dips; its screen bounces three dots, turns teal with a check, and the card rises back out.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Cards",
+   "media": {
+    "dark": {
+     "src": "/store-media/payments-cards/payment-card-insert-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/payments-cards/payment-card-insert-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "PIN Pad",
+   "description": "A card terminal keypad showing €38.00: a hand taps four keys, each one dropping a dot into the PIN slots, then presses OK and the display turns teal; the dots clear right to left.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Cards",
+   "media": {
+    "dark": {
+     "src": "/store-media/payments-cards/payment-pin-pad-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/payments-cards/payment-pin-pad-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Declined then Approved",
+   "description": "A dark card taps down: a coral x pops on its corner, it shakes no and DECLINED drops in; on the second try the badge flips over to a teal check and the pill rolls to APPROVED.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Cards",
+   "media": {
+    "dark": {
+     "src": "/store-media/payments-cards/payment-declined-then-approved-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/payments-cards/payment-declined-then-approved-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Card Swipe",
+   "description": "A plum card is swiped through the groove of a long reader with speed lines; the reader's light turns teal with a check, and the card lifts out and arcs back to the start.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Cards",
+   "media": {
+    "dark": {
+     "src": "/store-media/payments-cards/payment-card-swipe-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/payments-cards/payment-card-swipe-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Card Fan",
+   "description": "Four cards (blue, plum, gold, graphite) fan out like a hand of cards one after another, lift in turn from back to front, then fold back into a stack that hops.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Cards",
+   "media": {
+    "dark": {
+     "src": "/store-media/payments-cards/payment-card-fan-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/payments-cards/payment-card-fan-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Card Freeze",
+   "description": "A snowflake button on a card is pressed: the card frosts over to ice blue with crystals and a white rim and a padlock snaps shut; pressed again, the crystals melt into drops.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Card controls",
+   "media": {
+    "dark": {
+     "src": "/store-media/payments-cards/payment-card-freeze-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/payments-cards/payment-card-freeze-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Virtual Card",
+   "description": "A phone's add button is pressed, a card outline draws on the screen and a plum virtual card pops into it with its last digits, sparkles and a teal check.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Card controls",
+   "media": {
+    "dark": {
+     "src": "/store-media/payments-cards/payment-virtual-card-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/payments-cards/payment-virtual-card-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Card Renewal",
+   "description": "An old graphite card blinks its coral expiry date 12/26; the renew button spins, the old card slides away and a new blue card rises in with 12/30 in a teal pill and sparkles.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Card controls",
+   "media": {
+    "dark": {
+     "src": "/store-media/payments-cards/payment-card-renewal-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/payments-cards/payment-card-renewal-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Card Number Mask",
+   "description": "The eye button under a dark card is tapped: a slash crosses the eye and the first three groups of the card number flip into dots, leaving the last four; tapped again, they flip back.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Card controls",
+   "media": {
+    "dark": {
+     "src": "/store-media/payments-cards/payment-number-mask-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/payments-cards/payment-number-mask-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Split Payment",
+   "description": "A gold €60 bill splits into three slices that fly to three people; each slice turns into a gold €20 pill under its person, who hops; then the slices fly back and join.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Ways to pay",
+   "media": {
+    "dark": {
+     "src": "/store-media/payments-cards/payment-split-payment-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/payments-cards/payment-split-payment-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Tip Selection",
+   "description": "A tip card with 10 %, 15 % and 20 % chips: the pointer taps 20 %, the blue selection stretches over, a gold coin hops and the total rolls from €44.85 to €46.80.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Ways to pay",
+   "media": {
+    "dark": {
+     "src": "/store-media/payments-cards/payment-tip-selection-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/payments-cards/payment-tip-selection-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Subscription Cycle",
+   "description": "A plum arrow runs round a ring of month marks, lighting them, twice a loop; as it closes the card in the middle dips and a -€9.99 tag pops under it.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Ways to pay",
+   "media": {
+    "dark": {
+     "src": "/store-media/payments-cards/payment-subscription-cycle-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/payments-cards/payment-subscription-cycle-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Refund",
+   "description": "A teal U-turn arrow draws from a receipt to a card, a gold coin rides back along it into the card, the receipt's €48 is struck through and +€48 pops under the card.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "After paying",
+   "media": {
+    "dark": {
+     "src": "/store-media/payments-cards/payment-refund-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/payments-cards/payment-refund-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Invoice Paid Stamp",
+   "description": "A rubber stamp swings in, comes down on an invoice with a squash and lifts away, leaving a teal PAID mark set at an angle; later the mark fades.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "After paying",
+   "media": {
+    "dark": {
+     "src": "/store-media/payments-cards/payment-invoice-paid-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/payments-cards/payment-invoice-paid-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Payment Pending",
+   "description": "A clock over a plum card: the minute hand sweeps round twice a loop, the gold dashes round the clock turn and the dots of the PENDING pill bounce in turn.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "After paying",
+   "media": {
+    "dark": {
+     "src": "/store-media/payments-cards/payment-pending-clock-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/payments-cards/payment-pending-clock-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Payment Failed Retry",
+   "description": "A payment failed panel with a coral warning triangle: the pointer presses TRY AGAIN, the arrows spin, the triangle flips into a teal check and the button pops away.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "After paying",
+   "media": {
+    "dark": {
+     "src": "/store-media/payments-cards/payment-failed-retry-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/payments-cards/payment-failed-retry-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Installments",
+   "description": "4 × €50: a bar in four parts fills teal part by part while a gold coin hops onto each one; a check pops at the end, then the parts drain and the coin hops home.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Ways to pay",
+   "media": {
+    "dark": {
+     "src": "/store-media/payments-cards/payment-installments-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/payments-cards/payment-installments-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "QR Code Payment",
+   "description": "A phone glides in front of a QR code on a table stand, its camera brackets close on the code as a scan line runs, then the screen shows a teal check and €12.50.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Ways to pay",
+   "media": {
+    "dark": {
+     "src": "/store-media/payments-cards/payment-qr-code-payment-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/payments-cards/payment-qr-code-payment-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Cashback",
+   "description": "A card taps down, a gold % coin pops out of it, arcs over and lands on a coin stack with a squash, and +2% pops over the stack.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "After paying",
+   "media": {
+    "dark": {
+     "src": "/store-media/payments-cards/payment-cashback-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/payments-cards/payment-cashback-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Receipt on Phone",
+   "description": "A phone confirms €23.90 with a teal check and a paper receipt rises out of its top edge in two feeds, then slides back in.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "After paying",
+   "media": {
+    "dark": {
+     "src": "/store-media/payments-cards/payment-receipt-on-phone-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/payments-cards/payment-receipt-on-phone-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Bank",
+   "description": "A bank building with a coral pennant: the pennant ripples, light runs along the columns, the gold emblem in the pediment flips and the building gives a small bounce.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "After paying",
+   "media": {
+    "dark": {
+     "src": "/store-media/payments-cards/payment-bank-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/payments-cards/payment-bank-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Cheque Signing",
+   "description": "A pen writes a looping signature on a cheque and lifts away; the €250 amount box turns teal and a check pops on the corner.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Ways to pay",
+   "media": {
+    "dark": {
+     "src": "/store-media/payments-cards/payment-cheque-signing-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/payments-cards/payment-cheque-signing-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Gift Card",
+   "description": "A plum gift card tied with a gold ribbon: the bow bounces, the card wiggles and a €50 tag swings from the bow among twinkles.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Ways to pay",
+   "media": {
+    "dark": {
+     "src": "/store-media/payments-cards/payment-gift-card-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/payments-cards/payment-gift-card-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Budget Limit",
+   "description": "Purchase blocks drop into a monthly budget column and the amount counts up; the third crosses the dashed limit line, the column shakes, turns coral and an alert pops; then it empties.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "After paying",
+   "media": {
+    "dark": {
+     "src": "/store-media/payments-cards/payment-budget-limit-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/payments-cards/payment-budget-limit-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Currency Card",
+   "description": "A teal card with a gold coin on its corner: the exchange arrows swing round, the sign in the coin rolls from € to $ to £ and the balance on the card converts with it.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Ways to pay",
+   "media": {
+    "dark": {
+     "src": "/store-media/payments-cards/payment-currency-card-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/payments-cards/payment-currency-card-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Payment Methods",
+   "description": "A list of three payment methods (card, bank, cash): a pointer clicks each row in turn, the blue selection frame moves over with a stretch, the radio dot pops in and the icon hops.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Ways to pay",
+   "media": {
+    "dark": {
+     "src": "/store-media/payments-cards/payment-method-picker-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/payments-cards/payment-method-picker-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Spending Limit",
+   "description": "A hand drags the knob of a plum card's spending-limit slider: the fill follows, the bubble counts from €500 to €1,000 and the card nods; later it is dragged back.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Card controls",
+   "media": {
+    "dark": {
+     "src": "/store-media/payments-cards/payment-spending-limit-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/payments-cards/payment-spending-limit-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "value": "30",
+   "label": "animations"
+  },
+  {
+   "value": "2",
+   "label": "versions each: dark and light"
+  },
+  {
+   "value": "3",
+   "label": "files each: JSON, dotLottie, PNG"
+  },
+  {
+   "value": "60",
+   "label": "fps, 400 × 400, transparent"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I play the files on a website?",
+   "a": "Load lottie-web or a dotLottie player and point it at the .json or .lottie file."
+  },
+  {
+   "q": "Can I change the colours?",
+   "a": "Yes. The files are vector shapes only, so any Lottie editor can recolour them."
+  },
+  {
+   "q": "Do they work on dark and light pages?",
+   "a": "Yes. Every animation comes in a dark and a light version. Switch between them in the gallery above."
+  },
+  {
+   "q": "Can I use them in client work?",
+   "a": "Yes, in your own and your clients' projects. You may not resell or share the files themselves."
+  }
+ ],
+ "hero": "/store-media/payments-cards/hero.mp4",
+ "heroLarge": "/store-media/payments-cards/hero.mp4",
+ "card": "/store-media/payments-cards/card.mp4"
+}

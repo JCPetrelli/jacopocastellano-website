@@ -117,7 +117,8 @@ STOP = set('a an the and with of in on to its it as at by for from into over und
 
 def _words(text: str) -> set[str]:
     ws = re.findall(r'[a-z0-9]+', text.lower())
-    return {w[:-1] if len(w) > 3 and w.endswith('s') else w for w in ws if w not in STOP}
+    ws = [w for w in ws if w not in STOP] or ws    # "two for one" is all stop words: keep them then
+    return {w[:-1] if len(w) > 3 and w.endswith('s') else w for w in ws}
 
 
 def _groups(inside: list[str], items: list[tuple[str, str]]) -> dict[str, str]:

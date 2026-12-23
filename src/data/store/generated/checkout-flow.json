@@ -1,0 +1,440 @@
+{
+ "type": "lottie",
+ "name": "Checkout Flow: 20 Lottie Animations (Dark + Light)",
+ "summary": "20 animated checkout steps for online stores, apps and videos (checkout steps, address form, map pin address, shipping toggle, promo code, order summary, quantity total, secure lock, verification code, terms checkbox, pay button, order placed, guest or sign in, saved addresses, gift note, missing field, express checkout, invoice download, email confirmation, billing same as shipping) as Lottie JSON and dotLottie files, each in a dark and a light version, 400x400, 60 fps, transparent background.",
+ "intro": [
+  "20 moments of a checkout screen drawn as flat two-tone UI icons: a four-step bar fills from cart to done over the page of the current step, an address form is typed in field by field, a pin drops on a street map and an address chip pops up, a shipping control stretches from standard to express, a promo code cuts the price, order lines add up to a total, a quantity stepper stacks copies of a product, a padlock fills its code and snaps shut, a code flies from a phone into code boxes, a terms checkbox wakes the order button, a pay button locks, shows three dots and rolls to PAID, an order card sits under falling confetti, a pointer chooses between guest and sign in, saved address cards slide through a carousel, a gift note unfolds, a CONTINUE button refuses and flags the one missing e-mail field until it is filled in, a one-tap button is tapped and turns gold, an invoice downloads, a confirmation letter goes out in an envelope and a switch makes billing the same as shipping. Each one comes in a dark and a light version (40 files). The text and digits are vector outlines, not fonts.",
+  "Every file is a seamless 3-second loop (180 frames at 60 fps) that starts on a full drawing, so frame 0 works as a still icon. Presses and landings squash and stretch, badges, chips and prices pop in with a small overshoot, fields light up as they are typed in, and every step goes back to its first state inside the loop."
+ ],
+ "notes": [
+  "All designs are generic: no logos, no payment network, store or app look and no trademarked symbols. Nothing is filled with the background colour, so the files also work on coloured backgrounds. Use the dark versions on dark pages and the light versions on light pages."
+ ],
+ "inside": [
+  "Steps and forms: checkout steps, address form, map pin address, saved addresses, billing same as shipping, missing field",
+  "Options: shipping toggle, gift note, guest or sign in, terms checkbox",
+  "Price: promo code, order summary, quantity total",
+  "Paying: secure lock, verification code, pay button, express checkout",
+  "After the order: order placed, email confirmation, invoice download"
+ ],
+ "formats": [
+  "<code>.json</code>: Lottie, for lottie-web, iOS/Android Lottie libraries, site builders and design tools that import Lottie",
+  "<code>.lottie</code>: dotLottie, smaller, for dotLottie players",
+  "<code>.png</code>: poster frame"
+ ],
+ "specs": [
+  "400x400, 60 fps, seamless 3-second loops (180 frames), transparent background, 11-62 kB per JSON file.",
+  "Vector shapes only: no images, fonts or expressions, so colours are easy to change in any Lottie editor."
+ ],
+ "licence": "Personal and commercial use (websites, apps, games, videos, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.",
+ "tags": [
+  "checkout",
+  "ecommerce",
+  "online store",
+  "checkout steps",
+  "payment",
+  "pay button",
+  "promo code",
+  "order summary",
+  "address form",
+  "order confirmation",
+  "secure checkout",
+  "lottie",
+  "animated icons",
+  "dark mode",
+  "light mode",
+  "ui animation"
+ ],
+ "count": 20,
+ "variants": [
+  "dark",
+  "light"
+ ],
+ "groups": [
+  "Steps and forms",
+  "Options",
+  "Price",
+  "Paying",
+  "After the order"
+ ],
+ "items": [
+  {
+   "title": "Checkout Steps",
+   "description": "A four-step checkout bar (cart, address, payment, done) over a page card: the teal line fills from node to node, each node pops blue as the current step and turns teal when done while the page slides in that step's icon; the last lands with a check and a ring, then the line drains back.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Steps and forms",
+   "media": {
+    "dark": {
+     "src": "/store-media/checkout-flow/checkout-step-progress-bar-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/checkout-flow/checkout-step-progress-bar-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Address Form",
+   "description": "An address card with a pin header: three fields are typed in one after another while the caret runs along and each border lights blue; then they turn teal and a check pops on the corner.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Steps and forms",
+   "media": {
+    "dark": {
+     "src": "/store-media/checkout-flow/checkout-address-form-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/checkout-flow/checkout-address-form-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Map Pin Address",
+   "description": "A coral pin drops onto a small street map, lands with a squash and a ring, and an address chip with a house icon pops up under the map; then both pop away and the pin drops again.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Steps and forms",
+   "media": {
+    "dark": {
+     "src": "/store-media/checkout-flow/checkout-map-pin-address-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/checkout-flow/checkout-map-pin-address-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Shipping Toggle",
+   "description": "A standard / express control: the blue knob stretches across to the bolt, the price flips from FREE to €9.90 and 5 DAYS to 1 DAY; then it stretches back and the clock hand turns.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Options",
+   "media": {
+    "dark": {
+     "src": "/store-media/checkout-flow/checkout-shipping-toggle-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/checkout-flow/checkout-shipping-toggle-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Promo Code",
+   "description": "SAVE20 is typed into a field, APPLY is pressed and turns into a check, the field turns teal, the old price is struck through and the new price pops in with a -20% chip.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Price",
+   "media": {
+    "dark": {
+     "src": "/store-media/checkout-flow/checkout-promo-code-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/checkout-flow/checkout-promo-code-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Order Summary",
+   "description": "Three order lines slide in one after another with their thumbnails and prices, and the blue total bar bumps and adds them up to 43.40; then the lines slide away and the total resets.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Price",
+   "media": {
+    "dark": {
+     "src": "/store-media/checkout-flow/checkout-order-summary-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/checkout-flow/checkout-order-summary-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Quantity Total",
+   "description": "A product card: plus is tapped twice and a copy fans out behind the card each time, the coral quantity badge goes 1, 2, 3 and the total adds up; then minus folds them back.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Price",
+   "media": {
+    "dark": {
+     "src": "/store-media/checkout-flow/checkout-quantity-total-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/checkout-flow/checkout-quantity-total-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Secure Lock",
+   "description": "A padlock with a code strip: four dots fill in one by one, the shackle snaps shut with a squash and the lock turns teal with a ring and sparkles; then it springs open and the dots clear.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Paying",
+   "media": {
+    "dark": {
+     "src": "/store-media/checkout-flow/checkout-secure-lock-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/checkout-flow/checkout-secure-lock-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Verification Code",
+   "description": "A phone receives a message with a four-digit code; the digits fly down one by one into four code boxes that light blue, then turn teal in a wave and a check pops on the phone.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Paying",
+   "media": {
+    "dark": {
+     "src": "/store-media/checkout-flow/checkout-verification-code-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/checkout-flow/checkout-verification-code-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Terms Checkbox",
+   "description": "A terms checkbox beside its small print is ticked with a squash and turns teal; the grey PLACE ORDER button wakes up blue with a light sweeping across, until it is unticked.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Options",
+   "media": {
+    "dark": {
+     "src": "/store-media/checkout-flow/checkout-terms-checkbox-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/checkout-flow/checkout-terms-checkbox-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Pay Button",
+   "description": "A PAY €48 button with an open padlock: the pointer presses it, the shackle snaps shut, the label rolls up into three bouncing dots and on to PAID with a check as the button turns teal and a ring spreads; then it rolls round to PAY €48 again.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Paying",
+   "media": {
+    "dark": {
+     "src": "/store-media/checkout-flow/checkout-pay-button-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/checkout-flow/checkout-pay-button-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Order Placed",
+   "description": "An order confirmation card with an order number and a teal check badge on top; confetti keeps falling over it and the badge hops with a ring twice a loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "After the order",
+   "media": {
+    "dark": {
+     "src": "/store-media/checkout-flow/checkout-order-placed-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/checkout-flow/checkout-order-placed-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Guest or Sign In",
+   "description": "Two choice cards, sign in and guest: the pointer picks guest, which lifts with a plum frame and a check while the other dims; then it picks sign in again.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Options",
+   "media": {
+    "dark": {
+     "src": "/store-media/checkout-flow/checkout-guest-or-sign-in-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/checkout-flow/checkout-guest-or-sign-in-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Saved Addresses",
+   "description": "A carousel of saved address cards (home, office, favourite): every second one slides to the middle, where a blue selection frame with a check snaps round it.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Steps and forms",
+   "media": {
+    "dark": {
+     "src": "/store-media/checkout-flow/checkout-saved-addresses-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/checkout-flow/checkout-saved-addresses-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Gift Note",
+   "description": "A gift note switch turns plum, the folded note under it unfolds with a gold bow, a heart pops and a message writes in; then the switch goes off and the note folds flat.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Options",
+   "media": {
+    "dark": {
+     "src": "/store-media/checkout-flow/checkout-gift-note-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/checkout-flow/checkout-gift-note-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Missing Field",
+   "description": "A short checkout form over a CONTINUE button: the pointer presses CONTINUE, the button shakes no and the empty e-mail row is flagged with a coral border, a ! badge and ENTER EMAIL; then the e-mail is written in, the row turns teal with a check and CONTINUE goes through.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Steps and forms",
+   "media": {
+    "dark": {
+     "src": "/store-media/checkout-flow/checkout-missing-field-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/checkout-flow/checkout-missing-field-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Express Checkout",
+   "description": "A round one-tap button with a gold bolt: a hand taps it, it squashes, speed lines shoot out and the button turns gold as the bolt flips over dark and a teal check badge pops on its shoulder; then it turns blue again.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Paying",
+   "media": {
+    "dark": {
+     "src": "/store-media/checkout-flow/checkout-one-tap-express-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/checkout-flow/checkout-one-tap-express-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Invoice Download",
+   "description": "An invoice page with a gold total: its download badge is pressed, the arrow bobs while a ring fills round it, then the badge turns teal with a check and the page nods.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "After the order",
+   "media": {
+    "dark": {
+     "src": "/store-media/checkout-flow/checkout-invoice-download-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/checkout-flow/checkout-invoice-download-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Email Confirmation",
+   "description": "A confirmation letter with a teal check rises out of an envelope, sinks back, the flap closes and the envelope flies off on a dashed trail; a new one pops in and opens.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "After the order",
+   "media": {
+    "dark": {
+     "src": "/store-media/checkout-flow/checkout-email-confirmation-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/checkout-flow/checkout-email-confirmation-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Billing Same as Shipping",
+   "description": "A switch over two address cards turns teal: the billing card slides up and tucks under the shipping card, which gets a check; then it slides back out.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Steps and forms",
+   "media": {
+    "dark": {
+     "src": "/store-media/checkout-flow/checkout-billing-same-as-shipping-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/checkout-flow/checkout-billing-same-as-shipping-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "value": "20",
+   "label": "animations"
+  },
+  {
+   "value": "2",
+   "label": "versions each: dark and light"
+  },
+  {
+   "value": "3",
+   "label": "files each: JSON, dotLottie, PNG"
+  },
+  {
+   "value": "60",
+   "label": "fps, 400 × 400, transparent"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I play the files on a website?",
+   "a": "Load lottie-web or a dotLottie player and point it at the .json or .lottie file."
+  },
+  {
+   "q": "Can I change the colours?",
+   "a": "Yes. The files are vector shapes only, so any Lottie editor can recolour them."
+  },
+  {
+   "q": "Do they work on dark and light pages?",
+   "a": "Yes. Every animation comes in a dark and a light version. Switch between them in the gallery above."
+  },
+  {
+   "q": "Can I use them in client work?",
+   "a": "Yes, in your own and your clients' projects. You may not resell or share the files themselves."
+  }
+ ],
+ "hero": "/store-media/checkout-flow/hero.mp4",
+ "heroLarge": "/store-media/checkout-flow/hero.mp4",
+ "card": "/store-media/checkout-flow/card.mp4"
+}

@@ -57,7 +57,7 @@ def build_lottie(p: dict) -> dict:
     by_base: dict[str, dict] = {}
     for it in src['items']:
         url = _url(slug, it['file'] + '.mp4')
-        jobs.append(POOL.submit(media.clip, it['preview'], _disk(url), 'lottie'))
+        jobs.append(POOL.submit(media.clip, it['preview'], _disk(url), p['source'].get('preset', 'lottie')))
         e = by_base.setdefault(it['base'], dict(
             title=it['title'], description=it['description'], seconds=it['seconds'], oneShot=it['oneShot'],
             group=it['group'], media={}))

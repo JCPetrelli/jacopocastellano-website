@@ -1,0 +1,267 @@
+{
+ "type": "lottie",
+ "name": "Stopwatches and Hourglasses: 10 Lottie Animations (Dark + Light)",
+ "summary": "10 animated stopwatches, hourglasses and timers for websites, apps and videos (stopwatch start, hourglass flip, tomato timer, lap timer, sand timer stand, water clock, melting clock, hourglass clock, race finish, running late) as Lottie JSON and dotLottie files, each in a dark and a light version, 400x400, 60 fps, transparent background.",
+ "intro": [
+  "10 timing moments drawn as flat two-tone shapes: a stopwatch is started with a press and its dial fills behind the sweeping hand, a wooden hourglass runs out, hops and turns over in the air, a tomato kitchen timer is twisted back and rings, a digital lap timer counts tenths and marks three splits, a round sand timer tumbles over on its axle in a stand, a water clock fills drop by drop and empties through its siphon, a soft clock melts over the edge of a shelf, a desk clock spins the hourglass in its dial at twelve, a stopwatch reaches the finish under a checkered flag and a stopwatch on legs runs late. Each one comes in a dark and a light version (20 files).",
+  "Every file is a seamless 3-second loop (180 frames at 60 fps) that starts on a full drawing, so frame 0 works as a still icon. Sand runs and piles up and drops onto the neck after each turn, presses squash, landings and the ring hop squash and stretch, and flags, ticks and sparkles pop in with a small overshoot."
+ ],
+ "notes": [
+  "Good for waiting and loading states, timed quizzes and offers, workout and cooking apps, deadlines and productivity pages.",
+  "All designs are generic: no logos, no watch brands and no trademarked symbols. Nothing is filled with the background colour, so the files also work on coloured backgrounds. Use the dark versions on dark pages and the light versions on light pages."
+ ],
+ "inside": [
+  "Stopwatches: stopwatch start, lap timer, race finish, running late",
+  "Hourglasses: hourglass flip, sand timer stand, hourglass clock",
+  "Timers and clocks: tomato timer, water clock, melting clock"
+ ],
+ "formats": [
+  "<code>.json</code>: Lottie, for lottie-web, iOS/Android Lottie libraries, site builders and design tools that import Lottie",
+  "<code>.lottie</code>: dotLottie, smaller, for dotLottie players",
+  "<code>.png</code>: poster frame"
+ ],
+ "specs": [
+  "400x400, 60 fps, seamless 3-second loops (180 frames), transparent background, 25-138 kB per JSON file.",
+  "Vector shapes only: no images, fonts or expressions, so colours are easy to change in any Lottie editor."
+ ],
+ "licence": "Personal and commercial use (websites, apps, games, videos, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.",
+ "tags": [
+  "stopwatch",
+  "hourglass",
+  "sand timer",
+  "timer",
+  "kitchen timer",
+  "lap timer",
+  "water clock",
+  "melting clock",
+  "deadline",
+  "waiting",
+  "loading",
+  "time",
+  "lottie",
+  "animated icons",
+  "dark mode",
+  "light mode"
+ ],
+ "count": 10,
+ "variants": [
+  "dark",
+  "light"
+ ],
+ "groups": [
+  "Stopwatches",
+  "Hourglasses",
+  "Timers and clocks"
+ ],
+ "items": [
+  {
+   "title": "Stopwatch Start",
+   "description": "A blue stopwatch is started with a press of its crown: the hand sweeps one lap while a blue wedge fills the dial behind it, a second press stops it at twelve and the wedge fades.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Stopwatches",
+   "media": {
+    "dark": {
+     "src": "/store-media/stopwatches-hourglasses/time-stopwatch-start-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/stopwatches-hourglasses/time-stopwatch-start-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Hourglass Flip",
+   "description": "A wooden hourglass: the gold sand runs into a growing mound, then the hourglass crouches, hops, turns over in the air and lands with a squash.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Hourglasses",
+   "media": {
+    "dark": {
+     "src": "/store-media/stopwatches-hourglasses/time-hourglass-flip-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/stopwatches-hourglasses/time-hourglass-flip-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Tomato Timer",
+   "description": "A tomato kitchen timer is twisted back, its minute band ticks home step by step, then it rings with a shake, a hop and sound arcs.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Timers and clocks",
+   "media": {
+    "dark": {
+     "src": "/store-media/stopwatches-hourglasses/time-tomato-timer-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/stopwatches-hourglasses/time-tomato-timer-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Lap Timer",
+   "description": "A digital sports timer counts in tenths of a second; three lap presses step the lap number and drop gold split ticks on its track, then it resets.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Stopwatches",
+   "media": {
+    "dark": {
+     "src": "/store-media/stopwatches-hourglasses/time-lap-timer-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/stopwatches-hourglasses/time-lap-timer-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Sand Timer Stand",
+   "description": "A round sand timer on an axle between two posts: grains fall in a dotted stream onto a growing cone, then the glass tumbles over on its axle, its round end plates swinging towards the viewer.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Hourglasses",
+   "media": {
+    "dark": {
+     "src": "/store-media/stopwatches-hourglasses/time-sand-timer-stand-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/stopwatches-hourglasses/time-sand-timer-stand-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Water Clock",
+   "description": "Drops fall from a bowl into a tall glass, the water rises and a pointer climbs the scale; at the top a siphon empties the glass.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Timers and clocks",
+   "media": {
+    "dark": {
+     "src": "/store-media/stopwatches-hourglasses/time-water-clock-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/stopwatches-hourglasses/time-water-clock-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Melting Clock",
+   "description": "A soft alarm clock draped over the edge of a shelf hangs in drip lobes that stretch slowly, and a gold drip falls from it twice a loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Timers and clocks",
+   "media": {
+    "dark": {
+     "src": "/store-media/stopwatches-hourglasses/time-melting-clock-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/stopwatches-hourglasses/time-melting-clock-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Hourglass Clock",
+   "description": "A desk clock with an hourglass in its dial: the second hand sweeps a lap while the sand runs, and at twelve the hourglass spins over.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Hourglasses",
+   "media": {
+    "dark": {
+     "src": "/store-media/stopwatches-hourglasses/time-hourglass-clock-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/stopwatches-hourglasses/time-hourglass-clock-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Race Finish",
+   "description": "A red stopwatch races its hand round twice beside a furled checkered flag; the crown is pressed at the finish and the flag unfurls and waves with sparkles.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Stopwatches",
+   "media": {
+    "dark": {
+     "src": "/store-media/stopwatches-hourglasses/time-race-finish-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/stopwatches-hourglasses/time-race-finish-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Running Late",
+   "description": "A gold stopwatch on legs runs on the spot, leaning forward, its hand spinning, with speed lines and a flying sweat drop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Stopwatches",
+   "media": {
+    "dark": {
+     "src": "/store-media/stopwatches-hourglasses/time-running-late-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/stopwatches-hourglasses/time-running-late-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "value": "10",
+   "label": "animations"
+  },
+  {
+   "value": "2",
+   "label": "versions each: dark and light"
+  },
+  {
+   "value": "3",
+   "label": "files each: JSON, dotLottie, PNG"
+  },
+  {
+   "value": "60",
+   "label": "fps, 400 × 400, transparent"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I play the files on a website?",
+   "a": "Load lottie-web or a dotLottie player and point it at the .json or .lottie file."
+  },
+  {
+   "q": "Can I change the colours?",
+   "a": "Yes. The files are vector shapes only, so any Lottie editor can recolour them."
+  },
+  {
+   "q": "Do they work on dark and light pages?",
+   "a": "Yes. Every animation comes in a dark and a light version. Switch between them in the gallery above."
+  },
+  {
+   "q": "Can I use them in client work?",
+   "a": "Yes, in your own and your clients' projects. You may not resell or share the files themselves."
+  }
+ ],
+ "hero": "/store-media/stopwatches-hourglasses/hero.mp4",
+ "heroLarge": "/store-media/stopwatches-hourglasses/hero.mp4",
+ "card": "/store-media/stopwatches-hourglasses/card.mp4"
+}

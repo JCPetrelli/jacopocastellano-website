@@ -1,0 +1,607 @@
+{
+ "type": "lottie",
+ "name": "Delivery and Logistics: 30 Lottie Animations (Dark + Light)",
+ "summary": "30 animated delivery and logistics icons for shops, apps and videos (warehouse, forklift, conveyor belt, sorting arm, container ship, cargo plane, freight train, semi truck, container crane, delivery drone, box taping, bubble wrap, label printer, label scan, parcel scale, pallet wrap, hand truck, box stack, fragile box, box fold, courier scooter, parcel locker, mailbox flag, delivery signature, global network, customs stamp, cold chain box, express box, eco delivery, shipping container) as Lottie JSON and dotLottie files, each in a dark and a light version, 400x400, 60 fps, transparent background.",
+ "intro": [
+  "30 scenes from the world of shipping, drawn as flat two-tone shapes with a soft offset shade. A warehouse rolls up its door on stacked parcels, a forklift raises a pallet, parcels step along a conveyor belt under a scan arch and a robot arm drops them into a sorting bin. A container ship rides the swell, a cargo plane climbs through the clouds, a freight locomotive rushes towards you, a semi truck rolls along with its trailer, a gantry crane carries a container and a drone winches a parcel down onto a landing pad. At the packing table a tape gun seals a box, bubble wrap pops, a printer feeds a shipping label onto a parcel, a barcode label is scanned, a scale reads 2.4 kg, a pallet is wrapped in film, a hand truck rolls three parcels, a tower of boxes sways, a fragile box teeters on its corner and a flat blank folds into a box. On the last mile a courier rides a scooter, a parcel locker opens, a mailbox raises its flag, a signature is written on a handheld, arcs link hubs on a globe, a customs form is stamped CLEARED, a cooler box breathes cold mist, an express parcel races on the spot, a sprout grows out of an eco parcel and a shipping container opens its doors. Each one comes in a dark and a light version (60 files). Words and numbers are vector outlines, not fonts.",
+  "Every file is a seamless 3-second loop (180 frames at 60 fps) that starts on a full drawing, so frame 0 works as a still icon. Pops land with a small overshoot, parcels fall with weight and bounce, landings and presses squash and stretch, and every story goes back to its start inside the loop with its own move."
+ ],
+ "notes": [
+  "All designs are generic: no logos, no courier names or liveries, no airline, shipping line or rail marks. Nothing is filled with the background colour, so the files also work on coloured backgrounds. Use the dark versions on dark pages and the light versions on light pages."
+ ],
+ "inside": [
+  "Freight and the warehouse: warehouse, forklift, conveyor belt, sorting arm, container ship, cargo plane, freight train, semi truck, container crane, delivery drone",
+  "Packing and handling: box taping, bubble wrap, label printer, label scan, parcel scale, pallet wrap, hand truck, box stack, fragile box, box fold",
+  "The last mile and special handling: courier scooter, parcel locker, mailbox flag, delivery signature, global network, customs stamp, cold chain box, express box, eco delivery, shipping container"
+ ],
+ "formats": [
+  "<code>.json</code>: Lottie, for lottie-web, iOS/Android Lottie libraries, site builders and design tools that import Lottie",
+  "<code>.lottie</code>: dotLottie, smaller, for dotLottie players",
+  "<code>.png</code>: poster frame"
+ ],
+ "specs": [
+  "400x400, 60 fps, seamless 3-second loops (180 frames), transparent background, 9-117 kB per JSON file.",
+  "Vector shapes only: no images, fonts or expressions, so colours are easy to change in any Lottie editor."
+ ],
+ "licence": "Personal and commercial use (websites, apps, games, videos, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.",
+ "tags": [
+  "delivery",
+  "logistics",
+  "shipping",
+  "parcel",
+  "package",
+  "warehouse",
+  "freight",
+  "cargo",
+  "truck",
+  "drone delivery",
+  "courier",
+  "ecommerce",
+  "lottie",
+  "animated icons",
+  "dark mode",
+  "light mode",
+  "ui animation"
+ ],
+ "count": 30,
+ "variants": [
+  "dark",
+  "light"
+ ],
+ "groups": [
+  "Freight and the warehouse",
+  "Packing and handling",
+  "The last mile and special handling"
+ ],
+ "items": [
+  {
+   "title": "Warehouse",
+   "description": "A warehouse with a roll-up door: the door rolls up while an amber lamp blinks over it, the light comes on over stacked parcels and the top one hops; then the door rolls down and lands with a bounce.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Freight and the warehouse",
+   "media": {
+    "dark": {
+     "src": "/store-media/delivery-logistics/logistics-warehouse-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/delivery-logistics/logistics-warehouse-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Forklift",
+   "description": "A gold forklift raises a pallet of parcels up its mast, dipping on its front wheel under the load while the top parcels lag; it holds, then lowers the pallet back to the floor.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Freight and the warehouse",
+   "media": {
+    "dark": {
+     "src": "/store-media/delivery-logistics/logistics-forklift-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/delivery-logistics/logistics-forklift-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Conveyor Belt",
+   "description": "Parcels ride a conveyor belt one step at a time: the belt moves a slot, the rollers turn, and while it rests a teal scan arch flashes over the parcel under it; parcels pop on at one end and drop off at the other.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Freight and the warehouse",
+   "media": {
+    "dark": {
+     "src": "/store-media/delivery-logistics/logistics-conveyor-belt-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/delivery-logistics/logistics-conveyor-belt-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Sorting Arm",
+   "description": "A robot arm with a suction cup picks a parcel off a pad, swings it over and drops it into a teal sorting bin, which bobs as it lands; a new parcel pops onto the pad. Twice a loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Freight and the warehouse",
+   "media": {
+    "dark": {
+     "src": "/store-media/delivery-logistics/logistics-sorting-arm-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/delivery-logistics/logistics-sorting-arm-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Container Ship",
+   "description": "A container ship stacked with coloured containers rides the swell: it pitches and bobs, the sea rolls past in two layers, smoke puffs leave the funnel and a flag ripples on the bow.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Freight and the warehouse",
+   "media": {
+    "dark": {
+     "src": "/store-media/delivery-logistics/logistics-container-ship-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/delivery-logistics/logistics-container-ship-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Cargo Plane",
+   "description": "A cargo plane climbs through passing clouds, bobbing and banking on the air with its propellers spinning and wind lines streaming back; a parcel mark sits on its tail.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Freight and the warehouse",
+   "media": {
+    "dark": {
+     "src": "/store-media/delivery-logistics/logistics-cargo-plane-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/delivery-logistics/logistics-cargo-plane-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Freight Train",
+   "description": "A freight locomotive seen head-on rushes towards you: sleepers stream down the rails and grow, the engine sways and bobs and its headlights flash.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Freight and the warehouse",
+   "media": {
+    "dark": {
+     "src": "/store-media/delivery-logistics/logistics-freight-train-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/delivery-logistics/logistics-freight-train-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Semi Truck",
+   "description": "A semi truck with a long trailer drives along: wheels turning, road dashes streaming, the cab and the trailer riding their own springs a beat apart and puffs rising from the exhaust stack.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Freight and the warehouse",
+   "media": {
+    "dark": {
+     "src": "/store-media/delivery-logistics/logistics-semi-truck-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/delivery-logistics/logistics-semi-truck-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Container Crane",
+   "description": "A gantry crane lifts a container, its trolley runs along the boom, the container swings on its cables and is lowered onto another one on the far side; then it carries it back.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Freight and the warehouse",
+   "media": {
+    "dark": {
+     "src": "/store-media/delivery-logistics/logistics-container-crane-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/delivery-logistics/logistics-container-crane-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Delivery Drone",
+   "description": "A drone flies in from afar, hovers over a landing pad and winches a parcel down on its line; the parcel lands with a squash and a check pops, the line reels up, the drone flies off and the parcel is collected.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Freight and the warehouse",
+   "media": {
+    "dark": {
+     "src": "/store-media/delivery-logistics/logistics-delivery-drone-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/delivery-logistics/logistics-delivery-drone-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Box Taping",
+   "description": "A tape gun pulls a gold strip of tape along the seam of a closed box and down its side, flicks to cut it and lifts away; the taped box shrinks away and a fresh one pops up in its place.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Packing and handling",
+   "media": {
+    "dark": {
+     "src": "/store-media/delivery-logistics/logistics-box-taping-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/delivery-logistics/logistics-box-taping-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Bubble Wrap",
+   "description": "A sheet of bubble wrap: the bubbles pop one after another in a scattered order, each with a squeeze, a tiny burst and a dimple left behind; then they puff up again in a wave.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Packing and handling",
+   "media": {
+    "dark": {
+     "src": "/store-media/delivery-logistics/logistics-bubble-wrap-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/delivery-logistics/logistics-bubble-wrap-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Label Printer",
+   "description": "A label printer feeds a shipping label out of its slot line by line; the label flies down onto the parcel below and is patted on, then the parcel scoots off and a blank one pops in.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Packing and handling",
+   "media": {
+    "dark": {
+     "src": "/store-media/delivery-logistics/logistics-label-printer-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/delivery-logistics/logistics-label-printer-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Label Scan",
+   "description": "Viewfinder corners close in on the barcode label of a parcel, a coral scan line sweeps it, the corners turn teal with a ring and a check pops; then the frame lets go.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Packing and handling",
+   "media": {
+    "dark": {
+     "src": "/store-media/delivery-logistics/logistics-label-scan-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/delivery-logistics/logistics-label-scan-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Parcel Scale",
+   "description": "A parcel drops onto a platform scale: the platform dips, the display counts up to 2.4 kg and a light blinks; then the parcel is lifted off and the reading falls back to 0.0.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Packing and handling",
+   "media": {
+    "dark": {
+     "src": "/store-media/delivery-logistics/logistics-parcel-scale-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/delivery-logistics/logistics-parcel-scale-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Pallet Wrap",
+   "description": "A pallet of parcels on a turning wrapping table: the stretch-film roll climbs its mast and winds the film round the load in a spiral of overlapping diagonal bands; then the roll drops back and the film is cut away band by band.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Packing and handling",
+   "media": {
+    "dark": {
+     "src": "/store-media/delivery-logistics/logistics-pallet-wrap-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/delivery-logistics/logistics-pallet-wrap-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Hand Truck",
+   "description": "A gold hand truck with three parcels tips back onto its wheel and rolls along with the floor dashes streaming and the stack swaying with a lag, then stands upright and the parcels settle.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Packing and handling",
+   "media": {
+    "dark": {
+     "src": "/store-media/delivery-logistics/logistics-hand-truck-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/delivery-logistics/logistics-hand-truck-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Box Stack",
+   "description": "Parcels drop one by one onto a growing tower; each landing squashes the pile, which sways with a lag up the stack and the top one teeters; then the tower sinks away and the stacking starts again.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Packing and handling",
+   "media": {
+    "dark": {
+     "src": "/store-media/delivery-logistics/logistics-box-stack-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/delivery-logistics/logistics-box-stack-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Fragile Box",
+   "description": "A FRAGILE parcel with a wine glass mark tips up onto its corner and teeters, the glass trembles and a coral warning pops; it rocks back down with a squash and settles.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Packing and handling",
+   "media": {
+    "dark": {
+     "src": "/store-media/delivery-logistics/logistics-fragile-box-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/delivery-logistics/logistics-fragile-box-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Box Fold",
+   "description": "A flat cardboard blank folds itself into a box: the side flaps swing in, the top and bottom flaps fold over, a tape strip and a gold seal with a check appear; then it unfolds flat again.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Packing and handling",
+   "media": {
+    "dark": {
+     "src": "/store-media/delivery-logistics/logistics-box-fold-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/delivery-logistics/logistics-box-fold-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Courier Scooter",
+   "description": "A courier in a helmet rides a scooter with a parcel box on the rack: wheels turning, the rider and the box bobbing a beat apart and wind lines streaming back over the road.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "The last mile and special handling",
+   "media": {
+    "dark": {
+     "src": "/store-media/delivery-logistics/logistics-courier-scooter-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/delivery-logistics/logistics-courier-scooter-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Parcel Locker",
+   "description": "A wall of parcel lockers: a code fills the little screen, one door swings open with its light turning teal and the parcel inside hops forward; then the door swings shut.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "The last mile and special handling",
+   "media": {
+    "dark": {
+     "src": "/store-media/delivery-logistics/logistics-parcel-locker-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/delivery-logistics/logistics-parcel-locker-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Mailbox Flag",
+   "description": "A roadside mailbox seen from the front: the coral flag swings up with a wobble, the door drops open and a letter and a small parcel pop out; they sink back in, the door shuts and the flag goes down.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "The last mile and special handling",
+   "media": {
+    "dark": {
+     "src": "/store-media/delivery-logistics/logistics-mailbox-flag-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/delivery-logistics/logistics-mailbox-flag-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Delivery Signature",
+   "description": "A stylus signs on a courier's handheld under a parcel icon; the scribble writes itself, a teal check pops with DELIVERED, then the screen clears for the next drop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "The last mile and special handling",
+   "media": {
+    "dark": {
+     "src": "/store-media/delivery-logistics/logistics-delivery-signature-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/delivery-logistics/logistics-delivery-signature-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Global Network",
+   "description": "A globe with gold hubs: shipping arcs draw from hub to hub round the network, a ring pulses where each one lands and each arc retracts as the next one starts.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "The last mile and special handling",
+   "media": {
+    "dark": {
+     "src": "/store-media/delivery-logistics/logistics-global-network-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/delivery-logistics/logistics-global-network-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Customs Stamp",
+   "description": "A rubber stamp comes down on a customs form with a squash and lifts away, leaving a tilted teal CLEARED mark that pops in; the mark fades and the stamp comes round again.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "The last mile and special handling",
+   "media": {
+    "dark": {
+     "src": "/store-media/delivery-logistics/logistics-customs-stamp-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/delivery-logistics/logistics-customs-stamp-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Cold Chain Box",
+   "description": "An insulated cooler box with a snowflake: the lid lifts and cold mist curls out, the snowflake turns, frost sparkles twinkle and the thermometer beside it sinks into the blue.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "The last mile and special handling",
+   "media": {
+    "dark": {
+     "src": "/store-media/delivery-logistics/logistics-cold-chain-box-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/delivery-logistics/logistics-cold-chain-box-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Express Box",
+   "description": "A kraft parcel with a coral tape seam, a gold lightning bolt and an EXPRESS label races on the spot: it leans into the run, hops and stretches with every stride, speed lines stream back and the bolt flashes.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "The last mile and special handling",
+   "media": {
+    "dark": {
+     "src": "/store-media/delivery-logistics/logistics-express-box-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/delivery-logistics/logistics-express-box-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Eco Delivery",
+   "description": "A kraft parcel with a leaf stamp: a sprout pushes up through its top, two leaves unfurl and sway, then the sprout tucks back in and the box gives a little hop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "The last mile and special handling",
+   "media": {
+    "dark": {
+     "src": "/store-media/delivery-logistics/logistics-eco-delivery-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/delivery-logistics/logistics-eco-delivery-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Shipping Container",
+   "description": "A shipping container seen end-on: the locking handles turn, both doors swing open on stacked parcels and the front one slides forward; then it slides back and the doors close and lock.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "The last mile and special handling",
+   "media": {
+    "dark": {
+     "src": "/store-media/delivery-logistics/logistics-shipping-container-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/delivery-logistics/logistics-shipping-container-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "value": "30",
+   "label": "animations"
+  },
+  {
+   "value": "2",
+   "label": "versions each: dark and light"
+  },
+  {
+   "value": "3",
+   "label": "files each: JSON, dotLottie, PNG"
+  },
+  {
+   "value": "60",
+   "label": "fps, 400 × 400, transparent"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I play the files on a website?",
+   "a": "Load lottie-web or a dotLottie player and point it at the .json or .lottie file."
+  },
+  {
+   "q": "Can I change the colours?",
+   "a": "Yes. The files are vector shapes only, so any Lottie editor can recolour them."
+  },
+  {
+   "q": "Do they work on dark and light pages?",
+   "a": "Yes. Every animation comes in a dark and a light version. Switch between them in the gallery above."
+  },
+  {
+   "q": "Can I use them in client work?",
+   "a": "Yes, in your own and your clients' projects. You may not resell or share the files themselves."
+  }
+ ],
+ "hero": "/store-media/delivery-logistics/hero.mp4",
+ "heroLarge": "/store-media/delivery-logistics/hero.mp4",
+ "card": "/store-media/delivery-logistics/card.mp4"
+}

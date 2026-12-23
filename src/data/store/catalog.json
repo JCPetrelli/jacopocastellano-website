@@ -50,6 +50,146 @@
       }
     },
     {
+      "slug": "sale-tags-discounts",
+      "title": "Sale Tags and Discounts",
+      "shelf": "ui",
+      "price": 14,
+      "gumroad": "sale-tags-and-discounts-lottie",
+      "card": "Swinging price tags, percent signs, price drops, flash sales and bundle deals for shops and newsletters, in dark and light versions.",
+      "image": "/images/store/sale_tags_discounts_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "sale-tags-and-discounts",
+        "preset": "lottie_compact"
+      }
+    },
+    {
+      "slug": "shopping-cart-bag",
+      "title": "Shopping Cart and Bag",
+      "shelf": "ui",
+      "price": 14,
+      "gumroad": "shopping-cart-and-bag-lottie",
+      "card": "Carts, bags, price tags, barcode scanner, cash register and unboxing for online stores, in dark and light versions.",
+      "image": "/images/store/shopping_cart_bag_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "shopping-cart-and-bag",
+        "preset": "lottie_compact"
+      }
+    },
+    {
+      "slug": "checkout-flow",
+      "title": "Checkout Flow",
+      "shelf": "ui",
+      "price": 9,
+      "gumroad": "checkout-flow-lottie",
+      "card": "Every step of a checkout, from address form and promo code to pay button and order placed, in dark and light versions.",
+      "image": "/images/store/checkout_flow_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "checkout-flow",
+        "preset": "lottie_compact"
+      }
+    },
+    {
+      "slug": "payments-cards",
+      "title": "Payments and Cards",
+      "shelf": "data",
+      "price": 14,
+      "gumroad": "payments-and-cards-lottie",
+      "card": "Card taps, PIN pads, refunds, split bills, QR payments and receipts for apps and online stores, in dark and light versions.",
+      "image": "/images/store/payments_cards_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "payments-and-cards",
+        "preset": "lottie_compact"
+      }
+    },
+    {
+      "slug": "wallets-transfers",
+      "title": "Wallets and Transfers",
+      "shelf": "data",
+      "price": 9,
+      "gumroad": "wallets-and-transfers-lottie",
+      "card": "Phone wallets, bank transfers, top-ups, savings pots and salary days for finance apps, in dark and light versions.",
+      "image": "/images/store/wallets_transfers_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "wallets-and-transfers",
+        "preset": "lottie_compact"
+      }
+    },
+    {
+      "slug": "delivery-logistics",
+      "title": "Delivery and Logistics",
+      "shelf": "ui",
+      "price": 14,
+      "gumroad": "delivery-and-logistics-lottie",
+      "card": "Warehouses, cranes, cargo ships, planes, trucks, couriers and parcels for shipping and shop pages, in dark and light versions.",
+      "image": "/images/store/delivery_logistics_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "delivery-and-logistics",
+        "preset": "lottie_compact"
+      }
+    },
+    {
+      "slug": "order-tracking",
+      "title": "Order Tracking",
+      "shelf": "ui",
+      "price": 9,
+      "gumroad": "order-tracking-lottie",
+      "card": "Live maps, arrival times, delays, missed deliveries and pickup points for order status pages and e-mails, in dark and light versions.",
+      "image": "/images/store/order_tracking_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "order-tracking",
+        "preset": "lottie_compact"
+      }
+    },
+    {
+      "slug": "onboarding-steps",
+      "title": "Onboarding Steps",
+      "shelf": "ui",
+      "price": 9,
+      "gumroad": "onboarding-steps-lottie",
+      "card": "Steppers, tooltip tours, permission requests, setup checklists and welcome moments for apps, in dark and light versions.",
+      "image": "/images/store/onboarding_steps_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "onboarding-steps",
+        "preset": "lottie_compact"
+      }
+    },
+    {
+      "slug": "number-counters-stats",
+      "title": "Number Counters and Stats",
+      "shelf": "data",
+      "price": 9,
+      "gumroad": "number-counters-and-stats-lottie",
+      "card": "KPI cards, goal rings, follower counts, scoreboards and milestones that count up, in dark and light versions.",
+      "image": "/images/store/number_counters_stats_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "number-counters-and-stats",
+        "preset": "lottie_compact"
+      }
+    },
+    {
+      "slug": "stopwatches-hourglasses",
+      "title": "Stopwatches and Hourglasses",
+      "shelf": "ui",
+      "price": 7,
+      "gumroad": "stopwatches-and-hourglasses-lottie",
+      "card": "Stopwatches, sand timers, a tomato timer and a melting clock for waiting, deadlines and focus time, in dark and light versions.",
+      "image": "/images/store/stopwatches_hourglasses_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "stopwatches-and-hourglasses",
+        "preset": "lottie_compact"
+      }
+    },
+    {
       "slug": "hearts-like-reactions",
       "title": "Hearts and Like Reactions",
       "shelf": "ui",
