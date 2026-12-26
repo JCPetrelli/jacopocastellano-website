@@ -1,0 +1,271 @@
+{
+ "type": "lottie",
+ "name": "Yoga: 10 Lottie Animations (Dark + Light)",
+ "summary": "10 yoga animations, from a whole sun salutation and tree pose to chair yoga and a downward dog with a real dog, as Lottie JSON and dotLottie files, each in a dark and a light version, 400x400, 60 fps, transparent background.",
+ "intro": [
+  "Ten people of different ages and builds, ten poses. They move slowly from one position into another and back, and keep breathing while they hold it. Made for yoga studios, class timetables, wellness and fitness apps, course pages and newsletters."
+ ],
+ "notes": [
+  "Hands and feet stay in place on the mat, and arms and legs keep their length in every movement. Everybody wears normal sports clothes. The animations stand directly on the page, most of them in front of a plain round backdrop.",
+  "Use the dark versions on dark pages and the light versions on light pages."
+ ],
+ "inside": [
+  "Sun Salutation: arms up, fold, plank, cobra, downward dog and up again, while the sun sets and rises",
+  "Tree Pose: a bird lands on the raised hands, a small wobble, balance again",
+  "Warrior Two: the front knee bends, the arms open, the sun climbs over the hills",
+  "Breathing Circle: cross-legged, with circles that grow and shrink and a dot that travels round the ring",
+  "Downward Dog: heels pedal, and a small dog bows opposite",
+  "Triangle Pose with a Block: one hand on the block, one to the sky",
+  "Boat Pose: legs up in a V while the mat rocks on the water",
+  "Cat-Cow: the back rounds and hollows with the breath",
+  "Chair Yoga: an older woman raises her arms and folds forward on a chair",
+  "Bridge Pose: the hips lift and a butterfly sits down on the knee"
+ ],
+ "formats": [
+  "<code>.json</code>: Lottie, for lottie-web, iOS/Android Lottie libraries, site builders and design tools that import Lottie",
+  "<code>.lottie</code>: dotLottie, smaller, for dotLottie players",
+  "<code>.png</code>: poster frame"
+ ],
+ "specs": [
+  "400x400, 60 fps, seamless loops of 5 to 8 seconds, transparent background, 45-128 kB per JSON file.",
+  "Vector shapes only: no images, fonts or expressions, so colours can be changed in any Lottie editor.",
+  "The first frame of every file is a full picture and works as a still."
+ ],
+ "licence": "Personal and commercial use (websites, apps, games, videos, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.",
+ "tags": [
+  "yoga",
+  "yoga pose",
+  "sun salutation",
+  "tree pose",
+  "warrior",
+  "downward dog",
+  "triangle pose",
+  "boat pose",
+  "bridge pose",
+  "cat cow",
+  "chair yoga",
+  "breathing",
+  "stretching",
+  "studio",
+  "wellness",
+  "fitness",
+  "class",
+  "lottie",
+  "animation",
+  "dark mode",
+  "light mode"
+ ],
+ "count": 10,
+ "variants": [
+  "dark",
+  "light"
+ ],
+ "groups": [],
+ "items": [
+  {
+   "title": "Sun Salutation",
+   "description": "Arms up, fold, plank, cobra, downward dog and up again, while the sun sinks behind the hills and rises with her.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/yoga/yoga-sun-salutation-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/yoga/yoga-sun-salutation-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Tree Pose",
+   "description": "One foot slides up to the thigh, the arms go up, a blue bird lands on the hands, and after a small wobble the balance is back.",
+   "seconds": 7.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/yoga/yoga-tree-pose-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/yoga/yoga-tree-pose-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Warrior Two",
+   "description": "The front knee bends, the arms open to one long line, and the sun climbs over the hills behind her.",
+   "seconds": 5.5,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/yoga/yoga-warrior-two-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/yoga/yoga-warrior-two-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Breathing Circle",
+   "description": "Sitting cross-legged, arms rising and sinking with the breath, while circles grow and shrink and a dot travels round the ring.",
+   "seconds": 6.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/yoga/yoga-breathing-circle-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/yoga/yoga-breathing-circle-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Downward Dog",
+   "description": "From hands and knees up into downward dog, heels pedalling, and opposite a small dog bows and wags its tail.",
+   "seconds": 6.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/yoga/yoga-downward-dog-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/yoga/yoga-downward-dog-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Triangle Pose with a Block",
+   "description": "With straight legs he reaches out sideways, sets one hand on a block and stretches the other to the sky.",
+   "seconds": 6.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/yoga/yoga-triangle-pose-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/yoga/yoga-triangle-pose-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Boat Pose",
+   "description": "Feet off the mat, legs straight, a little tremble: he holds the V while his mat rocks on the water like a raft.",
+   "seconds": 6.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/yoga/yoga-boat-pose-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/yoga/yoga-boat-pose-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Cat-Cow",
+   "description": "On hands and knees the back rounds up and hollows again, breath by breath, and the head follows.",
+   "seconds": 5.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/yoga/yoga-cat-cow-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/yoga/yoga-cat-cow-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Chair Yoga",
+   "description": "An older woman on a chair raises her arms, folds forward over her knees and sits up again.",
+   "seconds": 6.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/yoga/yoga-chair-yoga-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/yoga/yoga-chair-yoga-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Bridge Pose",
+   "description": "The hips lift until chest and knees make one line, and a butterfly sits down on the raised knee.",
+   "seconds": 5.5,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/yoga/yoga-bridge-pose-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/yoga/yoga-bridge-pose-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "value": "10",
+   "label": "animations"
+  },
+  {
+   "value": "2",
+   "label": "versions each: dark and light"
+  },
+  {
+   "value": "3",
+   "label": "files each: JSON, dotLottie, PNG"
+  },
+  {
+   "value": "60",
+   "label": "fps, 400 × 400, transparent"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I play the files on a website?",
+   "a": "Load lottie-web or a dotLottie player and point it at the .json or .lottie file."
+  },
+  {
+   "q": "Do they work on dark and light pages?",
+   "a": "Yes. Every animation comes in a dark and a light version. Switch between them in the gallery above."
+  },
+  {
+   "q": "Can I use them in client work?",
+   "a": "Yes, in your own and your clients' projects. You may not resell or share the files themselves."
+  }
+ ],
+ "hero": "/store-media/yoga/hero.mp4",
+ "heroLarge": "/store-media/yoga/hero.mp4",
+ "card": "/store-media/yoga/card.mp4"
+}

@@ -1,0 +1,619 @@
+{
+ "type": "lottie",
+ "name": "Plants and Flowers: 30 Lottie Animations (Dark + Light)",
+ "summary": "30 animated plants and flowers for garden shops, florists, plant care and wellness apps, blogs and social posts, as Lottie JSON and dotLottie files, each in a dark and a light version, 400x400, 60 fps, transparent background.",
+ "intro": [
+  "Thirty real plants, each moving the way that plant moves. Stems bend, leaves follow a moment later, petals open and close like petals, and new growth comes from the tip.",
+  "A sunflower follows the sun across the sky. A dandelion lets its seeds go and flowers again. A mimosa folds its leaflets at the touch of a finger, a prayer plant folds its leaves when the moon comes up, and a venus flytrap catches a fly. A fern frond unrolls while the old one withers, a monstera makes room for a new leaf, ivy climbs a wall without end, a hydrangea turns from pink to blue. A limp peace lily gets water and stands up again."
+ ],
+ "notes": [
+  "Use the dark versions on dark pages and the light versions on light pages. White flowers have tinted petals in the light version, so they stay visible on a white page. Nothing is filled with the background colour. The ivy (a brick wall) and the cutting (a window sill) are small pictures with rounded corners; everything else stands free."
+ ],
+ "inside": [
+  "Garden and meadow flowers: sunflower, tulip, dandelion, daisy, poppy, hydrangea, lavender",
+  "Climbers and woodland plants: bleeding heart, rose arch, climbing ivy, morning glory, fern frond",
+  "Plants that react: touch-me-not mimosa, venus flytrap, prayer plant",
+  "Water and desert: water lily, cattails with a dragonfly, cactus in bloom, tumbleweed, succulent",
+  "Exotic and house plants: bird of paradise, orchid, monstera, string of pearls",
+  "Plant care: thirsty peace lily, repotting, cutting in water, flowers in a vase, bonsai trimming, terrarium"
+ ],
+ "formats": [
+  "<code>.json</code>: Lottie, for lottie-web, iOS/Android Lottie libraries, site builders and design tools that import Lottie",
+  "<code>.lottie</code>: dotLottie, smaller, for dotLottie players",
+  "<code>.png</code>: poster frame"
+ ],
+ "specs": [
+  "400x400, 60 fps, seamless loops of 4 to 6 seconds (240-360 frames), transparent background, 41-148 kB per JSON file.",
+  "Vector shapes only: no images, fonts or expressions, so colours are easy to change in any Lottie editor.",
+  "The first frame of every file is a full drawing and works as a still icon."
+ ],
+ "licence": "Personal and commercial use (websites, apps, games, videos, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.",
+ "tags": [
+  "plants",
+  "flowers",
+  "botanical",
+  "garden",
+  "animated icons",
+  "lottie",
+  "sunflower",
+  "tulip",
+  "daisy",
+  "lavender",
+  "monstera",
+  "cactus",
+  "succulent",
+  "orchid",
+  "house plants",
+  "plant care",
+  "florist",
+  "bouquet",
+  "bonsai",
+  "nature",
+  "dark mode",
+  "light mode"
+ ],
+ "count": 30,
+ "variants": [
+  "dark",
+  "light"
+ ],
+ "groups": [
+  "Garden and meadow flowers",
+  "Climbers and woodland plants",
+  "Plants that react",
+  "Water and desert",
+  "Exotic and house plants",
+  "Plant care"
+ ],
+ "items": [
+  {
+   "title": "Sunflower",
+   "description": "The sun crosses the sky and the heavy head of a sunflower follows it on its bending stem, then swings back for the next morning.",
+   "seconds": 5.0,
+   "oneShot": false,
+   "group": "Garden and meadow flowers",
+   "media": {
+    "dark": {
+     "src": "/store-media/plants-flowers/plants-sunflower-dark.mp4",
+     "bg": "#141933"
+    },
+    "light": {
+     "src": "/store-media/plants-flowers/plants-sunflower-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Tulip",
+   "description": "A large red tulip opens its six petals to the light, shows its stamens and shuts again at dusk.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Garden and meadow flowers",
+   "media": {
+    "dark": {
+     "src": "/store-media/plants-flowers/plants-tulip-dark.mp4",
+     "bg": "#141933"
+    },
+    "light": {
+     "src": "/store-media/plants-flowers/plants-tulip-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Dandelion",
+   "description": "A gust carries the seeds of a dandelion clock away; the head closes, flowers yellow and turns into a clock again.",
+   "seconds": 6.0,
+   "oneShot": false,
+   "group": "Garden and meadow flowers",
+   "media": {
+    "dark": {
+     "src": "/store-media/plants-flowers/plants-dandelion-dark.mp4",
+     "bg": "#141933"
+    },
+    "light": {
+     "src": "/store-media/plants-flowers/plants-dandelion-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Daisy",
+   "description": "Loves me, loves me not: the white petals of a daisy flutter down one after another, then a new ring grows.",
+   "seconds": 5.0,
+   "oneShot": false,
+   "group": "Garden and meadow flowers",
+   "media": {
+    "dark": {
+     "src": "/store-media/plants-flowers/plants-daisy-dark.mp4",
+     "bg": "#141933"
+    },
+    "light": {
+     "src": "/store-media/plants-flowers/plants-daisy-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Poppy",
+   "description": "A nodding poppy bud lifts its head, throws off its cap, unfolds red petals and drops them round the seed capsule, while a second one follows.",
+   "seconds": 6.0,
+   "oneShot": false,
+   "group": "Garden and meadow flowers",
+   "media": {
+    "dark": {
+     "src": "/store-media/plants-flowers/plants-poppy-dark.mp4",
+     "bg": "#141933"
+    },
+    "light": {
+     "src": "/store-media/plants-flowers/plants-poppy-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Hydrangea",
+   "description": "The round head of a hydrangea changes from pink to blue floret by floret, and back.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Garden and meadow flowers",
+   "media": {
+    "dark": {
+     "src": "/store-media/plants-flowers/plants-hydrangea-dark.mp4",
+     "bg": "#141933"
+    },
+    "light": {
+     "src": "/store-media/plants-flowers/plants-hydrangea-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Lavender",
+   "description": "Wind runs through a row of lavender in waves while a yellow butterfly rides over it.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Garden and meadow flowers",
+   "media": {
+    "dark": {
+     "src": "/store-media/plants-flowers/plants-lavender-dark.mp4",
+     "bg": "#141933"
+    },
+    "light": {
+     "src": "/store-media/plants-flowers/plants-lavender-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Bleeding Heart",
+   "description": "Pink hearts hang from an arching stem and ring one after another in the breeze like little bells.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Climbers and woodland plants",
+   "media": {
+    "dark": {
+     "src": "/store-media/plants-flowers/plants-bleeding-heart-dark.mp4",
+     "bg": "#141933"
+    },
+    "light": {
+     "src": "/store-media/plants-flowers/plants-bleeding-heart-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Rose Arch",
+   "description": "Climbing roses open one after another along a garden arch, from one foot over the top to the other.",
+   "seconds": 5.0,
+   "oneShot": false,
+   "group": "Climbers and woodland plants",
+   "media": {
+    "dark": {
+     "src": "/store-media/plants-flowers/plants-rose-arch-dark.mp4",
+     "bg": "#141933"
+    },
+    "light": {
+     "src": "/store-media/plants-flowers/plants-rose-arch-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Climbing Ivy",
+   "description": "Ivy climbs a brick wall without end: small red leaves unfold behind the searching tip and turn green.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Climbers and woodland plants",
+   "media": {
+    "dark": {
+     "src": "/store-media/plants-flowers/plants-climbing-ivy-dark.mp4",
+     "bg": "#141933"
+    },
+    "light": {
+     "src": "/store-media/plants-flowers/plants-climbing-ivy-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Morning Glory",
+   "description": "A morning glory winds up its pole; twisted buds unscrew into blue trumpets and furl again.",
+   "seconds": 5.0,
+   "oneShot": false,
+   "group": "Climbers and woodland plants",
+   "media": {
+    "dark": {
+     "src": "/store-media/plants-flowers/plants-morning-glory-dark.mp4",
+     "bg": "#141933"
+    },
+    "light": {
+     "src": "/store-media/plants-flowers/plants-morning-glory-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Fern Frond",
+   "description": "Two fern fronds take turns: one unrolls from its spiral and unfolds its leaflets while the old one turns brown, sinks and withers.",
+   "seconds": 5.0,
+   "oneShot": false,
+   "group": "Climbers and woodland plants",
+   "media": {
+    "dark": {
+     "src": "/store-media/plants-flowers/plants-fern-frond-dark.mp4",
+     "bg": "#141933"
+    },
+    "light": {
+     "src": "/store-media/plants-flowers/plants-fern-frond-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Touch-me-not Mimosa",
+   "description": "A fingertip touches a mimosa leaf; the leaflets fold in pairs all the way up, the stalk drops, and slowly it opens again.",
+   "seconds": 5.0,
+   "oneShot": false,
+   "group": "Plants that react",
+   "media": {
+    "dark": {
+     "src": "/store-media/plants-flowers/plants-mimosa-dark.mp4",
+     "bg": "#141933"
+    },
+    "light": {
+     "src": "/store-media/plants-flowers/plants-mimosa-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Venus Flytrap",
+   "description": "A fly loops round a venus flytrap and lands on the red lobe; the trap snaps shut, chews and opens for the next one.",
+   "seconds": 5.0,
+   "oneShot": false,
+   "group": "Plants that react",
+   "media": {
+    "dark": {
+     "src": "/store-media/plants-flowers/plants-venus-flytrap-dark.mp4",
+     "bg": "#141933"
+    },
+    "light": {
+     "src": "/store-media/plants-flowers/plants-venus-flytrap-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Water Lily",
+   "description": "A pink water lily opens ring by ring on a pond with rocking leaves and spreading ripples, then shuts for the night.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Water and desert",
+   "media": {
+    "dark": {
+     "src": "/store-media/plants-flowers/plants-water-lily-dark.mp4",
+     "bg": "#141933"
+    },
+    "light": {
+     "src": "/store-media/plants-flowers/plants-water-lily-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Cattails and Dragonfly",
+   "description": "A dragonfly takes off from a cattail, the stalk springs back, and it dips again when the insect returns.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Water and desert",
+   "media": {
+    "dark": {
+     "src": "/store-media/plants-flowers/plants-cattails-dark.mp4",
+     "bg": "#141933"
+    },
+    "light": {
+     "src": "/store-media/plants-flowers/plants-cattails-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Cactus in Bloom",
+   "description": "The moon climbs over a saguaro cactus, white flowers open on its crown and arms and a brown moth comes to visit.",
+   "seconds": 5.0,
+   "oneShot": false,
+   "group": "Water and desert",
+   "media": {
+    "dark": {
+     "src": "/store-media/plants-flowers/plants-cactus-in-bloom-dark.mp4",
+     "bg": "#141933"
+    },
+    "light": {
+     "src": "/store-media/plants-flowers/plants-cactus-in-bloom-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Tumbleweed",
+   "description": "A dry tumbleweed rolls through the desert, hops over stones, throws up dust and rolls on without end.",
+   "seconds": 5.5,
+   "oneShot": false,
+   "group": "Water and desert",
+   "media": {
+    "dark": {
+     "src": "/store-media/plants-flowers/plants-tumbleweed-dark.mp4",
+     "bg": "#141933"
+    },
+    "light": {
+     "src": "/store-media/plants-flowers/plants-tumbleweed-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Succulent",
+   "description": "A succulent from above: new leaves come out of the heart in a spiral and push the older ones outwards.",
+   "seconds": 4.2,
+   "oneShot": false,
+   "group": "Water and desert",
+   "media": {
+    "dark": {
+     "src": "/store-media/plants-flowers/plants-succulent-dark.mp4",
+     "bg": "#141933"
+    },
+    "light": {
+     "src": "/store-media/plants-flowers/plants-succulent-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Bird of Paradise",
+   "description": "The beak of a bird of paradise flower lifts its orange crest feather by feather, shows the blue tongue and folds up.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Exotic and house plants",
+   "media": {
+    "dark": {
+     "src": "/store-media/plants-flowers/plants-bird-of-paradise-dark.mp4",
+     "bg": "#141933"
+    },
+    "light": {
+     "src": "/store-media/plants-flowers/plants-bird-of-paradise-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Orchid",
+   "description": "The flowers of a potted moth orchid let go one by one, buds swell in their place and open along the arched stem.",
+   "seconds": 5.0,
+   "oneShot": false,
+   "group": "Exotic and house plants",
+   "media": {
+    "dark": {
+     "src": "/store-media/plants-flowers/plants-orchid-dark.mp4",
+     "bg": "#141933"
+    },
+    "light": {
+     "src": "/store-media/plants-flowers/plants-orchid-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Monstera",
+   "description": "A new monstera leaf comes up as a rolled spear and unrolls; the older leaves lean out to make room and the oldest turns yellow and drops.",
+   "seconds": 5.5,
+   "oneShot": false,
+   "group": "Exotic and house plants",
+   "media": {
+    "dark": {
+     "src": "/store-media/plants-flowers/plants-monstera-dark.mp4",
+     "bg": "#141933"
+    },
+    "light": {
+     "src": "/store-media/plants-flowers/plants-monstera-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Prayer Plant",
+   "description": "By day the patterned leaves of a prayer plant lie open; when the moon comes they fold upwards and show their red backs.",
+   "seconds": 5.0,
+   "oneShot": false,
+   "group": "Plants that react",
+   "media": {
+    "dark": {
+     "src": "/store-media/plants-flowers/plants-prayer-plant-dark.mp4",
+     "bg": "#141933"
+    },
+    "light": {
+     "src": "/store-media/plants-flowers/plants-prayer-plant-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "String of Pearls",
+   "description": "A hanging pot of string-of-pearls swings on its cords and the long strands of beads trail behind.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Exotic and house plants",
+   "media": {
+    "dark": {
+     "src": "/store-media/plants-flowers/plants-string-of-pearls-dark.mp4",
+     "bg": "#141933"
+    },
+    "light": {
+     "src": "/store-media/plants-flowers/plants-string-of-pearls-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Thirsty Peace Lily",
+   "description": "A peace lily hangs limp over its pot; a watering can comes and leaf by leaf the plant stands up again.",
+   "seconds": 5.5,
+   "oneShot": false,
+   "group": "Plant care",
+   "media": {
+    "dark": {
+     "src": "/store-media/plants-flowers/plants-thirsty-peace-lily-dark.mp4",
+     "bg": "#141933"
+    },
+    "light": {
+     "src": "/store-media/plants-flowers/plants-thirsty-peace-lily-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Repotting",
+   "description": "A snake plant leaves its small pot, roots and all, lands in a bigger one and grows until that pot is small again.",
+   "seconds": 5.5,
+   "oneShot": false,
+   "group": "Plant care",
+   "media": {
+    "dark": {
+     "src": "/store-media/plants-flowers/plants-repotting-dark.mp4",
+     "bg": "#141933"
+    },
+    "light": {
+     "src": "/store-media/plants-flowers/plants-repotting-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Cutting in Water",
+   "description": "On a window sill a pothos cutting drops into a glass of water, sends out pale roots and a new leaf and is lifted out as the next one arrives.",
+   "seconds": 5.5,
+   "oneShot": false,
+   "group": "Plant care",
+   "media": {
+    "dark": {
+     "src": "/store-media/plants-flowers/plants-cutting-in-water-dark.mp4",
+     "bg": "#141933"
+    },
+    "light": {
+     "src": "/store-media/plants-flowers/plants-cutting-in-water-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Flowers in a Vase",
+   "description": "A bouquet arranges itself: one after another a stem hops out of the vase, a fresh one drops in and the rest make room.",
+   "seconds": 5.5,
+   "oneShot": false,
+   "group": "Plant care",
+   "media": {
+    "dark": {
+     "src": "/store-media/plants-flowers/plants-flowers-in-a-vase-dark.mp4",
+     "bg": "#141933"
+    },
+    "light": {
+     "src": "/store-media/plants-flowers/plants-flowers-in-a-vase-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Bonsai Trimming",
+   "description": "Scissors go round a bonsai and snip the long shoots; the cuttings tumble down and new shoots push up.",
+   "seconds": 5.5,
+   "oneShot": false,
+   "group": "Plant care",
+   "media": {
+    "dark": {
+     "src": "/store-media/plants-flowers/plants-bonsai-trimming-dark.mp4",
+     "bg": "#141933"
+    },
+    "light": {
+     "src": "/store-media/plants-flowers/plants-bonsai-trimming-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Terrarium",
+   "description": "A small garden in a corked bottle: drops gather on the glass and run down, and one makes the plants nod.",
+   "seconds": 5.0,
+   "oneShot": false,
+   "group": "Plant care",
+   "media": {
+    "dark": {
+     "src": "/store-media/plants-flowers/plants-terrarium-dark.mp4",
+     "bg": "#141933"
+    },
+    "light": {
+     "src": "/store-media/plants-flowers/plants-terrarium-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "value": "30",
+   "label": "animations"
+  },
+  {
+   "value": "2",
+   "label": "versions each: dark and light"
+  },
+  {
+   "value": "3",
+   "label": "files each: JSON, dotLottie, PNG"
+  },
+  {
+   "value": "60",
+   "label": "fps, 400 × 400, transparent"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I play the files on a website?",
+   "a": "Load lottie-web or a dotLottie player and point it at the .json or .lottie file."
+  },
+  {
+   "q": "Can I change the colours?",
+   "a": "Yes. The files are vector shapes only, so any Lottie editor can recolour them."
+  },
+  {
+   "q": "Do they work on dark and light pages?",
+   "a": "Yes. Every animation comes in a dark and a light version. Switch between them in the gallery above."
+  },
+  {
+   "q": "Can I use them in client work?",
+   "a": "Yes, in your own and your clients' projects. You may not resell or share the files themselves."
+  }
+ ],
+ "hero": "/store-media/plants-flowers/hero.mp4",
+ "heroLarge": "/store-media/plants-flowers/hero.mp4",
+ "card": "/store-media/plants-flowers/card.mp4"
+}

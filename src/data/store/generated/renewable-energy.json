@@ -1,0 +1,622 @@
+{
+ "type": "lottie",
+ "name": "Renewable Energy: 30 Lottie Animations (Dark + Light)",
+ "summary": "30 animated renewable energy scenes for energy companies, installers, apps, schools, reports and presentations, as Lottie JSON and dotLottie files, each in a dark and a light version, 400x400, 60 fps, transparent background.",
+ "intro": [
+  "Clean power from its source to the socket. Wind, sun, water, earth heat, biomass and hydrogen, then the part that is usually left out: storage, the inverter, the meter and the grid.",
+  "A gust comes over a hill and the turbine picks up speed. A red roof turns over tile by tile into a solar roof. A panel follows the sun and turns back to the east at night. A dam is cut open, and the water spins the turbine under the generator. A technician hangs on a rope and scrubs a blade clean. A cat sleeps through the winter on a warm floor while the heat pump works outside.",
+  "The working parts are right: blades are shaped like wings and all turn the same way, water always runs downhill through the turbine, mirrors really send the light to the tower, electrolysis makes twice as much hydrogen as oxygen, and one share of electricity plus three of heat from the air become four shares of warmth."
+ ],
+ "notes": [
+  "Use the dark versions on dark pages and the light versions on light pages. White turbines, clouds and housings are tinted in the light version, so they stay visible on a white page. Some scenes, such as Offshore Wind Farm, Solar Farm and Tidal Turbine, are framed pictures with their own background; everything else is transparent around the drawing."
+ ],
+ "inside": [
+  "Wind: wind turbine in a gust, offshore wind farm, inside a turbine, rope technician at the blade",
+  "Sun: panel following the sun, solar roof, solar installers, solar farm with sheep, solar cell layers, solar tower, solar cooker, solar street lamp, solar carport",
+  "Water: hydro dam cutaway, pumped storage, water wheel, tidal turbine, wave energy buoy",
+  "Heat and biomass: geothermal plant, heat pump, biogas digester, pellet stove",
+  "Hydrogen: green hydrogen, fuel cell",
+  "Storage and grid: home battery by day and night, solar inverter, meter running backwards, birds on the power line, energy mix, microgrid village"
+ ],
+ "formats": [
+  "<code>.json</code>: Lottie, for lottie-web, iOS/Android Lottie libraries, site builders and design tools that import Lottie",
+  "<code>.lottie</code>: dotLottie, smaller, for dotLottie players",
+  "<code>.png</code>: poster frame"
+ ],
+ "specs": [
+  "400x400, 60 fps, seamless loops of 4 to 8 seconds (240-480 frames), transparent background, 31-145 kB per JSON file.",
+  "Vector shapes only: no images, fonts or expressions, so colours are easy to change in any Lottie editor.",
+  "The first frame of every file is a full drawing and works as a still icon."
+ ],
+ "licence": "Personal and commercial use (websites, apps, games, videos, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.",
+ "tags": [
+  "renewable energy",
+  "clean energy",
+  "green power",
+  "animated icons",
+  "lottie",
+  "wind turbine",
+  "solar panel",
+  "solar roof",
+  "hydropower",
+  "dam",
+  "geothermal",
+  "heat pump",
+  "biogas",
+  "green hydrogen",
+  "fuel cell",
+  "home battery",
+  "inverter",
+  "electricity grid",
+  "tidal energy",
+  "wave energy",
+  "solar installer",
+  "infographic",
+  "dark mode",
+  "light mode"
+ ],
+ "count": 30,
+ "variants": [
+  "dark",
+  "light"
+ ],
+ "groups": [
+  "Wind",
+  "Sun",
+  "Water",
+  "Heat and biomass",
+  "Hydrogen",
+  "Storage and grid"
+ ],
+ "items": [
+  {
+   "title": "Wind Turbine",
+   "description": "A gust comes over the hill: clouds hurry past, the grass bows and the three blades pick up speed, then it calms down.",
+   "seconds": 7.0,
+   "oneShot": false,
+   "group": "Wind",
+   "media": {
+    "dark": {
+     "src": "/store-media/renewable-energy/energy-wind-turbine-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/renewable-energy/energy-wind-turbine-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Solar Roof",
+   "description": "Tile by tile a red roof turns over into a solar roof; the windows light up and the battery on the wall fills.",
+   "seconds": 7.0,
+   "oneShot": false,
+   "group": "Sun",
+   "media": {
+    "dark": {
+     "src": "/store-media/renewable-energy/energy-solar-roof-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/renewable-energy/energy-solar-roof-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Energy Mix",
+   "description": "A light bulb filled with sun, wind, biomass and water: the four layers grow and shrink against each other and the bulb stays full.",
+   "seconds": 6.0,
+   "oneShot": false,
+   "group": "Storage and grid",
+   "media": {
+    "dark": {
+     "src": "/store-media/renewable-energy/energy-power-mix-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/renewable-energy/energy-power-mix-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Hydro Dam Cutaway",
+   "description": "A dam cut open: water falls from the lake through the pipe, spins the turbine and the generator above it and flows on.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Water",
+   "media": {
+    "dark": {
+     "src": "/store-media/renewable-energy/energy-hydro-dam-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/renewable-energy/energy-hydro-dam-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Inside a Wind Turbine",
+   "description": "The nacelle cut open: slow shaft, gearbox, fast shaft, brake and generator, with the current running down the tower.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Wind",
+   "media": {
+    "dark": {
+     "src": "/store-media/renewable-energy/energy-turbine-nacelle-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/renewable-energy/energy-turbine-nacelle-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Home Battery by Day and Night",
+   "description": "The sky turns behind a home battery: by day the panel fills it bar by bar, at night it keeps the lamp on.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "Storage and grid",
+   "media": {
+    "dark": {
+     "src": "/store-media/renewable-energy/energy-home-battery-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/renewable-energy/energy-home-battery-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Offshore Wind Farm",
+   "description": "Three turbines turn in the evening sea; the swell rolls past their yellow feet and a crew boat bobs by.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "Wind",
+   "media": {
+    "dark": {
+     "src": "/store-media/renewable-energy/energy-offshore-wind-farm-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/renewable-energy/energy-offshore-wind-farm-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Solar Panel Following the Sun",
+   "description": "A panel on a post follows the sun from morning to evening and turns back to the east at night.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "Sun",
+   "media": {
+    "dark": {
+     "src": "/store-media/renewable-energy/energy-sun-tracker-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/renewable-energy/energy-sun-tracker-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Geothermal Plant",
+   "description": "Cold water sinks into hot rock, comes up as steam and drives the plant on top.",
+   "seconds": 5.0,
+   "oneShot": false,
+   "group": "Heat and biomass",
+   "media": {
+    "dark": {
+     "src": "/store-media/renewable-energy/energy-geothermal-plant-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/renewable-energy/energy-geothermal-plant-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Solar Installers",
+   "description": "Two installers lift a panel onto its rack, one holds it, the other screws it down, and on they walk to the next one.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "Sun",
+   "media": {
+    "dark": {
+     "src": "/store-media/renewable-energy/energy-solar-installers-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/renewable-energy/energy-solar-installers-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Water Wheel",
+   "description": "Water fills the buckets of an old mill wheel, their weight turns it, and a belt drives a small generator.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Water",
+   "media": {
+    "dark": {
+     "src": "/store-media/renewable-energy/energy-water-wheel-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/renewable-energy/energy-water-wheel-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Solar Cell Layers",
+   "description": "A solar cell lifts apart into its layers: light comes in, electrons rise and run through the lamp and back.",
+   "seconds": 6.0,
+   "oneShot": false,
+   "group": "Sun",
+   "media": {
+    "dark": {
+     "src": "/store-media/renewable-energy/energy-solar-cell-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/renewable-energy/energy-solar-cell-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Heat Pump",
+   "description": "One share of electricity and three of heat from the cold air go in, four shares of warmth come out in the floor. The cat approves.",
+   "seconds": 5.0,
+   "oneShot": false,
+   "group": "Heat and biomass",
+   "media": {
+    "dark": {
+     "src": "/store-media/renewable-energy/energy-heat-pump-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/renewable-energy/energy-heat-pump-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Tidal Turbine",
+   "description": "Under water the tide turns the rotor; at slack water the head swings round and works the other way too.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "Water",
+   "media": {
+    "dark": {
+     "src": "/store-media/renewable-energy/energy-tidal-turbine-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/renewable-energy/energy-tidal-turbine-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Solar Farm with Sheep",
+   "description": "A cloud draws its shadow over rows of panels, then the light runs back; sheep graze in front of them.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "Sun",
+   "media": {
+    "dark": {
+     "src": "/store-media/renewable-energy/energy-solar-farm-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/renewable-energy/energy-solar-farm-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Pumped Storage",
+   "description": "A mountain as a battery: by day spare wind power pumps water to the upper lake, at night it runs back and lights the village.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "Water",
+   "media": {
+    "dark": {
+     "src": "/store-media/renewable-energy/energy-pumped-storage-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/renewable-energy/energy-pumped-storage-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Solar Inverter",
+   "description": "Direct current runs in as a straight line, is chopped into steps and leaves as a smooth wave.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Storage and grid",
+   "media": {
+    "dark": {
+     "src": "/store-media/renewable-energy/energy-inverter-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/renewable-energy/energy-inverter-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Rope Technician at the Blade",
+   "description": "High above the fields a technician hangs on a rope and scrubs a turbine blade clean in three hops.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "Wind",
+   "media": {
+    "dark": {
+     "src": "/store-media/renewable-energy/energy-rope-technician-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/renewable-energy/energy-rope-technician-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Green Hydrogen",
+   "description": "Sunlight splits water in two glass tubes: twice as much hydrogen as oxygen, then the valves let the gas out.",
+   "seconds": 7.0,
+   "oneShot": false,
+   "group": "Hydrogen",
+   "media": {
+    "dark": {
+     "src": "/store-media/renewable-energy/energy-green-hydrogen-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/renewable-energy/energy-green-hydrogen-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Birds on the Power Line",
+   "description": "Current from a wind turbine runs along the pylons; a late bird lands on the wire and everybody bounces.",
+   "seconds": 7.0,
+   "oneShot": false,
+   "group": "Storage and grid",
+   "media": {
+    "dark": {
+     "src": "/store-media/renewable-energy/energy-power-lines-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/renewable-energy/energy-power-lines-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Solar Tower",
+   "description": "Six mirrors follow the sun and throw its light on the top of a tower; a tank of hot salt keeps it going after dark.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "Sun",
+   "media": {
+    "dark": {
+     "src": "/store-media/renewable-energy/energy-solar-tower-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/renewable-energy/energy-solar-tower-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Biogas Digester",
+   "description": "Maize, leaves and apple cores drop into a warm tank, bubbles rise, the dome fills with gas for an engine and the rest feeds new plants.",
+   "seconds": 5.0,
+   "oneShot": false,
+   "group": "Heat and biomass",
+   "media": {
+    "dark": {
+     "src": "/store-media/renewable-energy/energy-biogas-digester-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/renewable-energy/energy-biogas-digester-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Solar Carport",
+   "description": "A car rolls in under a roof of solar panels, plugs in, fills up with sunlight and drives on.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "Sun",
+   "media": {
+    "dark": {
+     "src": "/store-media/renewable-energy/energy-solar-carport-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/renewable-energy/energy-solar-carport-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Wave Energy Buoy",
+   "description": "The swell lifts a buoy whose magnets move up and down between copper coils on the sea bed; a gull enjoys the ride.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Water",
+   "media": {
+    "dark": {
+     "src": "/store-media/renewable-energy/energy-wave-buoy-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/renewable-energy/energy-wave-buoy-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Microgrid Village",
+   "description": "A village on its own grid: when a cloud hides the solar field the battery takes over and no window goes dark.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "Storage and grid",
+   "media": {
+    "dark": {
+     "src": "/store-media/renewable-energy/energy-microgrid-village-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/renewable-energy/energy-microgrid-village-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Pellet Stove",
+   "description": "A stove cut open: a screw lifts wood pellets out of the hopper, they rattle into the pot and the fire dances.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Heat and biomass",
+   "media": {
+    "dark": {
+     "src": "/store-media/renewable-energy/energy-pellet-stove-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/renewable-energy/energy-pellet-stove-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Solar Street Lamp",
+   "description": "A park lamp fills its battery by day; when the moon comes up it lights the way for somebody walking home.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "Sun",
+   "media": {
+    "dark": {
+     "src": "/store-media/renewable-energy/energy-solar-street-lamp-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/renewable-energy/energy-solar-street-lamp-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Hydrogen Fuel Cell",
+   "description": "Hydrogen from the left, oxygen from the right: protons cross the membrane, electrons power the house, and only water is left.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Hydrogen",
+   "media": {
+    "dark": {
+     "src": "/store-media/renewable-energy/energy-fuel-cell-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/renewable-energy/energy-fuel-cell-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Solar Cooker",
+   "description": "A curved mirror sends every sunbeam to one point, where the soup boils and the lid dances.",
+   "seconds": 5.0,
+   "oneShot": false,
+   "group": "Sun",
+   "media": {
+    "dark": {
+     "src": "/store-media/renewable-energy/energy-solar-cooker-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/renewable-energy/energy-solar-cooker-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Meter Running Backwards",
+   "description": "While a cloud hides the sun the meter counts up; when the sun comes out power goes to the grid and the number falls.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "Storage and grid",
+   "media": {
+    "dark": {
+     "src": "/store-media/renewable-energy/energy-meter-backwards-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/renewable-energy/energy-meter-backwards-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "value": "30",
+   "label": "animations"
+  },
+  {
+   "value": "2",
+   "label": "versions each: dark and light"
+  },
+  {
+   "value": "3",
+   "label": "files each: JSON, dotLottie, PNG"
+  },
+  {
+   "value": "60",
+   "label": "fps, 400 × 400, transparent"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I play the files on a website?",
+   "a": "Load lottie-web or a dotLottie player and point it at the .json or .lottie file."
+  },
+  {
+   "q": "Can I change the colours?",
+   "a": "Yes. The files are vector shapes only, so any Lottie editor can recolour them."
+  },
+  {
+   "q": "Do they work on dark and light pages?",
+   "a": "Yes. Every animation comes in a dark and a light version. Switch between them in the gallery above."
+  },
+  {
+   "q": "Can I use them in client work?",
+   "a": "Yes, in your own and your clients' projects. You may not resell or share the files themselves."
+  }
+ ],
+ "hero": "/store-media/renewable-energy/hero.mp4",
+ "heroLarge": "/store-media/renewable-energy/hero.mp4",
+ "card": "/store-media/renewable-energy/card.mp4"
+}

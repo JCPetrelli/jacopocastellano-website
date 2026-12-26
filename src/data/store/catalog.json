@@ -50,6 +50,146 @@
       }
     },
     {
+      "slug": "weather-icons",
+      "title": "Weather Icons",
+      "shelf": "icons",
+      "price": 14,
+      "gumroad": "weather-icons-lottie",
+      "card": "Sun, rain, snow, storms and fog, plus readings such as UV, wind and air quality, for forecasts and dashboards, in dark and light versions.",
+      "image": "/images/store/weather_icons_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "weather",
+        "preset": "lottie_compact"
+      }
+    },
+    {
+      "slug": "space",
+      "title": "Space",
+      "shelf": "icons",
+      "price": 14,
+      "gumroad": "space-lottie",
+      "card": "Planets, a black hole, rockets, astronauts and a three-eyed visitor, for science pages, launch screens and games, in dark and light versions.",
+      "image": "/images/store/space_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "space",
+        "preset": "lottie_compact"
+      }
+    },
+    {
+      "slug": "science-lab",
+      "title": "Science Lab",
+      "shelf": "icons",
+      "price": 14,
+      "gumroad": "science-lab-lottie",
+      "card": "A microscope, a turning DNA helix, a school volcano and Archimedes in his bath, for schools and research pages, in dark and light versions.",
+      "image": "/images/store/science_lab_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "science-lab",
+        "preset": "lottie_compact"
+      }
+    },
+    {
+      "slug": "medical",
+      "title": "Medical",
+      "shelf": "icons",
+      "price": 14,
+      "gumroad": "medical-lottie",
+      "card": "A beating heart, a mending bone, scans, check-ups and patients, for clinics and health apps, in dark and light versions.",
+      "image": "/images/store/medical_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "medical",
+        "preset": "lottie_compact"
+      }
+    },
+    {
+      "slug": "dental",
+      "title": "Dental",
+      "shelf": "icons",
+      "price": 7,
+      "gumroad": "dental-lottie",
+      "card": "Brushing, flossing, braces, check-ups and a very small tooth fairy, for dental practices and health apps, in dark and light versions.",
+      "image": "/images/store/dental_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "dental",
+        "preset": "lottie_compact"
+      }
+    },
+    {
+      "slug": "yoga",
+      "title": "Yoga",
+      "shelf": "icons",
+      "price": 7,
+      "gumroad": "yoga-lottie",
+      "card": "Ten people and ten poses, from a sun salutation to chair yoga and a downward dog with a real dog, in dark and light versions.",
+      "image": "/images/store/yoga_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "yoga",
+        "preset": "lottie_compact"
+      }
+    },
+    {
+      "slug": "plants-flowers",
+      "title": "Plants and Flowers",
+      "shelf": "icons",
+      "price": 14,
+      "gumroad": "plants-and-flowers-lottie",
+      "card": "Sunflowers, tulips, a lotus, climbing ivy and house plants, each moving the way the real plant does, in dark and light versions.",
+      "image": "/images/store/plants_flowers_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "plants-and-flowers",
+        "preset": "lottie_compact"
+      }
+    },
+    {
+      "slug": "trees-forest",
+      "title": "Trees and Forest",
+      "shelf": "icons",
+      "price": 9,
+      "gumroad": "trees-and-forest-lottie",
+      "card": "Oak, birch, willow and palm in the wind, plus an owl, a woodpecker and mushrooms in the wood, in dark and light versions.",
+      "image": "/images/store/trees_forest_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "trees-and-forest",
+        "preset": "lottie_compact"
+      }
+    },
+    {
+      "slug": "eco-recycling",
+      "title": "Eco and Recycling",
+      "shelf": "icons",
+      "price": 14,
+      "gumroad": "eco-and-recycling-lottie",
+      "card": "Sorting bins, a bottle that becomes a jumper, refills, repairs and climate scenes for campaigns and schools, in dark and light versions.",
+      "image": "/images/store/eco_recycling_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "eco-and-recycling",
+        "preset": "lottie_compact"
+      }
+    },
+    {
+      "slug": "renewable-energy",
+      "title": "Renewable Energy",
+      "shelf": "icons",
+      "price": 14,
+      "gumroad": "renewable-energy-lottie",
+      "card": "Wind, sun, water, geothermal and hydrogen, plus home batteries, meters and the grid, in dark and light versions.",
+      "image": "/images/store/renewable_energy_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "renewable-energy",
+        "preset": "lottie_compact"
+      }
+    },
+    {
       "slug": "sale-tags-discounts",
       "title": "Sale Tags and Discounts",
       "shelf": "ui",

@@ -1,0 +1,447 @@
+{
+ "type": "lottie",
+ "name": "Trees and Forest: 20 Lottie Animations (Dark + Light)",
+ "summary": "20 animated trees and forest scenes for parks, nature reserves, outdoor shops, hiking and wellness apps, schools, blogs and social posts, as Lottie JSON and dotLottie files, each in a dark and a light version, 400x400, 60 fps, transparent background.",
+ "intro": [
+  "Ten trees and ten moments in the wood. Every tree has its own crown, bark and leaves, and its own way of moving: the wind starts at one side of the crown and reaches the other a moment later, trunks give a little, leaves the most.",
+  "A gust rolls through an oak: blue tits burst out of it and acorns drop into the grass. Willow curtains swing over a pond. A coconut palm bows in a gale and whips back. Snow slides off a spruce tier by tier. A baobab drinks the rain until its trunk is round and its crown green. In the wood an acorn splits and becomes a sapling, an owl wakes in its hollow, a woodpecker makes the chips fly, a hedgehog sneezes at a leaf, a roebuck lifts its head in the mist, and fireflies fall into step for one wave of light."
+ ],
+ "notes": [
+  "Use the dark versions on dark pages and the light versions on light pages. Snow, birch bark and other white parts are tinted in the light version, so they stay visible on a white page. Firefly Clearing, Morning Mist and Acorn to Sapling are framed pictures with their own background; everything else is transparent around the drawing."
+ ],
+ "inside": [
+  "Trees: oak, silver birch, weeping willow, palm in the wind, snowy spruce, cherry blossom tree, autumn maple, baobab, cypress row, mangrove with the tide",
+  "Forest life: owl in a hollow, woodpecker, red squirrel, mossy log with a hedgehog, fly agarics",
+  "Growth and time: acorn to sapling, tree rings, four seasons tree",
+  "Places: firefly clearing, morning mist with a deer"
+ ],
+ "formats": [
+  "<code>.json</code>: Lottie, for lottie-web, iOS/Android Lottie libraries, site builders and design tools that import Lottie",
+  "<code>.lottie</code>: dotLottie, smaller, for dotLottie players",
+  "<code>.png</code>: poster frame"
+ ],
+ "specs": [
+  "400x400, 60 fps, seamless loops of 4 to 8 seconds (240-480 frames), transparent background, 66-149 kB per JSON file.",
+  "Vector shapes only: no images, fonts or expressions, so colours are easy to change in any Lottie editor.",
+  "The first frame of every file is a full drawing and works as a still icon."
+ ],
+ "licence": "Personal and commercial use (websites, apps, games, videos, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.",
+ "tags": [
+  "trees",
+  "forest",
+  "nature",
+  "woodland",
+  "animated icons",
+  "lottie",
+  "oak",
+  "birch",
+  "willow",
+  "palm tree",
+  "spruce",
+  "cherry blossom",
+  "maple",
+  "autumn leaves",
+  "baobab",
+  "cypress",
+  "mangrove",
+  "owl",
+  "squirrel",
+  "woodpecker",
+  "mushroom",
+  "four seasons",
+  "dark mode",
+  "light mode"
+ ],
+ "count": 20,
+ "variants": [
+  "dark",
+  "light"
+ ],
+ "groups": [
+  "Trees",
+  "Forest life",
+  "Growth and time",
+  "Places"
+ ],
+ "items": [
+  {
+   "title": "Oak in the Wind",
+   "description": "A gust rolls through the crown of a broad old oak: blue tits burst out and wheel round it, and ripe acorns drop and bounce.",
+   "seconds": 5.0,
+   "oneShot": false,
+   "group": "Trees",
+   "media": {
+    "dark": {
+     "src": "/store-media/trees-forest/forest-oak-dark.mp4",
+     "bg": "#141933"
+    },
+    "light": {
+     "src": "/store-media/trees-forest/forest-oak-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Silver Birch",
+   "description": "Three white birch stems in autumn gold; the small leaves on their hanging twigs flicker in the light.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Trees",
+   "media": {
+    "dark": {
+     "src": "/store-media/trees-forest/forest-silver-birch-dark.mp4",
+     "bg": "#141933"
+    },
+    "light": {
+     "src": "/store-media/trees-forest/forest-silver-birch-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Weeping Willow",
+   "description": "The long curtains of a weeping willow swing over a pond, and rings run over the water at their tips.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Trees",
+   "media": {
+    "dark": {
+     "src": "/store-media/trees-forest/forest-weeping-willow-dark.mp4",
+     "bg": "#141933"
+    },
+    "light": {
+     "src": "/store-media/trees-forest/forest-weeping-willow-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Palm in the Wind",
+   "description": "A coconut palm bows in a gale, its fronds stream away with the wind, then the gust lets go and it whips back.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Trees",
+   "media": {
+    "dark": {
+     "src": "/store-media/trees-forest/forest-palm-in-the-wind-dark.mp4",
+     "bg": "#141933"
+    },
+    "light": {
+     "src": "/store-media/trees-forest/forest-palm-in-the-wind-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Snowy Spruce",
+   "description": "Snow slides off a spruce tier by tier and the branches spring up; then new flakes cover them again.",
+   "seconds": 5.5,
+   "oneShot": false,
+   "group": "Trees",
+   "media": {
+    "dark": {
+     "src": "/store-media/trees-forest/forest-snowy-spruce-dark.mp4",
+     "bg": "#141933"
+    },
+    "light": {
+     "src": "/store-media/trees-forest/forest-snowy-spruce-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Cherry Blossom Tree",
+   "description": "A cherry tree in full blossom lets its petals go; they drift in a wide curl down to the grass.",
+   "seconds": 5.0,
+   "oneShot": false,
+   "group": "Trees",
+   "media": {
+    "dark": {
+     "src": "/store-media/trees-forest/forest-cherry-blossom-dark.mp4",
+     "bg": "#141933"
+    },
+    "light": {
+     "src": "/store-media/trees-forest/forest-cherry-blossom-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Autumn Maple",
+   "description": "A red maple sheds its leaves and an eddy winds them round the trunk in a spiral before they settle.",
+   "seconds": 5.33,
+   "oneShot": false,
+   "group": "Trees",
+   "media": {
+    "dark": {
+     "src": "/store-media/trees-forest/forest-autumn-maple-dark.mp4",
+     "bg": "#141933"
+    },
+    "light": {
+     "src": "/store-media/trees-forest/forest-autumn-maple-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Thirsty Baobab",
+   "description": "Rain comes to a dry baobab: it drinks in big gulps, its trunk swells and the bare crown turns green.",
+   "seconds": 6.0,
+   "oneShot": false,
+   "group": "Trees",
+   "media": {
+    "dark": {
+     "src": "/store-media/trees-forest/forest-baobab-dark.mp4",
+     "bg": "#141933"
+    },
+    "light": {
+     "src": "/store-media/trees-forest/forest-baobab-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Cypress Row",
+   "description": "Wind passes along a row of cypresses on a hill with a farmhouse; each tree bows a moment after its neighbour.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Trees",
+   "media": {
+    "dark": {
+     "src": "/store-media/trees-forest/forest-cypress-row-dark.mp4",
+     "bg": "#141933"
+    },
+    "light": {
+     "src": "/store-media/trees-forest/forest-cypress-row-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Mangrove Tide",
+   "description": "The tide rises between the stilt roots of a mangrove and drains again; fish come in and a crab keeps its feet dry.",
+   "seconds": 6.0,
+   "oneShot": false,
+   "group": "Trees",
+   "media": {
+    "dark": {
+     "src": "/store-media/trees-forest/forest-mangrove-tide-dark.mp4",
+     "bg": "#141933"
+    },
+    "light": {
+     "src": "/store-media/trees-forest/forest-mangrove-tide-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Acorn to Sapling",
+   "description": "Under the grass an acorn splits, sends down a root and a shoot up, and unfolds its first oak leaves.",
+   "seconds": 7.0,
+   "oneShot": false,
+   "group": "Growth and time",
+   "media": {
+    "dark": {
+     "src": "/store-media/trees-forest/forest-acorn-to-sapling-dark.mp4",
+     "bg": "#141933"
+    },
+    "light": {
+     "src": "/store-media/trees-forest/forest-acorn-to-sapling-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Tree Rings",
+   "description": "A trunk in the grass, seen from above: its years run back to a sapling, then it grows again ring by ring, broad in good years, narrow in dry ones.",
+   "seconds": 7.0,
+   "oneShot": false,
+   "group": "Growth and time",
+   "media": {
+    "dark": {
+     "src": "/store-media/trees-forest/forest-tree-rings-dark.mp4",
+     "bg": "#141933"
+    },
+    "light": {
+     "src": "/store-media/trees-forest/forest-tree-rings-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Fly Agarics",
+   "description": "Red fly agarics push up out of the moss, open like umbrellas, dust their spores and sink away in turn.",
+   "seconds": 6.0,
+   "oneShot": false,
+   "group": "Forest life",
+   "media": {
+    "dark": {
+     "src": "/store-media/trees-forest/forest-fly-agarics-dark.mp4",
+     "bg": "#141933"
+    },
+    "light": {
+     "src": "/store-media/trees-forest/forest-fly-agarics-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Owl in a Hollow",
+   "description": "A tawny owl wakes in its tree hollow, turns and tilts its head, hoots at the moon and dozes off.",
+   "seconds": 5.5,
+   "oneShot": false,
+   "group": "Forest life",
+   "media": {
+    "dark": {
+     "src": "/store-media/trees-forest/forest-owl-in-a-hollow-dark.mp4",
+     "bg": "#141933"
+    },
+    "light": {
+     "src": "/store-media/trees-forest/forest-owl-in-a-hollow-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Woodpecker",
+   "description": "A great spotted woodpecker drums on a trunk until the chips fly, looks round, hops up and drums again.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Forest life",
+   "media": {
+    "dark": {
+     "src": "/store-media/trees-forest/forest-woodpecker-dark.mp4",
+     "bg": "#141933"
+    },
+    "light": {
+     "src": "/store-media/trees-forest/forest-woodpecker-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Red Squirrel",
+   "description": "A red squirrel nibbles an acorn down in quick bites, flicks its tail and bends down for the next one.",
+   "seconds": 5.0,
+   "oneShot": false,
+   "group": "Forest life",
+   "media": {
+    "dark": {
+     "src": "/store-media/trees-forest/forest-red-squirrel-dark.mp4",
+     "bg": "#141933"
+    },
+    "light": {
+     "src": "/store-media/trees-forest/forest-red-squirrel-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Mossy Log with Hedgehog",
+   "description": "Under a beech sapling in autumn colours a hedgehog looks out of a mossy log, sneezes when a leaf lands on its nose and backs in.",
+   "seconds": 5.5,
+   "oneShot": false,
+   "group": "Forest life",
+   "media": {
+    "dark": {
+     "src": "/store-media/trees-forest/forest-mossy-log-dark.mp4",
+     "bg": "#141933"
+    },
+    "light": {
+     "src": "/store-media/trees-forest/forest-mossy-log-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Firefly Clearing",
+   "description": "Fireflies drift through a dark clearing, each blinking for itself, until the whole swarm glows in one wave.",
+   "seconds": 6.0,
+   "oneShot": false,
+   "group": "Places",
+   "media": {
+    "dark": {
+     "src": "/store-media/trees-forest/forest-firefly-clearing-dark.mp4",
+     "bg": "#141933"
+    },
+    "light": {
+     "src": "/store-media/trees-forest/forest-firefly-clearing-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Morning Mist",
+   "description": "Mist drifts between tall trunks in the low sun; a roebuck lifts its head, stamps, and small birds fly past the sun.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "Places",
+   "media": {
+    "dark": {
+     "src": "/store-media/trees-forest/forest-morning-mist-dark.mp4",
+     "bg": "#141933"
+    },
+    "light": {
+     "src": "/store-media/trees-forest/forest-morning-mist-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Four Seasons Tree",
+   "description": "The year walks round the crown of one tree: blossom, green leaves, autumn colours and snow on bare branches.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "Growth and time",
+   "media": {
+    "dark": {
+     "src": "/store-media/trees-forest/forest-four-seasons-tree-dark.mp4",
+     "bg": "#141933"
+    },
+    "light": {
+     "src": "/store-media/trees-forest/forest-four-seasons-tree-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "value": "20",
+   "label": "animations"
+  },
+  {
+   "value": "2",
+   "label": "versions each: dark and light"
+  },
+  {
+   "value": "3",
+   "label": "files each: JSON, dotLottie, PNG"
+  },
+  {
+   "value": "60",
+   "label": "fps, 400 × 400, transparent"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I play the files on a website?",
+   "a": "Load lottie-web or a dotLottie player and point it at the .json or .lottie file."
+  },
+  {
+   "q": "Can I change the colours?",
+   "a": "Yes. The files are vector shapes only, so any Lottie editor can recolour them."
+  },
+  {
+   "q": "Do they work on dark and light pages?",
+   "a": "Yes. Every animation comes in a dark and a light version. Switch between them in the gallery above."
+  },
+  {
+   "q": "Can I use them in client work?",
+   "a": "Yes, in your own and your clients' projects. You may not resell or share the files themselves."
+  }
+ ],
+ "hero": "/store-media/trees-forest/hero.mp4",
+ "heroLarge": "/store-media/trees-forest/hero.mp4",
+ "card": "/store-media/trees-forest/card.mp4"
+}

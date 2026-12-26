@@ -1,0 +1,629 @@
+{
+ "type": "lottie",
+ "name": "Eco and Recycling: 30 Lottie Animations (Dark + Light)",
+ "summary": "30 animated illustrations about sorting waste, reuse, repair and the climate for campaigns, schools, waste services, apps and company sustainability pages, as Lottie JSON and dotLottie files, each in a dark and a light version, 400x400, 60 fps, transparent background.",
+ "intro": [
+  "Small stories about waste and what can become of it. A plastic bottle is pressed flat, bursts into flakes and comes back as a fleece jumper. A crushed can springs open as a new one. An old phone comes apart in the air and leaves a gold, a copper and a silver bar behind.",
+  "At home and in town, lentils run from a dispenser into a glass jar, a plastic bag splits and a cloth tote catches the shopping, a toaster is repaired and shoots its toast into the air, the cat switches off the lamp, and a cyclist rolls past a traffic jam.",
+  "Outside, a wave leaves a bottle on the beach and somebody picks it up, a net takes a plastic bag away from a sea turtle, a bare hill gets its trees back, and a polar bear sits on an ice floe that gets smaller. The Earth has a fever and an ice bag on its head.",
+  "The people have several skin tones, ages and hairstyles, one wears a headscarf. The only lettering in the drawings is \"CO2\" (in two of them), so they fit any language. The bins show a picture of what goes in, because bin colours differ from country to country. Each animation comes in a dark and a light version (60 files).",
+  "Every file is a seamless loop of 3 or 4 seconds (180 or 240 frames at 60 fps) that starts on a full drawing, so frame 0 works as a still picture."
+ ],
+ "notes": [
+  "All designs are generic: no real company or logo. Nothing is filled with the background colour, so the files also work on coloured backgrounds. Use the dark versions on dark pages and the light versions on light pages."
+ ],
+ "inside": [
+  "Sorting and recycling: recycling loop, sorting bins, bottle to jumper, crush the can, paper again, bottle bank, battery drop-off, phone to metals, compost tumbler, bin lorry, bottle return",
+  "Reuse, refill and repair: reusable cup, tote to the rescue, water refill, jar refill, repair don't replace, clothes swap",
+  "Everyday habits: stop the drip, short shower, lights out, bike past the jam",
+  "Nature and climate: plant the hill, beach clean-up, turtle and plastic bag, shrinking footprint, bring CO2 down, melting ice, Earth with a fever, Earth in our hands, circular economy"
+ ],
+ "formats": [
+  "<code>.json</code>: Lottie, for lottie-web, iOS/Android Lottie libraries, dotLottie players, site builders and design tools that import Lottie",
+  "<code>.lottie</code>: dotLottie, a smaller file with the same animation",
+  "<code>.png</code>: poster frame"
+ ],
+ "specs": [
+  "400x400, 60 fps, seamless loops of 3 or 4 seconds, transparent background, 40-136 kB per JSON file.",
+  "Vector shapes only: no images, fonts or expressions, so colours are easy to change in any Lottie editor."
+ ],
+ "licence": "Personal and commercial use (websites, apps, games, videos, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.",
+ "tags": [
+  "eco",
+  "recycling",
+  "environment",
+  "sustainability",
+  "climate change",
+  "zero waste",
+  "waste sorting",
+  "recycling bins",
+  "plastic bottle",
+  "glass",
+  "paper",
+  "compost",
+  "e-waste",
+  "battery recycling",
+  "reusable",
+  "refill",
+  "repair",
+  "second hand",
+  "save water",
+  "save energy",
+  "bicycle",
+  "tree planting",
+  "beach clean-up",
+  "sea turtle",
+  "carbon footprint",
+  "co2",
+  "polar bear",
+  "earth",
+  "earth day",
+  "circular economy",
+  "lottie",
+  "animated icons",
+  "dark mode",
+  "light mode"
+ ],
+ "count": 30,
+ "variants": [
+  "dark",
+  "light"
+ ],
+ "groups": [
+  "Sorting and recycling",
+  "Reuse, refill and repair",
+  "Everyday habits",
+  "Nature and climate"
+ ],
+ "items": [
+  {
+   "title": "Recycling Loop",
+   "description": "Three arrows chase each other in a ring; a bottle, a can and a newspaper ride on them.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Sorting and recycling",
+   "media": {
+    "dark": {
+     "src": "/store-media/eco-recycling/eco-recycling-loop-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/eco-recycling/eco-recycling-loop-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Sorting Bins",
+   "description": "Newspaper, plastic bottle, glass bottle and apple core drop one after another into the right bin, each under its own lid.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Sorting and recycling",
+   "media": {
+    "dark": {
+     "src": "/store-media/eco-recycling/eco-sorting-bins-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/eco-recycling/eco-sorting-bins-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Bottle to Jumper",
+   "description": "A plastic bottle is squeezed flat, bursts into flakes, and the flakes whirl together into a warm fleece jumper.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Sorting and recycling",
+   "media": {
+    "dark": {
+     "src": "/store-media/eco-recycling/eco-bottle-to-jumper-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/eco-recycling/eco-bottle-to-jumper-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Crush the Can",
+   "description": "A press stamps a drinks can flat; the puck hops up, springs open and lands as a brand-new can.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Sorting and recycling",
+   "media": {
+    "dark": {
+     "src": "/store-media/eco-recycling/eco-crush-the-can-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/eco-recycling/eco-crush-the-can-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Paper Again",
+   "description": "An old newspaper sinks into the paper mill, turns to pulp behind the window and comes out as a clean new sheet.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Sorting and recycling",
+   "media": {
+    "dark": {
+     "src": "/store-media/eco-recycling/eco-paper-again-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/eco-recycling/eco-paper-again-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Bottle Bank",
+   "description": "Green bottles hop up and slide neck first through the round hole of a green bottle bank, which rocks and clinks.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Sorting and recycling",
+   "media": {
+    "dark": {
+     "src": "/store-media/eco-recycling/eco-bottle-bank-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/eco-recycling/eco-bottle-bank-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Battery Drop-off",
+   "description": "Used batteries of every kind drop into a clear collection tube and pile up until the tube is emptied.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Sorting and recycling",
+   "media": {
+    "dark": {
+     "src": "/store-media/eco-recycling/eco-battery-drop-off-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/eco-recycling/eco-battery-drop-off-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Phone to Metals",
+   "description": "An old phone comes apart in the air, glass, battery, circuit board and back, and leaves a gold, a copper and a silver bar.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Sorting and recycling",
+   "media": {
+    "dark": {
+     "src": "/store-media/eco-recycling/eco-phone-to-metals-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/eco-recycling/eco-phone-to-metals-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Compost Tumbler",
+   "description": "Kitchen scraps drop through the hatch of a compost drum, roll round and crumble to dark soil; it runs into a pot, where a seedling shoots up.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Sorting and recycling",
+   "media": {
+    "dark": {
+     "src": "/store-media/eco-recycling/eco-compost-tumbler-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/eco-recycling/eco-compost-tumbler-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Bin Lorry",
+   "description": "An orange bin lorry hooks a wheelie bin, tips it over its tail, shakes it out twice and sets it down again.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Sorting and recycling",
+   "media": {
+    "dark": {
+     "src": "/store-media/eco-recycling/eco-bin-lorry-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/eco-recycling/eco-bin-lorry-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Bottle Return",
+   "description": "Somebody feeds a bottle to the deposit machine; it shows a green tick and drops a coin into the other hand, which tosses it up.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Sorting and recycling",
+   "media": {
+    "dark": {
+     "src": "/store-media/eco-recycling/eco-bottle-return-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/eco-recycling/eco-bottle-return-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Reusable Cup",
+   "description": "Paper cups pile up until the reusable cup gives the tower one bump: it topples, and the one cup steams on.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Reuse, refill and repair",
+   "media": {
+    "dark": {
+     "src": "/store-media/eco-recycling/eco-reusable-cup-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/eco-recycling/eco-reusable-cup-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Tote to the Rescue",
+   "description": "A thin plastic bag stretches and splits; the shopping drops straight into a cloth tote that jumps in underneath.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Reuse, refill and repair",
+   "media": {
+    "dark": {
+     "src": "/store-media/eco-recycling/eco-tote-to-the-rescue-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/eco-recycling/eco-tote-to-the-rescue-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Water Refill",
+   "description": "Bottles queue at the public water point: the jet runs, the level climbs, a tick lights up, and the full bottle moves on with its cap.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Reuse, refill and repair",
+   "media": {
+    "dark": {
+     "src": "/store-media/eco-recycling/eco-water-refill-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/eco-recycling/eco-water-refill-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Jar Refill",
+   "description": "No packaging: red lentils run from the bulk dispenser into a glass jar, and the wooden lid drops on.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Reuse, refill and repair",
+   "media": {
+    "dark": {
+     "src": "/store-media/eco-recycling/eco-jar-refill-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/eco-recycling/eco-jar-refill-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Repair, Don't Replace",
+   "description": "At a repair bench somebody turns the last screw of a toaster; its gears run, two slices shoot up, and both arms go up.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Reuse, refill and repair",
+   "media": {
+    "dark": {
+     "src": "/store-media/eco-recycling/eco-repair-not-replace-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/eco-recycling/eco-repair-not-replace-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Clothes Swap",
+   "description": "A rail of second-hand clothes moves up one place at a time, and the last piece starts again in front.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Reuse, refill and repair",
+   "media": {
+    "dark": {
+     "src": "/store-media/eco-recycling/eco-clothes-swap-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/eco-recycling/eco-clothes-swap-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Stop the Drip",
+   "description": "A tap drips into a full basin and rocks a rubber duck; the lever snaps shut, the last drop is pulled back up, and the duck closes its eyes.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Everyday habits",
+   "media": {
+    "dark": {
+     "src": "/store-media/eco-recycling/eco-stop-the-drip-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/eco-recycling/eco-stop-the-drip-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Short Shower",
+   "description": "Somebody scrubs behind the shower curtain while the sand runs; when the glass is empty the water stops and a thumb goes up.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Everyday habits",
+   "media": {
+    "dark": {
+     "src": "/store-media/eco-recycling/eco-short-shower-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/eco-recycling/eco-short-shower-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Lights Out",
+   "description": "The last one out is the cat: it pulls the cord of the lamp, and in the dark only the moon and two eyes shine.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Everyday habits",
+   "media": {
+    "dark": {
+     "src": "/store-media/eco-recycling/eco-lights-out-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/eco-recycling/eco-lights-out-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Bike Past the Jam",
+   "description": "Cars stand nose to tail and puff; a cyclist rings the bell, waves and rolls past the whole queue.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Everyday habits",
+   "media": {
+    "dark": {
+     "src": "/store-media/eco-recycling/eco-bike-past-the-jam-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/eco-recycling/eco-bike-past-the-jam-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Plant the Hill",
+   "description": "Somebody walks over a bare hill, digs, plants a seedling and goes on; behind them the trees are already growing.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Nature and climate",
+   "media": {
+    "dark": {
+     "src": "/store-media/eco-recycling/eco-plant-the-hill-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/eco-recycling/eco-plant-the-hill-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Beach Clean-up",
+   "description": "A wave leaves a plastic bottle on the sand; somebody picks it up with a litter grabber and drops it into the sack.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Nature and climate",
+   "media": {
+    "dark": {
+     "src": "/store-media/eco-recycling/eco-beach-clean-up-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/eco-recycling/eco-beach-clean-up-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Turtle and Plastic Bag",
+   "description": "A sea turtle takes a drifting plastic bag for a jellyfish; just before the bite a net scoops the bag out.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Nature and climate",
+   "media": {
+    "dark": {
+     "src": "/store-media/eco-recycling/eco-turtle-and-plastic-bag-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/eco-recycling/eco-turtle-and-plastic-bag-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Shrinking Footprint",
+   "description": "Carbon footprints stamp across the page, each smaller and greener than the last, until a seedling grows out of the smallest.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Nature and climate",
+   "media": {
+    "dark": {
+     "src": "/store-media/eco-recycling/eco-shrinking-footprint-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/eco-recycling/eco-shrinking-footprint-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Bring CO2 Down",
+   "description": "Two people haul on ropes and pull a heavy CO2 cloud down; it shrinks with every pull and bursts, and both cheer.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Nature and climate",
+   "media": {
+    "dark": {
+     "src": "/store-media/eco-recycling/eco-bring-co2-down-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/eco-recycling/eco-bring-co2-down-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Melting Ice",
+   "description": "Under a hot sun the ice floe loses piece after piece under a polar bear; at night the sea freezes over again.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Nature and climate",
+   "media": {
+    "dark": {
+     "src": "/store-media/eco-recycling/eco-melting-ice-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/eco-recycling/eco-melting-ice-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Earth with a Fever",
+   "description": "The Earth has a temperature: the thermometer climbs into the red, it sweats, and an ice bag brings relief.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Nature and climate",
+   "media": {
+    "dark": {
+     "src": "/store-media/eco-recycling/eco-earth-with-a-fever-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/eco-recycling/eco-earth-with-a-fever-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Earth in Our Hands",
+   "description": "Two different hands hold the turning Earth and lift it a little with every breath; small clouds sail round it.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Nature and climate",
+   "media": {
+    "dark": {
+     "src": "/store-media/eco-recycling/eco-earth-in-our-hands-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/eco-recycling/eco-earth-in-our-hands-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Circular Economy",
+   "description": "A shirt, a phone and a bottle travel on an endless ribbon, from the workshop to the home and back again.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Nature and climate",
+   "media": {
+    "dark": {
+     "src": "/store-media/eco-recycling/eco-circular-economy-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/eco-recycling/eco-circular-economy-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "value": "30",
+   "label": "animations"
+  },
+  {
+   "value": "2",
+   "label": "versions each: dark and light"
+  },
+  {
+   "value": "3",
+   "label": "files each: JSON, dotLottie, PNG"
+  },
+  {
+   "value": "60",
+   "label": "fps, 400 × 400, transparent"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I play the files on a website?",
+   "a": "Load lottie-web or a dotLottie player and point it at the .json or .lottie file."
+  },
+  {
+   "q": "Can I change the colours?",
+   "a": "Yes. The files are vector shapes only, so any Lottie editor can recolour them."
+  },
+  {
+   "q": "Do they work on dark and light pages?",
+   "a": "Yes. Every animation comes in a dark and a light version. Switch between them in the gallery above."
+  },
+  {
+   "q": "Can I use them in client work?",
+   "a": "Yes, in your own and your clients' projects. You may not resell or share the files themselves."
+  }
+ ],
+ "hero": "/store-media/eco-recycling/hero.mp4",
+ "heroLarge": "/store-media/eco-recycling/hero.mp4",
+ "card": "/store-media/eco-recycling/card.mp4"
+}

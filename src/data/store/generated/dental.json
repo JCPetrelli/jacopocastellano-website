@@ -1,0 +1,275 @@
+{
+ "type": "lottie",
+ "name": "Dental: 10 Lottie Animations (Dark + Light)",
+ "summary": "10 animated dental scenes for dental practices, health apps and schools, as Lottie JSON and dotLottie files, each in a dark and a light version, 400x400, 60 fps, transparent background.",
+ "intro": [
+  "Teeth, and the people and tools that look after them, in a calm and friendly tone.",
+  "A molar opens layer by layer down to the nerve. A child brushes until the foam is a beard, then blows it away. All 32 teeth stand in a ring like a clock while two minutes count down. Crooked teeth line up behind braces as a knob slides along. And at night a very small fairy lifts the corner of a pillow.",
+  "The teeth are drawn with care: two roots on the lower molars, one on the premolars and front teeth, all in the right order from incisor to molar, bone and gum where they belong. No blood, no drills."
+ ],
+ "notes": [
+  "Use the dark versions on dark pages and the light versions on light pages. In the light version teeth that stand on the page are tinted, so they stay visible on white. Milk Tooth and Tooth Fairy is a picture with its own night background; everything else is transparent around the drawing.",
+  "The drawings are illustrations for websites, apps and leaflets. They do not replace advice from a dentist."
+ ],
+ "inside": [
+  "Teeth from the inside: inside a tooth, dental implant, wisdom tooth on an X-ray",
+  "Every day: brushing with foam, two-minute brushing timer, dental floss",
+  "At the practice: dental check-up, braces, clear aligner",
+  "For children: milk tooth and tooth fairy"
+ ],
+ "formats": [
+  "<code>.json</code>: Lottie, for lottie-web, iOS/Android Lottie libraries, site builders and design tools that import Lottie",
+  "<code>.lottie</code>: dotLottie, smaller, for dotLottie players",
+  "<code>.png</code>: poster frame"
+ ],
+ "specs": [
+  "400x400, 60 fps, seamless loops of 4 to 8 seconds (240-480 frames), transparent background, 46-133 kB per JSON file.",
+  "Vector shapes only: no images, fonts or expressions, so colours are easy to change in any Lottie editor.",
+  "The first frame of every file is a full drawing and works as a still icon."
+ ],
+ "licence": "Personal and commercial use (websites, apps, games, videos, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.",
+ "tags": [
+  "dental",
+  "dentist",
+  "teeth",
+  "tooth",
+  "oral care",
+  "toothbrush",
+  "brushing teeth",
+  "floss",
+  "braces",
+  "clear aligner",
+  "orthodontics",
+  "dental implant",
+  "wisdom tooth",
+  "x-ray",
+  "check-up",
+  "tooth fairy",
+  "animated icons",
+  "lottie",
+  "dark mode",
+  "light mode"
+ ],
+ "count": 10,
+ "variants": [
+  "dark",
+  "light"
+ ],
+ "groups": [
+  "Teeth from the inside",
+  "Every day",
+  "At the practice",
+  "For children"
+ ],
+ "items": [
+  {
+   "title": "Brushing with Foam",
+   "description": "A child brushes in little circles, one cheek, then the other, until the foam is a beard; one puff and it flies off.",
+   "seconds": 6.0,
+   "oneShot": false,
+   "group": "Every day",
+   "media": {
+    "dark": {
+     "src": "/store-media/dental/dental-brushing-with-foam-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/dental/dental-brushing-with-foam-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Inside a Tooth",
+   "description": "A molar cut in half in the jaw: the enamel cap lifts off the dentine, and the pulp with its nerve lights up.",
+   "seconds": 5.0,
+   "oneShot": false,
+   "group": "Teeth from the inside",
+   "media": {
+    "dark": {
+     "src": "/store-media/dental/dental-tooth-layers-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/dental/dental-tooth-layers-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Two-Minute Brushing Timer",
+   "description": "All 32 teeth as a clock: the brush goes round quarter by quarter while two minutes count down in the middle.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "Every day",
+   "media": {
+    "dark": {
+     "src": "/store-media/dental/dental-two-minute-brushing-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/dental/dental-two-minute-brushing-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Braces",
+   "description": "A knob slides through the months of treatment: crooked teeth turn and line up while the wire on the brackets evens out.",
+   "seconds": 5.0,
+   "oneShot": false,
+   "group": "At the practice",
+   "media": {
+    "dark": {
+     "src": "/store-media/dental/dental-braces-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/dental/dental-braces-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Dental Check-Up",
+   "description": "The dentist guides a little mirror, a round picture shows what it sees, and tooth after tooth gets a tick.",
+   "seconds": 6.0,
+   "oneShot": false,
+   "group": "At the practice",
+   "media": {
+    "dark": {
+     "src": "/store-media/dental/dental-check-up-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/dental/dental-check-up-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Dental Implant",
+   "description": "Between two healthy teeth a screw turns into the jaw bone, and a new crown settles on top.",
+   "seconds": 6.0,
+   "oneShot": false,
+   "group": "Teeth from the inside",
+   "media": {
+    "dark": {
+     "src": "/store-media/dental/dental-implant-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/dental/dental-implant-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Dental Floss",
+   "description": "Floss slips between two teeth, hugs one side, then the other, and brings the crumbs up with it.",
+   "seconds": 5.0,
+   "oneShot": false,
+   "group": "Every day",
+   "media": {
+    "dark": {
+     "src": "/store-media/dental/dental-floss-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/dental/dental-floss-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Wisdom Tooth on an X-Ray",
+   "description": "A panoramic X-ray appears behind the beam, and a ring finds the wisdom tooth that lies on its side.",
+   "seconds": 5.0,
+   "oneShot": false,
+   "group": "Teeth from the inside",
+   "media": {
+    "dark": {
+     "src": "/store-media/dental/dental-wisdom-tooth-x-ray-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/dental/dental-wisdom-tooth-x-ray-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Clear Aligner",
+   "description": "A see-through aligner comes down on the lower teeth, clicks into place, gleams and lifts off again.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "At the practice",
+   "media": {
+    "dark": {
+     "src": "/store-media/dental/dental-clear-aligner-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/dental/dental-clear-aligner-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Milk Tooth and Tooth Fairy",
+   "description": "A tiny fairy lifts the corner of the pillow, takes the milk tooth and leaves a coin; the child sleeps on.",
+   "seconds": 7.0,
+   "oneShot": false,
+   "group": "For children",
+   "media": {
+    "dark": {
+     "src": "/store-media/dental/dental-milk-tooth-fairy-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/dental/dental-milk-tooth-fairy-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "value": "10",
+   "label": "animations"
+  },
+  {
+   "value": "2",
+   "label": "versions each: dark and light"
+  },
+  {
+   "value": "3",
+   "label": "files each: JSON, dotLottie, PNG"
+  },
+  {
+   "value": "60",
+   "label": "fps, 400 × 400, transparent"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I play the files on a website?",
+   "a": "Load lottie-web or a dotLottie player and point it at the .json or .lottie file."
+  },
+  {
+   "q": "Can I change the colours?",
+   "a": "Yes. The files are vector shapes only, so any Lottie editor can recolour them."
+  },
+  {
+   "q": "Do they work on dark and light pages?",
+   "a": "Yes. Every animation comes in a dark and a light version. Switch between them in the gallery above."
+  },
+  {
+   "q": "Can I use them in client work?",
+   "a": "Yes, in your own and your clients' projects. You may not resell or share the files themselves."
+  }
+ ],
+ "hero": "/store-media/dental/hero.mp4",
+ "heroLarge": "/store-media/dental/hero.mp4",
+ "card": "/store-media/dental/card.mp4"
+}

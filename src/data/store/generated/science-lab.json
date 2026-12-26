@@ -1,0 +1,635 @@
+{
+ "type": "lottie",
+ "name": "Science Lab: 30 Lottie Animations (Dark + Light)",
+ "summary": "30 science animations, from a microscope and a turning DNA helix to a school volcano and Archimedes in his bath, as Lottie JSON and dotLottie files, each in a dark and a light version, 400x400, 60 fps, transparent background.",
+ "intro": [
+  "Thirty animations about chemistry, biology and physics, and the people who do them. Some are single objects that work as large icons, others are small stories. They are made for schools and e-learning, research and biotech pages, science blogs, quizzes, onboarding screens and children's apps."
+ ],
+ "notes": [
+  "Chemistry",
+  "Biology",
+  "Microscope: a blurred picture of leaf cells comes into focus",
+  "DNA Double Helix: it turns on its axis, base pairs in four colours",
+  "Cell Division: from one cell to two, with chromosomes and spindle",
+  "Pipette and Well Plate: four tips fill a plate, each column paler",
+  "Centrifuge: the rotor races and leaves clear liquid over a green pellet",
+  "Streak Plate: colonies grow along three zigzags on agar",
+  "Pondweed and Oxygen: more light, more bubbles",
+  "Physics",
+  "Prism and Spectrum: white light fans out into seven colours",
+  "Magnet and Iron Filings: the filings turn with the magnet",
+  "Pendulum Wave: eleven pendulums run into waves and come back into step",
+  "Lemon Battery: three lemons light a lamp",
+  "Magnetic Levitation: an ice-cold superconductor floats round a ring of magnets",
+  "Electron Jump: a sodium atom takes in light and gives it back in yellow",
+  "Feather and Coin: in the vacuum they land together",
+  "People",
+  "Goggles On: safety goggles snap into place, thumbs up",
+  "School Volcano: pink foam and two cheering children",
+  "Static Hair: a hand on the generator, and long hair stands on end",
+  "Eureka in the Bath: Archimedes, a full tub and an idea",
+  "Lab Partners: the last point lands on the curve, and two researchers clap hands",
+  "Most animations stand directly on the page, without a box behind them. In the light versions glass has a slate blue rim and lab coats are tinted pale blue, so they stay visible on white. The prism has its own dark room. Times are shortened: a crystal that needs a week grows in a few seconds.",
+  "Use the dark versions on dark pages and the light versions on light pages."
+ ],
+ "inside": [
+  "Flame Test: crimson for lithium, yellow for sodium, green for copper, lilac for potassium",
+  "Periodic Table: it lights up block by block; carbon, gold and neon come forward",
+  "Titration: violet drops fall until one of them turns the whole flask pink",
+  "Distillation: vapour turns to drops in a water-cooled condenser",
+  "pH Rainbow in Test Tubes: seven tubes from acid red to alkaline violet",
+  "Growing Crystal: a blue crystal on a thread in a jar",
+  "Density Column: five liquids, and four objects that each stop at their own layer",
+  "Dry Ice Bubble: a soap bubble swells with fog and bursts",
+  "Molecule Model: nine balls click together into ethanol",
+  "Precision Balance: powder behind glass, five grams exactly",
+  "Blue Bottle Experiment: shake it and it turns blue, let it stand and the blue fades"
+ ],
+ "formats": [
+  "<code>.json</code>: Lottie, for lottie-web, iOS/Android Lottie libraries, site builders and design tools that import Lottie",
+  "<code>.lottie</code>: dotLottie, smaller, for dotLottie players",
+  "<code>.png</code>: poster frame"
+ ],
+ "specs": [
+  "400x400, 60 fps, seamless loops of 5 to 8 seconds, transparent background, 43-135 kB per JSON file.",
+  "Vector shapes only: no images, fonts or expressions, so colours can be changed in any Lottie editor.",
+  "The first frame of every file is a full picture and works as a still."
+ ],
+ "licence": "Personal and commercial use (websites, apps, games, videos, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.",
+ "tags": [
+  "science",
+  "laboratory",
+  "chemistry",
+  "biology",
+  "physics",
+  "microscope",
+  "dna",
+  "atom",
+  "molecule",
+  "experiment",
+  "test tube",
+  "periodic table",
+  "education",
+  "school",
+  "stem",
+  "research",
+  "biotech",
+  "lottie",
+  "animation",
+  "dark mode",
+  "light mode"
+ ],
+ "count": 30,
+ "variants": [
+  "dark",
+  "light"
+ ],
+ "groups": [],
+ "items": [
+  {
+   "title": "Microscope",
+   "description": "The knob turns, a blurred picture comes into focus, and green chloroplasts stream round in the cells of a leaf.",
+   "seconds": 6.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/science-lab/science-microscope-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/science-lab/science-microscope-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Goggles On",
+   "description": "She pulls her safety goggles down, they snap into place, light runs over the lenses and up comes a thumb.",
+   "seconds": 5.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/science-lab/science-goggles-on-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/science-lab/science-goggles-on-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "DNA Double Helix",
+   "description": "A right-handed double helix turns on its axis, its base pairs in four colours: yellow with green, red with blue.",
+   "seconds": 6.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/science-lab/science-dna-helix-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/science-lab/science-dna-helix-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Flame Test",
+   "description": "A wire loop brings one salt after another into the burner flame: crimson for lithium, yellow for sodium, green for copper, lilac for potassium.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/science-lab/science-flame-test-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/science-lab/science-flame-test-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Periodic Table",
+   "description": "The table lights up block by block, and carbon, gold and neon come forward as large tiles.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/science-lab/science-periodic-table-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/science-lab/science-periodic-table-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Lemon Battery",
+   "description": "Three lemons with zinc and copper: when the last clip bites, electrons run through the wires and the lamp lights.",
+   "seconds": 6.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/science-lab/science-lemon-battery-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/science-lab/science-lemon-battery-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Titration",
+   "description": "Violet drops fall from a burette, each pink cloud vanishes in the flask, until one drop turns the whole flask pink.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/science-lab/science-titration-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/science-lab/science-titration-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Cell Division",
+   "description": "Chromosomes line up, are pulled apart to the two poles, the cell pinches in the middle, and one cell has become two.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/science-lab/science-cell-division-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/science-lab/science-cell-division-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Pendulum Wave",
+   "description": "Eleven coloured pendulums start together, run into waves and groups, and come back into step.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/science-lab/science-pendulum-wave-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/science-lab/science-pendulum-wave-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Distillation",
+   "description": "The mixture boils, vapour passes the thermometer, turns to drops in the water-cooled condenser and drips into the flask.",
+   "seconds": 6.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/science-lab/science-distillation-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/science-lab/science-distillation-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Eureka in the Bath",
+   "description": "Archimedes sinks into the bath, the water runs over the rim, he stares, and then his arms fly up.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/science-lab/science-eureka-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/science-lab/science-eureka-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "pH Rainbow in Test Tubes",
+   "description": "A dropper adds indicator to seven test tubes, and a rainbow comes up from acid red to alkaline violet.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/science-lab/science-ph-tubes-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/science-lab/science-ph-tubes-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Prism and Spectrum",
+   "description": "A beam of white light is switched on, crosses a rocking glass prism and leaves it as a fan of seven colours.",
+   "seconds": 6.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/science-lab/science-prism-spectrum-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/science-lab/science-prism-spectrum-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Pipette and Well Plate",
+   "description": "A pipette with four tips fills a plate column by column, each paler than the one before.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/science-lab/science-well-plate-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/science-lab/science-well-plate-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Dry Ice Bubble",
+   "description": "A soap bubble swells with fog over a bowl of dry ice, trembles, bursts, and the fog tumbles over the rim.",
+   "seconds": 5.87,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/science-lab/science-dry-ice-bubble-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/science-lab/science-dry-ice-bubble-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Magnet and Iron Filings",
+   "description": "A bar magnet turns on a sheet of paper, and the iron filings round it turn with the lines of its field.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/science-lab/science-magnet-filings-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/science-lab/science-magnet-filings-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "School Volcano",
+   "description": "A splash of vinegar, a rumble, and pink foam shoots out of the model volcano while two children cheer.",
+   "seconds": 5.2,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/science-lab/science-volcano-experiment-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/science-lab/science-volcano-experiment-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Centrifuge",
+   "description": "The lid closes, the rotor races, and when it opens again every tube holds clear liquid over a green pellet.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/science-lab/science-centrifuge-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/science-lab/science-centrifuge-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Growing Crystal",
+   "description": "A blue crystal grows on a thread in a jar, is lifted out sparkling, and a new seed goes down.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/science-lab/science-crystal-growing-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/science-lab/science-crystal-growing-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Electron Jump",
+   "description": "A photon lifts the outer electron of a sodium atom one shell up; when it falls back, the atom glows yellow.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/science-lab/science-electron-jump-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/science-lab/science-electron-jump-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Streak Plate",
+   "description": "A wire loop draws three zigzags on a dish of agar, and colonies grow along them, crowded first, then far apart.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/science-lab/science-streak-plate-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/science-lab/science-streak-plate-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Static Hair",
+   "description": "A hand on the dome of an electrostatic generator, and strand by strand her long hair stands on end.",
+   "seconds": 7.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/science-lab/science-static-hair-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/science-lab/science-static-hair-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Molecule Model",
+   "description": "Nine balls click onto their sticks one after another and become a model of ethanol, which swings and flies apart.",
+   "seconds": 6.8,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/science-lab/science-molecule-model-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/science-lab/science-molecule-model-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Density Column",
+   "description": "Five liquids lie on top of each other; a nut sinks to the bottom, a tomato, a bottle cap and a cork each stop at their own layer.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/science-lab/science-density-column-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/science-lab/science-density-column-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Magnetic Levitation",
+   "description": "An ice-cold superconductor floats round a ring of magnets without touching it, trailing fog.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/science-lab/science-magnetic-levitation-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/science-lab/science-magnetic-levitation-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Pondweed and Oxygen",
+   "description": "The lamp comes nearer, the pondweed bubbles faster, and oxygen collects in the test tube until it is let out.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/science-lab/science-pondweed-oxygen-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/science-lab/science-pondweed-oxygen-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Precision Balance",
+   "description": "A spatula taps powder into a dish behind glass, and the display settles on five grams exactly.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/science-lab/science-precision-balance-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/science-lab/science-precision-balance-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Lab Partners",
+   "description": "Two researchers watch the last point land on their curve, and clap hands over the bench.",
+   "seconds": 7.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/science-lab/science-lab-partners-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/science-lab/science-lab-partners-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Blue Bottle Experiment",
+   "description": "Shake the flask and the clear liquid turns blue; let it stand and the blue fades away again.",
+   "seconds": 7.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/science-lab/science-blue-bottle-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/science-lab/science-blue-bottle-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Feather and Coin",
+   "description": "Two glass tubes turn over: in air the coin wins, in the vacuum coin and feather land together.",
+   "seconds": 5.33,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/science-lab/science-feather-and-coin-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/science-lab/science-feather-and-coin-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "value": "30",
+   "label": "animations"
+  },
+  {
+   "value": "2",
+   "label": "versions each: dark and light"
+  },
+  {
+   "value": "3",
+   "label": "files each: JSON, dotLottie, PNG"
+  },
+  {
+   "value": "60",
+   "label": "fps, 400 × 400, transparent"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I play the files on a website?",
+   "a": "Load lottie-web or a dotLottie player and point it at the .json or .lottie file."
+  },
+  {
+   "q": "Do they work on dark and light pages?",
+   "a": "Yes. Every animation comes in a dark and a light version. Switch between them in the gallery above."
+  },
+  {
+   "q": "Can I use them in client work?",
+   "a": "Yes, in your own and your clients' projects. You may not resell or share the files themselves."
+  }
+ ],
+ "hero": "/store-media/science-lab/hero.mp4",
+ "heroLarge": "/store-media/science-lab/hero.mp4",
+ "card": "/store-media/science-lab/card.mp4"
+}

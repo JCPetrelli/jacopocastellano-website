@@ -1,0 +1,617 @@
+{
+ "type": "lottie",
+ "name": "Medical: 30 Lottie Animations (Dark + Light)",
+ "summary": "30 animated medical scenes for clinic websites, health apps, insurers and patient information, as Lottie JSON and dotLottie files, each in a dark and a light version, 400x400, 60 fps, transparent background.",
+ "intro": [
+  "What happens inside the body, what happens at the doctor's, and the people who look after each other.",
+  "A heart is cut open and the blood finds its way through it, blue in and red out. A cracked bone mends itself. A white blood cell hunts a virus. A plate glides over an open hand and shows the bones. A patient slides into the scanner. A little hammer makes a leg kick, and both sides laugh. A child in a coat that is far too big listens to a teddy bear.",
+  "The tone is calm and friendly: clean flat organs, nothing gory, faces of many ages and skin tones. The anatomy is drawn with care: three lobes on the right lung and two on the left, eight bones in the wrist, the heart curve in step with the beat."
+ ],
+ "notes": [
+  "Use the dark versions on dark pages and the light versions on light pages. White coats, bones and housings are tinted in the light version, so they stay visible on a white page. Three scenes, Walking on Crutches, Sleep Cycles and Bone Healing, are round pictures with their own background; everything else is transparent around the drawing.",
+  "The drawings are illustrations for websites, apps and leaflets. They are not a diagnostic tool and do not replace medical advice."
+ ],
+ "inside": [
+  "Body: heart chambers, ECG and the heartbeat, breathing lungs, lobes of the brain, kidney, stomach, bone healing, how the eye focuses, how we hear, skin healing a cut, immune cell and virus",
+  "Instruments and tests: stethoscope, blood pressure, blood samples, pulse oximeter, hand X-ray, MRI scan, vaccine dose, eye test, glucose monitor",
+  "People and care: pregnancy ultrasound, knee reflex, good test results, video visit, blood donation, walking on crutches, pollen allergy, washing hands for 20 seconds, sleep cycles, teddy bear check-up"
+ ],
+ "formats": [
+  "<code>.json</code>: Lottie, for lottie-web, iOS/Android Lottie libraries, site builders and design tools that import Lottie",
+  "<code>.lottie</code>: dotLottie, smaller, for dotLottie players",
+  "<code>.png</code>: poster frame"
+ ],
+ "specs": [
+  "400x400, 60 fps, seamless loops of 4 to 8 seconds (240-480 frames), transparent background, 37-136 kB per JSON file.",
+  "Vector shapes only: no images, fonts or expressions, so colours are easy to change in any Lottie editor.",
+  "The first frame of every file is a full drawing and works as a still icon."
+ ],
+ "licence": "Personal and commercial use (websites, apps, games, videos, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.",
+ "tags": [
+  "medical",
+  "health",
+  "healthcare",
+  "medicine",
+  "clinic",
+  "doctor",
+  "animated icons",
+  "lottie",
+  "anatomy",
+  "heart",
+  "lungs",
+  "brain",
+  "ecg",
+  "blood pressure",
+  "x-ray",
+  "mri",
+  "vaccine",
+  "ultrasound",
+  "telemedicine",
+  "blood donation",
+  "patient information",
+  "health app",
+  "dark mode",
+  "light mode"
+ ],
+ "count": 30,
+ "variants": [
+  "dark",
+  "light"
+ ],
+ "groups": [
+  "Body",
+  "Instruments and tests",
+  "People and care"
+ ],
+ "items": [
+  {
+   "title": "Heart Chambers",
+   "description": "A heart cut open: blue blood comes in and leaves for the lungs, red blood comes back and leaves for the body, valve by valve.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Body",
+   "media": {
+    "dark": {
+     "src": "/store-media/medical/medical-heart-chambers-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/medical/medical-heart-chambers-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Teddy Bear Check-Up",
+   "description": "A child in a big white coat listens to a teddy bear, very carefully; the heart in the plush chest lights up.",
+   "seconds": 5.0,
+   "oneShot": false,
+   "group": "People and care",
+   "media": {
+    "dark": {
+     "src": "/store-media/medical/medical-teddy-check-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/medical/medical-teddy-check-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Breathing Lungs",
+   "description": "The diaphragm goes down, blue air streams in through the windpipe and both lungs widen; then everything flows out again.",
+   "seconds": 5.0,
+   "oneShot": false,
+   "group": "Body",
+   "media": {
+    "dark": {
+     "src": "/store-media/medical/medical-lungs-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/medical/medical-lungs-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Hand X-Ray",
+   "description": "A plate glides across an open hand and shows the bones inside, from the fingertips to the eight little ones of the wrist.",
+   "seconds": 5.0,
+   "oneShot": false,
+   "group": "Instruments and tests",
+   "media": {
+    "dark": {
+     "src": "/store-media/medical/medical-hand-x-ray-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/medical/medical-hand-x-ray-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Video Visit",
+   "description": "The doctor leans out of the laptop and listens to the patient's chest; the heart answers.",
+   "seconds": 5.0,
+   "oneShot": false,
+   "group": "People and care",
+   "media": {
+    "dark": {
+     "src": "/store-media/medical/medical-video-visit-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/medical/medical-video-visit-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Lobes of the Brain",
+   "description": "Frontal, parietal, occipital and temporal lobe and the cerebellum slide out one after another and close up again.",
+   "seconds": 6.67,
+   "oneShot": false,
+   "group": "Body",
+   "media": {
+    "dark": {
+     "src": "/store-media/medical/medical-brain-lobes-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/medical/medical-brain-lobes-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Blood Donation",
+   "description": "The donor leans back and squeezes a soft heart, and beat by beat the bag on its rocking scale gets full.",
+   "seconds": 6.0,
+   "oneShot": false,
+   "group": "People and care",
+   "media": {
+    "dark": {
+     "src": "/store-media/medical/medical-blood-donation-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/medical/medical-blood-donation-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Immune Cell and Virus",
+   "description": "Antibodies mark a virus, a white blood cell stretches two arms round it, swallows it and takes it apart.",
+   "seconds": 6.0,
+   "oneShot": false,
+   "group": "Body",
+   "media": {
+    "dark": {
+     "src": "/store-media/medical/medical-immune-cell-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/medical/medical-immune-cell-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Blood Pressure",
+   "description": "The cuff on the upper arm swells, the number climbs, then falls while a heart blinks at every beat.",
+   "seconds": 7.0,
+   "oneShot": false,
+   "group": "Instruments and tests",
+   "media": {
+    "dark": {
+     "src": "/store-media/medical/medical-blood-pressure-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/medical/medical-blood-pressure-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Walking on Crutches",
+   "description": "With a leg in plaster somebody swings through the park: crutches forward, then the good leg, trees going by.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "People and care",
+   "media": {
+    "dark": {
+     "src": "/store-media/medical/medical-crutches-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/medical/medical-crutches-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "ECG and the Heartbeat",
+   "description": "The spark that makes the heart beat runs through its muscle, and the curve below draws every step of it.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Body",
+   "media": {
+    "dark": {
+     "src": "/store-media/medical/medical-heart-spark-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/medical/medical-heart-spark-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Pregnancy Ultrasound",
+   "description": "The probe glides over the belly, and on the screen the baby kicks and waves while its heart flickers.",
+   "seconds": 6.0,
+   "oneShot": false,
+   "group": "People and care",
+   "media": {
+    "dark": {
+     "src": "/store-media/medical/medical-ultrasound-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/medical/medical-ultrasound-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Bone Healing",
+   "description": "A cracked bone mends itself: cells gather, a soft bridge grows, hardens and is trimmed until nothing shows.",
+   "seconds": 7.0,
+   "oneShot": false,
+   "group": "Body",
+   "media": {
+    "dark": {
+     "src": "/store-media/medical/medical-bone-healing-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/medical/medical-bone-healing-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Blood Samples",
+   "description": "One tube is lifted out of the rack, turned over twice, slowly, and put back; the level inside stays level.",
+   "seconds": 6.67,
+   "oneShot": false,
+   "group": "Instruments and tests",
+   "media": {
+    "dark": {
+     "src": "/store-media/medical/medical-blood-tubes-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/medical/medical-blood-tubes-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Sleep Cycles",
+   "description": "A night's sleep as a sea: the bed rides slowly up and down the waves while the moon crosses the sky.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "People and care",
+   "media": {
+    "dark": {
+     "src": "/store-media/medical/medical-sleep-waves-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/medical/medical-sleep-waves-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "How the Eye Focuses",
+   "description": "A flower comes nearer, the lens gets rounder and the upside-down picture on the retina stays sharp.",
+   "seconds": 5.0,
+   "oneShot": false,
+   "group": "Body",
+   "media": {
+    "dark": {
+     "src": "/store-media/medical/medical-eye-focus-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/medical/medical-eye-focus-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "MRI Scan",
+   "description": "A patient slides into the ring of the scanner, light runs round it and slices of the head appear on the screen.",
+   "seconds": 7.0,
+   "oneShot": false,
+   "group": "Instruments and tests",
+   "media": {
+    "dark": {
+     "src": "/store-media/medical/medical-mri-scan-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/medical/medical-mri-scan-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Washing Hands for 20 Seconds",
+   "description": "Two hands rub palm to palm under the tap, foam grows, germs slip away, and twenty marks light up one by one.",
+   "seconds": 7.33,
+   "oneShot": false,
+   "group": "People and care",
+   "media": {
+    "dark": {
+     "src": "/store-media/medical/medical-hand-washing-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/medical/medical-hand-washing-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "How a Kidney Works",
+   "description": "Blood with yellow waste runs in, the kidney filters it, clean blood leaves and the waste drips down.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Body",
+   "media": {
+    "dark": {
+     "src": "/store-media/medical/medical-kidney-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/medical/medical-kidney-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Stethoscope",
+   "description": "At every lub-dub the chest piece jumps and a bump of sound runs up the tube to both ears.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Instruments and tests",
+   "media": {
+    "dark": {
+     "src": "/store-media/medical/medical-stethoscope-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/medical/medical-stethoscope-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Good Test Results",
+   "description": "Doctor and patient go through the results: three markers slide into the green, and the worried face lights up.",
+   "seconds": 6.0,
+   "oneShot": false,
+   "group": "People and care",
+   "media": {
+    "dark": {
+     "src": "/store-media/medical/medical-good-results-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/medical/medical-good-results-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "How We Hear",
+   "description": "Sound reaches the eardrum, three little bones pass it on, it runs round the cochlea and lights up the nerve.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Body",
+   "media": {
+    "dark": {
+     "src": "/store-media/medical/medical-inner-ear-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/medical/medical-inner-ear-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Vaccine Dose",
+   "description": "A dose is drawn from the vial, then rises drop by drop and fills a shield.",
+   "seconds": 7.0,
+   "oneShot": false,
+   "group": "Instruments and tests",
+   "media": {
+    "dark": {
+     "src": "/store-media/medical/medical-vaccine-dose-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/medical/medical-vaccine-dose-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Knee Reflex",
+   "description": "The little hammer taps under the kneecap and the leg kicks up by itself; both of them laugh.",
+   "seconds": 5.0,
+   "oneShot": false,
+   "group": "People and care",
+   "media": {
+    "dark": {
+     "src": "/store-media/medical/medical-knee-reflex-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/medical/medical-knee-reflex-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Digestion in the Stomach",
+   "description": "Bites slide down the gullet and splash into the stomach, waves of muscle knead them and the pulp moves on.",
+   "seconds": 6.0,
+   "oneShot": false,
+   "group": "Body",
+   "media": {
+    "dark": {
+     "src": "/store-media/medical/medical-stomach-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/medical/medical-stomach-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Pulse Oximeter",
+   "description": "A clip closes on a fingertip, red light shines through it, the wave starts to run and the number climbs.",
+   "seconds": 6.0,
+   "oneShot": false,
+   "group": "Instruments and tests",
+   "media": {
+    "dark": {
+     "src": "/store-media/medical/medical-pulse-oximeter-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/medical/medical-pulse-oximeter-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Pollen Allergy",
+   "description": "Yellow dust drifts from the hazel to a red nose, the breath goes in, in, in, and the sneeze blows it all back.",
+   "seconds": 5.0,
+   "oneShot": false,
+   "group": "People and care",
+   "media": {
+    "dark": {
+     "src": "/store-media/medical/medical-pollen-allergy-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/medical/medical-pollen-allergy-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Skin Healing a Cut",
+   "description": "A small cut closes: blood cells seal it, a scab covers it, new skin grows underneath and the scab drops off.",
+   "seconds": 7.0,
+   "oneShot": false,
+   "group": "Body",
+   "media": {
+    "dark": {
+     "src": "/store-media/medical/medical-skin-repair-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/medical/medical-skin-repair-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Eye Test",
+   "description": "An eye chart seen double: through the lens that glides from line to line the letters become sharp.",
+   "seconds": 7.0,
+   "oneShot": false,
+   "group": "Instruments and tests",
+   "media": {
+    "dark": {
+     "src": "/store-media/medical/medical-eye-test-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/medical/medical-eye-test-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Glucose Monitor",
+   "description": "A sensor on the arm talks to a phone: after an apple the curve rises inside the green band and comes down again.",
+   "seconds": 6.0,
+   "oneShot": false,
+   "group": "Instruments and tests",
+   "media": {
+    "dark": {
+     "src": "/store-media/medical/medical-glucose-monitor-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/medical/medical-glucose-monitor-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "value": "30",
+   "label": "animations"
+  },
+  {
+   "value": "2",
+   "label": "versions each: dark and light"
+  },
+  {
+   "value": "3",
+   "label": "files each: JSON, dotLottie, PNG"
+  },
+  {
+   "value": "60",
+   "label": "fps, 400 × 400, transparent"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I play the files on a website?",
+   "a": "Load lottie-web or a dotLottie player and point it at the .json or .lottie file."
+  },
+  {
+   "q": "Can I change the colours?",
+   "a": "Yes. The files are vector shapes only, so any Lottie editor can recolour them."
+  },
+  {
+   "q": "Do they work on dark and light pages?",
+   "a": "Yes. Every animation comes in a dark and a light version. Switch between them in the gallery above."
+  },
+  {
+   "q": "Can I use them in client work?",
+   "a": "Yes, in your own and your clients' projects. You may not resell or share the files themselves."
+  }
+ ],
+ "hero": "/store-media/medical/hero.mp4",
+ "heroLarge": "/store-media/medical/hero.mp4",
+ "card": "/store-media/medical/card.mp4"
+}

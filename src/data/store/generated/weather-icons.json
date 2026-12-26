@@ -1,0 +1,615 @@
+{
+ "type": "lottie",
+ "name": "Weather Icons: 30 Lottie Animations (Dark + Light)",
+ "summary": "30 animated weather icons for weather apps, dashboards, websites and smart home displays, 19 conditions and 11 readings, as Lottie JSON and dotLottie files, each in a dark and a light version, 400x400, 60 fps, transparent background.",
+ "intro": [
+  "A complete set of weather icons that move quietly enough to stay on screen all day. All of them share one cloud, one light direction and one loop length, so a row of forecast days looks like one family and stays in step.",
+  "Each icon has its own small story. Large drops slant out of the grey rain cloud, which sags a little under them. Beads of drizzle swell on the underside of the cloud and let go one at a time. Raindrops freeze halfway down and land as sleet. Three drops fill a rain gauge mark by mark. Banks of fog slide against each other, a small cloud drifts across the moon, a windsock fills from the ring to the tip, an umbrella springs open at the first drops, dust thickens and clears around the air quality cloud, and the light crosses the face of the moon from new to full and back."
+ ],
+ "notes": [
+  "The README lists which icon fits which WMO weather code, the numbers many forecast services return. The icons show no sample values (only %, UV, AQI and N), so your own numbers can stand next to them. The thunderstorm glows softly and never flashes the whole picture.",
+  "Use the dark versions on dark pages and the light versions on light pages. Nothing is filled with the background colour."
+ ],
+ "inside": [
+  "Sky: clear day, clear night, partly cloudy day, partly cloudy night, cloudy, overcast, fog, wind",
+  "Rain and snow: drizzle, rain, heavy rain, showers day, showers night, thunderstorm, snow, sleet",
+  "Alert: weather alert",
+  "Sun and moon: sunrise, sunset, moon phase",
+  "Readings: temperature high, temperature low, humidity, chance of rain, rainfall, UV index, wind speed, wind direction, air pressure, air quality"
+ ],
+ "formats": [
+  "<code>.json</code>: Lottie, for lottie-web, iOS/Android Lottie libraries, site builders and design tools that import Lottie",
+  "<code>.lottie</code>: dotLottie, smaller, for dotLottie players",
+  "<code>.png</code>: poster frame"
+ ],
+ "specs": [
+  "400x400, 60 fps, seamless 4-second loops (240 frames), transparent background, 5-43 kB per JSON file.",
+  "Vector shapes only: no images, fonts or expressions, so colours are easy to change in any Lottie editor.",
+  "The first frame of every file is a full drawing and works as a still icon."
+ ],
+ "licence": "Personal and commercial use (websites, apps, games, videos, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.",
+ "tags": [
+  "weather",
+  "weather icons",
+  "forecast",
+  "weather app",
+  "animated icons",
+  "lottie",
+  "sun",
+  "rain",
+  "snow",
+  "cloud",
+  "thunderstorm",
+  "wind",
+  "moon phase",
+  "uv index",
+  "humidity",
+  "smart home",
+  "dashboard",
+  "dark mode",
+  "light mode"
+ ],
+ "count": 30,
+ "variants": [
+  "dark",
+  "light"
+ ],
+ "groups": [
+  "Sky",
+  "Rain and snow",
+  "Alert",
+  "Sun and moon",
+  "Readings"
+ ],
+ "items": [
+  {
+   "title": "Clear Day",
+   "description": "A round sun whose long and short rays trade lengths while the whole ring turns by one place.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Sky",
+   "media": {
+    "dark": {
+     "src": "/store-media/weather-icons/weather-clear-day-dark.mp4",
+     "bg": "#141933"
+    },
+    "light": {
+     "src": "/store-media/weather-icons/weather-clear-day-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Clear Night",
+   "description": "A crescent moon rocks gently among three twinkling stars; once a loop a falling star crosses the sky.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Sky",
+   "media": {
+    "dark": {
+     "src": "/store-media/weather-icons/weather-clear-night-dark.mp4",
+     "bg": "#141933"
+    },
+    "light": {
+     "src": "/store-media/weather-icons/weather-clear-night-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Partly Cloudy Day",
+   "description": "The sun climbs out from behind a cloud as the cloud drifts aside, then sinks back.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Sky",
+   "media": {
+    "dark": {
+     "src": "/store-media/weather-icons/weather-partly-cloudy-day-dark.mp4",
+     "bg": "#141933"
+    },
+    "light": {
+     "src": "/store-media/weather-icons/weather-partly-cloudy-day-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Partly Cloudy Night",
+   "description": "A small grey cloud drifts across the face of a crescent moon that stands over a larger cloud.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Sky",
+   "media": {
+    "dark": {
+     "src": "/store-media/weather-icons/weather-partly-cloudy-night-dark.mp4",
+     "bg": "#141933"
+    },
+    "light": {
+     "src": "/store-media/weather-icons/weather-partly-cloudy-night-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Cloudy",
+   "description": "Two clouds, a pale one in front and a grey one behind, slide past each other in opposite directions.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Sky",
+   "media": {
+    "dark": {
+     "src": "/store-media/weather-icons/weather-cloudy-dark.mp4",
+     "bg": "#141933"
+    },
+    "light": {
+     "src": "/store-media/weather-icons/weather-cloudy-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Overcast",
+   "description": "Two closed layers of cloud: puffs roll along the upper one to the left and along the lower one to the right.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Sky",
+   "media": {
+    "dark": {
+     "src": "/store-media/weather-icons/weather-overcast-dark.mp4",
+     "bg": "#141933"
+    },
+    "light": {
+     "src": "/store-media/weather-icons/weather-overcast-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Fog",
+   "description": "Banks of fog slide against each other, row by row, under a pale cloud.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Sky",
+   "media": {
+    "dark": {
+     "src": "/store-media/weather-icons/weather-fog-dark.mp4",
+     "bg": "#141933"
+    },
+    "light": {
+     "src": "/store-media/weather-icons/weather-fog-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Drizzle",
+   "description": "Beads of water swell on the underside of a pale cloud, hang for a moment and let go one at a time.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Rain and snow",
+   "media": {
+    "dark": {
+     "src": "/store-media/weather-icons/weather-drizzle-dark.mp4",
+     "bg": "#141933"
+    },
+    "light": {
+     "src": "/store-media/weather-icons/weather-drizzle-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Rain",
+   "description": "Large drops slant down in turn from a grey cloud that sags a little under their weight.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Rain and snow",
+   "media": {
+    "dark": {
+     "src": "/store-media/weather-icons/weather-rain-dark.mp4",
+     "bg": "#141933"
+    },
+    "light": {
+     "src": "/store-media/weather-icons/weather-rain-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Heavy Rain",
+   "description": "Long streaks of rain pour out of a dark cloud, swing with the gusts and splash on the ground.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Rain and snow",
+   "media": {
+    "dark": {
+     "src": "/store-media/weather-icons/weather-heavy-rain-dark.mp4",
+     "bg": "#141933"
+    },
+    "light": {
+     "src": "/store-media/weather-icons/weather-heavy-rain-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Showers Day",
+   "description": "A shower falls, the sun steps out from behind the cloud as it ends, and the next one follows.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Rain and snow",
+   "media": {
+    "dark": {
+     "src": "/store-media/weather-icons/weather-showers-day-dark.mp4",
+     "bg": "#141933"
+    },
+    "light": {
+     "src": "/store-media/weather-icons/weather-showers-day-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Showers Night",
+   "description": "Under a crescent moon a curtain of drops walks along below the cloud from one side to the other.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Rain and snow",
+   "media": {
+    "dark": {
+     "src": "/store-media/weather-icons/weather-showers-night-dark.mp4",
+     "bg": "#141933"
+    },
+    "light": {
+     "src": "/store-media/weather-icons/weather-showers-night-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Thunderstorm",
+   "description": "A dark cloud glows softly from inside as a golden bolt reaches down, first on one side, then on the other, with light rain.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Rain and snow",
+   "media": {
+    "dark": {
+     "src": "/store-media/weather-icons/weather-thunderstorm-dark.mp4",
+     "bg": "#141933"
+    },
+    "light": {
+     "src": "/store-media/weather-icons/weather-thunderstorm-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Snow",
+   "description": "Large snow crystals turn slowly and swing from side to side on their way down from a pale cloud.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Rain and snow",
+   "media": {
+    "dark": {
+     "src": "/store-media/weather-icons/weather-snow-dark.mp4",
+     "bg": "#141933"
+    },
+    "light": {
+     "src": "/store-media/weather-icons/weather-snow-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Sleet",
+   "description": "Raindrops leave a grey cloud, freeze halfway down and land as ice crystals.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Rain and snow",
+   "media": {
+    "dark": {
+     "src": "/store-media/weather-icons/weather-sleet-dark.mp4",
+     "bg": "#141933"
+    },
+    "light": {
+     "src": "/store-media/weather-icons/weather-sleet-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Wind",
+   "description": "Three streams of air, two with a curl at the end, flow along in turn while the cloud above them leans into the gusts.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Sky",
+   "media": {
+    "dark": {
+     "src": "/store-media/weather-icons/weather-wind-dark.mp4",
+     "bg": "#141933"
+    },
+    "light": {
+     "src": "/store-media/weather-icons/weather-wind-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Weather Alert",
+   "description": "A warning triangle in front of a dark cloud gives a small shake and sends out one soft wave every two seconds.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Alert",
+   "media": {
+    "dark": {
+     "src": "/store-media/weather-icons/weather-alert-dark.mp4",
+     "bg": "#141933"
+    },
+    "light": {
+     "src": "/store-media/weather-icons/weather-alert-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Sunrise",
+   "description": "The sun lifts over the horizon and its rays open from the middle outwards; arrows climb below the line.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Sun and moon",
+   "media": {
+    "dark": {
+     "src": "/store-media/weather-icons/weather-sunrise-dark.mp4",
+     "bg": "#141933"
+    },
+    "light": {
+     "src": "/store-media/weather-icons/weather-sunrise-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Sunset",
+   "description": "A large red sun sinks into the sea and its reflection spreads out on the water; an arrow points down.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Sun and moon",
+   "media": {
+    "dark": {
+     "src": "/store-media/weather-icons/weather-sunset-dark.mp4",
+     "bg": "#141933"
+    },
+    "light": {
+     "src": "/store-media/weather-icons/weather-sunset-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Moon Phase",
+   "description": "The light moves across the face of the moon through a whole month, from new to full and back.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Sun and moon",
+   "media": {
+    "dark": {
+     "src": "/store-media/weather-icons/weather-moon-phase-dark.mp4",
+     "bg": "#141933"
+    },
+    "light": {
+     "src": "/store-media/weather-icons/weather-moon-phase-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Temperature High",
+   "description": "The red column of a thermometer climbs to the top and a block arrow is pushed up beside it.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Readings",
+   "media": {
+    "dark": {
+     "src": "/store-media/weather-icons/weather-temperature-high-dark.mp4",
+     "bg": "#141933"
+    },
+    "light": {
+     "src": "/store-media/weather-icons/weather-temperature-high-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Temperature Low",
+   "description": "The blue column of a thermometer sinks while a block arrow drops beside it and a snow crystal grows.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Readings",
+   "media": {
+    "dark": {
+     "src": "/store-media/weather-icons/weather-temperature-low-dark.mp4",
+     "bg": "#141933"
+    },
+    "light": {
+     "src": "/store-media/weather-icons/weather-temperature-low-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Humidity",
+   "description": "A large drop with a percent sign fills and empties while two waves cross inside it.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Readings",
+   "media": {
+    "dark": {
+     "src": "/store-media/weather-icons/weather-humidity-dark.mp4",
+     "bg": "#141933"
+    },
+    "light": {
+     "src": "/store-media/weather-icons/weather-humidity-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Chance of Rain",
+   "description": "The first drops arrive and an umbrella beside a percent sign springs open; they bounce off it, stop, and it folds again.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Readings",
+   "media": {
+    "dark": {
+     "src": "/store-media/weather-icons/weather-rain-chance-dark.mp4",
+     "bg": "#141933"
+    },
+    "light": {
+     "src": "/store-media/weather-icons/weather-rain-chance-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Rainfall",
+   "description": "Three drops fall from a cloud into a wide rain gauge and each one lifts the water by a mark, then the gauge empties.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Readings",
+   "media": {
+    "dark": {
+     "src": "/store-media/weather-icons/weather-rainfall-dark.mp4",
+     "bg": "#141933"
+    },
+    "light": {
+     "src": "/store-media/weather-icons/weather-rainfall-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "UV Index",
+   "description": "Five coloured steps over a sun swell one after another from green to violet and fall back.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Readings",
+   "media": {
+    "dark": {
+     "src": "/store-media/weather-icons/weather-uv-index-dark.mp4",
+     "bg": "#141933"
+    },
+    "light": {
+     "src": "/store-media/weather-icons/weather-uv-index-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Wind Speed",
+   "description": "A striped windsock hangs limp, fills from the ring to the tip, stands out in the wind and sinks again.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Readings",
+   "media": {
+    "dark": {
+     "src": "/store-media/weather-icons/weather-wind-speed-dark.mp4",
+     "bg": "#141933"
+    },
+    "light": {
+     "src": "/store-media/weather-icons/weather-wind-speed-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Wind Direction",
+   "description": "A compass needle swings round through north, overshoots and settles, then turns back.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Readings",
+   "media": {
+    "dark": {
+     "src": "/store-media/weather-icons/weather-wind-direction-dark.mp4",
+     "bg": "#141933"
+    },
+    "light": {
+     "src": "/store-media/weather-icons/weather-wind-direction-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Air Pressure",
+   "description": "The hand of a barometer moves in two steps from the rain cloud to the sun on its dial and back.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Readings",
+   "media": {
+    "dark": {
+     "src": "/store-media/weather-icons/weather-pressure-dark.mp4",
+     "bg": "#141933"
+    },
+    "light": {
+     "src": "/store-media/weather-icons/weather-pressure-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Air Quality",
+   "description": "A cloud marked AQI turns from teal to amber as dust thickens around it, then the air clears again.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "Readings",
+   "media": {
+    "dark": {
+     "src": "/store-media/weather-icons/weather-air-quality-dark.mp4",
+     "bg": "#141933"
+    },
+    "light": {
+     "src": "/store-media/weather-icons/weather-air-quality-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "value": "30",
+   "label": "animations"
+  },
+  {
+   "value": "2",
+   "label": "versions each: dark and light"
+  },
+  {
+   "value": "3",
+   "label": "files each: JSON, dotLottie, PNG"
+  },
+  {
+   "value": "60",
+   "label": "fps, 400 × 400, transparent"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I play the files on a website?",
+   "a": "Load lottie-web or a dotLottie player and point it at the .json or .lottie file."
+  },
+  {
+   "q": "Can I change the colours?",
+   "a": "Yes. The files are vector shapes only, so any Lottie editor can recolour them."
+  },
+  {
+   "q": "Do they work on dark and light pages?",
+   "a": "Yes. Every animation comes in a dark and a light version. Switch between them in the gallery above."
+  },
+  {
+   "q": "Can I use them in client work?",
+   "a": "Yes, in your own and your clients' projects. You may not resell or share the files themselves."
+  }
+ ],
+ "hero": "/store-media/weather-icons/hero.mp4",
+ "heroLarge": "/store-media/weather-icons/hero.mp4",
+ "card": "/store-media/weather-icons/card.mp4"
+}
