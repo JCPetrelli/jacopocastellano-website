@@ -47,7 +47,7 @@ A perfect round of 5 unlocks 10, and a perfect 10 unlocks 15. You can keep a lis
 
 ## How it is built
 
-- Each palace is built in Blender by Python scripts, from an empty file. A custom exporter bakes only the light with Cycles, plus the direction it comes from. Colour, bumps and gloss come from tiling textures in the browser, so surfaces stay sharp up close. A palace downloads 20 to 35 MB on a computer and less on a phone.
+- Each palace is built in Blender by Python scripts, from an empty file. A custom exporter bakes only the light with Cycles, plus the direction it comes from. Colour, bumps and gloss come from tiling textures in the browser, so surfaces stay sharp up close. A palace downloads 17 to 32 MB on a computer and less on a phone.
 - Water, koi, gulls, shoals of fish, jellyfish, petals, snow, steam, flames and light shafts are drawn live with small shaders, and each palace renders its own reflections when it opens.
 - The player is plain three.js with ES modules and no build step. Collision uses a BVH of the same meshes, and the walking physics are ported one to one from the Blender walker add-on.
 - In Play, the camera finds a viewing pose for each place (on a real floor, at eye height, with a clear line of sight) and plans glides that never pass through a wall.
