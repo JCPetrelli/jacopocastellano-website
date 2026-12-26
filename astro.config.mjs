@@ -1,13 +1,16 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
+import { lastmodByPath } from './scripts/lastmod.mjs';
+
+const lastmod = lastmodByPath();
 
 // https://astro.build/config
 export default defineConfig({
   site: 'https://jacopocastellano.com',
   integrations: [sitemap({
     serialize(item) {
-      item.lastmod = new Date();
+      item.lastmod = lastmod.get(new URL(item.url).pathname);
       return item;
     },
   })],

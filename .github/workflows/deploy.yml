@@ -27,4 +27,5 @@ jobs:
 
       - name: Tell IndexNow (Bing & co.) about the pages, once Pages is live
         continue-on-error: true
-        run: sleep 90 && python3 scripts/indexnow.py --host jacopocastellano.com --key 252ddbcbbe6bb69eff8ad8197d906325
+        # The sitemap comes from this build: the live one can still be the old copy after 90 s.
+        run: sleep 90 && python3 scripts/indexnow.py --host jacopocastellano.com --key 252ddbcbbe6bb69eff8ad8197d906325 --days 2 --sitemap "file://$PWD/dist/sitemap-0.xml"
