@@ -295,7 +295,7 @@
 <table><thead><tr><th>Mode</th><th>What it does</th></tr></thead><tbody><tr><td>Learn</td><td>A guided first walk with worked examples (Archive only, needs a keyboard)</td></tr><tr><td>Play</td><td>The memory game, works on phones too</td></tr><tr><td>Walk</td><td>Walk the palace freely with WASD and the mouse (needs a keyboard)</td></tr></tbody></table>
 <h2 id="how-it-is-built">How it is built</h2>
 <ul>
-<li>Each palace is built in Blender by Python scripts, from an empty file. A custom exporter bakes only the light with Cycles, plus the direction it comes from. Colour, bumps and gloss come from tiling textures in the browser, so surfaces stay sharp up close. A palace downloads 20 to 35 MB on a computer and less on a phone.</li>
+<li>Each palace is built in Blender by Python scripts, from an empty file. A custom exporter bakes only the light with Cycles, plus the direction it comes from. Colour, bumps and gloss come from tiling textures in the browser, so surfaces stay sharp up close. A palace downloads 17 to 32 MB on a computer and less on a phone.</li>
 <li>Water, koi, gulls, shoals of fish, jellyfish, petals, snow, steam, flames and light shafts are drawn live with small shaders, and each palace renders its own reflections when it opens.</li>
 <li>The player is plain three.js with ES modules and no build step. Collision uses a BVH of the same meshes, and the walking physics are ported one to one from the Blender walker add-on.</li>
 <li>In Play, the camera finds a viewing pose for each place (on a real floor, at eye height, with a clear line of sight) and plans glides that never pass through a wall.</li>
