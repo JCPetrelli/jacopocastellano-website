@@ -1,6 +1,6 @@
 ---
 title: "Loci"
-description: "A browser game that teaches the method of loci in two 3D memory palaces built in Blender: leave one image at each place along a walk, then walk it again."
+description: "A browser game that teaches the method of loci in three 3D memory palaces built in Blender: leave one image at each place along a walk, then walk it again."
 date: 2026-11-15
 category: software
 featured: false
@@ -10,6 +10,7 @@ images:
   - "/images/portfolio/loci/archive-play-encode.jpg"
   - "/images/portfolio/loci/archive-play-results.jpg"
   - "/images/portfolio/loci/garden-menu.jpg"
+  - "/images/portfolio/loci/station-menu.jpg"
 tags:
   - Code
   - JavaScript
@@ -23,7 +24,7 @@ role: "Developer, 3D"
 
 The method of loci is the memory technique of the ancient orators: you pick a route through a building you know, and you leave one vivid image at each place along it. To recall the list, you walk the route again in your head.
 
-Loci gives you two palaces to practise on. The Archive is an old two-floor archive hall with 15 places, from the entrance door to an arched door on the gallery. That door leads to the Garden, a walled Japanese garden around a koi pond, with its own 15 places.
+Loci gives you three palaces to practise on, each with 15 places. The Archive is an old two-floor reading hall with sun through tall windows. The Garden is a walled Japanese garden around a koi pond. The Station is a mountain railway station in the snow at blue hour. Doors at both ends of each route join them in a ring.
 
 ## How a round works
 
@@ -44,8 +45,10 @@ A perfect round of 5 unlocks 10, and a perfect 10 unlocks 15. You can keep a lis
 
 ## How it is built
 
-- Each palace is modelled in Blender with Python scripts. A custom exporter bakes the Cycles lighting into texture atlases and writes a Draco-compressed glTF, 4.5 to 6 MB per palace.
+- Each palace is built in Blender by Python scripts, from an empty file. A custom exporter bakes only the light with Cycles, plus the direction it comes from. Colour, bumps and gloss come from tiling textures in the browser, so surfaces stay sharp up close. A palace downloads 25 to 33 MB on a computer and less on a phone.
+- Water, koi, petals, snow, steam, flames and light shafts are drawn live with small shaders, and each palace renders its own reflections when it opens.
 - The player is plain three.js with ES modules and no build step. Collision uses a BVH of the same meshes, and the walking physics are ported one to one from the Blender walker add-on.
 - In Play, the camera finds a viewing pose for each place (on a real floor, at eye height, with a clear line of sight) and plans glides that never pass through a wall.
 - Sound is generated with the Web Audio API. Post-processing adds a light bloom, vignette and grain, and switches itself off on slow devices.
-- Headless Chromium tests with Playwright and axe-core run every mode in both palaces.
+- Headless Chromium tests with Playwright and axe-core run every mode in every palace, and another script walks each route on foot and through every door.
+- Textures and a few models are from [Poly Haven](https://polyhaven.com/) (CC0). The two paintings in the Archive, by Vermeer and Friedrich, are in the public domain.
