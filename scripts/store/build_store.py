@@ -123,7 +123,7 @@ def build_orchestra(p: dict) -> dict:
     first = src['items'][0]
     lead = 'grand_piano' if p['source']['product'] == 'full' else first['name']
     lead_tt = os.path.join(orchestra_source.REPO, 'renders', 'turntables', lead + '.mp4')
-    hero_src = os.path.join(orchestra_source.REPO, 'renders', 'promo', 'orchestra_instruments_promo.mp4') \
+    hero_src = os.path.join(orchestra_source.REPO, 'renders', 'film', 'orchestra_instruments_v3.mp4') \
         if p['source']['product'] == 'full' else lead_tt
     name = 'promo' if p['source']['product'] == 'full' else lead
     hero = _url('orchestra', 'hero-' + name + '.mp4')
@@ -146,7 +146,7 @@ def build_orchestra(p: dict) -> dict:
         faq.append({'q': 'Is there a bigger pack?', 'a': f'Yes: Orchestra Instruments has all {src["packCount"]} instruments of the symphony orchestra for €{src["packPrice"]}.'})
     return dict(type='orchestra', about=src['about'], formats=src['formats'], animate=src['animate'], notes=src['notes'],
                 licence=src['licence'], families=src['families'], tech=src['tech'], items=items, pictures=pics, count=src['count'],
-                facts=facts, faq=faq, hero=hero, heroLarge=hero, card=card, version=src['version'],
+                facts=facts, faq=faq, hero=hero, heroLarge=hero, card=card, version=src['version'], updated=src['updated'], history=src['history'], whatsNew=src['whatsNew'],
                 packCount=src['packCount'], packPrice=src['packPrice'])
 
 

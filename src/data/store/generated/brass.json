@@ -10,7 +10,7 @@
  "animate": "Each instrument is split into named parts under one root. On Trumpet, Trombone and Bass Trombone the parts that move have their pivot on the hinge, slide or axis. There is no armature, so the parts fit any rig or animation of your own.",
  "notes": [
   "The models are stylised, not engineering copies.",
-  "Every part uses plain materials, no image textures.",
+  "Every part has a plain colour, most with a roughness map.",
   "The two lighter detail levels keep the shape for real-time use; check them at the distance you need.",
   "Every file was re-imported and checked in Blender. GLB and FBX import into Godot 4.7 at real size, Y-up, with every part, UV map and texture. GLB and FBX import into Unreal Engine 5.5 at real size, with every part and texture. FBX and OBJ open in TouchDesigner at real size.",
   "No real maker's name or logo appears anywhere."
@@ -32,7 +32,7 @@
   ],
   [
    "Textures",
-   "None: every part uses plain material values."
+   "PNG, 4 roughness maps at 512 x 512."
   ],
   [
    "Materials",
@@ -48,11 +48,11 @@
   ],
   [
    "Download",
-   "One ZIP, 12.8 MB"
+   "One ZIP, 84.5 MB"
   ],
   [
    "Version",
-   "2.3. Updates are free for everyone who bought."
+   "3.0. Updates are free for everyone who bought."
   ]
  ],
  "items": [
@@ -62,13 +62,13 @@
    "moving": false,
    "video": "/store-media/orchestra/french_horn.mp4",
    "large": "/store-media/orchestra/large/french_horn.mp4",
-   "size": "611 × 311 × 516",
+   "size": "565 × 311 × 429",
    "tris": [
-    23630,
-    10628,
-    4237
+    159058,
+    71571,
+    28612
    ],
-   "parts": 9
+   "parts": 13
   },
   {
    "title": "Trumpet",
@@ -76,13 +76,13 @@
    "moving": true,
    "video": "/store-media/orchestra/trumpet.mp4",
    "large": "/store-media/orchestra/large/trumpet.mp4",
-   "size": "531 × 128 × 188",
+   "size": "551 × 127 × 173",
    "tris": [
-    15100,
-    6787,
-    2708
+    76634,
+    34478,
+    13778
    ],
-   "parts": 17
+   "parts": 18
   },
   {
    "title": "Trombone",
@@ -90,13 +90,13 @@
    "moving": true,
    "video": "/store-media/orchestra/trombone.mp4",
    "large": "/store-media/orchestra/large/trombone.mp4",
-   "size": "1234 × 222 × 385",
+   "size": "1239 × 221 × 385",
    "tris": [
-    10576,
-    4753,
-    1895
+    59718,
+    26868,
+    10741
    ],
-   "parts": 10
+   "parts": 11
   },
   {
    "title": "Bass Trombone",
@@ -104,13 +104,13 @@
    "moving": true,
    "video": "/store-media/orchestra/bass_trombone.mp4",
    "large": "/store-media/orchestra/large/bass_trombone.mp4",
-   "size": "1234 × 247 × 399",
+   "size": "1239 × 246 × 399",
    "tris": [
-    15664,
-    7040,
-    2802
+    92414,
+    41579,
+    16622
    ],
-   "parts": 14
+   "parts": 15
   },
   {
    "title": "Tuba",
@@ -118,13 +118,13 @@
    "moving": false,
    "video": "/store-media/orchestra/tuba.mp4",
    "large": "/store-media/orchestra/large/tuba.mp4",
-   "size": "814 × 525 × 992",
+   "size": "619 × 459 × 961",
    "tris": [
-    22100,
-    9940,
-    3972
+    187544,
+    84391,
+    33752
    ],
-   "parts": 8
+   "parts": 9
   }
  ],
  "pictures": [],
@@ -176,7 +176,43 @@
  "hero": "/store-media/orchestra/hero-french_horn.mp4",
  "heroLarge": "/store-media/orchestra/hero-french_horn.mp4",
  "card": "/store-media/orchestra/card-french_horn.mp4",
- "version": "2.3",
+ "version": "3.0",
+ "updated": "28 December 2026",
+ "history": [
+  [
+   "3.0",
+   "December 2026",
+   "All 36 instruments redrawn or reworked against reference photographs. Relief and roughness maps, rounder parts, new mallets, beaters and stands."
+  ],
+  [
+   "2.3",
+   "December 2026",
+   "Lighter FBX files beside the GLBs, a preview picture for every instrument, a clearer README and a linked catalogue."
+  ],
+  [
+   "2.2",
+   "December 2026",
+   "A UV map on every part, ready to bake, paint or retexture."
+  ],
+  [
+   "2.1",
+   "December 2026",
+   "Violin, viola, cello and double bass ready to animate: every string, peg and tuner on its own, with markers for bow, hand and chin."
+  ],
+  [
+   "2.0",
+   "October 2026",
+   "Five new instruments: harpsichord, fortepiano, vibraphone, hurdy-gurdy and mandolin. USDZ files for iPhone, iPad and Mac."
+  ],
+  [
+   "1.0",
+   "October 2026",
+   "First release: 31 instruments."
+  ]
+ ],
+ "whatsNew": [
+  "The French horn, trumpet and tuba are redrawn from measured photographs; both trombones are rebuilt in large part."
+ ],
  "packCount": 36,
  "packPrice": 29
 }

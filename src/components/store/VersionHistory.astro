@@ -1,0 +1,28 @@
+---
+// The pack's versions, newest first: what is new now, then the short history (package.py: NEW, HISTORY).
+import type { OrchestraData } from '../../data/store';
+interface Props { d: OrchestraData; }
+const { d } = Astro.props;
+---
+<section class="verhist on-dark" id="versions">
+  <div class="wrap oi-two">
+    <div>
+      <span class="label">What's new in V{d.version}</span>
+      <ul class="oi-list">{d.whatsNew.map((x) => <li>{x.replace(/\.$/, "")}.</li>)}<li>Free for everyone who bought an earlier version.</li></ul>
+    </div>
+    <div>
+      <span class="label">{d.count === d.packCount ? 'Version history' : 'Version history of the whole pack'}</span>
+      <ol class="verhist-list">
+        {d.history.map(([v, when, what]) => <li><strong>V{v}</strong> <span class="label">{when}</span><p>{what}</p></li>)}
+      </ol>
+    </div>
+  </div>
+</section>
+<style is:global>
+  .verhist-badge { display: inline-block; margin-top: 14px; padding: 6px 12px; border: 1px solid currentColor; border-radius: 999px; text-decoration: none; }
+  .verhist-badge strong { color: var(--ink, currentColor); margin-right: 6px; }
+  .verhist { scroll-margin-top: 80px; }
+  .verhist-list { list-style: none; margin: 20px 0 0; padding: 0; }
+  .verhist-list li { padding: 12px 0; border-top: 1px solid color-mix(in srgb, currentColor 20%, transparent); }
+  .verhist-list p { margin: 4px 0 0; font-weight: 300; line-height: 1.45; }
+</style>

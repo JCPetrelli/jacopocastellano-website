@@ -1,6 +1,6 @@
 {
  "type": "orchestra",
- "about": "A pedal harp with a fluted gilt column under a crown of leaves, a staved back, string rib with studs, coloured C and F strings and seven pedals in its base.",
+ "about": "A 47-string concert pedal harp in red mahogany: a column flared and fluted at both ends, a pale action plate with two brass discs to every string, coloured C and F strings, and seven pedals in notched brass slots round its base.",
  "formats": [
   "GLB, FBX, OBJ and USDZ for the instrument, plus the Blender file.",
   "USDZ opens in Quick Look on a Mac, iPhone or iPad: put the instrument in your room at real size.",
@@ -10,7 +10,7 @@
  "animate": "Each instrument is split into named parts under one root. On Harp the parts that move have their pivot on the hinge, slide or axis. There is no armature, so the parts fit any rig or animation of your own.",
  "notes": [
   "The models are stylised, not engineering copies.",
-  "Image textures are used on the harp.",
+  "Colour textures are used on the harp.",
   "The two lighter detail levels keep the shape for real-time use; check them at the distance you need.",
   "Every file was re-imported and checked in Blender. GLB and FBX import into Godot 4.7 at real size, Y-up, with every part, UV map and texture. GLB and FBX import into Unreal Engine 5.5 at real size, with every part and texture. FBX and OBJ open in TouchDesigner at real size.",
   "No real maker's name or logo appears anywhere."
@@ -32,7 +32,7 @@
   ],
   [
    "Textures",
-   "2 wood-grain images, 1024 × 1024 PNG, base colour only. No normal or roughness maps: shine and roughness are material values."
+   "PNG, 4 colour images at 1024 x 1024, 3 relief (normal) maps at 1024 x 1024, 5 roughness maps at 512 x 512."
   ],
   [
    "Materials",
@@ -48,11 +48,11 @@
   ],
   [
    "Download",
-   "One ZIP, 15.3 MB"
+   "One ZIP, 70.6 MB"
   ],
   [
    "Version",
-   "2.3. Updates are free for everyone who bought."
+   "3.0. Updates are free for everyone who bought."
   ]
  ],
  "items": [
@@ -62,13 +62,13 @@
    "moving": true,
    "video": "/store-media/orchestra/harp.mp4",
    "large": "/store-media/orchestra/large/harp.mp4",
-   "size": "1142 × 589 × 1818",
+   "size": "1150 × 654 × 1855",
    "tris": [
-    50070,
-    22503,
-    8920
+    347650,
+    156405,
+    62544
    ],
-   "parts": 23
+   "parts": 34
   }
  ],
  "pictures": [
@@ -125,7 +125,43 @@
  "hero": "/store-media/orchestra/hero-harp.mp4",
  "heroLarge": "/store-media/orchestra/hero-harp.mp4",
  "card": "/store-media/orchestra/card-harp.mp4",
- "version": "2.3",
+ "version": "3.0",
+ "updated": "28 December 2026",
+ "history": [
+  [
+   "3.0",
+   "December 2026",
+   "All 36 instruments redrawn or reworked against reference photographs. Relief and roughness maps, rounder parts, new mallets, beaters and stands."
+  ],
+  [
+   "2.3",
+   "December 2026",
+   "Lighter FBX files beside the GLBs, a preview picture for every instrument, a clearer README and a linked catalogue."
+  ],
+  [
+   "2.2",
+   "December 2026",
+   "A UV map on every part, ready to bake, paint or retexture."
+  ],
+  [
+   "2.1",
+   "December 2026",
+   "Violin, viola, cello and double bass ready to animate: every string, peg and tuner on its own, with markers for bow, hand and chin."
+  ],
+  [
+   "2.0",
+   "October 2026",
+   "Five new instruments: harpsichord, fortepiano, vibraphone, hurdy-gurdy and mandolin. USDZ files for iPhone, iPad and Mac."
+  ],
+  [
+   "1.0",
+   "October 2026",
+   "First release: 31 instruments."
+  ]
+ ],
+ "whatsNew": [
+  "A new harp, redrawn from a measured photograph: red mahogany with a round base."
+ ],
  "packCount": 36,
  "packPrice": 29
 }

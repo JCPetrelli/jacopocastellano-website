@@ -10,7 +10,7 @@
  "animate": "Each instrument is split into named parts under one root. On Grand Piano the parts that move have their pivot on the hinge, slide or axis. There is no armature, so the parts fit any rig or animation of your own.",
  "notes": [
   "The models are stylised, not engineering copies.",
-  "Image textures are used on the grand piano.",
+  "Colour textures are used on the grand piano.",
   "The two lighter detail levels keep the shape for real-time use; check them at the distance you need.",
   "Every file was re-imported and checked in Blender. GLB and FBX import into Godot 4.7 at real size, Y-up, with every part, UV map and texture. GLB and FBX import into Unreal Engine 5.5 at real size, with every part and texture. FBX and OBJ open in TouchDesigner at real size.",
   "No real maker's name or logo appears anywhere."
@@ -32,7 +32,7 @@
   ],
   [
    "Textures",
-   "4 wood-grain images, 1024 × 1024 PNG, base colour only. No normal or roughness maps: shine and roughness are material values."
+   "PNG, 4 colour images at 1024 x 1024, 4 relief (normal) maps at 1024 x 1024, 8 roughness maps at 512 x 512."
   ],
   [
    "Materials",
@@ -48,11 +48,11 @@
   ],
   [
    "Download",
-   "One ZIP, 25.2 MB"
+   "One ZIP, 94.9 MB"
   ],
   [
    "Version",
-   "2.3. Updates are free for everyone who bought."
+   "3.0. Updates are free for everyone who bought."
   ]
  ],
  "items": [
@@ -64,11 +64,11 @@
    "large": "/store-media/orchestra/large/grand_piano.mp4",
    "size": "1626 × 3482 × 2006",
    "tris": [
-    100182,
-    44771,
-    17895
+    383741,
+    172662,
+    69101
    ],
-   "parts": 57
+   "parts": 64
   }
  ],
  "pictures": [
@@ -137,7 +137,43 @@
  "hero": "/store-media/orchestra/hero-grand_piano.mp4",
  "heroLarge": "/store-media/orchestra/hero-grand_piano.mp4",
  "card": "/store-media/orchestra/card-grand_piano.mp4",
- "version": "2.3",
+ "version": "3.0",
+ "updated": "28 December 2026",
+ "history": [
+  [
+   "3.0",
+   "December 2026",
+   "All 36 instruments redrawn or reworked against reference photographs. Relief and roughness maps, rounder parts, new mallets, beaters and stands."
+  ],
+  [
+   "2.3",
+   "December 2026",
+   "Lighter FBX files beside the GLBs, a preview picture for every instrument, a clearer README and a linked catalogue."
+  ],
+  [
+   "2.2",
+   "December 2026",
+   "A UV map on every part, ready to bake, paint or retexture."
+  ],
+  [
+   "2.1",
+   "December 2026",
+   "Violin, viola, cello and double bass ready to animate: every string, peg and tuner on its own, with markers for bow, hand and chin."
+  ],
+  [
+   "2.0",
+   "October 2026",
+   "Five new instruments: harpsichord, fortepiano, vibraphone, hurdy-gurdy and mandolin. USDZ files for iPhone, iPad and Mac."
+  ],
+  [
+   "1.0",
+   "October 2026",
+   "First release: 31 instruments."
+  ]
+ ],
+ "whatsNew": [
+  "Reworked from the case to the pedals: a new lid stick, lyre, bench, plate and strings."
+ ],
  "packCount": 36,
  "packPrice": 29
 }

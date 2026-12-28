@@ -882,7 +882,7 @@
       "price": 29,
       "gumroad": "orchestra-instruments",
       "card": "36 orchestral instruments as 3D models at real size, from the violin to the tubular bells, in GLB, FBX, OBJ, USDZ and Blender.",
-      "image": "/images/portfolio/orchestra_instruments/all_instruments.jpg",
+      "image": "/images/store/orchestra_instruments.jpg",
       "source": {
         "type": "orchestra",
         "product": "full"
@@ -1002,7 +1002,7 @@
       "shelf": "3d",
       "price": 7,
       "gumroad": "concert-harp",
-      "card": "A gilt pedal harp with coloured C and F strings and seven pedals that move.",
+      "card": "A red mahogany pedal harp with coloured C and F strings and seven pedals that move.",
       "image": "/images/store/orchestra_concert_harp.jpg",
       "source": {
         "type": "orchestra",

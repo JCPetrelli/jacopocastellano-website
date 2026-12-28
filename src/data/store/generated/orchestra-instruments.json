@@ -5,13 +5,13 @@
   "GLB, FBX, OBJ and USDZ for every instrument, plus the Blender file.",
   "USDZ opens in Quick Look on a Mac, iPhone or iPad: put the instrument in your room at real size.",
   "Three detail levels in GLB and FBX: full, about 45 % and about 18 % of the triangles.",
-  "870,042 triangles in all at full detail. The lightest model has 1,432, the grand piano 100,182.",
+  "4,337,821 triangles in all at full detail, 791,148 in the lightest files. At full detail the lightest model has 9,458, the grand piano 383,741.",
   "A PDF catalogue with every instrument's size, counts and parts."
  ],
  "animate": "Each instrument is split into named parts under one root. On 17 of them the parts that move have their own pivot, among them the trombones' slides, the trumpet's pistons, the piano's lid, fallboard, music desk and pedals, the harp's seven pedals, the hurdy-gurdy's wheel and the harpsichord's lid. On the bowed strings every string, peg and tuner is its own object with its pivot in place, and empties mark the contact points: bowing points, chin, shoulder, first position. There is no armature, so the parts fit any rig or animation of your own.",
  "notes": [
   "The models are stylised, not engineering copies.",
-  "Wood grain is an image texture on the bowed strings, the harp, the wooden bars, the keyboards, the mandolin and the hurdy-gurdy. Everything else uses plain materials.",
+  "Wood grain is an image texture on the bowed strings, the harp, the wooden bars, the keyboards, the mandolin and the hurdy-gurdy. Everything else has a plain colour, most with a roughness map.",
   "The two lighter detail levels keep the shape for real-time use; check them at the distance you need.",
   "Every file was re-imported and checked in Blender. GLB and FBX import into Godot 4.7 at real size, Y-up, with every part, UV map and texture. GLB and FBX import into Unreal Engine 5.5 at real size, with every part and texture. FBX and OBJ open in TouchDesigner at real size.",
   "No real maker's name or logo appears anywhere."
@@ -40,7 +40,7 @@
   ],
   [
    "Textures",
-   "22 wood-grain images, 1024 × 1024 PNG, base colour only. No normal or roughness maps: shine and roughness are material values."
+   "PNG, 28 colour images at 1024 x 1024, 25 relief (normal) maps at 1024 x 1024, 40 roughness maps at 512 x 512."
   ],
   [
    "Materials",
@@ -56,11 +56,11 @@
   ],
   [
    "Download",
-   "One ZIP, 271.2 MB"
+   "One ZIP, 1263.3 MB"
   ],
   [
    "Version",
-   "2.3. Updates are free for everyone who bought."
+   "3.0. Updates are free for everyone who bought."
   ]
  ],
  "items": [
@@ -70,11 +70,11 @@
    "moving": true,
    "video": "/store-media/orchestra/violin.mp4",
    "large": "/store-media/orchestra/large/violin.mp4",
-   "size": "270 × 762 × 103",
+   "size": "270 × 762 × 128",
    "tris": [
-    30552,
-    14628,
-    6840
+    62240,
+    28912,
+    12546
    ],
    "parts": 36
   },
@@ -84,11 +84,11 @@
    "moving": true,
    "video": "/store-media/orchestra/viola.mp4",
    "large": "/store-media/orchestra/large/viola.mp4",
-   "size": "303 × 759 × 119",
+   "size": "303 × 759 × 145",
    "tris": [
-    30945,
-    14804,
-    6908
+    74528,
+    34442,
+    14756
    ],
    "parts": 36
   },
@@ -98,11 +98,11 @@
    "moving": true,
    "video": "/store-media/orchestra/cello.mp4",
    "large": "/store-media/orchestra/large/cello.mp4",
-   "size": "509 × 1625 × 278",
+   "size": "508 × 1590 × 295",
    "tris": [
-    30137,
-    14447,
-    6756
+    64910,
+    30109,
+    13024
    ],
    "parts": 41
   },
@@ -112,11 +112,11 @@
    "moving": true,
    "video": "/store-media/orchestra/double_bass.mp4",
    "large": "/store-media/orchestra/large/double_bass.mp4",
-   "size": "725 × 2205 × 458",
+   "size": "725 × 2078 × 508",
    "tris": [
-    28292,
-    13615,
-    6428
+    85055,
+    39171,
+    16655
    ],
    "parts": 38
   },
@@ -126,13 +126,13 @@
    "moving": true,
    "video": "/store-media/orchestra/harp.mp4",
    "large": "/store-media/orchestra/large/harp.mp4",
-   "size": "1142 × 589 × 1818",
+   "size": "1150 × 654 × 1855",
    "tris": [
-    50070,
-    22503,
-    8920
+    347650,
+    156405,
+    62544
    ],
-   "parts": 23
+   "parts": 34
   },
   {
    "title": "Mandolin",
@@ -140,11 +140,11 @@
    "moving": false,
    "video": "/store-media/orchestra/mandolin.mp4",
    "large": "/store-media/orchestra/large/mandolin.mp4",
-   "size": "206 × 638 × 155",
+   "size": "206 × 637 × 155",
    "tris": [
-    38931,
-    17501,
-    7159
+    123843,
+    55713,
+    22272
    ],
    "parts": 23
   },
@@ -154,13 +154,13 @@
    "moving": true,
    "video": "/store-media/orchestra/hurdy_gurdy.mp4",
    "large": "/store-media/orchestra/large/hurdy_gurdy.mp4",
-   "size": "274 × 805 × 272",
+   "size": "272 × 774 × 252",
    "tris": [
-    28918,
-    13617,
-    6394
+    110455,
+    50657,
+    21355
    ],
-   "parts": 26
+   "parts": 31
   },
   {
    "title": "Piccolo",
@@ -168,13 +168,13 @@
    "moving": false,
    "video": "/store-media/orchestra/piccolo.mp4",
    "large": "/store-media/orchestra/large/piccolo.mp4",
-   "size": "320 × 24 × 25",
+   "size": "320 × 45 × 28",
    "tris": [
-    5762,
-    2600,
-    1052
+    72568,
+    32668,
+    13082
    ],
-   "parts": 8
+   "parts": 13
   },
   {
    "title": "Flute",
@@ -182,11 +182,11 @@
    "moving": false,
    "video": "/store-media/orchestra/flute.mp4",
    "large": "/store-media/orchestra/large/flute.mp4",
-   "size": "681 × 33 × 33",
+   "size": "682 × 35 × 34",
    "tris": [
-    9862,
-    4435,
-    1770
+    57118,
+    25699,
+    10276
    ],
    "parts": 6
   },
@@ -196,11 +196,11 @@
    "moving": false,
    "video": "/store-media/orchestra/oboe.mp4",
    "large": "/store-media/orchestra/large/oboe.mp4",
-   "size": "655 × 47 × 52",
+   "size": "655 × 46 × 52",
    "tris": [
-    21103,
-    9486,
-    3787
+    84146,
+    37857,
+    15135
    ],
    "parts": 13
   },
@@ -210,11 +210,11 @@
    "moving": false,
    "video": "/store-media/orchestra/cor_anglais.mp4",
    "large": "/store-media/orchestra/large/cor_anglais.mp4",
-   "size": "919 × 66 × 76",
+   "size": "919 × 67 × 76",
    "tris": [
-    19867,
-    8930,
-    3566
+    89230,
+    40139,
+    16050
    ],
    "parts": 14
   },
@@ -224,13 +224,13 @@
    "moving": false,
    "video": "/store-media/orchestra/clarinet.mp4",
    "large": "/store-media/orchestra/large/clarinet.mp4",
-   "size": "661 × 79 × 79",
+   "size": "661 × 80 × 80",
    "tris": [
-    14793,
-    6650,
-    2653
+    86668,
+    39009,
+    15613
    ],
-   "parts": 12
+   "parts": 14
   },
   {
    "title": "Bass Clarinet",
@@ -238,13 +238,13 @@
    "moving": false,
    "video": "/store-media/orchestra/bass_clarinet.mp4",
    "large": "/store-media/orchestra/large/bass_clarinet.mp4",
-   "size": "1191 × 130 × 384",
+   "size": "1151 × 124 × 321",
    "tris": [
-    17556,
-    7889,
-    3149
+    139056,
+    62601,
+    25077
    ],
-   "parts": 15
+   "parts": 17
   },
   {
    "title": "Bassoon",
@@ -252,13 +252,13 @@
    "moving": false,
    "video": "/store-media/orchestra/bassoon.mp4",
    "large": "/store-media/orchestra/large/bassoon.mp4",
-   "size": "1356 × 134 × 399",
+   "size": "1355 × 149 × 258",
    "tris": [
-    18812,
-    8453,
-    3372
+    141299,
+    63576,
+    25423
    ],
-   "parts": 15
+   "parts": 16
   },
   {
    "title": "Contrabassoon",
@@ -266,13 +266,13 @@
    "moving": false,
    "video": "/store-media/orchestra/contrabassoon.mp4",
    "large": "/store-media/orchestra/large/contrabassoon.mp4",
-   "size": "1506 × 420 × 624",
+   "size": "1499 × 338 × 353",
    "tris": [
-    31784,
-    14292,
-    5706
+    175286,
+    78899,
+    31587
    ],
-   "parts": 15
+   "parts": 17
   },
   {
    "title": "French Horn",
@@ -280,13 +280,13 @@
    "moving": false,
    "video": "/store-media/orchestra/french_horn.mp4",
    "large": "/store-media/orchestra/large/french_horn.mp4",
-   "size": "611 × 311 × 516",
+   "size": "565 × 311 × 429",
    "tris": [
-    23630,
-    10628,
-    4237
+    159058,
+    71571,
+    28612
    ],
-   "parts": 9
+   "parts": 13
   },
   {
    "title": "Trumpet",
@@ -294,13 +294,13 @@
    "moving": true,
    "video": "/store-media/orchestra/trumpet.mp4",
    "large": "/store-media/orchestra/large/trumpet.mp4",
-   "size": "531 × 128 × 188",
+   "size": "551 × 127 × 173",
    "tris": [
-    15100,
-    6787,
-    2708
+    76634,
+    34478,
+    13778
    ],
-   "parts": 17
+   "parts": 18
   },
   {
    "title": "Trombone",
@@ -308,13 +308,13 @@
    "moving": true,
    "video": "/store-media/orchestra/trombone.mp4",
    "large": "/store-media/orchestra/large/trombone.mp4",
-   "size": "1234 × 222 × 385",
+   "size": "1239 × 221 × 385",
    "tris": [
-    10576,
-    4753,
-    1895
+    59718,
+    26868,
+    10741
    ],
-   "parts": 10
+   "parts": 11
   },
   {
    "title": "Bass Trombone",
@@ -322,13 +322,13 @@
    "moving": true,
    "video": "/store-media/orchestra/bass_trombone.mp4",
    "large": "/store-media/orchestra/large/bass_trombone.mp4",
-   "size": "1234 × 247 × 399",
+   "size": "1239 × 246 × 399",
    "tris": [
-    15664,
-    7040,
-    2802
+    92414,
+    41579,
+    16622
    ],
-   "parts": 14
+   "parts": 15
   },
   {
    "title": "Tuba",
@@ -336,13 +336,13 @@
    "moving": false,
    "video": "/store-media/orchestra/tuba.mp4",
    "large": "/store-media/orchestra/large/tuba.mp4",
-   "size": "814 × 525 × 992",
+   "size": "619 × 459 × 961",
    "tris": [
-    22100,
-    9940,
-    3972
+    187544,
+    84391,
+    33752
    ],
-   "parts": 8
+   "parts": 9
   },
   {
    "title": "Timpani",
@@ -350,13 +350,13 @@
    "moving": true,
    "video": "/store-media/orchestra/timpani.mp4",
    "large": "/store-media/orchestra/large/timpani.mp4",
-   "size": "894 × 936 × 816",
+   "size": "894 × 921 × 809",
    "tris": [
-    20266,
-    9275,
-    3879
+    129258,
+    58739,
+    24128
    ],
-   "parts": 12
+   "parts": 15
   },
   {
    "title": "Bass Drum",
@@ -364,13 +364,13 @@
    "moving": false,
    "video": "/store-media/orchestra/bass_drum.mp4",
    "large": "/store-media/orchestra/large/bass_drum.mp4",
-   "size": "1441 × 790 × 1433",
+   "size": "1489 × 918 × 1434",
    "tris": [
-    11566,
-    5094,
-    1936
+    125948,
+    56670,
+    22662
    ],
-   "parts": 10
+   "parts": 12
   },
   {
    "title": "Snare Drum",
@@ -378,11 +378,11 @@
    "moving": true,
    "video": "/store-media/orchestra/snare_drum.mp4",
    "large": "/store-media/orchestra/large/snare_drum.mp4",
-   "size": "609 × 558 × 872",
+   "size": "646 × 571 × 871",
    "tris": [
-    10790,
-    4767,
-    1855
+    60422,
+    27179,
+    10831
    ],
    "parts": 14
   },
@@ -392,13 +392,13 @@
    "moving": false,
    "video": "/store-media/orchestra/cymbals.mp4",
    "large": "/store-media/orchestra/large/cymbals.mp4",
-   "size": "322 × 458 × 458",
+   "size": "322 × 458 × 491",
    "tris": [
-    7368,
-    3312,
-    1324
+    78640,
+    35380,
+    14150
    ],
-   "parts": 4
+   "parts": 10
   },
   {
    "title": "Triangle",
@@ -406,13 +406,13 @@
    "moving": false,
    "video": "/store-media/orchestra/triangle.mp4",
    "large": "/store-media/orchestra/large/triangle.mp4",
-   "size": "227 × 208 × 286",
+   "size": "352 × 287 × 290",
    "tris": [
-    1432,
-    641,
-    254
+    9458,
+    4250,
+    1693
    ],
-   "parts": 5
+   "parts": 8
   },
   {
    "title": "Tambourine",
@@ -422,11 +422,11 @@
    "large": "/store-media/orchestra/large/tambourine.mp4",
    "size": "272 × 272 × 51",
    "tris": [
-    9468,
-    4256,
-    1688
+    64380,
+    28966,
+    11585
    ],
-   "parts": 5
+   "parts": 6
   },
   {
    "title": "Tam-tam",
@@ -434,13 +434,13 @@
    "moving": false,
    "video": "/store-media/orchestra/tam_tam.mp4",
    "large": "/store-media/orchestra/large/tam_tam.mp4",
-   "size": "1444 × 785 × 1643",
+   "size": "1480 × 802 × 1644",
    "tris": [
-    4958,
-    2227,
-    891
+    65504,
+    29472,
+    11779
    ],
-   "parts": 8
+   "parts": 11
   },
   {
    "title": "Glockenspiel",
@@ -448,13 +448,13 @@
    "moving": false,
    "video": "/store-media/orchestra/glockenspiel.mp4",
    "large": "/store-media/orchestra/large/glockenspiel.mp4",
-   "size": "682 × 798 × 881",
+   "size": "701 × 588 × 882",
    "tris": [
-    7600,
-    3411,
-    1354
+    63244,
+    28452,
+    11375
    ],
-   "parts": 9
+   "parts": 13
   },
   {
    "title": "Xylophone",
@@ -462,13 +462,13 @@
    "moving": false,
    "video": "/store-media/orchestra/xylophone.mp4",
    "large": "/store-media/orchestra/large/xylophone.mp4",
-   "size": "1228 × 759 × 908",
+   "size": "1284 × 766 × 909",
    "tris": [
-    32540,
-    14628,
-    5849
+    161936,
+    72861,
+    29136
    ],
-   "parts": 10
+   "parts": 15
   },
   {
    "title": "Marimba",
@@ -476,13 +476,13 @@
    "moving": false,
    "video": "/store-media/orchestra/marimba.mp4",
    "large": "/store-media/orchestra/large/marimba.mp4",
-   "size": "2528 × 1122 × 950",
+   "size": "2584 × 1122 × 962",
    "tris": [
-    44714,
-    20105,
-    8035
+    244558,
+    110041,
+    44005
    ],
-   "parts": 10
+   "parts": 15
   },
   {
    "title": "Vibraphone",
@@ -490,13 +490,13 @@
    "moving": true,
    "video": "/store-media/orchestra/vibraphone.mp4",
    "large": "/store-media/orchestra/large/vibraphone.mp4",
-   "size": "1509 × 968 × 916",
+   "size": "1444 × 936 × 916",
    "tris": [
-    34170,
-    15233,
-    5979
+    246290,
+    110809,
+    44299
    ],
-   "parts": 25
+   "parts": 33
   },
   {
    "title": "Tubular Bells",
@@ -504,13 +504,13 @@
    "moving": true,
    "video": "/store-media/orchestra/tubular_bells.mp4",
    "large": "/store-media/orchestra/large/tubular_bells.mp4",
-   "size": "1019 × 560 × 1850",
+   "size": "1054 × 728 × 1865",
    "tris": [
-    8084,
-    3625,
-    1598
+    88616,
+    39870,
+    15922
    ],
-   "parts": 11
+   "parts": 12
   },
   {
    "title": "Celesta",
@@ -518,13 +518,13 @@
    "moving": true,
    "video": "/store-media/orchestra/celesta.mp4",
    "large": "/store-media/orchestra/large/celesta.mp4",
-   "size": "1040 × 724 × 1059",
+   "size": "1104 × 692 × 1113",
    "tris": [
-    10524,
-    4696,
-    1875
+    19332,
+    8687,
+    3462
    ],
-   "parts": 12
+   "parts": 17
   },
   {
    "title": "Harpsichord",
@@ -532,13 +532,13 @@
    "moving": true,
    "video": "/store-media/orchestra/harpsichord.mp4",
    "large": "/store-media/orchestra/large/harpsichord.mp4",
-   "size": "978 × 2436 × 1643",
+   "size": "987 × 2454 × 1643",
    "tris": [
-    82026,
-    36174,
-    16221
+    233250,
+    105207,
+    43510
    ],
-   "parts": 45
+   "parts": 53
   },
   {
    "title": "Fortepiano",
@@ -546,13 +546,13 @@
    "moving": true,
    "video": "/store-media/orchestra/fortepiano.mp4",
    "large": "/store-media/orchestra/large/fortepiano.mp4",
-   "size": "1284 × 2314 × 1751",
+   "size": "1281 × 2335 × 1752",
    "tris": [
-    49108,
-    22196,
-    10240
+    73824,
+    33502,
+    14610
    ],
-   "parts": 44
+   "parts": 60
   },
   {
    "title": "Grand Piano",
@@ -562,11 +562,11 @@
    "large": "/store-media/orchestra/large/grand_piano.mp4",
    "size": "1626 × 3482 × 2006",
    "tris": [
-    100182,
-    44771,
-    17895
+    383741,
+    172662,
+    69101
    ],
-   "parts": 57
+   "parts": 64
   }
  ],
  "pictures": [
@@ -639,7 +639,46 @@
  "hero": "/store-media/orchestra/hero-promo.mp4",
  "heroLarge": "/store-media/orchestra/hero-promo.mp4",
  "card": "/store-media/orchestra/card-grand_piano.mp4",
- "version": "2.3",
+ "version": "3.0",
+ "updated": "28 December 2026",
+ "history": [
+  [
+   "3.0",
+   "December 2026",
+   "All 36 instruments redrawn or reworked against reference photographs. Relief and roughness maps, rounder parts, new mallets, beaters and stands."
+  ],
+  [
+   "2.3",
+   "December 2026",
+   "Lighter FBX files beside the GLBs, a preview picture for every instrument, a clearer README and a linked catalogue."
+  ],
+  [
+   "2.2",
+   "December 2026",
+   "A UV map on every part, ready to bake, paint or retexture."
+  ],
+  [
+   "2.1",
+   "December 2026",
+   "Violin, viola, cello and double bass ready to animate: every string, peg and tuner on its own, with markers for bow, hand and chin."
+  ],
+  [
+   "2.0",
+   "October 2026",
+   "Five new instruments: harpsichord, fortepiano, vibraphone, hurdy-gurdy and mandolin. USDZ files for iPhone, iPad and Mac."
+  ],
+  [
+   "1.0",
+   "October 2026",
+   "First release: 31 instruments."
+  ]
+ ],
+ "whatsNew": [
+  "All 36 instruments redrawn or reworked against reference photographs, with rounder parts and finer detail",
+  "Relief and roughness maps on wood, metal, skin, leather and lacquer",
+  "New mallets and beaters, a stand for the triangle and a floor cradle for the cymbals",
+  "More detail means more triangles: for real time, the lightest files weigh about what the full models did before"
+ ],
  "packCount": 36,
  "packPrice": 29
 }

@@ -10,7 +10,7 @@
  "animate": "Each instrument is split into named parts under one root. There is no armature, so the parts fit any rig or animation of your own.",
  "notes": [
   "The models are stylised, not engineering copies.",
-  "Image textures are used on the piccolo, oboe, cor anglais, clarinet, bass clarinet, bassoon and contrabassoon. Everything else uses plain materials.",
+  "Colour textures are used on the piccolo, oboe, cor anglais, clarinet, bass clarinet, bassoon and contrabassoon. Everything else has a plain colour, most with a roughness map.",
   "The two lighter detail levels keep the shape for real-time use; check them at the distance you need.",
   "Every file was re-imported and checked in Blender. GLB and FBX import into Godot 4.7 at real size, Y-up, with every part, UV map and texture. GLB and FBX import into Unreal Engine 5.5 at real size, with every part and texture. FBX and OBJ open in TouchDesigner at real size.",
   "No real maker's name or logo appears anywhere."
@@ -32,7 +32,7 @@
   ],
   [
    "Textures",
-   "2 wood-grain images, 1024 × 1024 PNG, base colour only. No normal or roughness maps: shine and roughness are material values."
+   "PNG, 2 colour images at 1024 x 1024, 2 relief (normal) maps at 1024 x 1024, 7 roughness maps at 512 x 512."
   ],
   [
    "Materials",
@@ -48,11 +48,11 @@
   ],
   [
    "Download",
-   "One ZIP, 21.8 MB"
+   "One ZIP, 159.7 MB"
   ],
   [
    "Version",
-   "2.3. Updates are free for everyone who bought."
+   "3.0. Updates are free for everyone who bought."
   ]
  ],
  "items": [
@@ -62,13 +62,13 @@
    "moving": false,
    "video": "/store-media/orchestra/piccolo.mp4",
    "large": "/store-media/orchestra/large/piccolo.mp4",
-   "size": "320 × 24 × 25",
+   "size": "320 × 45 × 28",
    "tris": [
-    5762,
-    2600,
-    1052
+    72568,
+    32668,
+    13082
    ],
-   "parts": 8
+   "parts": 13
   },
   {
    "title": "Flute",
@@ -76,11 +76,11 @@
    "moving": false,
    "video": "/store-media/orchestra/flute.mp4",
    "large": "/store-media/orchestra/large/flute.mp4",
-   "size": "681 × 33 × 33",
+   "size": "682 × 35 × 34",
    "tris": [
-    9862,
-    4435,
-    1770
+    57118,
+    25699,
+    10276
    ],
    "parts": 6
   },
@@ -90,11 +90,11 @@
    "moving": false,
    "video": "/store-media/orchestra/oboe.mp4",
    "large": "/store-media/orchestra/large/oboe.mp4",
-   "size": "655 × 47 × 52",
+   "size": "655 × 46 × 52",
    "tris": [
-    21103,
-    9486,
-    3787
+    84146,
+    37857,
+    15135
    ],
    "parts": 13
   },
@@ -104,11 +104,11 @@
    "moving": false,
    "video": "/store-media/orchestra/cor_anglais.mp4",
    "large": "/store-media/orchestra/large/cor_anglais.mp4",
-   "size": "919 × 66 × 76",
+   "size": "919 × 67 × 76",
    "tris": [
-    19867,
-    8930,
-    3566
+    89230,
+    40139,
+    16050
    ],
    "parts": 14
   },
@@ -118,13 +118,13 @@
    "moving": false,
    "video": "/store-media/orchestra/clarinet.mp4",
    "large": "/store-media/orchestra/large/clarinet.mp4",
-   "size": "661 × 79 × 79",
+   "size": "661 × 80 × 80",
    "tris": [
-    14793,
-    6650,
-    2653
+    86668,
+    39009,
+    15613
    ],
-   "parts": 12
+   "parts": 14
   },
   {
    "title": "Bass Clarinet",
@@ -132,13 +132,13 @@
    "moving": false,
    "video": "/store-media/orchestra/bass_clarinet.mp4",
    "large": "/store-media/orchestra/large/bass_clarinet.mp4",
-   "size": "1191 × 130 × 384",
+   "size": "1151 × 124 × 321",
    "tris": [
-    17556,
-    7889,
-    3149
+    139056,
+    62601,
+    25077
    ],
-   "parts": 15
+   "parts": 17
   },
   {
    "title": "Bassoon",
@@ -146,13 +146,13 @@
    "moving": false,
    "video": "/store-media/orchestra/bassoon.mp4",
    "large": "/store-media/orchestra/large/bassoon.mp4",
-   "size": "1356 × 134 × 399",
+   "size": "1355 × 149 × 258",
    "tris": [
-    18812,
-    8453,
-    3372
+    141299,
+    63576,
+    25423
    ],
-   "parts": 15
+   "parts": 16
   },
   {
    "title": "Contrabassoon",
@@ -160,13 +160,13 @@
    "moving": false,
    "video": "/store-media/orchestra/contrabassoon.mp4",
    "large": "/store-media/orchestra/large/contrabassoon.mp4",
-   "size": "1506 × 420 × 624",
+   "size": "1499 × 338 × 353",
    "tris": [
-    31784,
-    14292,
-    5706
+    175286,
+    78899,
+    31587
    ],
-   "parts": 15
+   "parts": 17
   }
  ],
  "pictures": [],
@@ -218,7 +218,43 @@
  "hero": "/store-media/orchestra/hero-piccolo.mp4",
  "heroLarge": "/store-media/orchestra/hero-piccolo.mp4",
  "card": "/store-media/orchestra/card-piccolo.mp4",
- "version": "2.3",
+ "version": "3.0",
+ "updated": "28 December 2026",
+ "history": [
+  [
+   "3.0",
+   "December 2026",
+   "All 36 instruments redrawn or reworked against reference photographs. Relief and roughness maps, rounder parts, new mallets, beaters and stands."
+  ],
+  [
+   "2.3",
+   "December 2026",
+   "Lighter FBX files beside the GLBs, a preview picture for every instrument, a clearer README and a linked catalogue."
+  ],
+  [
+   "2.2",
+   "December 2026",
+   "A UV map on every part, ready to bake, paint or retexture."
+  ],
+  [
+   "2.1",
+   "December 2026",
+   "Violin, viola, cello and double bass ready to animate: every string, peg and tuner on its own, with markers for bow, hand and chin."
+  ],
+  [
+   "2.0",
+   "October 2026",
+   "Five new instruments: harpsichord, fortepiano, vibraphone, hurdy-gurdy and mandolin. USDZ files for iPhone, iPad and Mac."
+  ],
+  [
+   "1.0",
+   "October 2026",
+   "First release: 31 instruments."
+  ]
+ ],
+ "whatsNew": [
+  "Forged key arms, engraved cups, hinge tubes, posts and springs in their real places. The piccolo, oboe and cor anglais are redrawn."
+ ],
  "packCount": 36,
  "packPrice": 29
 }

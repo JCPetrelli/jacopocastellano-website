@@ -1,6 +1,6 @@
 {
  "type": "orchestra",
- "about": "A mahogany grand fortepiano of about 1830, modelled from a museum instrument: 78 keys, bird's-eye maple nameboard with a blank oval plaque, an all-wooden frame, wedge dampers, red felt at the hitch pins, a spindle music desk, three turned legs on brass castors and a lyre with two pedals.",
+ "about": "A mahogany grand fortepiano of about 1830, modelled from a museum instrument: flamed panels, a square tail, 78 keys, bird's-eye maple nameboard with a blank oval plaque, an all-wooden frame, wedge dampers, red felt at the hitch pins, a lattice music desk, three turned legs on brass castors and a lyre with two pedals.",
  "formats": [
   "GLB, FBX, OBJ and USDZ for the instrument, plus the Blender file.",
   "USDZ opens in Quick Look on a Mac, iPhone or iPad: put the instrument in your room at real size.",
@@ -10,7 +10,7 @@
  "animate": "Each instrument is split into named parts under one root. On Fortepiano the parts that move have their pivot on the hinge, slide or axis. There is no armature, so the parts fit any rig or animation of your own.",
  "notes": [
   "The models are stylised, not engineering copies.",
-  "Image textures are used on the fortepiano.",
+  "Colour textures are used on the fortepiano.",
   "The two lighter detail levels keep the shape for real-time use; check them at the distance you need.",
   "Every file was re-imported and checked in Blender. GLB and FBX import into Godot 4.7 at real size, Y-up, with every part, UV map and texture. GLB and FBX import into Unreal Engine 5.5 at real size, with every part and texture. FBX and OBJ open in TouchDesigner at real size.",
   "No real maker's name or logo appears anywhere."
@@ -32,7 +32,7 @@
   ],
   [
    "Textures",
-   "6 wood-grain images, 1024 × 1024 PNG, base colour only. No normal or roughness maps: shine and roughness are material values."
+   "PNG, 6 colour images at 1024 x 1024, 6 relief (normal) maps at 1024 x 1024, 11 roughness maps at 512 x 512."
   ],
   [
    "Materials",
@@ -48,11 +48,11 @@
   ],
   [
    "Download",
-   "One ZIP, 26.1 MB"
+   "One ZIP, 86.8 MB"
   ],
   [
    "Version",
-   "2.3. Updates are free for everyone who bought."
+   "3.0. Updates are free for everyone who bought."
   ]
  ],
  "items": [
@@ -62,13 +62,13 @@
    "moving": true,
    "video": "/store-media/orchestra/fortepiano.mp4",
    "large": "/store-media/orchestra/large/fortepiano.mp4",
-   "size": "1284 × 2314 × 1751",
+   "size": "1281 × 2335 × 1752",
    "tris": [
-    49108,
-    22196,
-    10240
+    73824,
+    33502,
+    14610
    ],
-   "parts": 44
+   "parts": 60
   }
  ],
  "pictures": [
@@ -133,7 +133,43 @@
  "hero": "/store-media/orchestra/hero-fortepiano.mp4",
  "heroLarge": "/store-media/orchestra/hero-fortepiano.mp4",
  "card": "/store-media/orchestra/card-fortepiano.mp4",
- "version": "2.3",
+ "version": "3.0",
+ "updated": "28 December 2026",
+ "history": [
+  [
+   "3.0",
+   "December 2026",
+   "All 36 instruments redrawn or reworked against reference photographs. Relief and roughness maps, rounder parts, new mallets, beaters and stands."
+  ],
+  [
+   "2.3",
+   "December 2026",
+   "Lighter FBX files beside the GLBs, a preview picture for every instrument, a clearer README and a linked catalogue."
+  ],
+  [
+   "2.2",
+   "December 2026",
+   "A UV map on every part, ready to bake, paint or retexture."
+  ],
+  [
+   "2.1",
+   "December 2026",
+   "Violin, viola, cello and double bass ready to animate: every string, peg and tuner on its own, with markers for bow, hand and chin."
+  ],
+  [
+   "2.0",
+   "October 2026",
+   "Five new instruments: harpsichord, fortepiano, vibraphone, hurdy-gurdy and mandolin. USDZ files for iPhone, iPad and Mac."
+  ],
+  [
+   "1.0",
+   "October 2026",
+   "First release: 31 instruments."
+  ]
+ ],
+ "whatsNew": [
+  "Redrawn from a measured photograph: a square tail, flamed mahogany panels, a maple lid stick and bronze pedals."
+ ],
  "packCount": 36,
  "packPrice": 29
 }
