@@ -13,7 +13,6 @@ images:
 tags:
   - Code
   - Astro
-  - Python
   - Illustration
   - Web Design
 role: "Designer & Developer"
@@ -26,8 +25,6 @@ role: "Designer & Developer"
 Every page opens with a street scene, and the building in it belongs to the subject of the page. The town hall, the cathedral, the Leaning Tower, the House under the Star and the others are drawn from the real ones. The houses around them are invented.
 
 There is a day version and a night version of each scene. The page works out the height of the sun in Toruń and shows the right one, whatever the visitor's time zone, so the windows light up when it gets dark there.
-
-The drawings are vector files written by Python scripts, one function per building.
 
 ## The posters
 
