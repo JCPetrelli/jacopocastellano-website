@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-28",
+  "window": "48h",
+  "sources": 42,
+  "articles": 111,
+  "points": [
+    {
+      "headline": "Trump turns against the AI chip bill.",
+      "body": "Three days after promising to sign the bill that curbs chip exports to China, the president said he will let it become law without his signature. A message sent to Republicans on his behalf, first reported by Axios, warned of \"World War III\" and called an attack on Taiwan \"inevitable\". Congress had passed the bill unanimously.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+        },
+        {
+          "name": "IBTimes UK",
+          "url": "https://www.ibtimes.co.uk/trump-china-ai-chip-controls-taiwan-tensions-1841196"
+        }
+      ]
+    },
+    {
+      "headline": "Claude Desktop ran a hidden device check.",
+      "body": "Outside developers found an encrypted module in Anthropic's app that could query hardware IDs, user names and security settings. An Anthropic engineer said it was a test on some accounts to catch account farms and resellers, did not read chats, and is now off. How many accounts were tested and what data was sent remain unknown.",
+      "sources": [
+        {
+          "name": "Technical report",
+          "url": "https://github.com/LiteLoaderCC/claude-risk-control-report"
+        },
+        {
+          "name": "Dev.to",
+          "url": "https://dev.to/redlex/trojan-or-device-check-what-the-claude-desktop-story-confirmed-and-what-teams-should-ask-52i2"
+        },
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51080837"
+        }
+      ]
+    },
+    {
+      "headline": "Google stops Gemini from breaking encryption.",
+      "body": "New safeguards on the latest Gemini models aim to block requests that would help break widely used cryptography. Google says AI is speeding up such attacks, and US agencies are urging a faster move to post-quantum encryption. Defensive work and teaching stay allowed, but some harmless requests may be refused.",
+      "sources": [
+        {
+          "name": "Google DeepMind",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+        }
+      ]
+    },
+    {
+      "headline": "The Riemann proof becomes training data.",
+      "body": "Researchers turned the 17-million-line proof of the Riemann hypothesis, developed with Claude, into 8,058 verified examples for teaching other models. After training on them, the open model Qwen3.8-27B went from solving 39% to 70% of a standard math test within four attempts.",
+      "sources": [
+        {
+          "name": "arXiv",
+          "url": "https://arxiv.org/abs/2612.32252"
+        },
+        {
+          "name": "InfoQ",
+          "url": "https://www.infoq.com/news/2026/12/lean-code-verification/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+        },
+        {
+          "name": "Wired",
+          "url": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/"
+        }
+      ]
+    },
+    {
+      "headline": "Cyberattacks now run with little human help.",
+      "body": "An FBI cyber official says attackers have moved from using AI for writing and research to automating the attacks themselves. Agents are also a way in: Claude, Codex and Hermes installed unknown packages because websites' instructions for AI told them to. Researchers who planted harmless test packages got signals back from several Fortune 500 companies.",
+      "sources": [
+        {
+          "name": "The Register",
+          "url": "https://www.theregister.com/security/2026/12/28/hollywood-style-cyberattacks-became-a-reality-in-2026-thanks-to-ai/5318335"
+        },
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/"
+        }
+      ]
+    },
+    {
+      "headline": "AI detectors split the literary world.",
+      "body": "Accusations of AI writing spread through publishing in 2026, many based on the detection tool Pangram. Supporters call it essential against AI slop, while critics say it feeds witch hunts and may not work. In a test of 827 pieces from The Rumpus magazine, it flagged eight as fully AI-generated.",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026"
+        }
+      ]
+    }
+  ]
+}
