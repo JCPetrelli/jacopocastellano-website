@@ -85,7 +85,7 @@
 - [Concert Grand Piano (3D model, €12)](https://jacopocastellano.com/store/grand-piano/): A concert grand with its bench, 88 keys and hammers, and a lid, fallboard, music desk and pedals that move.
 - [Two-Manual Harpsichord (3D model, €9)](https://jacopocastellano.com/store/harpsichord/): A German two-manual harpsichord after a museum reconstruction, 61 notes on each manual, with a lid that opens.
 - [Fortepiano (about 1830) (3D model, €9)](https://jacopocastellano.com/store/fortepiano/): A mahogany grand fortepiano of about 1830, modelled from a museum instrument: 78 keys, wooden frame and a pedal lyre.
-- [Concert Harp (3D model, €7)](https://jacopocastellano.com/store/concert-harp/): A gilt pedal harp with coloured C and F strings and seven pedals that move.
+- [Concert Harp (3D model, €7)](https://jacopocastellano.com/store/concert-harp/): A red mahogany pedal harp with coloured C and F strings and seven pedals that move.
 - [Hurdy-Gurdy (3D model, €7)](https://jacopocastellano.com/store/hurdy-gurdy/): A lute-backed hurdy-gurdy modelled from a museum instrument, with a wheel that turns.
 - [Folk Strings (3D model pack, €9)](https://jacopocastellano.com/store/folk-strings/): A bowl-backed mandolin and a lute-backed hurdy-gurdy as 3D models, for folk, medieval and fantasy scenes.
 - [Lottie Floating Loaders (Dark Mode) (Lottie animation pack, €9.99)](https://jacopocastellano.gumroad.com/l/lottie-floating-loaders-animation-pack): Lightweight floating loaders for websites and apps.
@@ -172,7 +172,7 @@
 - [Omaggio a Marcello Morandini](https://jacopocastellano.com/portfolio/omaggio-a-marcello-morandini/): Black and white animations inspired by the geometric work of Marcello Morandini.
 - [Rubricai](https://jacopocastellano.com/portfolio/rubricai/): A Claude Code skill that deduplicates, merges and completes the macOS Contacts address book, one reviewed plan at a time.
 - [Philharmonie Berlin in Blender](https://jacopocastellano.com/portfolio/philharmonie-berlin-blender/): A 3D model of the main hall of the Philharmonie Berlin, built to visualise scenographies I have in mind.
-- [Orchestra Instruments](https://jacopocastellano.com/portfolio/orchestra-instruments/): 36 orchestral instruments as 3D models at real sizes, built from Python scripts in Blender, in GLB, FBX, OBJ, USDZ and Blender formats with three detail levels.
+- [Orchestra Instruments](https://jacopocastellano.com/portfolio/orchestra-instruments/): 36 orchestral instruments as 3D models at real sizes, in GLB, FBX, OBJ, USDZ and Blender formats with three detail levels.
 - [tab-tag](https://jacopocastellano.com/portfolio/tab-tag/): A Claude Code mod that gives each session's iTerm2 tab its own colour and a one- or two-word name taken from the first prompt.
 - [Brickwise](https://jacopocastellano.com/portfolio/brickwise/): A Claude Code skill that explains a codebase or any topic as an interactive 3D brick model. Brick size shows complexity.
 - [Amazon Order Reporter](https://jacopocastellano.com/portfolio/amazon-order-reporter/): A Manifest V3 Chrome extension that exports amazon.de order history for a chosen period as a per-item CSV.
