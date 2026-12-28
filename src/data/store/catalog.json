@@ -27,13 +27,13 @@
     }
   ],
   "featured": {
-    "kicker": "New",
-    "title": "Musical Instruments",
-    "text": "30 animated instruments, from guitars and violin to brass, woodwinds and a full drum kit, each played in its own way.",
+    "kicker": "New: version 3.0",
+    "title": "Orchestra Instruments",
+    "text": "36 orchestral instruments as 3D models at real size, all reworked for version 3.0, from the violin to the tubular bells.",
     "slugs": [
-      "musical-instruments"
+      "orchestra-instruments"
     ],
-    "video": "musical-instruments"
+    "video": "orchestra-instruments"
   },
   "products": [
     {
