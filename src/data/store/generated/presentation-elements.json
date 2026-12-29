@@ -1,0 +1,618 @@
+{
+ "type": "lottie",
+ "name": "Presentation Elements: 30 Lottie Animations for Slides and Decks (Dark + Light)",
+ "summary": "30 animated building blocks for slides and pitch decks as Lottie JSON and dotLottie files, each in a dark and a light version, 400x400, 60 fps, transparent background, 3-second seamless loops.",
+ "intro": [
+  "30 animated elements for presentations, pitch decks, explainer videos, webinars and landing pages that look like slides: steps, timelines, diagrams, annotations and the small moments of a talk. Each one comes in a dark and a light version (60 files), so it sits on dark title slides and on white content slides.",
+  "The style is flat explainer motion on clean slide line art: easeOutBack pops with a small overshoot, squash and stretch on every landing, 100-130 ms between repeated parts, five slide accents (blue, teal, amber, coral, violet) on neutral greys. Text lines are drawn as placeholder bars, so the elements work in any language; the few numbers and letters (1 2 3, S W O T, Q and A, 02, 86 %) are vector shapes. No logos, no product names."
+ ],
+ "notes": [
+  "How they play: every file is a seamless 3-second loop. The build elements (steps, agenda, timeline, pyramid, SWOT, pros and cons, annotation, callout, quote, org chart, mind map, stepper, KPI, divider, Q and A, roadmap) start and end on the finished element: with <code>loop: false</code> they build once and stop on the complete picture, with <code>loop: true</code> they rebuild every 3 seconds. The other elements play one beat and rest, or move all the time (funnel, slider, laser, next slide, magnifier, process arrows).",
+  "Using them in a presentation app: presentation apps that support Lottie (directly or through an add-in or plug-in) can import the <code>.json</code> file. In any other presentation app, turn the <code>.json</code> into a GIF or an MP4 with a Lottie-to-video converter and insert that as a picture (GIF) or a video set to play automatically and loop. README.txt has the steps.",
+  "Nothing is filled with the background colour, so the files also work on coloured slides."
+ ],
+ "inside": [
+  "Structure: numbered steps (stair blocks with 1-2-3), agenda checklist, timeline with milestones, progress stepper, section divider (02), roadmap with a travelling map pin",
+  "Diagrams: process arrows (chevrons), cycle diagram, funnel, pyramid, Venn diagram, SWOT grid, org chart, mind map, puzzle pieces",
+  "Comparing and measuring: pros and cons, KPI counter (counts up to 86 %), before and after slider",
+  "Pointing things out: annotation highlight (circle, marker, wavy underline), callout pointer, laser pointer over a slide, magnifier focus, spotlight on a podium",
+  "Ideas and goals: idea lightbulb, goal flag planted in a target",
+  "Talk moments: quote marks, Q and A bubbles, next slide (remote click and deck), handshake, thank-you wave"
+ ],
+ "formats": [
+  "<code>.json</code>: Lottie, for lottie-web, the iOS and Android Lottie libraries, dotLottie players, site builders and design tools that import Lottie",
+  "<code>.lottie</code>: dotLottie, smaller, for dotLottie players",
+  "<code>.png</code>: poster frame (the finished element)"
+ ],
+ "specs": [
+  "400x400, 60 fps, 180 frames (3 s), transparent background, 7-65 kB per JSON file.",
+  "Vector shapes only: no images, fonts or expressions, so colours are easy to change in any Lottie editor."
+ ],
+ "licence": "Personal and commercial use (presentations, websites, apps, videos, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.",
+ "tags": [
+  "presentation",
+  "slides",
+  "slide deck",
+  "pitch deck",
+  "lottie",
+  "animated icons",
+  "infographic",
+  "timeline",
+  "diagram",
+  "process",
+  "swot",
+  "funnel",
+  "mind map",
+  "org chart",
+  "business",
+  "dark mode",
+  "light mode",
+  "explainer",
+  "webinar",
+  "ui animation"
+ ],
+ "count": 30,
+ "variants": [
+  "dark",
+  "light"
+ ],
+ "groups": [
+  "Structure",
+  "Diagrams",
+  "Comparing and measuring",
+  "Pointing things out",
+  "Ideas and goals",
+  "Talk moments"
+ ],
+ "items": [
+  {
+   "title": "Numbered Steps",
+   "description": "Three stair blocks grow up and numbered discs 1, 2 and 3 drop onto them one by one, each landing with a squash. Rests on the finished steps.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Structure",
+   "media": {
+    "dark": {
+     "src": "/store-media/presentation-elements/present-numbered-steps-dark.mp4",
+     "bg": "#0f1324"
+    },
+    "light": {
+     "src": "/store-media/presentation-elements/present-numbered-steps-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Agenda Checklist",
+   "description": "A current-topic bar moves down a four-item agenda while each item ticks off and dims. Rests on the completed agenda.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Structure",
+   "media": {
+    "dark": {
+     "src": "/store-media/presentation-elements/present-agenda-checklist-dark.mp4",
+     "bg": "#0f1324"
+    },
+    "light": {
+     "src": "/store-media/presentation-elements/present-agenda-checklist-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Timeline Milestones",
+   "description": "A timeline axis draws left to right; at each milestone a dot pops, a stem grows and a card lands, above and below in turn. Rests on the full timeline.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Structure",
+   "media": {
+    "dark": {
+     "src": "/store-media/presentation-elements/present-timeline-milestones-dark.mp4",
+     "bg": "#0f1324"
+    },
+    "light": {
+     "src": "/store-media/presentation-elements/present-timeline-milestones-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Process Arrows",
+   "description": "Three chevron steps of a process: the last one leaves, the others slide on one slot and it comes back in at the start. Continuous loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Diagrams",
+   "media": {
+    "dark": {
+     "src": "/store-media/presentation-elements/present-process-arrows-dark.mp4",
+     "bg": "#0f1324"
+    },
+    "light": {
+     "src": "/store-media/presentation-elements/present-process-arrows-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Cycle Diagram",
+   "description": "Four stages on a ring of curved arrows; the ring ratchets a quarter turn per beat with an overshoot while the stage icons stay upright. Continuous loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Diagrams",
+   "media": {
+    "dark": {
+     "src": "/store-media/presentation-elements/present-cycle-diagram-dark.mp4",
+     "bg": "#0f1324"
+    },
+    "light": {
+     "src": "/store-media/presentation-elements/present-cycle-diagram-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Funnel",
+   "description": "Leads drop into a four-stage funnel, a wave runs down the stages and one converted lead drops out of the spout. Continuous loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Diagrams",
+   "media": {
+    "dark": {
+     "src": "/store-media/presentation-elements/present-sales-funnel-dark.mp4",
+     "bg": "#0f1324"
+    },
+    "light": {
+     "src": "/store-media/presentation-elements/present-sales-funnel-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Pyramid",
+   "description": "Four pyramid tiers drop in from the base up, each landing with a squash, and sparkles pop at the apex. Rests on the full pyramid.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Diagrams",
+   "media": {
+    "dark": {
+     "src": "/store-media/presentation-elements/present-pyramid-dark.mp4",
+     "bg": "#0f1324"
+    },
+    "light": {
+     "src": "/store-media/presentation-elements/present-pyramid-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Venn Diagram",
+   "description": "Three translucent circles drift apart and snap back together with an overshoot; a star pops in the shared middle. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Diagrams",
+   "media": {
+    "dark": {
+     "src": "/store-media/presentation-elements/present-venn-overlap-dark.mp4",
+     "bg": "#0f1324"
+    },
+    "light": {
+     "src": "/store-media/presentation-elements/present-venn-overlap-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "SWOT Grid",
+   "description": "The four SWOT tiles gather into one, then burst back out to their quadrants and their letters pop in. Rests on the grid.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Diagrams",
+   "media": {
+    "dark": {
+     "src": "/store-media/presentation-elements/present-swot-grid-dark.mp4",
+     "bg": "#0f1324"
+    },
+    "light": {
+     "src": "/store-media/presentation-elements/present-swot-grid-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Pros and Cons",
+   "description": "A check badge and a cross badge land, then pros and cons fill in turn by turn and the pros side gets a ring. Rests on the comparison.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Comparing and measuring",
+   "media": {
+    "dark": {
+     "src": "/store-media/presentation-elements/present-pros-cons-dark.mp4",
+     "bg": "#0f1324"
+    },
+    "light": {
+     "src": "/store-media/presentation-elements/present-pros-cons-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Annotation Highlight",
+   "description": "A hand-drawn circle loops round a word, a marker highlight sweeps along a line and a wavy underline draws under the next one. Rests on the marked-up text.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Pointing things out",
+   "media": {
+    "dark": {
+     "src": "/store-media/presentation-elements/present-annotation-highlight-dark.mp4",
+     "bg": "#0f1324"
+    },
+    "light": {
+     "src": "/store-media/presentation-elements/present-annotation-highlight-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Callout Pointer",
+   "description": "A target pulses on a picture, a leader line draws out from it and a callout box pops at its end with two text lines. Rests on the callout.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Pointing things out",
+   "media": {
+    "dark": {
+     "src": "/store-media/presentation-elements/present-callout-pointer-dark.mp4",
+     "bg": "#0f1324"
+    },
+    "light": {
+     "src": "/store-media/presentation-elements/present-callout-pointer-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Quote",
+   "description": "The opening quote mark drops in with a squash, the quote lines write out, the closing mark spins in and the author line pops. Rests on the quote.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Talk moments",
+   "media": {
+    "dark": {
+     "src": "/store-media/presentation-elements/present-quote-marks-dark.mp4",
+     "bg": "#0f1324"
+    },
+    "light": {
+     "src": "/store-media/presentation-elements/present-quote-marks-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Idea Lightbulb",
+   "description": "A lightbulb flickers off and on, then lights with a squash while its rays burst out one by one. Rests lit.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Ideas and goals",
+   "media": {
+    "dark": {
+     "src": "/store-media/presentation-elements/present-idea-lightbulb-dark.mp4",
+     "bg": "#0f1324"
+    },
+    "light": {
+     "src": "/store-media/presentation-elements/present-idea-lightbulb-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Goal Flag",
+   "description": "A waving flag drops into the bullseye of a target; the rings ripple out and the pole wobbles still. Rests on the planted flag.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Ideas and goals",
+   "media": {
+    "dark": {
+     "src": "/store-media/presentation-elements/present-goal-flag-dark.mp4",
+     "bg": "#0f1324"
+    },
+    "light": {
+     "src": "/store-media/presentation-elements/present-goal-flag-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Roadmap",
+   "description": "A map pin travels a winding road, stopping at each milestone (which fills) and landing by the flag at the end. Rests at the flag.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Structure",
+   "media": {
+    "dark": {
+     "src": "/store-media/presentation-elements/present-roadmap-pin-dark.mp4",
+     "bg": "#0f1324"
+    },
+    "light": {
+     "src": "/store-media/presentation-elements/present-roadmap-pin-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Org Chart",
+   "description": "The team lead pops, the connectors grow down and out, and three team members pop in one by one. Rests on the chart.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Diagrams",
+   "media": {
+    "dark": {
+     "src": "/store-media/presentation-elements/present-org-chart-dark.mp4",
+     "bg": "#0f1324"
+    },
+    "light": {
+     "src": "/store-media/presentation-elements/present-org-chart-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Mind Map",
+   "description": "The central idea pops, six curved branches grow out clockwise and their topics pop at the ends; the centre then breathes. Rests on the map.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Diagrams",
+   "media": {
+    "dark": {
+     "src": "/store-media/presentation-elements/present-mind-map-dark.mp4",
+     "bg": "#0f1324"
+    },
+    "light": {
+     "src": "/store-media/presentation-elements/present-mind-map-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Progress Stepper",
+   "description": "A progress bar fills from step to step and each step turns into a check as it is reached; a ring marks the finish. Rests complete.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Structure",
+   "media": {
+    "dark": {
+     "src": "/store-media/presentation-elements/present-progress-stepper-dark.mp4",
+     "bg": "#0f1324"
+    },
+    "light": {
+     "src": "/store-media/presentation-elements/present-progress-stepper-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "KPI Counter",
+   "description": "A KPI card counts up to 86 % with a bar filling under the number, then a trend badge pops. Rests on the result.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Comparing and measuring",
+   "media": {
+    "dark": {
+     "src": "/store-media/presentation-elements/present-kpi-counter-dark.mp4",
+     "bg": "#0f1324"
+    },
+    "light": {
+     "src": "/store-media/presentation-elements/present-kpi-counter-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Before and After Slider",
+   "description": "A slider handle drags right and left across a picture, revealing the finished colour side over the line-art side. Continuous loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Comparing and measuring",
+   "media": {
+    "dark": {
+     "src": "/store-media/presentation-elements/present-before-after-slider-dark.mp4",
+     "bg": "#0f1324"
+    },
+    "light": {
+     "src": "/store-media/presentation-elements/present-before-after-slider-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Section Divider",
+   "description": "A big 02 rises out of a rule, the rule opens both ways and the section title writes out below. Rests on the divider.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Structure",
+   "media": {
+    "dark": {
+     "src": "/store-media/presentation-elements/present-section-divider-dark.mp4",
+     "bg": "#0f1324"
+    },
+    "light": {
+     "src": "/store-media/presentation-elements/present-section-divider-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Q and A",
+   "description": "A Q speech bubble pops with a wiggle, an answer bubble shows typing dots and then its A pops in. Rests on both bubbles.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Talk moments",
+   "media": {
+    "dark": {
+     "src": "/store-media/presentation-elements/present-qa-bubbles-dark.mp4",
+     "bg": "#0f1324"
+    },
+    "light": {
+     "src": "/store-media/presentation-elements/present-qa-bubbles-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Thank You Wave",
+   "description": "An open hand waves from the wrist with motion lines at each swing while a heart floats by. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Talk moments",
+   "media": {
+    "dark": {
+     "src": "/store-media/presentation-elements/present-thank-you-wave-dark.mp4",
+     "bg": "#0f1324"
+    },
+    "light": {
+     "src": "/store-media/presentation-elements/present-thank-you-wave-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Laser Pointer",
+   "description": "A presenter's laser dot with a short trail picks out the bullets of a slide one by one, circles the middle one and pings; a marker highlight follows it from row to row. Continuous loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Pointing things out",
+   "media": {
+    "dark": {
+     "src": "/store-media/presentation-elements/present-laser-pointer-dark.mp4",
+     "bg": "#0f1324"
+    },
+    "light": {
+     "src": "/store-media/presentation-elements/present-laser-pointer-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Next Slide",
+   "description": "A presenter remote clicks, the front slide flies off and the deck moves up one slide, three times per loop. Continuous loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Talk moments",
+   "media": {
+    "dark": {
+     "src": "/store-media/presentation-elements/present-next-slide-dark.mp4",
+     "bg": "#0f1324"
+    },
+    "light": {
+     "src": "/store-media/presentation-elements/present-next-slide-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Spotlight",
+   "description": "A stage light searches left and right, settles on the podium and the star on it lights up with sparkles. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Pointing things out",
+   "media": {
+    "dark": {
+     "src": "/store-media/presentation-elements/present-spotlight-dark.mp4",
+     "bg": "#0f1324"
+    },
+    "light": {
+     "src": "/store-media/presentation-elements/present-spotlight-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Puzzle Pieces",
+   "description": "Four jigsaw pieces drift apart, then click back together one by one with a squash, and a sparkle pops at the seam. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Diagrams",
+   "media": {
+    "dark": {
+     "src": "/store-media/presentation-elements/present-puzzle-pieces-dark.mp4",
+     "bg": "#0f1324"
+    },
+    "light": {
+     "src": "/store-media/presentation-elements/present-puzzle-pieces-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Magnifier Focus",
+   "description": "A magnifying glass glides over three slide icons; each one grows and takes its colour while it is under the lens. Continuous loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Pointing things out",
+   "media": {
+    "dark": {
+     "src": "/store-media/presentation-elements/present-magnifier-focus-dark.mp4",
+     "bg": "#0f1324"
+    },
+    "light": {
+     "src": "/store-media/presentation-elements/present-magnifier-focus-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Handshake",
+   "description": "Two sleeves meet in a clasp that shakes up and down, and sparkles pop when the deal is done. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Talk moments",
+   "media": {
+    "dark": {
+     "src": "/store-media/presentation-elements/present-handshake-dark.mp4",
+     "bg": "#0f1324"
+    },
+    "light": {
+     "src": "/store-media/presentation-elements/present-handshake-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "value": "30",
+   "label": "animations"
+  },
+  {
+   "value": "2",
+   "label": "versions each: dark and light"
+  },
+  {
+   "value": "3",
+   "label": "files each: JSON, dotLottie, PNG"
+  },
+  {
+   "value": "60",
+   "label": "fps, 400 × 400, transparent"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I play the files on a website?",
+   "a": "Load lottie-web or a dotLottie player and point it at the .json or .lottie file."
+  },
+  {
+   "q": "Can I change the colours?",
+   "a": "Yes. The files are vector shapes only, so any Lottie editor can recolour them."
+  },
+  {
+   "q": "Do they work on dark and light pages?",
+   "a": "Yes. Every animation comes in a dark and a light version. Switch between them in the gallery above."
+  },
+  {
+   "q": "Can I use them in client work?",
+   "a": "Yes, in your own and your clients' projects. You may not resell or share the files themselves."
+  }
+ ],
+ "hero": "/store-media/presentation-elements/hero.mp4",
+ "heroLarge": "/store-media/presentation-elements/hero.mp4",
+ "card": "/store-media/presentation-elements/card.mp4"
+}

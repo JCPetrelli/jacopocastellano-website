@@ -1,0 +1,478 @@
+{
+ "type": "lottie",
+ "name": "Professionals: 30 Lottie Animations",
+ "summary": "30 animated people at work, one profession each with its typical prop and action, as looping Lottie files: JSON and dotLottie, 400x400, transparent background.",
+ "intro": [
+  "30 looping animations of friendly, flat-style people at work: a doctor, a chef, a teacher, a developer, a firefighter and 25 more, each one doing the thing that makes the job recognisable. Use them on career and job pages, team and \"about us\" sections, onboarding screens, course and school material, booking and service apps, presentations and social posts. The cast is mixed on purpose: 15 women and 15 men, six skin tones, different ages and hair styles, one figure in a headscarf. Uniforms carry no real insignia, flags, logos or brand names."
+ ],
+ "notes": [],
+ "inside": [
+  "Doctor with a stethoscope and a beating heart, nurse ticking a clipboard, scientist with a bubbling flask, vet cuddling a puppy, dentist brushing a big tooth, astronaut floating and waving",
+  "Firefighter aiming a hose, police officer blowing a whistle, engineer unrolling a blueprint, construction worker hammering a nail, farmer lifting a carrot, mechanic twirling a wrench, electrician lighting a bulb, plumber fixing a dripping pipe, gardener watering a flower",
+  "Chef flipping a pancake, pilot saluting with a plane circling, barista pouring latte art, delivery courier with a parcel, mail carrier holding up a letter, hairdresser with scissors and comb, judge with a gavel",
+  "Teacher at a chalkboard, artist painting at an easel, photographer with a camera flash, musician playing guitar, developer typing code, designer drawing with a pen tablet, accountant with a calculator, journalist with a microphone"
+ ],
+ "formats": [
+  "<code>.json</code>: Lottie (lottie-web, iOS and Android Lottie libraries, site builders and design tools that import Lottie)",
+  "<code>.lottie</code>: dotLottie, smaller, for dotLottie players",
+  "<code>.png</code>: poster frame"
+ ],
+ "specs": [
+  "400x400, 60 fps, transparent background, 2 s seamless loops, 24-122 kB per JSON file.",
+  "One version for dark and light pages: people and props are drawn in mid tones that read on both.",
+  "Vector shapes only: no images, fonts or expressions, so colours are easy to change in any Lottie editor."
+ ],
+ "licence": "Personal and commercial use (websites, apps, games, videos, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.",
+ "tags": [
+  "lottie",
+  "people",
+  "professions",
+  "jobs",
+  "occupations",
+  "characters",
+  "avatars",
+  "doctor",
+  "teacher",
+  "chef",
+  "developer",
+  "firefighter",
+  "diverse",
+  "lottie animation",
+  "animated icons",
+  "web animation",
+  "ui animation",
+  "json animation",
+  "careers",
+  "flat illustration"
+ ],
+ "count": 30,
+ "variants": [],
+ "groups": [],
+ "items": [
+  {
+   "title": "Doctor",
+   "description": "A doctor in a white coat holds out a stethoscope while a red heart beats beside her. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/professionals/professional-doctor.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Nurse",
+   "description": "A nurse in teal scrubs ticks three boxes on a clipboard, one after another. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/professionals/professional-nurse.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Chef",
+   "description": "A chef in a white hat flips a pancake in a pan; it spins up and lands with a squash while steam rises. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/professionals/professional-chef.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Firefighter",
+   "description": "A firefighter in a red helmet aims a hose; the water jet arcs out with drops falling off its end. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/professionals/professional-firefighter.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Police Officer",
+   "description": "A police officer in a peaked cap raises a hand and blows a whistle in two short blasts. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/professionals/professional-police-officer.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Teacher",
+   "description": "A teacher in a headscarf points at a chalkboard where a circle, a triangle and a square appear in turn. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/professionals/professional-teacher.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Scientist",
+   "description": "A scientist in glasses swirls a flask whose liquid bubbles and changes colour. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/professionals/professional-scientist.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Engineer",
+   "description": "An engineer in a white hard hat unrolls a blueprint and a house plan draws itself on it. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/professionals/professional-engineer.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Construction Worker",
+   "description": "A construction worker in a hard hat and safety vest drives a nail into a beam in three hammer blows. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/professionals/professional-construction-worker.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Farmer",
+   "description": "A farmer in a straw hat holds a basket of vegetables and lifts a carrot up proudly. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/professionals/professional-farmer.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Pilot",
+   "description": "A pilot in a cap salutes while a small plane flies a circle above his head. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/professionals/professional-pilot.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Astronaut",
+   "description": "An astronaut in a helmet floats gently and waves while stars twinkle around her. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/professionals/professional-astronaut.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Artist",
+   "description": "A painter with a palette paints a sun, a hill and a wave on a canvas, one brush stroke at a time. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/professionals/professional-artist.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Photographer",
+   "description": "A photographer holds a camera; the shutter closes and the flash fires twice per loop. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/professionals/professional-photographer.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Musician",
+   "description": "A musician strums an acoustic guitar, nods to the beat and music notes float up. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/professionals/professional-musician.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Developer",
+   "description": "A developer in a hoodie types on a keyboard while lines of code fill a window line by line; a green check pops up and both hands lift off the keys in a small cheer. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/professionals/professional-developer.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Designer",
+   "description": "A designer draws a vector curve with a pen tablet: anchor points appear, the curve draws and fills. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/professionals/professional-designer.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Barista",
+   "description": "A barista pours milk into a cup of coffee, a latte-art heart appears and steam rises. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/professionals/professional-barista.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Mechanic",
+   "description": "A mechanic in overalls tosses and twirls a wrench beside two turning gears. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/professionals/professional-mechanic.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Electrician",
+   "description": "An electrician in safety goggles holds a light bulb that flickers twice and then lights up. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/professionals/professional-electrician.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Plumber",
+   "description": "A plumber in overalls tightens a dripping pipe joint with a pipe wrench until the leak stops. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/professionals/professional-plumber.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Gardener",
+   "description": "A gardener with a watering can waters a pot; the sprout grows and a flower opens. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/professionals/professional-gardener.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Delivery Courier",
+   "description": "A delivery courier holds a parcel; a second parcel drops onto it with a squash and a check mark pops. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/professionals/professional-delivery-courier.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Judge",
+   "description": "A judge in a robe bangs a gavel on its block at the bench, twice per loop. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/professionals/professional-judge.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Accountant",
+   "description": "An accountant in glasses taps a calculator: the digits add up and a receipt rolls out. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/professionals/professional-accountant.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Journalist",
+   "description": "A journalist with a notepad holds out a microphone and the answer comes back as moving sound bars in a speech bubble. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/professionals/professional-journalist.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Vet",
+   "description": "A vet in green scrubs cuddles a puppy that wags its tail, little hearts float up. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/professionals/professional-vet.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Dentist",
+   "description": "A dentist brushes a big smiling tooth; foam bubbles appear and the tooth sparkles clean. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/professionals/professional-dentist.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Hairdresser",
+   "description": "A hairdresser snips scissors with a comb in the other hand while cut locks of hair fall. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/professionals/professional-hairdresser.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Mail Carrier",
+   "description": "A mail carrier takes a letter out of her shoulder bag and holds it up with a new-mail dot. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/professionals/professional-mail-carrier.mp4",
+     "bg": "#141933"
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "value": "30",
+   "label": "animations"
+  },
+  {
+   "value": "3",
+   "label": "files each: JSON, dotLottie, PNG"
+  },
+  {
+   "value": "60",
+   "label": "fps, 400 × 400, transparent"
+  },
+  {
+   "value": "1.5",
+   "label": "MB download in all"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I play the files on a website?",
+   "a": "Load lottie-web or a dotLottie player and point it at the .json or .lottie file."
+  },
+  {
+   "q": "Can I change the colours?",
+   "a": "Yes. The files are vector shapes only, so any Lottie editor can recolour them."
+  },
+  {
+   "q": "Can I use them in client work?",
+   "a": "Yes, in your own and your clients' projects. You may not resell or share the files themselves."
+  }
+ ],
+ "hero": "/store-media/professionals/hero.mp4",
+ "heroLarge": "/store-media/professionals/hero.mp4",
+ "card": "/store-media/professionals/card.mp4"
+}

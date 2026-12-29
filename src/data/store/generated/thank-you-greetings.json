@@ -1,0 +1,352 @@
+{
+ "type": "lottie",
+ "name": "Thank You and Greetings: 20 Lottie Animations",
+ "summary": "20 animated thank-you and greeting stickers with vector lettering, as Lottie JSON and dotLottie files, 400x400, transparent background, seamless loops.",
+ "intro": [
+  "20 looping thank-you and greeting stickers for social posts, emails, apps and order-confirmation pages. Each one pairs a short word drawn as vector shapes with its own motion. Flat vector style with soft overshoot and squash and stretch, in the same family as the other packs in the store."
+ ],
+ "notes": [
+  "One version per animation: every colour is a mid tone with its own darker shade, so the same file reads on dark and on white backgrounds."
+ ],
+ "inside": [
+  "Thank you: written on with a swash and a heart, inside a beating heart, as a flickering neon sign, on a sticker that peels at the corner, on a card that springs out of a parcel",
+  "Thanks a bunch (flowers that close and bloom again), Many thanks (thumbs up)",
+  "Hello! speech bubble, hi there letter wave, Welcome hanging sign, See you soon paper plane, BYE! balloon letters",
+  "Good morning sunrise, Good night moon and stars",
+  "You're awesome rubber stamp, much love with a heart for the o, get well soon plasters, Happy birthday bunting, sending hugs, good luck clover"
+ ],
+ "formats": [
+  "<code>.json</code>: Lottie (lottie-web, iOS and Android Lottie libraries, site builders and design tools that import Lottie)",
+  "<code>.lottie</code>: dotLottie, smaller, for dotLottie players",
+  "<code>.png</code>: poster frame"
+ ],
+ "specs": [
+  "400x400, 60 fps, transparent background, 2-4 s seamless loops, 12-99 kB per JSON file.",
+  "Frame 0 is the finished word, so the first frame also works as a still.",
+  "Vector shapes only: no images, fonts, text layers or expressions, so colours are easy to change in any Lottie editor.",
+  "The lettering is drawn as shapes, so the words themselves cannot be retyped."
+ ],
+ "licence": "Personal and commercial use (websites, apps, games, videos, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.",
+ "tags": [
+  "thank you",
+  "lottie",
+  "greeting",
+  "animated text",
+  "lettering",
+  "sticker",
+  "thanks",
+  "hello",
+  "welcome",
+  "good morning",
+  "good night",
+  "happy birthday",
+  "get well soon",
+  "see you soon",
+  "order confirmation",
+  "animated sticker",
+  "social media",
+  "email animation",
+  "json animation",
+  "lottie animation"
+ ],
+ "count": 20,
+ "variants": [],
+ "groups": [],
+ "items": [
+  {
+   "title": "Thank You Write-on",
+   "description": "Slanted coral \"Thank you\" lettering writes itself on from left to right, an orange swash underlines it and a pink heart pops at its end, then the line wipes away and writes again. Seamless loop.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/thank-you-greetings/greeting-thank-you-script.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Thank You Heart",
+   "description": "A big coral heart with THANK YOU in white beats lub-dub while small hearts pop out around it. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/thank-you-greetings/greeting-thank-you-heart.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Neon Thank You",
+   "description": "\"thank you\" drawn as glowing neon tubes in pink and blue with a neon heart; the glow breathes, the words flicker now and then and the heart beats. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/thank-you-greetings/greeting-thank-you-neon.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Thank You Sticker Peel",
+   "description": "A violet die-cut sticker with \"Thank you!\" peels up at its corner, wiggles and snaps back flat with a squash and sparkles. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/thank-you-greetings/greeting-thank-you-sticker.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Thanks a Bunch Flowers",
+   "description": "A bunch of three flowers in a kraft paper cone sways; the petals close and bloom open again one after another above the words \"Thanks a bunch\". Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/thank-you-greetings/greeting-thanks-a-bunch.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Many Thanks Thumbs Up",
+   "description": "A yellow thumbs-up fist with curled fingers pumps up and lands with a squash, sparkles twinkle and the letters of \"Many thanks\" hop in a ripple. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/thank-you-greetings/greeting-many-thanks-thumbs.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Thank You Parcel",
+   "description": "A kraft parcel holds a coral THANK YOU card: the card sinks in, the flaps close, the box hops, then the flaps open and the card springs back out with two hearts. Seamless loop for order confirmations.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/thank-you-greetings/greeting-thank-you-box.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Hello Speech Bubble",
+   "description": "A blue speech bubble says \"Hello!\": it bobs, shrinks into its tail, pops back with a squash and the letters pop in one by one. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/thank-you-greetings/greeting-hello-bubble.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Hi There Letter Wave",
+   "description": "Multicoloured \"hi there\" letters ride a wave from left to right, tilting and stretching as it passes, with twinkling sparkles. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/thank-you-greetings/greeting-hi-there-wave.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Welcome Hanging Sign",
+   "description": "A wooden \"Welcome\" sign with little flowers hangs from a nail on two strings, swings in a gust and settles while a heart charm swings under it. Seamless loop.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/thank-you-greetings/greeting-welcome-sign.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "See You Soon Paper Plane",
+   "description": "A blue paper plane flies round \"See you soon\" with a dashed trail behind it. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/thank-you-greetings/greeting-see-you-soon-plane.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "BYE! Balloon Letters",
+   "description": "Foil balloon letters B, Y, E and ! in coral, blue, violet and teal float and bob on strings tied to a small heart weight. Seamless loop.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/thank-you-greetings/greeting-bye-balloons.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Good Morning Sunrise",
+   "description": "A smiling sun with turning rays shines over \"Good morning\", sets behind the words and rises again with a bounce while clouds drift. Seamless loop.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/thank-you-greetings/greeting-good-morning-sun.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Good Night Moon",
+   "description": "A sleepy crescent moon floats and rocks above \"Good night\", whose letters rise in a slow lullaby wave; stars twinkle in turn and z's float up. Seamless loop.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/thank-you-greetings/greeting-good-night-moon.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "You're Awesome Stamp",
+   "description": "A rubber stamp pops in and slams down on a YOU'RE AWESOME stamp impression, which punches with a burst, then the stamp lifts away. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/thank-you-greetings/greeting-youre-awesome-stamp.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Much Love",
+   "description": "\"much love\" lettering whose o is a beating coral heart; small hearts pop out of it, float up and shrink away. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/thank-you-greetings/greeting-much-love.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Get Well Soon Plasters",
+   "description": "Two crossed sticking plasters peel off one after the other and slap back on with a squash, a heart pops between them above \"get well soon\". Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/thank-you-greetings/greeting-get-well-soon.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Happy Birthday Bunting",
+   "description": "Bunting flags sway over \"Happy birthday\"; the letters hop in a ripple and a ring of sparkles bursts around them. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/thank-you-greetings/greeting-happy-birthday.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Sending Hugs",
+   "description": "Two arms in violet sleeves hug a coral heart, open wide and close round it again with a squeeze, and small hearts pop out. Seamless loop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/thank-you-greetings/greeting-sending-hugs.mp4",
+     "bg": "#141933"
+    }
+   }
+  },
+  {
+   "title": "Good Luck Clover",
+   "description": "A green four-leaf clover squashes, hops and turns a quarter with a springy snap, lands with a squash, and the letters of \"good luck\" hop after it while sparkles twinkle. Seamless loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "default": {
+     "src": "/store-media/thank-you-greetings/greeting-good-luck-clover.mp4",
+     "bg": "#141933"
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "value": "20",
+   "label": "animations"
+  },
+  {
+   "value": "3",
+   "label": "files each: JSON, dotLottie, PNG"
+  },
+  {
+   "value": "60",
+   "label": "fps, 400 × 400, transparent"
+  },
+  {
+   "value": "0.9",
+   "label": "MB download in all"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I play the files on a website?",
+   "a": "Load lottie-web or a dotLottie player and point it at the .json or .lottie file."
+  },
+  {
+   "q": "Can I change the colours?",
+   "a": "Yes. The files are vector shapes only, so any Lottie editor can recolour them."
+  },
+  {
+   "q": "Can I use them in client work?",
+   "a": "Yes, in your own and your clients' projects. You may not resell or share the files themselves."
+  }
+ ],
+ "hero": "/store-media/thank-you-greetings/hero.mp4",
+ "heroLarge": "/store-media/thank-you-greetings/hero.mp4",
+ "card": "/store-media/thank-you-greetings/card.mp4"
+}

@@ -1,0 +1,612 @@
+{
+ "type": "lottie",
+ "name": "Banking: 30 Lottie Animations (Dark + Light)",
+ "summary": "30 animated banking icons for bank and finance apps, fintech sites, presentations and videos (branch opening, vault door, safe deposit box, cash machine, cashier window, queue number, banknote counter, coin sorter, night deposit, cash van, account fees, account opening, bank statement, passbook printer, joint account, switch bank, direct debits, banknote check, bounced cheque, overdraft, interest tap, compound interest, term deposit, emergency fund, interest rate, loan bridge, mortgage payoff, debt free, fraud alert, identity check) as Lottie JSON and dotLottie files, each in a dark and a light version, 400x400, 60 fps, transparent background.",
+ "intro": [
+  "30 moments of dealing with a bank, drawn as flat two-tone icons. At the branch: the shutter rolls up and a clerk waves behind the counter, a round vault door swings open on gold bars, a deposit box slides out with a diamond in it, a cash machine pays out €60, a cashier pushes a bundle of banknotes over the counter, the queue moves up as the number changes, a machine counts banknotes to 100, coins roll into the tube of their size, a cash bag drops into a night deposit box and an armoured van drives through the city.",
+  "Then the account: a mouse carries coins off through a hole marked FEES, a form is filled in and signed, a statement unfolds out of its envelope, a passbook is printed line by line, two people ride a tandem on coin wheels, a suitcase walks from an old bank to a new one, coins slide down cables to pay the bills, an ultraviolet lamp checks a banknote, a cheque bounces and a lifebuoy lifts a coin back above zero.",
+  "And saving, borrowing and safety: a tap drips interest into a bucket, a coin grows like a snowball as it rolls past the years, a glass bell opens after twelve months, a hammer breaks the glass of the emergency fund, a balloon shows the interest rate rise and fall, a banknote becomes a bridge, a house is built as the mortgage is paid, a ball marked DEBT breaks, a masked coin is caught in a cage and two halves of a face are matched. Each one comes in a dark and a light version (60 files). Digits and words are vector outlines, not fonts.",
+  "Every file is a seamless 3-second loop (180 frames at 60 fps) that starts on a full drawing, so frame 0 works as a still icon. Landings squash and stretch, tags and checks pop in with a small overshoot, and every story goes back to its first state inside the loop."
+ ],
+ "notes": [
+  "All designs are generic: no bank names, logos or card network marks and no copy of a real banknote; amounts are in euros. Nothing is filled with the background colour, so the files also work on coloured backgrounds. Use the dark versions on dark pages and the light versions on light pages."
+ ],
+ "inside": [
+  "Branch and cash: branch opening, vault door, safe deposit box, cash machine, cashier window, queue number, banknote counter, coin sorter, night deposit, cash van",
+  "Accounts and papers: account fees, account opening, bank statement, passbook printer, joint account, switch bank, direct debits, banknote check, bounced cheque, overdraft",
+  "Saving and borrowing: interest tap, compound interest, term deposit, emergency fund, interest rate, loan bridge, mortgage payoff, debt free",
+  "Safety: fraud alert, identity check"
+ ],
+ "formats": [
+  "<code>.json</code>: Lottie, for lottie-web, iOS/Android Lottie libraries, dotLottie players, site builders and design tools that import Lottie",
+  "<code>.lottie</code>: dotLottie, a smaller file with the same animation",
+  "<code>.png</code>: poster frame"
+ ],
+ "specs": [
+  "400x400, 60 fps, seamless 3-second loops (180 frames), transparent background, 37-117 kB per JSON file.",
+  "Vector shapes only: no images, fonts or expressions, so colours are easy to change in any Lottie editor."
+ ],
+ "licence": "Personal and commercial use (websites, apps, games, videos, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.",
+ "tags": [
+  "banking",
+  "bank",
+  "finance",
+  "money",
+  "fintech",
+  "cash machine",
+  "vault",
+  "savings",
+  "interest rate",
+  "loan",
+  "mortgage",
+  "overdraft",
+  "fraud alert",
+  "identity check",
+  "lottie",
+  "animated icons",
+  "dark mode",
+  "light mode"
+ ],
+ "count": 30,
+ "variants": [
+  "dark",
+  "light"
+ ],
+ "groups": [
+  "Branch and cash",
+  "Accounts and papers",
+  "Saving and borrowing",
+  "Safety"
+ ],
+ "items": [
+  {
+   "title": "Branch Opening",
+   "description": "A bank branch opens: the shutter rolls up, the letters of the BANK sign light one by one, the glass doors slide apart and a clerk behind the counter waves; then it closes again.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Branch and cash",
+   "media": {
+    "dark": {
+     "src": "/store-media/banking/banking-branch-opening-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/banking/banking-branch-opening-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Vault Door",
+   "description": "The gold wheel of a round vault door spins, eight bolts pull back and the thick door swings aside on shelves of gold bars, coins and banknotes; then it shuts and locks.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Branch and cash",
+   "media": {
+    "dark": {
+     "src": "/store-media/banking/banking-vault-door-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/banking/banking-vault-door-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Safe Deposit Box",
+   "description": "In a wall of numbered boxes a key turns in number 208: the box slides out and a diamond rises over two gold bars, rocking among sparkles; then the box goes back.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Branch and cash",
+   "media": {
+    "dark": {
+     "src": "/store-media/banking/banking-safe-deposit-box-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/banking/banking-safe-deposit-box-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Cash Machine",
+   "description": "A cash machine thinks for a moment, shows €60, and three banknotes slide out and fan in its slot; they are pulled away and a check shows on the screen.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Branch and cash",
+   "media": {
+    "dark": {
+     "src": "/store-media/banking/banking-cash-machine-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/banking/banking-cash-machine-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Cashier Window",
+   "description": "A cashier behind glass pushes a bundle of banknotes through to the front of the counter and nods with a smile as a check pops in a speech bubble; then the next bundle.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Branch and cash",
+   "media": {
+    "dark": {
+     "src": "/store-media/banking/banking-cashier-window-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/banking/banking-cashier-window-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Queue Number",
+   "description": "A board turns from A 41 to A 42 to A 43 while the people behind the rope hop one place forward each time, the first one off to the counter and a new one joining at the back.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Branch and cash",
+   "media": {
+    "dark": {
+     "src": "/store-media/banking/banking-queue-number-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/banking/banking-queue-number-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Banknote Counter",
+   "description": "A counting machine pulls banknotes from its hopper, flicks them down between two rollers and races to 100; a gold strap closes round the bundle and it slides off.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Branch and cash",
+   "media": {
+    "dark": {
+     "src": "/store-media/banking/banking-banknote-counter-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/banking/banking-banknote-counter-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Coin Sorter",
+   "description": "Bronze, silver and gold coins roll down a sloping rail; each one drops through the hole of its size into its own glass tube, and the stack settles.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Branch and cash",
+   "media": {
+    "dark": {
+     "src": "/store-media/banking/banking-coin-sorter-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/banking/banking-coin-sorter-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Night Deposit",
+   "description": "Under a crescent moon the drawer of a deposit box tips open, a zipped cash bag drops in, the drawer swings shut and its lamp turns from gold to teal.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Branch and cash",
+   "media": {
+    "dark": {
+     "src": "/store-media/banking/banking-night-deposit-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/banking/banking-night-deposit-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Cash Van",
+   "description": "An armoured van with a gold € plate, barred windows and a flashing amber lamp drives through the city, bouncing on its wheels.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Branch and cash",
+   "media": {
+    "dark": {
+     "src": "/store-media/banking/banking-cash-van-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/banking/banking-cash-van-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Account Fees",
+   "description": "A mouse darts out of a hole marked FEES, takes the top coin of a stack and runs home with it, twice; -€2 pops over the stack each time. Two new coins drop on while it watches from the hole.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Accounts and papers",
+   "media": {
+    "dark": {
+     "src": "/store-media/banking/banking-account-fees-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/banking/banking-account-fees-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Account Opening",
+   "description": "A pen fills in a form on a clipboard and signs it, a check pops on every line; the page flips up and the new account is under it, with a card and a balance of €0.00.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Accounts and papers",
+   "media": {
+    "dark": {
+     "src": "/store-media/banking/banking-account-opening-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/banking/banking-account-opening-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Bank Statement",
+   "description": "A statement slides out of an envelope and unfolds upwards in three panels: the balance, the payments in and out, and the header with small bars; each line and the total hop in turn, then it folds back in.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Accounts and papers",
+   "media": {
+    "dark": {
+     "src": "/store-media/banking/banking-bank-statement-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/banking/banking-bank-statement-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Passbook Printer",
+   "description": "A savings book stands in a printer: the print head zips to and fro, each line gets its date and amount and the book steps up; after five lines a check pops.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Accounts and papers",
+   "media": {
+    "dark": {
+     "src": "/store-media/banking/banking-passbook-printer-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/banking/banking-passbook-printer-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Joint Account",
+   "description": "Two people ride a tandem whose wheels are gold € coins, pedalling in step along the road.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Accounts and papers",
+   "media": {
+    "dark": {
+     "src": "/store-media/banking/banking-joint-account-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/banking/banking-joint-account-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Switch Bank",
+   "description": "A smiling suitcase on two legs leaves a grey bank sign marked OLD and walks to a teal one marked NEW, where it hops for joy and a gold check pops.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Accounts and papers",
+   "media": {
+    "dark": {
+     "src": "/store-media/banking/banking-switch-bank-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/banking/banking-switch-bank-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Direct Debits",
+   "description": "Coins slip down three cables from an account to the power, water and internet bills; each one lights up in its colour, hops and gets a check.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Accounts and papers",
+   "media": {
+    "dark": {
+     "src": "/store-media/banking/banking-direct-debits-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/banking/banking-direct-debits-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Banknote Check",
+   "description": "An ultraviolet lamp glides over a 50 note and back: inside its violet beam a star, fibres and a security thread glow, and a teal check pops.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Accounts and papers",
+   "media": {
+    "dark": {
+     "src": "/store-media/banking/banking-banknote-check-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/banking/banking-banknote-check-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Bounced Cheque",
+   "description": "A €250 cheque hits the ground, bends, springs up, turns over and bounces lower and lower until it lies still and a coral cross slaps on.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Accounts and papers",
+   "media": {
+    "dark": {
+     "src": "/store-media/banking/banking-bounced-cheque-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/banking/banking-bounced-cheque-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Overdraft",
+   "description": "A coin floating on the zero line sinks from €20 to -€40; a lifebuoy comes down on a rope, catches it and hoists it back above the water.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Accounts and papers",
+   "media": {
+    "dark": {
+     "src": "/store-media/banking/banking-overdraft-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/banking/banking-overdraft-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Interest Tap",
+   "description": "A tap with a percent wheel drips gold coins into a savings bucket, which squashes at each one while +€1 pops up beside it.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Saving and borrowing",
+   "media": {
+    "dark": {
+     "src": "/store-media/banking/banking-interest-tap-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/banking/banking-interest-tap-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Compound Interest",
+   "description": "A small coin rolls down a slope past flags for 1, 5 and 10 years and grows all the way like a snowball, while the amount counts from €100 to €400.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Saving and borrowing",
+   "media": {
+    "dark": {
+     "src": "/store-media/banking/banking-compound-interest-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/banking/banking-compound-interest-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Term Deposit",
+   "description": "A coin rests under a glass bell while twelve month lamps light up in an arc; when the year is full the bell lifts, two more coins hop out and +3% pops.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Saving and borrowing",
+   "media": {
+    "dark": {
+     "src": "/store-media/banking/banking-term-deposit-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/banking/banking-term-deposit-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Emergency Fund",
+   "description": "A little hammer breaks the glass of a red EMERGENCY box; the shards fall and a bundle of banknotes bounces out with rays, then it goes back behind a new pane.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Saving and borrowing",
+   "media": {
+    "dark": {
+     "src": "/store-media/banking/banking-emergency-fund-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/banking/banking-emergency-fund-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Interest Rate",
+   "description": "A percent hot-air balloon climbs beside a scale as its burner flares, and its pointer counts from 1.6% to 4.0%; then it floats back down among the clouds.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Saving and borrowing",
+   "media": {
+    "dark": {
+     "src": "/store-media/banking/banking-interest-rate-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/banking/banking-interest-rate-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Loan Bridge",
+   "description": "A giant banknote marked LOAN swings down over a gap like a drawbridge; someone walks across to the flag and jumps with their arms up.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Saving and borrowing",
+   "media": {
+    "dark": {
+     "src": "/store-media/banking/banking-loan-bridge-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/banking/banking-loan-bridge-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Mortgage Payoff",
+   "description": "Rows of bricks drop into a dashed house outline as the years left count 25, 20, 15, 10, 5; the roof lands, the windows light up and the tag says PAID OFF.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Saving and borrowing",
+   "media": {
+    "dark": {
+     "src": "/store-media/banking/banking-mortgage-payoff-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/banking/banking-mortgage-payoff-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Debt Free",
+   "description": "Someone chained to a heavy ball marked DEBT: three coins crack it open, the chain springs off and they jump for joy, until the next ball drops in.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Saving and borrowing",
+   "media": {
+    "dark": {
+     "src": "/store-media/banking/banking-debt-free-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/banking/banking-debt-free-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Fraud Alert",
+   "description": "A masked coin tiptoes in; a spotlight snaps on, the alarm lamp flashes and a cage drops over it. It rattles the bars and is lifted away.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Safety",
+   "media": {
+    "dark": {
+     "src": "/store-media/banking/banking-fraud-alert-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/banking/banking-fraud-alert-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Identity Check",
+   "description": "Half a face on an ID card and half a face on a phone slide together: the first pair does not match and gets a coral cross, the second one joins into one face with a check.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Safety",
+   "media": {
+    "dark": {
+     "src": "/store-media/banking/banking-identity-check-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/banking/banking-identity-check-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "value": "30",
+   "label": "animations"
+  },
+  {
+   "value": "2",
+   "label": "versions each: dark and light"
+  },
+  {
+   "value": "3",
+   "label": "files each: JSON, dotLottie, PNG"
+  },
+  {
+   "value": "60",
+   "label": "fps, 400 × 400, transparent"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I play the files on a website?",
+   "a": "Load lottie-web or a dotLottie player and point it at the .json or .lottie file."
+  },
+  {
+   "q": "Can I change the colours?",
+   "a": "Yes. The files are vector shapes only, so any Lottie editor can recolour them."
+  },
+  {
+   "q": "Do they work on dark and light pages?",
+   "a": "Yes. Every animation comes in a dark and a light version. Switch between them in the gallery above."
+  },
+  {
+   "q": "Can I use them in client work?",
+   "a": "Yes, in your own and your clients' projects. You may not resell or share the files themselves."
+  }
+ ],
+ "hero": "/store-media/banking/hero.mp4",
+ "heroLarge": "/store-media/banking/hero.mp4",
+ "card": "/store-media/banking/card.mp4"
+}

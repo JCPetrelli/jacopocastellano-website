@@ -1,0 +1,612 @@
+{
+ "type": "lottie",
+ "name": "Business and Office: 30 Lottie Animations (Dark + Light)",
+ "summary": "30 animated business and office icons for company sites, work apps, presentations and videos (desk lamp, stapler, rubber stamp, sticky notes, in and out tray, rotary card file, desk phone, tidy desk, paper jam, office chair, water cooler, coffee break, paper ball shot, mail room, revolving door, clock in, ID badge, on the way to work, to-do list, deadline chase, multitasking, late at the office, business trip, handshake, fine print, strategy, growth, teamwork gears, bright idea, red tape) as Lottie JSON and dotLottie files, each in a dark and a light version, 400x400, 60 fps, transparent background.",
+ "intro": [
+  "30 moments of the working day and of doing business, drawn as flat two-tone icons. On the desk: a lamp bows over the papers while a moth circles the light, a stapler bites, a stamp slams APPROVED on a form, sticky notes cover a smiling monitor until it shakes them off, pages travel from IN to OUT, a card file turns through its contacts, a phone rings and is answered, and a messy desk puts itself in order.",
+  "Around the office: a printer chokes on a page and spits it out as a ball, a swivel chair whirls round, a water cooler gulps, a biscuit breaks off in the coffee, a crumpled page bounces off the rim into the basket, letters slip into their pigeonholes and two people go round in a revolving door. Then the day itself: a card is stamped at 8:59, a badge twirls on its lanyard, somebody walks to work through the city, tasks are ticked off one by one, a giant clock rolls after a runner, an octopus in a tie does six jobs at once, a tired head sinks towards the laptop and a cabin case collects stickers.",
+  "And the business ideas: two people shake hands on a deal, a magnifying glass finds what the fine print hides, a pawn becomes a queen and tips over the rival king, a company grows out of a flower pot, two people keep a pair of gears turning, a light bulb springs out of a head and scissors cut the red tape. Each one comes in a dark and a light version (60 files). Digits and words are vector outlines, not fonts.",
+  "Every file is a seamless 3-second loop (180 frames at 60 fps) that starts on a full drawing, so frame 0 works as a still icon. Landings squash and stretch, checks and cards pop in with a small overshoot, and every story goes back to its first state inside the loop."
+ ],
+ "notes": [
+  "All designs are generic: no company names or logos. Nothing is filled with the background colour, so the files also work on coloured backgrounds. Use the dark versions on dark pages and the light versions on light pages."
+ ],
+ "inside": [
+  "On the desk: desk lamp, stapler, rubber stamp, sticky notes, in and out tray, rotary card file, desk phone, tidy desk",
+  "Around the office: paper jam, office chair, water cooler, coffee break, paper ball shot, mail room, revolving door",
+  "The working day: clock in, ID badge, on the way to work, to-do list, deadline chase, multitasking, late at the office, business trip",
+  "Business ideas: handshake, fine print, strategy, growth, teamwork gears, bright idea, red tape"
+ ],
+ "formats": [
+  "<code>.json</code>: Lottie, for lottie-web, iOS/Android Lottie libraries, dotLottie players, site builders and design tools that import Lottie",
+  "<code>.lottie</code>: dotLottie, a smaller file with the same animation",
+  "<code>.png</code>: poster frame"
+ ],
+ "specs": [
+  "400x400, 60 fps, seamless 3-second loops (180 frames), transparent background, 27-145 kB per JSON file.",
+  "Vector shapes only: no images, fonts or expressions, so colours are easy to change in any Lottie editor."
+ ],
+ "licence": "Personal and commercial use (websites, apps, games, videos, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.",
+ "tags": [
+  "business",
+  "office",
+  "work",
+  "teamwork",
+  "handshake",
+  "strategy",
+  "growth",
+  "idea",
+  "deadline",
+  "to-do list",
+  "multitasking",
+  "briefcase",
+  "coffee break",
+  "printer",
+  "lottie",
+  "animated icons",
+  "dark mode",
+  "light mode"
+ ],
+ "count": 30,
+ "variants": [
+  "dark",
+  "light"
+ ],
+ "groups": [
+  "On the desk",
+  "Around the office",
+  "The working day",
+  "Business ideas"
+ ],
+ "items": [
+  {
+   "title": "Desk Lamp",
+   "description": "A desk lamp stretches its arms, bows over a pile of papers and flickers on; a moth flutters round the light until the lamp goes out and droops again.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "On the desk",
+   "media": {
+    "dark": {
+     "src": "/store-media/business-office/business-desk-lamp-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/business-office/business-desk-lamp-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Stapler",
+   "description": "A stapler bites a loose pile of pages with a squash; the stapled report flips up to show the staple in its corner, then the next pile slides in.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "On the desk",
+   "media": {
+    "dark": {
+     "src": "/store-media/business-office/business-stapler-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/business-office/business-stapler-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Rubber Stamp",
+   "description": "A wooden stamp dips into its ink pad, leaps over to a form and slams APPROVED on it; then it goes back and a blank form takes its place.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "On the desk",
+   "media": {
+    "dark": {
+     "src": "/store-media/business-office/business-rubber-stamp-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/business-office/business-rubber-stamp-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Sticky Notes",
+   "description": "Sticky notes slap onto a smiling monitor one after another until the screen is covered; it shakes them all off and smiles again.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "On the desk",
+   "media": {
+    "dark": {
+     "src": "/store-media/business-office/business-sticky-notes-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/business-office/business-sticky-notes-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "In and Out Tray",
+   "description": "Pages leave the IN tray one by one, turn over in the air and land in the OUT tray; the finished pile is taken away and a new load drops into IN.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "On the desk",
+   "media": {
+    "dark": {
+     "src": "/store-media/business-office/business-in-and-out-tray-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/business-office/business-in-and-out-tray-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Rotary Card File",
+   "description": "The cards of a rotary card file tip forwards one after another, each with another face and letter tab, while the gold knobs turn.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "On the desk",
+   "media": {
+    "dark": {
+     "src": "/store-media/business-office/business-rotary-card-file-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/business-office/business-rotary-card-file-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Desk Phone",
+   "description": "A desk phone rings: the handset rattles and a line lamp flashes; it is picked up, the call timer counts, and it drops back into its cradle.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "On the desk",
+   "media": {
+    "dark": {
+     "src": "/store-media/business-office/business-desk-phone-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/business-office/business-desk-phone-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Tidy Desk",
+   "description": "A desk from above: laptop, notebook, pencils, coffee, phone and plant lie all over the place, then hop into neat rows one by one; a bump jumbles them again.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "On the desk",
+   "media": {
+    "dark": {
+     "src": "/store-media/business-office/business-tidy-desk-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/business-office/business-tidy-desk-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Paper Jam",
+   "description": "A page folds up like an accordion in an office printer; the warning lamp flashes, the printer swells and shakes, spits out a crumpled ball and prints a clean page.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Around the office",
+   "media": {
+    "dark": {
+     "src": "/store-media/business-office/business-paper-jam-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/business-office/business-paper-jam-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Office Chair",
+   "description": "A swivel chair with a head rest whirls round twice while it rises on its gas lift, gold lines racing round its foot; then it slows down, sinks back and rocks to a stop.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Around the office",
+   "media": {
+    "dark": {
+     "src": "/store-media/business-office/business-office-chair-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/business-office/business-office-chair-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Water Cooler",
+   "description": "A water cooler fills a paper cup: big bubbles gulp up through the bottle, the water sloshes, and the full cup hops off to make room for an empty one.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Around the office",
+   "media": {
+    "dark": {
+     "src": "/store-media/business-office/business-water-cooler-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/business-office/business-water-cooler-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Coffee Break",
+   "description": "A biscuit dips into a smiling mug of coffee; on the second dip the soft half breaks off and plops in with a splash, and the mug looks shocked.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Around the office",
+   "media": {
+    "dark": {
+     "src": "/store-media/business-office/business-coffee-break-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/business-office/business-coffee-break-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Paper Ball Shot",
+   "description": "A page crumples into a ball, flies in an arc, bounces off the rim of a waste paper basket and drops in for +3.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Around the office",
+   "media": {
+    "dark": {
+     "src": "/store-media/business-office/business-paper-ball-shot-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/business-office/business-paper-ball-shot-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Mail Room",
+   "description": "Envelopes and a small parcel fly up and slip into the pigeonholes of a mail rack one after another; then they all slide out for the next round.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Around the office",
+   "media": {
+    "dark": {
+     "src": "/store-media/business-office/business-mail-room-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/business-office/business-mail-room-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Revolving Door",
+   "description": "The glass wings of an office's revolving door turn, and two people, one with a coffee and one with a briefcase, go round and round inside.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Around the office",
+   "media": {
+    "dark": {
+     "src": "/store-media/business-office/business-revolving-door-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/business-office/business-revolving-door-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Clock In",
+   "description": "A time card drops into a time clock, the machine bites with a clunk and the card springs out with 8:59 stamped on it in red.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "The working day",
+   "media": {
+    "dark": {
+     "src": "/store-media/business-office/business-clock-in-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/business-office/business-clock-in-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "ID Badge",
+   "description": "A staff badge swings on its lanyard, twirls round to show the check and bar code on its back, and twirls round again to a smiling face.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "The working day",
+   "media": {
+    "dark": {
+     "src": "/store-media/business-office/business-id-badge-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/business-office/business-id-badge-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "On the Way to Work",
+   "description": "An office worker walks to work with a swinging briefcase and a takeaway coffee while towers and trees slide past.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "The working day",
+   "media": {
+    "dark": {
+     "src": "/store-media/business-office/business-on-the-way-to-work-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/business-office/business-on-the-way-to-work-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "To-Do List",
+   "description": "A pencil ticks off four tasks on a spiral pad and each line fades; then the page flips over the rings to a fresh list.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "The working day",
+   "media": {
+    "dark": {
+     "src": "/store-media/business-office/business-to-do-list-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/business-office/business-to-do-list-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Deadline Chase",
+   "description": "A huge clock rolls after an office worker who runs for it, briefcase in hand, losing pages on the way.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "The working day",
+   "media": {
+    "dark": {
+     "src": "/store-media/business-office/business-deadline-chase-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/business-office/business-deadline-chase-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Multitasking",
+   "description": "An octopus in glasses, collar and tie juggles six jobs at once: clock, report, coffee, phone, desk bell and pencil, every arm to its own beat.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "The working day",
+   "media": {
+    "dark": {
+     "src": "/store-media/business-office/business-multitasking-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/business-office/business-multitasking-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Late at the Office",
+   "description": "Somebody works late: the head sinks towards the laptop, jerks up and sinks again while the moon crosses the window and a pile of files waits.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "The working day",
+   "media": {
+    "dark": {
+     "src": "/store-media/business-office/business-late-at-the-office-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/business-office/business-late-at-the-office-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Business Trip",
+   "description": "A cabin case hops from city to city: a LON, a NYC and a TYO sticker slap onto it while a plane circles; then it hops round to its clean side for the next trip.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "The working day",
+   "media": {
+    "dark": {
+     "src": "/store-media/business-office/business-trip-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/business-office/business-trip-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Business Handshake",
+   "description": "Two business people walk up to each other and shake hands on a deal; both nod, a check pops up between them, and they step back.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Business ideas",
+   "media": {
+    "dark": {
+     "src": "/store-media/business-office/business-handshake-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/business-office/business-handshake-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Fine Print",
+   "description": "A magnifying glass slides along the tiny last lines of a contract and finds +€49 a month and no refund, jumping at each find.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Business ideas",
+   "media": {
+    "dark": {
+     "src": "/store-media/business-office/business-fine-print-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/business-office/business-fine-print-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Business Strategy",
+   "description": "A pawn hops one square forward on a chessboard and grows into a queen with a golden crown; the queen glides on and tips over the rival king. Then the pawn hops home and the king gets up again.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Business ideas",
+   "media": {
+    "dark": {
+     "src": "/store-media/business-office/business-strategy-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/business-office/business-strategy-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Business Growth",
+   "description": "A watering can waters a flower pot and a business grows out of it: a kiosk becomes a tower, floor by floor, with leaves at its sides and a flag on top.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Business ideas",
+   "media": {
+    "dark": {
+     "src": "/store-media/business-office/business-growth-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/business-office/business-growth-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Teamwork Gears",
+   "description": "Two office workers walk inside two big meshing gears, like in hamster wheels, and keep the whole machine turning together.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Business ideas",
+   "media": {
+    "dark": {
+     "src": "/store-media/business-office/business-teamwork-gears-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/business-office/business-teamwork-gears-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Bright Idea",
+   "description": "The top of a thinker's head flips open like a lid and a light bulb springs out, lights up and wobbles; then it is pulled back in and the lid shuts.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Business ideas",
+   "media": {
+    "dark": {
+     "src": "/store-media/business-office/business-bright-idea-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/business-office/business-bright-idea-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Cut the Red Tape",
+   "description": "A pile of files is tied up in red tape; scissors come along, one snip, the tape springs away and the files breathe out; then new tape wraps itself round them.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Business ideas",
+   "media": {
+    "dark": {
+     "src": "/store-media/business-office/business-red-tape-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/business-office/business-red-tape-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "value": "30",
+   "label": "animations"
+  },
+  {
+   "value": "2",
+   "label": "versions each: dark and light"
+  },
+  {
+   "value": "3",
+   "label": "files each: JSON, dotLottie, PNG"
+  },
+  {
+   "value": "60",
+   "label": "fps, 400 × 400, transparent"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I play the files on a website?",
+   "a": "Load lottie-web or a dotLottie player and point it at the .json or .lottie file."
+  },
+  {
+   "q": "Can I change the colours?",
+   "a": "Yes. The files are vector shapes only, so any Lottie editor can recolour them."
+  },
+  {
+   "q": "Do they work on dark and light pages?",
+   "a": "Yes. Every animation comes in a dark and a light version. Switch between them in the gallery above."
+  },
+  {
+   "q": "Can I use them in client work?",
+   "a": "Yes, in your own and your clients' projects. You may not resell or share the files themselves."
+  }
+ ],
+ "hero": "/store-media/business-office/hero.mp4",
+ "heroLarge": "/store-media/business-office/hero.mp4",
+ "card": "/store-media/business-office/card.mp4"
+}

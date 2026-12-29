@@ -37,6 +37,146 @@
   },
   "products": [
     {
+      "slug": "business-office",
+      "title": "Business and Office",
+      "shelf": "icons",
+      "price": 14,
+      "gumroad": "business-and-office-lottie",
+      "card": "Desk lamps, paper jams, deadlines and handshakes, for company sites, HR tools and presentations, in dark and light versions.",
+      "image": "/images/store/business_and_office_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "business-and-office",
+        "preset": "lottie_compact"
+      }
+    },
+    {
+      "slug": "banking",
+      "title": "Banking",
+      "shelf": "data",
+      "price": 14,
+      "gumroad": "banking-lottie",
+      "card": "Cash machines, vaults, savings, loans and interest rates, for banking and finance apps, in dark and light versions.",
+      "image": "/images/store/banking_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "banking",
+        "preset": "lottie_compact"
+      }
+    },
+    {
+      "slug": "professionals",
+      "title": "Professionals",
+      "shelf": "icons",
+      "price": 14,
+      "gumroad": "professionals-lottie",
+      "card": "Thirty people at work, from doctor and chef to astronaut, each busy with what makes the job recognisable.",
+      "image": "/images/store/professionals_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "professionals",
+        "preset": "lottie_compact"
+      }
+    },
+    {
+      "slug": "avatars-users",
+      "title": "Avatars and Users",
+      "shelf": "ui",
+      "price": 14,
+      "gumroad": "avatars-and-users-lottie",
+      "card": "Profiles, online status, invitations, roles and accounts, told as small stories for apps and communities, in dark and light versions.",
+      "image": "/images/store/avatars_and_users_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "avatars-and-users",
+        "preset": "lottie_compact"
+      }
+    },
+    {
+      "slug": "security",
+      "title": "Security",
+      "shelf": "ui",
+      "price": 14,
+      "gumroad": "security-lottie",
+      "card": "Shields, locks, virus scans, phishing hooks and a trojan horse, for security and privacy pages, in dark and light versions.",
+      "image": "/images/store/security_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "security",
+        "preset": "lottie_compact"
+      }
+    },
+    {
+      "slug": "email",
+      "title": "Email",
+      "shelf": "ui",
+      "price": 9,
+      "gumroad": "email-lottie",
+      "card": "New mail, replies, spam, newsletters and an empty inbox, for mail apps and newsletter pages, in dark and light versions.",
+      "image": "/images/store/email_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "email",
+        "preset": "lottie_compact"
+      }
+    },
+    {
+      "slug": "presentation-elements",
+      "title": "Presentation Elements",
+      "shelf": "data",
+      "price": 14,
+      "gumroad": "presentation-elements-lottie",
+      "card": "Steps, timelines, funnels, diagrams and quotes that build themselves, for slides and pitch decks, in dark and light versions.",
+      "image": "/images/store/presentation_elements_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "presentation-elements",
+        "preset": "lottie_compact"
+      }
+    },
+    {
+      "slug": "calls-video",
+      "title": "Calls and Video",
+      "shelf": "ui",
+      "price": 9,
+      "gumroad": "calls-and-video-lottie",
+      "card": "Incoming, missed and declined calls, mute, camera off and virtual backgrounds, for call and meeting apps, in dark and light versions.",
+      "image": "/images/store/calls_and_video_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "calls-and-video",
+        "preset": "lottie_compact"
+      }
+    },
+    {
+      "slug": "transitions-wipes",
+      "title": "Transitions and Wipes",
+      "shelf": "creator",
+      "price": 14,
+      "gumroad": "transitions-wipes-lottie",
+      "card": "Thirty bold wipes that cover the whole frame for your cut, for videos, slideshows and social posts.",
+      "image": "/images/store/transitions_wipes_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "transitions-and-wipes",
+        "preset": "lottie_compact"
+      }
+    },
+    {
+      "slug": "thank-you-greetings",
+      "title": "Thank You and Greetings",
+      "shelf": "creator",
+      "price": 9,
+      "gumroad": "thank-you-greetings-lottie",
+      "card": "Hand-lettered thanks, hellos, good mornings and good nights as animated stickers for posts, streams and messages.",
+      "image": "/images/store/thank_you_greetings_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "thank-you-and-greetings",
+        "preset": "lottie_compact"
+      }
+    },
+    {
       "slug": "musical-instruments",
       "title": "Musical Instruments",
       "shelf": "icons",

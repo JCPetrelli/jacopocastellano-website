@@ -1,0 +1,488 @@
+{
+ "type": "lottie",
+ "name": "Transitions and Wipes: 30 Lottie Animations",
+ "summary": "30 one-shot transitions and wipes as Lottie JSON and dotLottie files: each plays in, covers the whole frame at 0.75 s for your cut, and plays out, 400x400, transparent background.",
+ "intro": [
+  "30 transitions to drop over a cut in a video, a slideshow, a social post or between two pages of a site or app. Every file works the same way: it starts on an empty frame, plays in, covers the whole frame from 0.67 s to 0.83 s, and plays out to an empty frame again. Put the edit point at 0.75 s (frame 45) and the outgoing shot is hidden while the incoming one is revealed. Play them once (<code>loop: false</code>).",
+  "Flat vector style in three bold colour sets that hold over footage: warm (coral, orange, yellow), cool (blue, sky, mint) and berry (magenta, violet, pink). Clean ease-in-out sweeps, a soft overshoot where something lands, layered colour passes 100 ms apart."
+ ],
+ "notes": [],
+ "inside": [
+  "Wipes and sweeps: diagonal wipe, colour layers, wave sweep, chevron sweep, wiper sweep (round a corner), clock wipe with a hand, brush stroke, spiral wipe",
+  "Panels: split doors, slide panels, falling columns, corner quarters, card flip, venetian blinds, curtain drop, zigzag jaws",
+  "Shapes: circle iris, star zoom, heart pulse, square tunnel, camera shutter, sunburst rays",
+  "Patterns: pixel dissolve, diamond tiles, polka dots, diagonal stripes, glitch slices",
+  "Liquids: ink splat, paint drip, bubble rise"
+ ],
+ "formats": [
+  "<code>.json</code>: Lottie (lottie-web, iOS and Android Lottie libraries, site builders and design tools that import Lottie)",
+  "<code>.lottie</code>: dotLottie, smaller, for dotLottie players",
+  "<code>.png</code>: poster frame (mid play-in)"
+ ],
+ "specs": [
+  "400x400, 60 fps, 1.5 s (90 frames), transparent background, one-shot (<code>loop: false</code>).",
+  "JSON files are 2-65 kB.",
+  "Vector shapes only: no images, fonts or expressions, so colours are easy to change in any Lottie editor.",
+  "The files are square: scale them to cover a wide frame.",
+  "Video editors and motion-graphics apps that import Lottie can place them on a track above the cut."
+ ],
+ "licence": "Personal and commercial use (websites, apps, games, videos, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.",
+ "tags": [
+  "transitions",
+  "wipes",
+  "lottie",
+  "video transitions",
+  "scene transition",
+  "overlay",
+  "motion graphics",
+  "wipe transition",
+  "shape transition",
+  "iris",
+  "glitch transition",
+  "page transition",
+  "animated transitions",
+  "lottie animation",
+  "json animation",
+  "one shot",
+  "editing",
+  "reels",
+  "youtube",
+  "web animation"
+ ],
+ "count": 30,
+ "variants": [],
+ "groups": [
+  "Wipes and sweeps",
+  "Panels",
+  "Shapes",
+  "Patterns",
+  "Liquids"
+ ],
+ "items": [
+  {
+   "title": "Diagonal Wipe",
+   "description": "A coral panel with sun and orange edge lines sweeps diagonally from the bottom-left corner, covers the frame and carries on out the top-right. One-shot transition.",
+   "seconds": 1.5,
+   "oneShot": false,
+   "group": "Wipes and sweeps",
+   "media": {
+    "default": {
+     "src": "/store-media/transitions-wipes/transition-diagonal-wipe.mp4",
+     "bg": "#fe5a4d"
+    }
+   }
+  },
+  {
+   "title": "Circle Iris",
+   "description": "A sky circle and a blue circle grow from the centre to cover the frame (iris in), then a hole opens in the middle and grows out (iris out). One-shot transition.",
+   "seconds": 1.5,
+   "oneShot": false,
+   "group": "Shapes",
+   "media": {
+    "default": {
+     "src": "/store-media/transitions-wipes/transition-circle-iris.mp4",
+     "bg": "#fe5a4d"
+    }
+   }
+  },
+  {
+   "title": "Split Doors",
+   "description": "Two magenta doors with pink edges slide in from the sides, bump together in the middle and slide open again. One-shot transition.",
+   "seconds": 1.5,
+   "oneShot": false,
+   "group": "Panels",
+   "media": {
+    "default": {
+     "src": "/store-media/transitions-wipes/transition-split-doors.mp4",
+     "bg": "#fe5a4d"
+    }
+   }
+  },
+  {
+   "title": "Venetian Blinds",
+   "description": "Eight blue slats open one after another from top to bottom until the frame is closed, then fold flat again in the same order. One-shot transition.",
+   "seconds": 1.5,
+   "oneShot": false,
+   "group": "Panels",
+   "media": {
+    "default": {
+     "src": "/store-media/transitions-wipes/transition-venetian-blinds.mp4",
+     "bg": "#fe5a4d"
+    }
+   }
+  },
+  {
+   "title": "Falling Columns",
+   "description": "Six columns in magenta, violet and pink drop in from the top one after another, land with a bounce and fall out through the bottom. One-shot transition.",
+   "seconds": 1.5,
+   "oneShot": false,
+   "group": "Panels",
+   "media": {
+    "default": {
+     "src": "/store-media/transitions-wipes/transition-falling-columns.mp4",
+     "bg": "#fe5a4d"
+    }
+   }
+  },
+  {
+   "title": "Colour Layers",
+   "description": "Sun, orange and coral layers with rounded ends sweep across one after another, then leave in the same order. One-shot transition.",
+   "seconds": 1.5,
+   "oneShot": false,
+   "group": "Wipes and sweeps",
+   "media": {
+    "default": {
+     "src": "/store-media/transitions-wipes/transition-colour-layers.mp4",
+     "bg": "#fe5a4d"
+    }
+   }
+  },
+  {
+   "title": "Wave Sweep",
+   "description": "A sky and a blue band with rippling wavy edges sweep across from right to left like a wave washing over the frame. One-shot transition.",
+   "seconds": 1.5,
+   "oneShot": false,
+   "group": "Wipes and sweeps",
+   "media": {
+    "default": {
+     "src": "/store-media/transitions-wipes/transition-wave-sweep.mp4",
+     "bg": "#fe5a4d"
+    }
+   }
+  },
+  {
+   "title": "Zigzag Jaws",
+   "description": "Two panels with zigzag teeth close from top and bottom, interlock with a bite and open again. One-shot transition.",
+   "seconds": 1.5,
+   "oneShot": false,
+   "group": "Panels",
+   "media": {
+    "default": {
+     "src": "/store-media/transitions-wipes/transition-zigzag-jaws.mp4",
+     "bg": "#fe5a4d"
+    }
+   }
+  },
+  {
+   "title": "Ink Splat",
+   "description": "A coral ink splat with flying drops spreads from the centre over the whole frame, then a second splat shaped hole opens it up. One-shot transition.",
+   "seconds": 1.5,
+   "oneShot": false,
+   "group": "Liquids",
+   "media": {
+    "default": {
+     "src": "/store-media/transitions-wipes/transition-ink-splat.mp4",
+     "bg": "#fe5a4d"
+    }
+   }
+  },
+  {
+   "title": "Pixel Dissolve",
+   "description": "An 8 by 8 grid of blue and sky pixels pops in at random until the frame is covered, then the pixels pop away at random. One-shot transition.",
+   "seconds": 1.5,
+   "oneShot": false,
+   "group": "Patterns",
+   "media": {
+    "default": {
+     "src": "/store-media/transitions-wipes/transition-pixel-dissolve.mp4",
+     "bg": "#fe5a4d"
+    }
+   }
+  },
+  {
+   "title": "Clock Wipe",
+   "description": "A pink clock face appears and its hand sweeps round from twelve o'clock, painting the frame violet and magenta, then a second turn wipes it away. One-shot transition.",
+   "seconds": 1.5,
+   "oneShot": false,
+   "group": "Wipes and sweeps",
+   "media": {
+    "default": {
+     "src": "/store-media/transitions-wipes/transition-clock-wipe.mp4",
+     "bg": "#fe5a4d"
+    }
+   }
+  },
+  {
+   "title": "Star Zoom",
+   "description": "An orange and a yellow star pop up, spin and zoom past the edges, then a star-shaped hole pops and zooms open. One-shot transition.",
+   "seconds": 1.5,
+   "oneShot": false,
+   "group": "Shapes",
+   "media": {
+    "default": {
+     "src": "/store-media/transitions-wipes/transition-star-zoom.mp4",
+     "bg": "#fe5a4d"
+    }
+   }
+  },
+  {
+   "title": "Heart Pulse",
+   "description": "A magenta heart pops up, beats twice and zooms to fill the frame, then a heart-shaped hole beats and zooms open. One-shot transition.",
+   "seconds": 1.5,
+   "oneShot": false,
+   "group": "Shapes",
+   "media": {
+    "default": {
+     "src": "/store-media/transitions-wipes/transition-heart-pulse.mp4",
+     "bg": "#fe5a4d"
+    }
+   }
+  },
+  {
+   "title": "Diamond Tiles",
+   "description": "Mint and blue diamonds pop up in a wave from the top-left corner to a harlequin pattern, then shrink away in the same wave. One-shot transition.",
+   "seconds": 1.5,
+   "oneShot": false,
+   "group": "Patterns",
+   "media": {
+    "default": {
+     "src": "/store-media/transitions-wipes/transition-diamond-tiles.mp4",
+     "bg": "#fe5a4d"
+    }
+   }
+  },
+  {
+   "title": "Slide Panels",
+   "description": "Four horizontal panels in coral, sun and orange slide in from alternating sides and carry on out the other side. One-shot transition.",
+   "seconds": 1.5,
+   "oneShot": false,
+   "group": "Panels",
+   "media": {
+    "default": {
+     "src": "/store-media/transitions-wipes/transition-slide-panels.mp4",
+     "bg": "#fe5a4d"
+    }
+   }
+  },
+  {
+   "title": "Brush Stroke",
+   "description": "A wide magenta brush stroke over violet paints the frame in three zigzag passes with pink bristle lines, then is wiped away along the same path. One-shot transition.",
+   "seconds": 1.5,
+   "oneShot": false,
+   "group": "Wipes and sweeps",
+   "media": {
+    "default": {
+     "src": "/store-media/transitions-wipes/transition-brush-stroke.mp4",
+     "bg": "#fe5a4d"
+    }
+   }
+  },
+  {
+   "title": "Bubble Rise",
+   "description": "Blue bubbles rise from the bottom ahead of a blue liquid that fills the frame, and the liquid floats up and out, trailing more bubbles. One-shot transition.",
+   "seconds": 1.5,
+   "oneShot": false,
+   "group": "Liquids",
+   "media": {
+    "default": {
+     "src": "/store-media/transitions-wipes/transition-bubble-rise.mp4",
+     "bg": "#fe5a4d"
+    }
+   }
+  },
+  {
+   "title": "Camera Shutter",
+   "description": "A round violet lens with a pink rim and six blade lines grows from the centre while its aperture turns and closes to a point, then the aperture opens again. One-shot transition.",
+   "seconds": 1.5,
+   "oneShot": false,
+   "group": "Shapes",
+   "media": {
+    "default": {
+     "src": "/store-media/transitions-wipes/transition-camera-shutter.mp4",
+     "bg": "#fe5a4d"
+    }
+   }
+  },
+  {
+   "title": "Curtain Drop",
+   "description": "A coral stage curtain with folds, a scalloped hem and a yellow fringe drops in with a bounce, then lifts back up. One-shot transition.",
+   "seconds": 1.5,
+   "oneShot": false,
+   "group": "Panels",
+   "media": {
+    "default": {
+     "src": "/store-media/transitions-wipes/transition-curtain-drop.mp4",
+     "bg": "#fe5a4d"
+    }
+   }
+  },
+  {
+   "title": "Diagonal Stripes",
+   "description": "Eleven diagonal stripes in magenta, violet and pink draw on one after another in alternating directions, then draw off. One-shot transition.",
+   "seconds": 1.5,
+   "oneShot": false,
+   "group": "Patterns",
+   "media": {
+    "default": {
+     "src": "/store-media/transitions-wipes/transition-diagonal-stripes.mp4",
+     "bg": "#fe5a4d"
+    }
+   }
+  },
+  {
+   "title": "Polka Dots",
+   "description": "Orange polka dots pop up in a ring spreading from the centre until they merge, then shrink away from the centre out. One-shot transition.",
+   "seconds": 1.5,
+   "oneShot": false,
+   "group": "Patterns",
+   "media": {
+    "default": {
+     "src": "/store-media/transitions-wipes/transition-polka-dots.mp4",
+     "bg": "#fe5a4d"
+    }
+   }
+  },
+  {
+   "title": "Sunburst Rays",
+   "description": "Twelve blue and sky rays shoot out from the centre one after another while the burst turns, then thin out to nothing. One-shot transition.",
+   "seconds": 1.5,
+   "oneShot": false,
+   "group": "Shapes",
+   "media": {
+    "default": {
+     "src": "/store-media/transitions-wipes/transition-sunburst-rays.mp4",
+     "bg": "#fe5a4d"
+    }
+   }
+  },
+  {
+   "title": "Square Tunnel",
+   "description": "Pink, violet and magenta squares twist up from the centre one inside the other, then square holes twist open in turn. One-shot transition.",
+   "seconds": 1.5,
+   "oneShot": false,
+   "group": "Shapes",
+   "media": {
+    "default": {
+     "src": "/store-media/transitions-wipes/transition-square-tunnel.mp4",
+     "bg": "#fe5a4d"
+    }
+   }
+  },
+  {
+   "title": "Corner Quarters",
+   "description": "Four square quarters in coral, orange and sun fly in from the corners with a twist, meet in the middle and fly back out. One-shot transition.",
+   "seconds": 1.5,
+   "oneShot": false,
+   "group": "Panels",
+   "media": {
+    "default": {
+     "src": "/store-media/transitions-wipes/transition-corner-quarters.mp4",
+     "bg": "#fe5a4d"
+    }
+   }
+  },
+  {
+   "title": "Card Flip",
+   "description": "A sky and a blue card swing in on a hinge at the left edge, light up as they turn flat, and swing out on the right edge. One-shot transition.",
+   "seconds": 1.5,
+   "oneShot": false,
+   "group": "Panels",
+   "media": {
+    "default": {
+     "src": "/store-media/transitions-wipes/transition-card-flip.mp4",
+     "bg": "#fe5a4d"
+    }
+   }
+  },
+  {
+   "title": "Spiral Wipe",
+   "description": "A violet and a magenta band wind out from the centre in a turning spiral, then unwind from the centre out. One-shot transition.",
+   "seconds": 1.5,
+   "oneShot": false,
+   "group": "Wipes and sweeps",
+   "media": {
+    "default": {
+     "src": "/store-media/transitions-wipes/transition-spiral-wipe.mp4",
+     "bg": "#fe5a4d"
+    }
+   }
+  },
+  {
+   "title": "Glitch Slices",
+   "description": "Blue slices with magenta and cyan colour fringes jump in from the sides in jerky steps, then glitch out. One-shot transition.",
+   "seconds": 1.5,
+   "oneShot": false,
+   "group": "Patterns",
+   "media": {
+    "default": {
+     "src": "/store-media/transitions-wipes/transition-glitch-slices.mp4",
+     "bg": "#fe5a4d"
+    }
+   }
+  },
+  {
+   "title": "Chevron Sweep",
+   "description": "Yellow and orange arrow stripes lead a coral chevron panel across the frame from left to right. One-shot transition.",
+   "seconds": 1.5,
+   "oneShot": false,
+   "group": "Wipes and sweeps",
+   "media": {
+    "default": {
+     "src": "/store-media/transitions-wipes/transition-chevron-sweep.mp4",
+     "bg": "#fe5a4d"
+    }
+   }
+  },
+  {
+   "title": "Paint Drip",
+   "description": "Yellow and orange paint runs down from the top with dripping trails, covers the frame and slides away through the bottom. One-shot transition.",
+   "seconds": 1.5,
+   "oneShot": false,
+   "group": "Liquids",
+   "media": {
+    "default": {
+     "src": "/store-media/transitions-wipes/transition-paint-drip.mp4",
+     "bg": "#fe5a4d"
+    }
+   }
+  },
+  {
+   "title": "Wiper Sweep",
+   "description": "A sky and a blue blade with a mint edge swing round the bottom-left corner like a wiper, cover the frame and swing on out. One-shot transition.",
+   "seconds": 1.5,
+   "oneShot": false,
+   "group": "Wipes and sweeps",
+   "media": {
+    "default": {
+     "src": "/store-media/transitions-wipes/transition-wiper-sweep.mp4",
+     "bg": "#fe5a4d"
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "value": "30",
+   "label": "animations"
+  },
+  {
+   "value": "3",
+   "label": "files each: JSON, dotLottie, PNG"
+  },
+  {
+   "value": "60",
+   "label": "fps, 400 × 400, transparent"
+  },
+  {
+   "value": "0.5",
+   "label": "MB download in all"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I play the files on a website?",
+   "a": "Load lottie-web or a dotLottie player and point it at the .json or .lottie file."
+  },
+  {
+   "q": "Can I change the colours?",
+   "a": "Yes. The files are vector shapes only, so any Lottie editor can recolour them."
+  },
+  {
+   "q": "Can I use them in client work?",
+   "a": "Yes, in your own and your clients' projects. You may not resell or share the files themselves."
+  }
+ ],
+ "hero": "/store-media/transitions-wipes/hero.mp4",
+ "heroLarge": "/store-media/transitions-wipes/hero.mp4",
+ "card": "/store-media/transitions-wipes/card.mp4"
+}

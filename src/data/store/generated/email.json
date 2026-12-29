@@ -1,0 +1,445 @@
+{
+ "type": "lottie",
+ "name": "Email: 20 Lottie Animations (Dark + Light)",
+ "summary": "20 animated e-mail icons for mail apps, newsletters, onboarding, help pages and videos (new mail, compose, attachment, send, schedule send, undo send, full inbox, inbox zero, unread count, snooze, archive, spam, unsubscribe, reply, reply all, forward, attachment too large, encrypted mail, out of office, bounced mail) as Lottie JSON and dotLottie files, each in a dark and a light version, 400x400, 60 fps, transparent background.",
+ "intro": [
+  "E-mail in 20 small scenes. Writing and sending: a letter comes through the door and lands on the cat, a bird hops over the keys and writes HEY, a large paperclip clips a file on to an envelope, another envelope shoots itself out of a slingshot, an egg with a clock on its shell hatches a letter at nine, and a sent letter is caught in a butterfly net before the seconds run out.",
+  "The inbox: letters bury a desk until a white flag waves out of the pile, somebody rocks in a big golden 0 with nothing left to answer, the unread badge is a pufferfish that swells to 999+, an envelope goes straight back to sleep after the alarm, a squirrel stores letters in a tree, a flytrap eats the spam and lets the good letter pass, and one snip sends a newsletter kite on its way.",
+  "Answering, and what goes wrong: a question and its reply share a washing line between two houses, somebody leans on the REPLY ALL button, two people pass letters forward, a giraffe does not fit into 25 MB, an envelope in armour turns HELLO into signs nobody can read, a parrot in sunglasses says it is away until Monday, and a boxing glove bounces a letter off the mailbox. Each one comes in a dark and a light version (40 files). Digits, words and signs are vector outlines, not fonts.",
+  "Every file is a seamless 3-second loop (180 frames at 60 fps) that starts on a full drawing, so frame 0 works as a still icon. Landings squash and stretch, new things pop in with a small overshoot, and every story goes back to its first state inside the loop."
+ ],
+ "notes": [
+  "All designs are generic: no real mail service, company, app or logo. Nothing is filled with the background colour, so the files also work on coloured backgrounds. Use the dark versions on dark pages and the light versions on light pages."
+ ],
+ "inside": [
+  "Writing and sending: new mail, compose, attachment, send, schedule send, undo send",
+  "The inbox: full inbox, inbox zero, unread count, snooze, archive, spam, unsubscribe",
+  "Answering and what goes wrong: reply, reply all, forward, attachment too large, encrypted mail, out of office, bounced mail"
+ ],
+ "formats": [
+  "<code>.json</code>: Lottie, for lottie-web, iOS/Android Lottie libraries, dotLottie players, site builders and design tools that import Lottie",
+  "<code>.lottie</code>: dotLottie, a smaller file with the same animation",
+  "<code>.png</code>: poster frame"
+ ],
+ "specs": [
+  "400x400, 60 fps, seamless 3-second loops (180 frames), transparent background, 36-133 kB per JSON file.",
+  "Vector shapes only: no images, fonts or expressions, so colours are easy to change in any Lottie editor."
+ ],
+ "licence": "Personal and commercial use (websites, apps, games, videos, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.",
+ "tags": [
+  "email",
+  "e-mail",
+  "mail",
+  "inbox",
+  "envelope",
+  "new mail",
+  "send",
+  "reply",
+  "reply all",
+  "forward",
+  "spam",
+  "unsubscribe",
+  "attachment",
+  "paperclip",
+  "attach file",
+  "out of office",
+  "encrypted email",
+  "newsletter",
+  "unread badge",
+  "lottie",
+  "animated icons",
+  "dark mode",
+  "light mode"
+ ],
+ "count": 20,
+ "variants": [
+  "dark",
+  "light"
+ ],
+ "groups": [
+  "Writing and sending",
+  "The inbox",
+  "Answering and what goes wrong"
+ ],
+ "items": [
+  {
+   "title": "New Mail",
+   "description": "A letter slides through the slot of the front door and drops on the head of the cat that has been waiting for it.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Writing and sending",
+   "media": {
+    "dark": {
+     "src": "/store-media/email/email-new-mail-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/email/email-new-mail-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Compose",
+   "description": "A small bird hops from key to key, writes HEY in a new message and jumps on the send key.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Writing and sending",
+   "media": {
+    "dark": {
+     "src": "/store-media/email/email-compose-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/email/email-compose-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Attachment",
+   "description": "A large paperclip clips a chart on to an envelope, lets go, and clips on a photo: a file attached to a mail.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Writing and sending",
+   "media": {
+    "dark": {
+     "src": "/store-media/email/email-attachment-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/email/email-attachment-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Send",
+   "description": "An envelope stretches the band of a slingshot, trembles, and shoots up into the sky with a glint.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Writing and sending",
+   "media": {
+    "dark": {
+     "src": "/store-media/email/email-send-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/email/email-send-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Schedule Send",
+   "description": "An egg with a clock on its shell: two eyes peek out while the hands run to nine, then a winged envelope flies out on time.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Writing and sending",
+   "media": {
+    "dark": {
+     "src": "/store-media/email/email-schedule-send-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/email/email-schedule-send-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Undo Send",
+   "description": "A sent envelope flutters away while UNDO counts down from 5; its sender leaps after it and catches it in a butterfly net.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Writing and sending",
+   "media": {
+    "dark": {
+     "src": "/store-media/email/email-undo-send-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/email/email-undo-send-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Full Inbox",
+   "description": "Letters rain on a desk and the counter runs to 999+, until only a white flag waves out of the pile.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "The inbox",
+   "media": {
+    "dark": {
+     "src": "/store-media/email/email-full-inbox-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/email/email-full-inbox-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Inbox Zero",
+   "description": "Nothing left to answer: somebody in sunglasses lies in a big golden 0, sips a drink and rocks to and fro.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "The inbox",
+   "media": {
+    "dark": {
+     "src": "/store-media/email/email-inbox-zero-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/email/email-inbox-zero-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Unread Count",
+   "description": "The unread badge is a pufferfish: it gulps letters, swells from 9 to 99 to 999+, and lets the air out again.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "The inbox",
+   "media": {
+    "dark": {
+     "src": "/store-media/email/email-unread-count-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/email/email-unread-count-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Snooze",
+   "description": "An envelope in a nightcap sleeps in its bed; the alarm rings at 9:00, it shoots up and drops straight back into the pillow.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "The inbox",
+   "media": {
+    "dark": {
+     "src": "/store-media/email/email-snooze-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/email/email-snooze-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Archive",
+   "description": "A squirrel stores letters for later: it picks one up, hops on a branch and tucks it into the hole of a tree.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "The inbox",
+   "media": {
+    "dark": {
+     "src": "/store-media/email/email-archive-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/email/email-archive-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Spam",
+   "description": "A flytrap snaps spam out of the air, chews and swallows it, and lets the good letter with a check flutter past.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "The inbox",
+   "media": {
+    "dark": {
+     "src": "/store-media/email/email-spam-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/email/email-spam-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Unsubscribe",
+   "description": "A NEWS kite pulls somebody off their feet; one snip with the scissors, the kite flies away and they wave goodbye.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "The inbox",
+   "media": {
+    "dark": {
+     "src": "/store-media/email/email-unsubscribe-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/email/email-unsubscribe-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Reply",
+   "description": "Two neighbours share a washing line: a question rides across the street, and the reply comes back the same way.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Answering and what goes wrong",
+   "media": {
+    "dark": {
+     "src": "/store-media/email/email-reply-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/email/email-reply-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Reply All",
+   "description": "Somebody sips a coffee, leans on the REPLY ALL button by mistake, and letters shoot out at everybody. STOP! WHO?",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Answering and what goes wrong",
+   "media": {
+    "dark": {
+     "src": "/store-media/email/email-reply-all-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/email/email-reply-all-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Forward",
+   "description": "Two people pass letters marked with a forward arrow from hand to hand while chevrons run above them.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Answering and what goes wrong",
+   "media": {
+    "dark": {
+     "src": "/store-media/email/email-forward-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/email/email-forward-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Attachment Too Large",
+   "description": "A giraffe folds itself into a 25 MB envelope, holds its breath and shoots right out again: TOO LARGE.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Answering and what goes wrong",
+   "media": {
+    "dark": {
+     "src": "/store-media/email/email-attachment-too-large-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/email/email-attachment-too-large-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Encrypted Mail",
+   "description": "An envelope in armour: the visor snaps shut, HELLO turns into signs nobody can read, and arrows bounce off the shield.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Answering and what goes wrong",
+   "media": {
+    "dark": {
+     "src": "/store-media/email/email-encrypted-mail-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/email/email-encrypted-mail-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Out of Office",
+   "description": "The auto-reply is a parrot in sunglasses: every letter that lands in the tray is told I'M AWAY! or BACK MONDAY.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Answering and what goes wrong",
+   "media": {
+    "dark": {
+     "src": "/store-media/email/email-out-of-office-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/email/email-out-of-office-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Bounced Mail",
+   "description": "A letter hops up to the mailbox, a boxing glove on a spring sends it straight back, and it sees stars.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Answering and what goes wrong",
+   "media": {
+    "dark": {
+     "src": "/store-media/email/email-bounced-mail-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/email/email-bounced-mail-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "value": "20",
+   "label": "animations"
+  },
+  {
+   "value": "2",
+   "label": "versions each: dark and light"
+  },
+  {
+   "value": "3",
+   "label": "files each: JSON, dotLottie, PNG"
+  },
+  {
+   "value": "60",
+   "label": "fps, 400 × 400, transparent"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I play the files on a website?",
+   "a": "Load lottie-web or a dotLottie player and point it at the .json or .lottie file."
+  },
+  {
+   "q": "Can I change the colours?",
+   "a": "Yes. The files are vector shapes only, so any Lottie editor can recolour them."
+  },
+  {
+   "q": "Do they work on dark and light pages?",
+   "a": "Yes. Every animation comes in a dark and a light version. Switch between them in the gallery above."
+  },
+  {
+   "q": "Can I use them in client work?",
+   "a": "Yes, in your own and your clients' projects. You may not resell or share the files themselves."
+  }
+ ],
+ "hero": "/store-media/email/hero.mp4",
+ "heroLarge": "/store-media/email/hero.mp4",
+ "card": "/store-media/email/card.mp4"
+}

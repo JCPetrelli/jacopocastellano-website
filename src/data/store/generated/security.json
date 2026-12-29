@@ -1,0 +1,612 @@
+{
+ "type": "lottie",
+ "name": "Security: 30 Lottie Animations (Dark + Light)",
+ "summary": "30 animated security illustrations for apps, SaaS sites, IT and privacy pages (shield, antivirus scan, malware quarantine, phishing hook, encrypted message, deadbolt, combination lock, CCTV camera, alarm bell, webcam cover, anonymous mode, tracker blocked, shredder, breach, patch, bug bounty, intruder blocked, certificate, secure browser, access card, iris scan, audit, DDoS protection, spam filter, baggage X-ray, motion sensor, laser tripwire, password generator, trojan horse, honeypot) as Lottie JSON and dotLottie files, each in a dark and a light version, 400x400, 60 fps, transparent background.",
+ "intro": [
+  "30 security moments, drawn as flat two-tone objects: a shield knocks away darts, a scan line finds a germ on a laptop, a germ is sealed in a quarantine jar, a phishing hook is blocked before the inbox, a chat message scrambles into cipher text, a key turns a deadbolt, a camera pans and locks on, a cookie tracker crumbles, a padlock cracks and is pressed back together, a bandage patches a shield, a hooded intruder bounces off a force field, a trojan horse drops its germs. Each one comes in a dark and a light version (60 files).",
+  "Every file is a seamless 3-second loop (180 frames at 60 fps) that starts on a full drawing, so frame 0 works as a still icon. Motion is product-like: lights and scans switch on with a quick ease, badges pop with a small overshoot, lids, stamps and taps squash on contact."
+ ],
+ "notes": [
+  "All designs are generic: no logos, product marks or brand names. Nothing is filled with the background colour, so the files also work on coloured backgrounds. Use the dark versions on dark pages and the light versions on light pages."
+ ],
+ "inside": [
+  "Threats: antivirus scan, malware quarantine, phishing hook, tracker blocked, security breach, intruder blocked, trojan horse, honeypot, DDoS protection, spam filter",
+  "Protection: shield blocks attacks, security patch, encrypted message, secure browser, certificate, security audit, bug bounty, password generator, data shredder",
+  "Privacy: webcam cover, anonymous mode (pixelated person)",
+  "Physical security: deadbolt key, combination lock, CCTV camera, alarm bell, access card, iris scan, baggage X-ray, motion sensor, laser tripwire"
+ ],
+ "formats": [
+  "<code>.json</code>: Lottie, for lottie-web, iOS/Android Lottie libraries, site builders and design tools that import Lottie",
+  "<code>.lottie</code>: dotLottie, smaller, for dotLottie players",
+  "<code>.png</code>: poster frame"
+ ],
+ "specs": [
+  "400x400, 60 fps, seamless 3-second loops (180 frames), transparent background, 10-108 kB per JSON file.",
+  "Vector shapes only: no images, fonts or expressions, so colours are easy to change in any Lottie editor."
+ ],
+ "licence": "Personal and commercial use (websites, apps, games, videos, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.",
+ "tags": [
+  "security",
+  "cybersecurity",
+  "privacy",
+  "antivirus",
+  "malware",
+  "phishing",
+  "encryption",
+  "padlock",
+  "cctv",
+  "alarm",
+  "access card",
+  "biometrics",
+  "ddos",
+  "spam filter",
+  "firewall",
+  "shield",
+  "lottie",
+  "animated icons",
+  "dark mode",
+  "light mode"
+ ],
+ "count": 30,
+ "variants": [
+  "dark",
+  "light"
+ ],
+ "groups": [
+  "Threats",
+  "Protection",
+  "Privacy",
+  "Physical security"
+ ],
+ "items": [
+  {
+   "title": "Shield Blocks Attacks",
+   "description": "A big shield takes red darts from three sides; each one hits with a flash, the shield jolts and ripples, and the dart tumbles away.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Protection",
+   "media": {
+    "dark": {
+     "src": "/store-media/security/security-shield-block-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/security/security-shield-block-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Antivirus Scan",
+   "description": "A scan line sweeps down a laptop screen of files, finds a germ that flashes red and is zapped, then a green shield badge pops and a clean pass sweeps back up.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Threats",
+   "media": {
+    "dark": {
+     "src": "/store-media/security/security-antivirus-scan-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/security/security-antivirus-scan-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Malware Quarantine",
+   "description": "A germ drops into a containment jar and the hinged lid clamps shut; it rattles under a blinking amber lamp until green liquid rises and dissolves it, then the lid swings open again.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Threats",
+   "media": {
+    "dark": {
+     "src": "/store-media/security/security-quarantine-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/security/security-quarantine-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Phishing Hook Blocked",
+   "description": "A fishing hook baited with an envelope swings down towards an inbox; a red blocked ring snaps round the bait, it turns red with a warning and the hook is yanked back up.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Threats",
+   "media": {
+    "dark": {
+     "src": "/store-media/security/security-phishing-hook-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/security/security-phishing-hook-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Encrypted Message",
+   "description": "A chat bubble's lines scramble row by row into flickering cipher characters as a padlock snaps shut on its corner; then it unlocks and the plain lines return.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Protection",
+   "media": {
+    "dark": {
+     "src": "/store-media/security/security-encrypted-message-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/security/security-encrypted-message-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Deadbolt Key Turn",
+   "description": "A key flies to a door lock and turns a quarter turn, the bolt shoots across into the frame and the lock light turns green; then it turns back, the key leaves and the door swings open and shut.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Physical security",
+   "media": {
+    "dark": {
+     "src": "/store-media/security/security-deadbolt-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/security/security-deadbolt-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Combination Lock",
+   "description": "The three number wheels of a combination padlock roll one after another to the code, the shackle springs open with a spark, then drops shut and the wheels scramble back.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Physical security",
+   "media": {
+    "dark": {
+     "src": "/store-media/security/security-combination-lock-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/security/security-combination-lock-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "CCTV Camera",
+   "description": "A wall-mounted security camera pans with a blinking recording light; when its view cone reaches the person below, red tracking corners lock on.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Physical security",
+   "media": {
+    "dark": {
+     "src": "/store-media/security/security-cctv-camera-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/security/security-cctv-camera-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Alarm Bell",
+   "description": "A red wall alarm bell rings in two bursts: the striker hammers the rim, the dome shivers and sound arcs pulse out from both sides.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Physical security",
+   "media": {
+    "dark": {
+     "src": "/store-media/security/security-alarm-bell-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/security/security-alarm-bell-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Webcam Cover",
+   "description": "A laptop camera is live with a green light and a person on screen; a slider glides over the lens, the light goes out and a slashed eye replaces the picture.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Privacy",
+   "media": {
+    "dark": {
+     "src": "/store-media/security/security-webcam-cover-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/security/security-webcam-cover-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Anonymous Mode",
+   "description": "A scan bar sweeps over a person and the figure breaks into a shimmering pixel mosaic while an eye-slash badge pops; then the cells pop out and the plain figure returns.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Privacy",
+   "media": {
+    "dark": {
+     "src": "/store-media/security/security-anonymous-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/security/security-anonymous-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Tracker Blocked",
+   "description": "A tracking cookie with a roving eye rolls towards a web page; a red blocked ring snaps round it and it crumbles while the shield in the address bar pulses.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Threats",
+   "media": {
+    "dark": {
+     "src": "/store-media/security/security-tracker-blocked-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/security/security-tracker-blocked-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Data Shredder",
+   "description": "A document feeds down into a shredder slot while its strips grow out underneath; the strips drop away and the next page arrives.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Protection",
+   "media": {
+    "dark": {
+     "src": "/store-media/security/security-data-shredder-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/security/security-data-shredder-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Security Breach",
+   "description": "A padlock cracks down the middle: the halves split, the shackle pops loose and red data bits spill out; then the halves press back together and the crack fades.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Threats",
+   "media": {
+    "dark": {
+     "src": "/store-media/security/security-breach-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/security/security-breach-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Security Patch",
+   "description": "A crack opens in a blue shield and update arrows circle it; a bandage patch slaps on, the shield turns green and a check badge pops.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Protection",
+   "media": {
+    "dark": {
+     "src": "/store-media/security/security-security-patch-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/security/security-security-patch-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Bug Bounty",
+   "description": "A bug scuttles round while a crosshair chases it; the crosshair locks on red, the bug freezes and a gold reward coin flips up, then the bug runs on.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Protection",
+   "media": {
+    "dark": {
+     "src": "/store-media/security/security-bug-bounty-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/security/security-bug-bounty-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Intruder Blocked",
+   "description": "A hooded intruder with glowing eyes creeps towards a padlock; a hexagon force field flashes red on contact, knocks him back and a red cross pops over his head.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Threats",
+   "media": {
+    "dark": {
+     "src": "/store-media/security/security-intruder-blocked-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/security/security-intruder-blocked-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Security Certificate",
+   "description": "A certificate fills in: text lines write on, a signature draws and a gold seal stamps down with a shine while its ribbons swing.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Protection",
+   "media": {
+    "dark": {
+     "src": "/store-media/security/security-certificate-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/security/security-certificate-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Secure Browser",
+   "description": "A big padlock snaps shut over a blank web page and shrinks into the address bar, which turns green as the page content loads in.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Protection",
+   "media": {
+    "dark": {
+     "src": "/store-media/security/security-secure-browser-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/security/security-secure-browser-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Access Card Tap",
+   "description": "A key card taps a wall reader: rings pulse out, the light turns green, the door handle dips and the door opens a crack, then shuts again.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Physical security",
+   "media": {
+    "dark": {
+     "src": "/store-media/security/security-access-card-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/security/security-access-card-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Iris Scan",
+   "description": "A large eye inside scan brackets: a scan line sweeps over it, the pupil narrows, a green ring closes round the iris and a check pops, then the eye blinks.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Physical security",
+   "media": {
+    "dark": {
+     "src": "/store-media/security/security-iris-scan-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/security/security-iris-scan-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Security Audit",
+   "description": "A magnifier inspects a clipboard checklist row by row: three rows get green checks, one an amber warning, and a shield badge pops when the audit is done.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Protection",
+   "media": {
+    "dark": {
+     "src": "/store-media/security/security-security-audit-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/security/security-security-audit-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "DDoS Protection",
+   "description": "Waves of red packets flood in at a server from all sides; a bubble shield takes every hit with a burst and a ripple while the server lights keep blinking green.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Threats",
+   "media": {
+    "dark": {
+     "src": "/store-media/security/security-ddos-protection-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/security/security-ddos-protection-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Spam Filter",
+   "description": "Envelopes drop onto a filter funnel: red spam sticks on the mesh, shakes and is flicked into the bin, and clean mail slides through into the inbox tray.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Threats",
+   "media": {
+    "dark": {
+     "src": "/store-media/security/security-spam-filter-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/security/security-spam-filter-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Baggage X-ray",
+   "description": "A suitcase rides a conveyor through an X-ray scanner; inside the window it shows its contents as an X-ray picture and the lamp on top turns green.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Physical security",
+   "media": {
+    "dark": {
+     "src": "/store-media/security/security-baggage-xray-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/security/security-baggage-xray-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Motion Sensor",
+   "description": "A figure walks under a wall motion sensor; inside the detection fan the fan turns amber, pulses ripple out and a security lamp lights up.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Physical security",
+   "media": {
+    "dark": {
+     "src": "/store-media/security/security-motion-sensor-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/security/security-motion-sensor-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Laser Tripwire",
+   "description": "Crossed laser beams guard a gem on a pedestal; a gloved hand reaches in, breaks a beam with a spark, the alarm lamp flashes and the hand snatches back.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Physical security",
+   "media": {
+    "dark": {
+     "src": "/store-media/security/security-laser-tripwire-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/security/security-laser-tripwire-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Password Generator",
+   "description": "A refresh button is pressed: its arrows spin and the eight characters of a password field roll like slot reels, then land one by one on a new random password.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Protection",
+   "media": {
+    "dark": {
+     "src": "/store-media/security/security-password-generator-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/security/security-password-generator-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Trojan Horse",
+   "description": "A wooden horse on wheels rolls in; a hatch in its belly drops open and germs tumble out, a warning pops and the germs are zapped, then the horse rolls on.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Threats",
+   "media": {
+    "dark": {
+     "src": "/store-media/security/security-trojan-horse-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/security/security-trojan-horse-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Honeypot",
+   "description": "Three bugs buzz in one after another and stick in a dripping honey pot, each landing logged by a blue ping; then they sink into the honey and the trap resets.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Threats",
+   "media": {
+    "dark": {
+     "src": "/store-media/security/security-honeypot-dark.mp4",
+     "bg": "#0b0c13"
+    },
+    "light": {
+     "src": "/store-media/security/security-honeypot-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "value": "30",
+   "label": "animations"
+  },
+  {
+   "value": "2",
+   "label": "versions each: dark and light"
+  },
+  {
+   "value": "3",
+   "label": "files each: JSON, dotLottie, PNG"
+  },
+  {
+   "value": "60",
+   "label": "fps, 400 × 400, transparent"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I play the files on a website?",
+   "a": "Load lottie-web or a dotLottie player and point it at the .json or .lottie file."
+  },
+  {
+   "q": "Can I change the colours?",
+   "a": "Yes. The files are vector shapes only, so any Lottie editor can recolour them."
+  },
+  {
+   "q": "Do they work on dark and light pages?",
+   "a": "Yes. Every animation comes in a dark and a light version. Switch between them in the gallery above."
+  },
+  {
+   "q": "Can I use them in client work?",
+   "a": "Yes, in your own and your clients' projects. You may not resell or share the files themselves."
+  }
+ ],
+ "hero": "/store-media/security/hero.mp4",
+ "heroLarge": "/store-media/security/hero.mp4",
+ "card": "/store-media/security/card.mp4"
+}

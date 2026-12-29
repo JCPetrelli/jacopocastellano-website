@@ -1,0 +1,621 @@
+{
+ "type": "lottie",
+ "name": "Avatars and Users: 30 Lottie Animations (Dark + Light)",
+ "summary": "30 animated user and profile icons for apps, dashboards, community sites and account settings (add user, remove user, user group, online, away, do not disturb, last seen, avatar stack, find people, invite a friend, my profile, edit profile, profile photo, avatar builder, profile completion, username, verified user, private profile, fake profile, switch account, suspended account, delete account, user roles, transfer ownership, team seats, friend request, mutual friends, community, user growth, block user) as Lottie JSON and dotLottie files, each in a dark and a light version, 400x400, 60 fps, transparent background.",
+ "intro": [
+  "A set for everything an app says about its users, in which almost no icon is another round avatar. A new user springs up from a plus key, a removed one flies off on a minus sign, and somebody who is online opens the shutters and waves. Away is a door hanger, do not disturb a sleeper in a crescent moon, last seen a trail of fading footprints.",
+  "The profile icons are small stories too: a profile book that opens like a passport, a portrait that gets its colours on an easel, a photo booth, a claw machine for hairdos, a jigsaw that reaches 100 %, a name sticker, a postage stamp with a check, a knight who shuts the visor, and a fox behind a friendly mask. Two accounts are the two ends of a playing card.",
+  "For account settings and teams there is a user in a block of ice, a user sign washed out of the sand, a cap, a pencil and 3D glasses for three roles, a crown that flies from one owner to the next, a minibus with four seats, a friend who peeks over the request card, two circles with a friend in common, a balloon for the community, a pyramid of acrobats, and a brick wall. Eleven people with their own hair, skin and clothes appear across the pack. Each icon comes in a dark and a light version (60 files). Digits and words are vector outlines, not fonts.",
+  "Every file is a seamless 3-second loop (180 frames at 60 fps) that starts on a full drawing, so frame 0 works as a still icon. Landings squash and stretch, new things pop in with a small overshoot, and every story goes back to its first state inside the loop."
+ ],
+ "notes": [
+  "All designs are generic: no real network, app or logo. Nothing is filled with the background colour, so the files also work on coloured backgrounds. Use the dark versions on dark pages and the light versions on light pages."
+ ],
+ "inside": [
+  "People and presence: add user, remove user, user group, online, away, do not disturb, last seen, avatar stack, find people, invite a friend",
+  "Profile: my profile, edit profile, profile photo, avatar builder, profile completion, username, verified user, private profile, fake profile, switch account",
+  "Accounts and teams: suspended account, delete account, user roles, transfer ownership, team seats, friend request, mutual friends, community, user growth, block user"
+ ],
+ "formats": [
+  "<code>.json</code>: Lottie, for lottie-web, iOS/Android Lottie libraries, dotLottie players, site builders and design tools that import Lottie",
+  "<code>.lottie</code>: dotLottie, a smaller file with the same animation",
+  "<code>.png</code>: poster frame"
+ ],
+ "specs": [
+  "400x400, 60 fps, seamless 3-second loops (180 frames), transparent background, 28-123 kB per JSON file.",
+  "Vector shapes only: no images, fonts or expressions, so colours are easy to change in any Lottie editor."
+ ],
+ "licence": "Personal and commercial use (websites, apps, games, videos, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.",
+ "tags": [
+  "avatar",
+  "user",
+  "profile",
+  "account",
+  "people",
+  "add user",
+  "remove user",
+  "user group",
+  "online status",
+  "away",
+  "do not disturb",
+  "last seen",
+  "edit profile",
+  "profile photo",
+  "username",
+  "verified",
+  "private account",
+  "switch account",
+  "user roles",
+  "admin",
+  "friend request",
+  "invite friend",
+  "community",
+  "block user",
+  "team",
+  "lottie",
+  "animated icons",
+  "dark mode",
+  "light mode"
+ ],
+ "count": 30,
+ "variants": [
+  "dark",
+  "light"
+ ],
+ "groups": [
+  "People and presence",
+  "Profile",
+  "Accounts and teams"
+ ],
+ "items": [
+  {
+   "title": "Add User",
+   "description": "A big plus key is pressed down, and a new user springs up behind it on a coil and waves.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "People and presence",
+   "media": {
+    "dark": {
+     "src": "/store-media/avatars-users/avatar-add-user-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/avatars-users/avatar-add-user-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Remove User",
+   "description": "Somebody waves goodbye and flies off on a minus sign like on a magic carpet; an empty dashed place stays behind.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "People and presence",
+   "media": {
+    "dark": {
+     "src": "/store-media/avatars-users/avatar-remove-user-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/avatars-users/avatar-remove-user-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "User Group",
+   "description": "One user stands alone, then two friends lean out from behind, then two more, and the whole group nods along.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "People and presence",
+   "media": {
+    "dark": {
+     "src": "/store-media/avatars-users/avatar-user-group-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/avatars-users/avatar-user-group-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Online",
+   "description": "The shutters of a window swing open, somebody pops up and waves, and the lamp above turns from grey to green.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "People and presence",
+   "media": {
+    "dark": {
+     "src": "/store-media/avatars-users/avatar-online-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/avatars-users/avatar-online-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Away",
+   "description": "A door hanger turns over from HERE to AWAY and swings, and the hands of its clock race round.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "People and presence",
+   "media": {
+    "dark": {
+     "src": "/store-media/avatars-users/avatar-away-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/avatars-users/avatar-away-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Do Not Disturb",
+   "description": "Somebody sleeps in a crescent moon under a starry blanket; a bell flies up, goes quiet and slips away.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "People and presence",
+   "media": {
+    "dark": {
+     "src": "/store-media/avatars-users/avatar-do-not-disturb-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/avatars-users/avatar-do-not-disturb-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Last Seen",
+   "description": "Seen from above, somebody walks past; the footprints fade one by one while the label goes from NOW to 1 H.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "People and presence",
+   "media": {
+    "dark": {
+     "src": "/store-media/avatars-users/avatar-last-seen-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/avatars-users/avatar-last-seen-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Avatar Stack",
+   "description": "Round avatars roll out along a bench one after another, overlap, and hop in a wave; the last coin counts up to +5.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "People and presence",
+   "media": {
+    "dark": {
+     "src": "/store-media/avatars-users/avatar-stack-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/avatars-users/avatar-stack-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Find People",
+   "description": "A magnifier glides over a grey crowd and brings each face into colour; at the right one a check pops up.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "People and presence",
+   "media": {
+    "dark": {
+     "src": "/store-media/avatars-users/avatar-find-people-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/avatars-users/avatar-find-people-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Invite a Friend",
+   "description": "Somebody waves from a seesaw, a friend drops onto the other end, and up and down they go.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "People and presence",
+   "media": {
+    "dark": {
+     "src": "/store-media/avatars-users/avatar-invite-friend-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/avatars-users/avatar-invite-friend-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "My Profile",
+   "description": "A small book opens like a passport: the photo pops onto one page and the details write themselves on the other.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Profile",
+   "media": {
+    "dark": {
+     "src": "/store-media/avatars-users/avatar-my-profile-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/avatars-users/avatar-my-profile-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Edit Profile",
+   "description": "A grey portrait on an easel: a brush zigzags down the picture and the colours come in behind it.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Profile",
+   "media": {
+    "dark": {
+     "src": "/store-media/avatars-users/avatar-edit-profile-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/avatars-users/avatar-edit-profile-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Profile Photo",
+   "description": "A photo booth flashes three times, and a strip with three different faces comes out of the slot.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Profile",
+   "media": {
+    "dark": {
+     "src": "/store-media/avatars-users/avatar-profile-photo-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/avatars-users/avatar-profile-photo-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Avatar Builder",
+   "description": "A claw machine lowers one hairdo after another onto a bald head: coral curls, a gold bob, a plum afro.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Profile",
+   "media": {
+    "dark": {
+     "src": "/store-media/avatars-users/avatar-builder-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/avatars-users/avatar-builder-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Profile Completion",
+   "description": "A portrait is a jigsaw of four pieces: the last two drop in and the bar below fills from 50 to 100 %.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Profile",
+   "media": {
+    "dark": {
+     "src": "/store-media/avatars-users/avatar-profile-completion-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/avatars-users/avatar-profile-completion-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Username",
+   "description": "A marker writes @LUNA on a HELLO name sticker, a check pops onto the corner, and the sticker peels off for the next one.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Profile",
+   "media": {
+    "dark": {
+     "src": "/store-media/avatars-users/avatar-username-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/avatars-users/avatar-username-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Verified User",
+   "description": "A portrait on a postage stamp: the hand stamp comes down hard and leaves a big check on the corner.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Profile",
+   "media": {
+    "dark": {
+     "src": "/store-media/avatars-users/avatar-verified-user-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/avatars-users/avatar-verified-user-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Private Profile",
+   "description": "The visor of a knight's helmet snaps shut, a padlock clicks on the chest, and only the eyes look out.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Profile",
+   "media": {
+    "dark": {
+     "src": "/store-media/avatars-users/avatar-private-profile-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/avatars-users/avatar-private-profile-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Fake Profile",
+   "description": "A friendly face turns out to be a mask on a stick: a fox in a suit looks out, checks both sides and hides again.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Profile",
+   "media": {
+    "dark": {
+     "src": "/store-media/avatars-users/avatar-fake-profile-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/avatars-users/avatar-fake-profile-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Switch Account",
+   "description": "A playing card with one person upright and one upside down spins half round, and the other one is on top.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Profile",
+   "media": {
+    "dark": {
+     "src": "/store-media/avatars-users/avatar-switch-account-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/avatars-users/avatar-switch-account-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Suspended Account",
+   "description": "Somebody shivers inside a block of ice until a warm sun melts it to a puddle; then a snowflake brings the frost back.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Accounts and teams",
+   "media": {
+    "dark": {
+     "src": "/store-media/avatars-users/avatar-suspended-account-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/avatars-users/avatar-suspended-account-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Delete Account",
+   "description": "A user sign drawn in the sand with a stick; a wave runs up the beach, washes over it and leaves the sand smooth.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Accounts and teams",
+   "media": {
+    "dark": {
+     "src": "/store-media/avatars-users/avatar-delete-account-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/avatars-users/avatar-delete-account-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "User Roles",
+   "description": "One user, three roles: a captain's cap for ADMIN, a pencil for EDITOR, 3D glasses for VIEWER, and the name plate turns along.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Accounts and teams",
+   "media": {
+    "dark": {
+     "src": "/store-media/avatars-users/avatar-user-roles-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/avatars-users/avatar-user-roles-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Transfer Ownership",
+   "description": "A crown flies from one head to the other in a high somersault and back again; each new owner beams.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Accounts and teams",
+   "media": {
+    "dark": {
+     "src": "/store-media/avatars-users/avatar-transfer-ownership-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/avatars-users/avatar-transfer-ownership-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Team Seats",
+   "description": "Four people pop up in the windows of a minibus one by one, the sign counts to 4/4, and the bus sets off.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Accounts and teams",
+   "media": {
+    "dark": {
+     "src": "/store-media/avatars-users/avatar-team-seats-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/avatars-users/avatar-team-seats-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Friend Request",
+   "description": "Somebody peeks over a request card; a finger taps the check, and they jump up with both arms in the air.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Accounts and teams",
+   "media": {
+    "dark": {
+     "src": "/store-media/avatars-users/avatar-friend-request-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/avatars-users/avatar-friend-request-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Mutual Friends",
+   "description": "Two circles slide together, and where they overlap the shared friend turns up under a heart.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Accounts and teams",
+   "media": {
+    "dark": {
+     "src": "/store-media/avatars-users/avatar-mutual-friends-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/avatars-users/avatar-mutual-friends-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Community",
+   "description": "Three people share the basket of a striped balloon; it swells with every flame, bobs and drifts past the clouds.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Accounts and teams",
+   "media": {
+    "dark": {
+     "src": "/store-media/avatars-users/avatar-community-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/avatars-users/avatar-community-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "User Growth",
+   "description": "One user stands on a podium, two more come in from the sides, and the first jumps up onto their shoulders: +1, +10, +100.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Accounts and teams",
+   "media": {
+    "dark": {
+     "src": "/store-media/avatars-users/avatar-user-growth-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/avatars-users/avatar-user-growth-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Block User",
+   "description": "Brick by brick a wall goes up in front of a waving face, until only the top of the head hops up behind it; then it tumbles down.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Accounts and teams",
+   "media": {
+    "dark": {
+     "src": "/store-media/avatars-users/avatar-block-user-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/avatars-users/avatar-block-user-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "value": "30",
+   "label": "animations"
+  },
+  {
+   "value": "2",
+   "label": "versions each: dark and light"
+  },
+  {
+   "value": "3",
+   "label": "files each: JSON, dotLottie, PNG"
+  },
+  {
+   "value": "60",
+   "label": "fps, 400 × 400, transparent"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I play the files on a website?",
+   "a": "Load lottie-web or a dotLottie player and point it at the .json or .lottie file."
+  },
+  {
+   "q": "Can I change the colours?",
+   "a": "Yes. The files are vector shapes only, so any Lottie editor can recolour them."
+  },
+  {
+   "q": "Do they work on dark and light pages?",
+   "a": "Yes. Every animation comes in a dark and a light version. Switch between them in the gallery above."
+  },
+  {
+   "q": "Can I use them in client work?",
+   "a": "Yes, in your own and your clients' projects. You may not resell or share the files themselves."
+  }
+ ],
+ "hero": "/store-media/avatars-users/hero.mp4",
+ "heroLarge": "/store-media/avatars-users/hero.mp4",
+ "card": "/store-media/avatars-users/card.mp4"
+}

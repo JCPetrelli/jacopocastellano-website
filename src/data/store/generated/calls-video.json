@@ -1,0 +1,446 @@
+{
+ "type": "lottie",
+ "name": "Calls and Video: 20 Lottie Animations (Dark + Light)",
+ "summary": "20 animated phone and video call icons for calling apps, chat and meeting tools, help pages, onboarding and videos (incoming call, answer or decline, decline call, calling, missed call, dial pad, rotary phone, speakerphone, call duration, block caller, call ended, walkie-talkie, video call, camera on and off, microphone on and off, mute, virtual background, frozen picture, flip camera, video doorbell) as Lottie JSON and dotLottie files, each in a dark and a light version, 400x400, 60 fps, transparent background.",
+ "intro": [
+  "Phone and video calls in 20 small scenes. Ringing and dialling: a phone buzzes its way out of a jeans pocket, a finger hesitates between the red button and the green one, a declined caller drops through a trapdoor, a call rolls along the telephone wire while three birds hop over it, somebody sings in the bath and misses three calls, a rubber ball dials a number key by key, and the old rotary phone is a snail with a dial for a shell.",
+  "On the line: a gramophone horn springs out of the phone and blows the cactus back, a long call grows a very long beard, an unknown caller is shut in a snake basket, a call ends the way a bat hangs up, and two walkie-talkies take turns.",
+  "In the picture: Grandpa's forehead fills the video call until he holds it LOWER, a crossed-out camera closes its eye and sleeps, a tap on the mute button wakes a singing microphone, a glass bell silences a talker, a beach on a roller blind hides the laundry, a frozen picture really freezes and is freed with a hammer, a pan flips the camera like a pancake, and a dog rings the video doorbell with its nose. Each one comes in a dark and a light version (40 files). Digits, words and signs are vector outlines, not fonts.",
+  "Every file is a seamless 3-second loop (180 frames at 60 fps) that starts on a full drawing, so frame 0 works as a still icon. Landings squash and stretch, new things pop in with a small overshoot, and every story goes back to its first state inside the loop."
+ ],
+ "notes": [
+  "All designs are generic: no real phone, call app, company or logo. Nothing is filled with the background colour, so the files also work on coloured backgrounds. Use the dark versions on dark pages and the light versions on light pages."
+ ],
+ "inside": [
+  "Ringing and dialling: incoming call, answer or decline, decline call, calling, missed call, dial pad, rotary phone",
+  "On the line: speakerphone, call duration, block caller, call ended, walkie-talkie",
+  "In the picture: video call, camera on and off, microphone on and off, mute, virtual background, frozen picture, flip camera, video doorbell"
+ ],
+ "formats": [
+  "<code>.json</code>: Lottie, for lottie-web, iOS/Android Lottie libraries, dotLottie players, site builders and design tools that import Lottie",
+  "<code>.lottie</code>: dotLottie, a smaller file with the same animation",
+  "<code>.png</code>: poster frame"
+ ],
+ "specs": [
+  "400x400, 60 fps, seamless 3-second loops (180 frames), transparent background, 49-129 kB per JSON file.",
+  "Vector shapes only: no images, fonts or expressions, so colours are easy to change in any Lottie editor."
+ ],
+ "licence": "Personal and commercial use (websites, apps, games, videos, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.",
+ "tags": [
+  "phone call",
+  "video call",
+  "incoming call",
+  "missed call",
+  "call ended",
+  "decline call",
+  "mute",
+  "mic off",
+  "camera off",
+  "virtual background",
+  "bad connection",
+  "speakerphone",
+  "dial pad",
+  "rotary phone",
+  "walkie talkie",
+  "doorbell",
+  "telephone",
+  "calling",
+  "meeting",
+  "chat",
+  "lottie",
+  "animated icons",
+  "dark mode",
+  "light mode"
+ ],
+ "count": 20,
+ "variants": [
+  "dark",
+  "light"
+ ],
+ "groups": [
+  "Ringing and dialling",
+  "On the line",
+  "In the picture"
+ ],
+ "items": [
+  {
+   "title": "Incoming Call",
+   "description": "A phone buzzes its way out of a jeans pocket until the caller's face and the answer button come into view.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Ringing and dialling",
+   "media": {
+    "dark": {
+     "src": "/store-media/calls-video/calls-incoming-call-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/calls-video/calls-incoming-call-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Answer or Decline",
+   "description": "A finger hovers over the red button and the caller's face falls; it moves to the green one, answers, and gets a HI!",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Ringing and dialling",
+   "media": {
+    "dark": {
+     "src": "/store-media/calls-video/calls-answer-or-decline-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/calls-video/calls-answer-or-decline-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Decline Call",
+   "description": "A finger presses the big red button, the trapdoor under the caller opens and the call is DECLINED; then it rings again.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Ringing and dialling",
+   "media": {
+    "dark": {
+     "src": "/store-media/calls-video/calls-decline-call-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/calls-video/calls-decline-call-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Calling",
+   "description": "A call rolls along the telephone wire from pole to pole and three birds hop over it one after another.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Ringing and dialling",
+   "media": {
+    "dark": {
+     "src": "/store-media/calls-video/calls-calling-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/calls-video/calls-calling-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Missed Call",
+   "description": "Somebody sings in the bath with a brush for a microphone while the phone on the stool counts 1, 2, 3 missed calls.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Ringing and dialling",
+   "media": {
+    "dark": {
+     "src": "/store-media/calls-video/calls-missed-call-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/calls-video/calls-missed-call-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Dial Pad",
+   "description": "A rubber ball bounces from key to key across the number pad and every digit it hits flies up to the display.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Ringing and dialling",
+   "media": {
+    "dark": {
+     "src": "/store-media/calls-video/calls-dial-pad-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/calls-video/calls-dial-pad-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Rotary Phone",
+   "description": "The old rotary phone is a snail: its shell is the dial, turning and ticking back, and the receiver rests on its horns.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "Ringing and dialling",
+   "media": {
+    "dark": {
+     "src": "/store-media/calls-video/calls-rotary-phone-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/calls-video/calls-rotary-phone-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Speakerphone",
+   "description": "The speaker button is tapped, a gramophone horn springs out of the phone, and every HI! blows the cactus back.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "On the line",
+   "media": {
+    "dark": {
+     "src": "/store-media/calls-video/calls-speakerphone-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/calls-video/calls-speakerphone-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Call Duration",
+   "description": "The timer runs from 00:05 to 3:12:00, the plant on the desk shoots up, and the listener grows a very long beard.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "On the line",
+   "media": {
+    "dark": {
+     "src": "/store-media/calls-video/calls-call-duration-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/calls-video/calls-call-duration-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Block Caller",
+   "description": "An unknown caller rises out of a basket like a snake; the lid jumps on, BLOCKED, and it has to stay inside.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "On the line",
+   "media": {
+    "dark": {
+     "src": "/store-media/calls-video/calls-block-caller-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/calls-video/calls-block-caller-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Call Ended",
+   "description": "Hanging up like a bat: a winged receiver flaps home, hooks onto the branch upside down and falls asleep.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "On the line",
+   "media": {
+    "dark": {
+     "src": "/store-media/calls-video/calls-call-ended-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/calls-video/calls-call-ended-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Walkie-Talkie",
+   "description": "Two walkie-talkies in conversation: one presses its button and asks READY?, the other one answers OVER!",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "On the line",
+   "media": {
+    "dark": {
+     "src": "/store-media/calls-video/calls-walkie-talkie-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/calls-video/calls-walkie-talkie-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Video Call",
+   "description": "A video call with Grandpa: only a forehead is in the picture, until LOWER! brings the whole smile and both sides wave.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "In the picture",
+   "media": {
+    "dark": {
+     "src": "/store-media/calls-video/calls-video-call-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/calls-video/calls-video-call-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Camera On and Off",
+   "description": "The video camera is an eye: crossed out it sleeps, CAMERA OFF; then the bar slides away, it wakes, looks round and is live.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "In the picture",
+   "media": {
+    "dark": {
+     "src": "/store-media/calls-video/calls-camera-on-and-off-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/calls-video/calls-camera-on-and-off-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Microphone On and Off",
+   "description": "The mute button of a call: the microphone is crossed out, a tap turns it green and it sings, another tap and it is quiet.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "In the picture",
+   "media": {
+    "dark": {
+     "src": "/store-media/calls-video/calls-microphone-on-and-off-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/calls-video/calls-microphone-on-and-off-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Mute",
+   "description": "Somebody talks and talks until a glass bell comes down and every BLA bounces off the glass; it lifts and they fly again.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "In the picture",
+   "media": {
+    "dark": {
+     "src": "/store-media/calls-video/calls-mute-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/calls-video/calls-mute-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Virtual Background",
+   "description": "A beach on a roller blind hides the untidy room; then the blind snaps up and everybody sees the laundry.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "In the picture",
+   "media": {
+    "dark": {
+     "src": "/store-media/calls-video/calls-virtual-background-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/calls-video/calls-virtual-background-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Frozen Picture",
+   "description": "Bad connection: the caller freezes in the middle of a word, icicles and all; a hammer taps twice and the ice breaks.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "In the picture",
+   "media": {
+    "dark": {
+     "src": "/store-media/calls-video/calls-frozen-picture-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/calls-video/calls-frozen-picture-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Flip Camera",
+   "description": "Front camera, back camera: a pan tosses the phone like a pancake and it lands with the other picture, selfie or view.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "In the picture",
+   "media": {
+    "dark": {
+     "src": "/store-media/calls-video/calls-flip-camera-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/calls-video/calls-flip-camera-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Video Doorbell",
+   "description": "A dog jumps up and rings the video doorbell with its nose, and the picture on the phone is mostly nose.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "In the picture",
+   "media": {
+    "dark": {
+     "src": "/store-media/calls-video/calls-video-doorbell-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/calls-video/calls-video-doorbell-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "value": "20",
+   "label": "animations"
+  },
+  {
+   "value": "2",
+   "label": "versions each: dark and light"
+  },
+  {
+   "value": "3",
+   "label": "files each: JSON, dotLottie, PNG"
+  },
+  {
+   "value": "60",
+   "label": "fps, 400 × 400, transparent"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I play the files on a website?",
+   "a": "Load lottie-web or a dotLottie player and point it at the .json or .lottie file."
+  },
+  {
+   "q": "Can I change the colours?",
+   "a": "Yes. The files are vector shapes only, so any Lottie editor can recolour them."
+  },
+  {
+   "q": "Do they work on dark and light pages?",
+   "a": "Yes. Every animation comes in a dark and a light version. Switch between them in the gallery above."
+  },
+  {
+   "q": "Can I use them in client work?",
+   "a": "Yes, in your own and your clients' projects. You may not resell or share the files themselves."
+  }
+ ],
+ "hero": "/store-media/calls-video/hero.mp4",
+ "heroLarge": "/store-media/calls-video/hero.mp4",
+ "card": "/store-media/calls-video/card.mp4"
+}
