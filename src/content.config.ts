@@ -8,7 +8,7 @@ const portfolio = defineCollection({
     description: z.string(),
     date: z.coerce.date(),
     lastmod: z.coerce.date().optional(),
-    category: z.enum(['video', 'software', 'motion', 'installation']),
+    category: z.enum(['video', 'software', 'motion', 'installation', 'illustration']),
     featured: z.boolean().default(false),
     thumbnail: z.string(),
     images: z.array(z.string()).optional(),

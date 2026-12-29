@@ -26,6 +26,8 @@ Every page opens with a street scene, and the building in it belongs to the subj
 
 There is a day version and a night version of each scene. The page works out the height of the sun in Toruń and shows the right one, whatever the visitor's time zone, so the windows light up when it gets dark there.
 
+[See the illustrations on their own page](/portfolio/torun-illustrations/).
+
 ## The posters
 
 The same buildings became a vertical poster, 70 x 100 cm, in twelve colour versions. These are two of them.

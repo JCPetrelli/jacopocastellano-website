@@ -7,16 +7,16 @@ import '../../styles/redesign/portfolio.css';
 import WorkList from '../../components/redesign/WorkList.astro';
 
 const projects = (await getCollection('portfolio')).sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
-const categories = ['all', 'video', 'software', 'motion', 'installation'];
+const categories = ['all', 'video', 'software', 'motion', 'installation', 'illustration'];
 const count = (c: string) => (c === 'all' ? projects.length : projects.filter((p) => p.data.category === c).length);
 ---
 <SiteLayout title="Portfolio" description="A collection of video design, software, and creative projects.">
   <section class="pg-hero">
     <div class="wrap">
       <span class="label">Work · {projects.length} projects</span>
-      <h1>Video design, software, motion and installations.</h1>
+      <h1>Video design, software, motion, installations and illustration.</h1>
       <div class="pg-intro">
-        <p>Selected works spanning video design, software engineering, motion graphics, and interactive installations.</p>
+        <p>Selected works spanning video design, software engineering, motion graphics, interactive installations and illustration.</p>
         <nav class="pg-actions" aria-label="Filter projects">
           {categories.map((c) => (
             <button class="pill" data-filter={c} aria-pressed={c === 'all' ? 'true' : 'false'}>

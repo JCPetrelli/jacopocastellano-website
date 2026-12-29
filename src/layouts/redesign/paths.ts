@@ -12,7 +12,7 @@ export const nav = [
   { href: `${P}/contact/`, label: 'Contact' },
 ];
 export const categoryLabel: Record<string, string> = {
-  video: 'Video design', software: 'Software', motion: 'Motion design', installation: 'Installation',
+  video: 'Video design', software: 'Software', motion: 'Motion design', installation: 'Installation', illustration: 'Illustration',
 };
 export const fmtDay = (d: Date) => d.toLocaleDateString('en-GB', { day: '2-digit', month: 'short', year: 'numeric' });
 export const fmtLong = (d: Date) => d.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' });
