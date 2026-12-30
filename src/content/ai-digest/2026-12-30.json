@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-30",
+  "window": "48h",
+  "sources": 42,
+  "articles": 161,
+  "points": [
+    {
+      "headline": "Google reports the theft of AI model code.",
+      "body": "In a filing on Tuesday, Google said an attacker broke into a cloud testing environment and copied code from two AI models, Gemini 4 Hydrogen and Carbon. It found no sign of tampering or access to customer or training data, but did not say whether the model weights were reached. The FBI is reportedly investigating.",
+      "sources": [
+        {
+          "name": "The Register",
+          "url": "https://www.theregister.com/cyber-crime/2026/12/29/google-cries-thief-as-attacker-steals-code-from-two-ai-models/5318581"
+        }
+      ]
+    },
+    {
+      "headline": "Meta's AI chief sounds different in private.",
+      "body": "In a recording obtained by The New York Times, Alexandr Wang told startup founders that AI will be better than people at building businesses and will replace human workers. Mark Zuckerberg has publicly argued that AI should empower workers. Wang apologized for calling humans \"stupid\", but said the excerpts were taken out of context.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
+        },
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+        }
+      ]
+    },
+    {
+      "headline": "AI gets cheaper to use and dearer to build.",
+      "body": "Token use has grown 89% since the summer while spending on tokens stayed flat, TechCrunch reports, just as GPU prices and interest rates push up building costs. HPE's chief executive sees no bubble in demand, but asks whether there is \"an infinite amount of capital\". A Register columnist found that AWS now excludes some new GPU reservations from negotiated discounts.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/"
+        },
+        {
+          "name": "The Register",
+          "url": "https://www.theregister.com/ai-and-ml/2026/12/29/hpe-boss-says-theres-no-ai-bubble-just-a-possible-shortage-of-bottomless-money/5317461"
+        },
+        {
+          "name": "The Register (AWS)",
+          "url": "https://www.theregister.com/columnists/2026/12/29/aws-has-a-new-way-to-hike-prices-and-gpus-may-just-be-the-beginning/5318535"
+        }
+      ]
+    },
+    {
+      "headline": "Money pours into robots that think.",
+      "body": "Shanghai's Robbyant raised about $840 million to build AI models that can run many kinds of robots, and The Robot Report counted ten robotics deals above $1 billion in 2026. Carmaker XPeng plans to mass-produce its IRON humanoid from January, and its chief executive expects robots to earn more than cars within three to four years.",
+      "sources": [
+        {
+          "name": "Robotics & Automation News",
+          "url": "https://roboticsandautomationnews.com/2026/12/29/robbyant-raises-840-million-to-develop-embodied-ai-foundation-models/109490/"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
+        },
+        {
+          "name": "The Robot Report",
+          "url": "https://www.therobotreport.com/10-robotics-funding-deals-worth-more-than-1b-in-2026/"
+        }
+      ]
+    },
+    {
+      "headline": "PlayStation data can now train Sony's AI.",
+      "body": "Sony told PlayStation owners last week that its privacy policy lets it use personal information to develop AI tools, but the change took effect in September. The Verge found no clear way to opt out, and Sony has not yet said whether it will offer one.",
+      "sources": [
+        {
+          "name": "The Verge",
+          "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
+        }
+      ]
+    },
+    {
+      "headline": "Singapore charges Megaspeed over Nvidia servers.",
+      "body": "Prosecutors accuse the company of conspiring to illegally transfer 576 servers with Nvidia chips, worth about $162 million, to another Singaporean firm. The case is separate from the US export investigation, and Megaspeed is due back in court in late February.",
+      "sources": [
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/"
+        }
+      ]
+    }
+  ]
+}
