@@ -3,7 +3,7 @@
 // Buy buttons open Gumroad's overlay (gumroad.js) so the visitor stays on the page. Do not add ?wanted=true
 // or data-gumroad-overlay-checkout: with those, gumroad.js sends the visitor to the checkout page instead.
 import SiteLayout from '../../layouts/redesign/SiteLayout.astro';
-import { products, price, type Product, type LottieData, type OrchestraData } from '../../data/store';
+import { divisions, products, price, type Product, type LottieData, type OrchestraData } from '../../data/store';
 import Facts from '../../components/store/Facts.astro';
 import LottieGallery from '../../components/store/LottieGallery.astro';
 import ModelGallery from '../../components/store/ModelGallery.astro';
@@ -29,6 +29,7 @@ const lead = lottie ? lottie.intro[0] ?? '' : model!.about;
 const more = lottie ? lottie.intro.slice(1) : [];
 const description = (p.seo?.description || lottie?.summary || p.card).slice(0, 300);
 const pageTitle = p.seo?.title || `${p.title}: ${unit}`;
+const division = divisions.find((x) => x.id === p.division)!;
 const pack = model && model.count < model.packCount ? products.find((x) => x.slug === 'orchestra-instruments') : undefined;
 
 const productSchema = {
@@ -42,14 +43,14 @@ const productSchema = {
 };
 ---
 <SiteLayout title={pageTitle} description={description} image={p.image}
-  breadcrumbs={[{ name: 'Store', url: '/store/' }, { name: p.title, url: '' }]}>
+  breadcrumbs={[{ name: 'Store', url: '/store/' }, { name: division.title, url: division.href }, { name: p.title, url: '' }]}>
   <script slot="head" type="application/ld+json" set:html={JSON.stringify(productSchema)} />
   <script slot="head" is:inline src="https://gumroad.com/js/gumroad.js" defer></script>
 
   <section class="pg-hero pp-hero" data-view-item={p.slug} data-item-name={p.title} data-item-category={p.shelfTitle}>
     <div class="wrap pp-hero-grid">
       <div class="pp-hero-text">
-        <a href="/store/" class="back">&larr; Store</a>
+        <a href={division.href} class="back">&larr; {division.title}</a>
         <span class="label oi-kicker">{p.kind} · {p.shelfTitle}</span>
         <h1 class="oi-title">{p.title}</h1>
         {model && <a href="#versions" class="label verhist-badge"><strong>V{model.version}</strong> updated {model.updated}</a>}

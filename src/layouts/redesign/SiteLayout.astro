@@ -58,7 +58,12 @@ const here = Astro.url.pathname;
     <a href={`${P}/`} class="name">Jacopo Castellano</a>
     <a href={`${P}/`} class="mark" aria-label="Jacopo Castellano, home">..:::: JC ::::..</a>
     <nav class="topnav" aria-label="Main">
-      {nav.map((n) => (
+      {nav.map((n) => n.children ? (
+        <div class="nav-group">
+          <a href={n.href} aria-current={here.startsWith(n.href) ? 'page' : undefined}>{n.label}</a>
+          <div class="nav-sub">{n.children.map((c) => <a href={c.href} aria-current={here.startsWith(c.href) ? 'page' : undefined}>{c.label}</a>)}</div>
+        </div>
+      ) : (
         <a href={n.href} aria-current={here.startsWith(n.href) ? 'page' : undefined}>{n.label}</a>
       ))}
     </nav>
@@ -67,7 +72,12 @@ const here = Astro.url.pathname;
 
   <div class="menu" id="menu" hidden>
     <nav aria-label="Main">
-      {nav.map((n) => <a href={n.href} aria-current={here.startsWith(n.href) ? 'page' : undefined}>{n.label}</a>)}
+      {nav.map((n) => (
+        <>
+          <a href={n.href} aria-current={here.startsWith(n.href) ? 'page' : undefined}>{n.label}</a>
+          {n.children && <div class="menu-sub">{n.children.map((c) => <a href={c.href} aria-current={here.startsWith(c.href) ? 'page' : undefined}>{c.label}</a>)}</div>}
+        </>
+      ))}
     </nav>
     <div class="menu-social">{social.map((s) => <a href={s.href} target="_blank" rel="noopener noreferrer">{s.label}</a>)}</div>
   </div>

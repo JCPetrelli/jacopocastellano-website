@@ -28,13 +28,16 @@ export type Entry = {
   seo?: { title?: string; description?: string };
 };
 export type Product = Entry & {
-  shelfTitle: string; gumroadUrl: string; href: string; external: boolean; kind: string;
+  division: string; shelfTitle: string; gumroadUrl: string; href: string; external: boolean; kind: string;
   data: LottieData | OrchestraData | ExternalData;
 };
 
 const generated = import.meta.glob<{ default: LottieData | OrchestraData | ExternalData }>('./generated/*.json', { eager: true });
 
 export const shelves = catalog.shelves;
+// The two parts of the store. Each has its own page, /store/<id>/; a shelf belongs to one of them.
+const divisionOf = Object.fromEntries(shelves.map((s) => [s.id, s.division]));
+
 export const featured = catalog.featured;
 const shelfTitle = Object.fromEntries(shelves.map((s) => [s.id, s.title]));
 
@@ -43,8 +46,15 @@ export const products: Product[] = (catalog.products as Entry[]).map((p) => {
   const gumroadUrl = `https://jacopocastellano.gumroad.com/l/${p.gumroad}`;
   const external = data.type === 'external';
   const kind = p.source.type === 'orchestra' ? (data.type === 'orchestra' && data.count === 1 ? '3D model' : '3D model pack') : 'Lottie animation pack';
-  return { ...p, shelfTitle: shelfTitle[p.shelf] ?? p.shelf, gumroadUrl, href: external ? gumroadUrl : `/store/${p.slug}/`, external, kind, data };
+  return { ...p, division: divisionOf[p.shelf], shelfTitle: shelfTitle[p.shelf] ?? p.shelf, gumroadUrl, href: external ? gumroadUrl : `/store/${p.slug}/`, external, kind, data };
 });
 
 export const bySlug = (slug: string) => products.find((p) => p.slug === slug);
 export const price = (n: number) => `€${Number.isInteger(n) ? n : n.toFixed(2)}`;
+
+export const divisions = catalog.divisions.map((d) => ({
+  ...d, href: `/store/${d.id}/`, items: products.filter((p) => p.division === d.id),
+}));
+export type Division = (typeof divisions)[number];
+/** Animations or models in a set of products, counting what is inside each pack. */
+export const animationCount = (items: Product[]) => items.reduce((n, p) => n + (p.data.type === 'lottie' ? p.data.count : 0), 0);

@@ -34,8 +34,16 @@ function setChip(id: string) {
   render();
 }
 
-chips.forEach((c) => c.addEventListener('click', () => { setChip(c.dataset.chip!); document.querySelector('.st-tools')!.scrollIntoView({ block: 'start' }); }));
-document.querySelectorAll<HTMLButtonElement>('[data-see]').forEach((b) => b.addEventListener('click', () => { setChip(b.dataset.see!); document.querySelector('.st-tools')!.scrollIntoView({ block: 'start' }); }));
+// Land at the top of the filtered grid. The tools bar is sticky (already in view), so scroll to the results,
+// leaving room for the fixed top bar (66 px) and the bar itself.
+function toResults() {
+  const tools = document.querySelector<HTMLElement>('.st-tools')!;
+  const target = results.hidden ? browse : results;
+  const y = target.getBoundingClientRect().top + window.scrollY - 66 - tools.offsetHeight - 16;
+  window.scrollTo({ top: Math.max(0, y) });
+}
+chips.forEach((c) => c.addEventListener('click', () => { setChip(c.dataset.chip!); toResults(); }));
+document.querySelectorAll<HTMLButtonElement>('[data-see]').forEach((b) => b.addEventListener('click', () => { setChip(b.dataset.see!); toResults(); }));
 document.getElementById('st-clear')!.addEventListener('click', () => { q.value = ''; setChip('all'); });
 q.addEventListener('input', render);
 

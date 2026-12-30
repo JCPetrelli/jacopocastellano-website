@@ -1,7 +1,7 @@
 /* JC-1727 — store page: search + shelf chips on top, a seasonal feature, one sideways row per shelf.
    Searching or picking a chip swaps the rows for one filtered grid. */
 .st-count { color: var(--muted); font-size: 12px; }
-.st-tools { position: sticky; top: 0; z-index: 30; background: var(--bg); border-bottom: 1px solid var(--hairline); }
+.st-tools { position: sticky; top: 66px; z-index: 15; background: var(--bg); border-bottom: 1px solid var(--hairline); }
 .st-tools .wrap { display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: center; padding-top: 14px; padding-bottom: 14px; }
 .st-search { flex: 1 1 260px; display: flex; align-items: center; gap: 10px; border: 1px solid var(--hairline); border-radius: var(--radius-pill); padding: 9px 20px; }
 .st-search:focus-within { border-color: var(--border); }
@@ -51,3 +51,20 @@ section.st-feature { padding: clamp(24px, 4vw, 48px); }
   .st-chips { flex: 1 1 0; flex-wrap: wrap; overflow: visible; }
 }
 .st-feature-list .pill { padding: 7px 14px; font-size: 13px; }
+
+/* Store front: two doors. Part pages: a switch between them. */
+.st-doors { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(20px, 3vw, 32px); }
+.st-door { display: block; }
+.st-door-media { position: relative; aspect-ratio: 16 / 10; overflow: hidden; background: var(--mat); }
+.st-door-media video, .st-door-media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform var(--dur-slow) var(--ease); }
+.st-door:hover video, .st-door:hover img { transform: scale(1.03); }
+.st-door-head { display: flex; justify-content: space-between; align-items: baseline; margin: 18px 0 8px; font-size: clamp(26px, 3.4vw, 39px); }
+.st-door-head h2 { font-size: inherit; font-weight: 400; line-height: 1.05; letter-spacing: -0.02em; }
+.st-door p { color: var(--text-soft); max-width: 40ch; margin-bottom: 12px; }
+@media (max-width: 700px) { .st-doors { grid-template-columns: 1fr; gap: 40px; } }
+.st-switch { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 28px; }
+.st-switch .pill { padding: 8px 16px; font-size: 14px; border-color: var(--hairline); }
+.st-switch .pill[aria-current] { border-color: var(--border); }
+.st-only { margin-top: clamp(40px, 6vw, 72px); }
+section.st-hero { padding-bottom: clamp(36px, 5vw, 56px); }
+.st-hero .pg-intro { margin-top: 32px; }

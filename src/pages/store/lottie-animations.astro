@@ -1,0 +1,9 @@
+---
+import StoreDivision from '../../components/store/StoreDivision.astro';
+import { animationCount, divisions } from '../../data/store';
+const division = divisions.find((d) => d.id === 'lottie-animations')!;
+const count = animationCount(division.items).toLocaleString('en');
+---
+<StoreDivision division={division} placeholder="Search: confetti, chart…"
+  description="Lottie animation packs for apps, websites and video: icons, loaders, stickers and overlays. See every animation move before you buy."
+  intro={`${division.items.length} packs with ${count} animations. Every product has a page where you can watch them all move before you buy.`} />

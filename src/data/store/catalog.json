@@ -1,29 +1,49 @@
 {
   "_about": "JC-1727. The store's registry: the store page, every /store/<slug>/ page and llms.txt read it. Products are listed newest first. After a change run `just store` (scripts/store/build_store.py), which writes src/data/store/generated/ and public/store-media/ from the pack sources.",
+  "divisions": [
+    {
+      "id": "3d-assets",
+      "title": "3D assets",
+      "text": "Orchestral instruments as 3D models at real size, for Blender, game engines, film and AR.",
+      "video": "grand-piano"
+    },
+    {
+      "id": "lottie-animations",
+      "title": "Lottie animations",
+      "text": "Animated icons, loaders, stickers and overlays for apps, websites and video.",
+      "video": "character-loaders"
+    }
+  ],
   "shelves": [
     {
       "id": "seasonal",
-      "title": "Seasonal & celebrations"
+      "title": "Seasonal & celebrations",
+      "division": "lottie-animations"
     },
     {
       "id": "ui",
-      "title": "UI states"
+      "title": "UI states",
+      "division": "lottie-animations"
     },
     {
       "id": "creator",
-      "title": "Creator overlays"
+      "title": "Creator overlays",
+      "division": "lottie-animations"
     },
     {
       "id": "data",
-      "title": "Data & finance"
+      "title": "Data & finance",
+      "division": "lottie-animations"
     },
     {
       "id": "icons",
-      "title": "Icons & characters"
+      "title": "Icons & characters",
+      "division": "lottie-animations"
     },
     {
       "id": "3d",
-      "title": "3D models"
+      "title": "3D models",
+      "division": "3d-assets"
     }
   ],
   "featured": {

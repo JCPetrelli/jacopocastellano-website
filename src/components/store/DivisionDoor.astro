@@ -1,0 +1,16 @@
+---
+// Store front: one large door into a part of the store.
+import { bySlug, type Division } from '../../data/store';
+interface Props { d: Division; }
+const { d } = Astro.props;
+const lead = bySlug(d.video);
+const clip = lead && 'hero' in lead.data ? lead.data.hero : '';
+---
+<a class="st-door" href={d.href}>
+  <div class="st-door-media">
+    {clip ? <video src={clip} poster={lead!.image} muted loop playsinline autoplay preload="metadata"></video> : lead && <img src={lead.image} alt="" />}
+  </div>
+  <div class="st-door-head"><h2>{d.title}</h2><span aria-hidden="true">&rarr;</span></div>
+  <p>{d.text}</p>
+  <span class="label">{d.items.length} packs</span>
+</a>

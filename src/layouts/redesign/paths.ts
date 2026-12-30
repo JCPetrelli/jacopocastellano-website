@@ -2,12 +2,16 @@
 // (LIVE turns on indexing, Google Analytics and outbound-click tracking).
 export const P = '';
 export const LIVE = true;
-export const nav = [
+type NavItem = { href: string; label: string; children?: { href: string; label: string }[] };
+export const nav: NavItem[] = [
   { href: `${P}/portfolio/`, label: 'Work' },
   { href: `${P}/blog/`, label: 'Writing' },
   { href: `${P}/ai-digest/`, label: 'AI Digest' },
   { href: `${P}/services/`, label: 'Services' },
-  { href: `${P}/store/`, label: 'Store' },
+  { href: `${P}/store/`, label: 'Store', children: [
+    { href: `${P}/store/3d-assets/`, label: '3D assets' },
+    { href: `${P}/store/lottie-animations/`, label: 'Lottie animations' },
+  ] },
   { href: `${P}/about/`, label: 'About' },
   { href: `${P}/contact/`, label: 'Contact' },
 ];

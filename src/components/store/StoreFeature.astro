@@ -1,0 +1,22 @@
+---
+// The highlighted product or seasonal block (`featured` in catalog.json).
+import { featured, bySlug, price } from '../../data/store';
+const feat = featured.slugs.map(bySlug).filter((p) => p !== undefined);
+const featVideo = bySlug(featured.video);
+const featClip = featVideo && 'hero' in featVideo.data ? featVideo.data.hero : '';
+---
+{feat.length > 0 && (
+  <section class="st-feature">
+    <div>
+      <span class="label">{featured.kicker}</span>
+      <h2>{featured.title}</h2>
+      <p>{featured.text}</p>
+      <div class="st-feature-list">
+        {feat.map((p) => <a class="pill" href={p.href}>{p.title} <span class="st-count">{price(p.price)}</span></a>)}
+      </div>
+    </div>
+    <a class="st-feature-media" href={featVideo?.href} aria-label={featVideo?.title}>
+      {featClip ? <video src={featClip} poster={featVideo!.image} muted loop playsinline autoplay preload="metadata"></video> : featVideo && <img src={featVideo.image} alt="" />}
+    </a>
+  </section>
+)}

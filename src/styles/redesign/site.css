@@ -30,6 +30,13 @@ img { display: block; max-width: 100%; border-radius: 0; }
 .topbar .topnav a { white-space: nowrap; opacity: 0.85; transition: opacity 0.4s ease; padding: 6px 0; }
 .topbar .topnav a:hover, .topbar .topnav a[aria-current] { opacity: 1; }
 .topbar .topnav a[aria-current] { border-bottom: 1px solid currentColor; }
+/* Store opens a small panel with its two parts, on hover or keyboard focus */
+.nav-group { position: relative; display: flex; }
+.nav-sub { position: absolute; top: 100%; right: -18px; display: flex; flex-direction: column; min-width: 190px; padding: 10px 18px;
+  background: var(--bg); color: var(--text); border: 1px solid var(--hairline); opacity: 0; visibility: hidden; transition: opacity 0.25s ease, visibility 0.25s; }
+.nav-group:hover .nav-sub, .nav-group:focus-within .nav-sub { opacity: 1; visibility: visible; }
+.topbar .nav-sub a { padding: 9px 0; }
+.topbar .nav-sub a[aria-current] { border-bottom: 0; text-decoration: underline; text-underline-offset: 4px; }
 .menu-btn { display: none; justify-self: end; background: none; border: 0; color: inherit; font: inherit;
   font-size: 12px; text-transform: uppercase; letter-spacing: 0.06em; padding: 10px 0 10px 12px; cursor: pointer; }
 @media (max-width: 1279px) { .topbar .topnav { display: none; } .menu-btn { display: block; } }
@@ -43,6 +50,8 @@ img { display: block; max-width: 100%; border-radius: 0; }
 .menu nav { display: flex; flex-direction: column; gap: 4px; }
 .menu nav a { font-size: clamp(40px, 11vw, 78px); font-weight: 300; line-height: 1.1; letter-spacing: -0.02em; }
 .menu nav a[aria-current] { opacity: 0.55; }
+.menu-sub { display: flex; flex-wrap: wrap; gap: 4px 22px; padding: 4px 0 12px; }
+.menu nav .menu-sub a { font-size: clamp(18px, 5vw, 28px); line-height: 1.4; letter-spacing: 0; }
 .menu-social { display: flex; flex-wrap: wrap; gap: 10px 22px; margin-top: 48px; font-size: 12px; text-transform: uppercase; letter-spacing: 0.06em; color: rgba(255,255,255,0.7); }
 
 /* Keyboard */
