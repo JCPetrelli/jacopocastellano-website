@@ -1,0 +1,463 @@
+{
+ "type": "lottie",
+ "name": "Birds: 20 Lottie Animations (Dark + Light)",
+ "summary": "20 bird animations, from a hovering hummingbird, a diving kingfisher and a peacock that opens its fan to storks at the nest and a birdwatcher with binoculars, as Lottie JSON and dotLottie files, each in a dark and a light version, 400x400, 60 fps, transparent background.",
+ "intro": [
+  "Twenty animations with birds from many parts of the world, each in the movement it is known for. They are made for nature apps, bird clubs, schools, zoos, children's media and stickers."
+ ],
+ "notes": [
+  "In the air",
+  "At the water",
+  "Kingfisher Dive: in, a fish, and back to the branch",
+  "Pelican Pouch: the pouch fills like a balloon",
+  "Flamingo Trio: heads left, heads right, change legs",
+  "Heron Strike: a long wait and a very short strike",
+  "Penguin Slide: on its belly over the snow and over a gap in the ice",
+  "On land and in the trees",
+  "Peacock Fan: up, open, rattle, while a peahen looks on",
+  "Owl Head Turn: an eagle-owl follows a moth as far round as it goes",
+  "Upside-Down Macaw: rolls over its perch and swings",
+  "Toucan Berry Toss: picks, tosses, catches, gulps",
+  "Strutting Pigeon: the head waits in the air until the body has caught up",
+  "Scenes",
+  "Stork Changeover: landing, clattering, take-off",
+  "Swallow Nest: four open beaks and one busy parent",
+  "Winter Bird Feeder: a great tit, a bullfinch and a lot of swinging",
+  "Hoopoe in the Binoculars: a birdwatcher finds a crest like a fan",
+  "Icons",
+  "Falling Feather: the blue barred feather of a jay",
+  "Speckled Egg: song thrush, kestrel, great tit",
+  "Plumage and movement follow the real species. There are no words in the pictures, so they work in every language.",
+  "Some scenes stand in a framed picture or on a disc of their own; the hummingbird, the peacock, the macaw, the pigeon, the feather and the egg stand directly on the page. Use the dark versions on dark pages and the light versions on light pages."
+ ],
+ "inside": [
+  "Hummingbird: hovers, drinks, and flies backwards out of the flower",
+  "Soaring Eagle: a bald eagle circles in rising air without a wing beat",
+  "Geese in a V: the leader falls back, the next one takes over",
+  "Starling Swarm: a cloud of birds bends and turns at sunset"
+ ],
+ "formats": [
+  "<code>.json</code>: Lottie, for lottie-web, iOS/Android Lottie libraries, site builders and design tools that import Lottie",
+  "<code>.lottie</code>: dotLottie, smaller, for dotLottie players",
+  "<code>.png</code>: poster frame"
+ ],
+ "specs": [
+  "400x400, 60 fps, seamless loops of 3.3 to 6.3 seconds, transparent background, 27-147 kB per JSON file.",
+  "Vector shapes only: no images, fonts or expressions, so colours can be changed in any Lottie editor.",
+  "The first frame of every file is a full picture and works as a still."
+ ],
+ "licence": "Personal and commercial use (websites, apps, games, videos, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.",
+ "tags": [
+  "bird",
+  "birds",
+  "birdwatching",
+  "wildlife",
+  "nature",
+  "animal",
+  "hummingbird",
+  "owl",
+  "eagle",
+  "peacock",
+  "flamingo",
+  "penguin",
+  "parrot",
+  "toucan",
+  "stork",
+  "swallow",
+  "pigeon",
+  "pelican",
+  "kingfisher",
+  "feather",
+  "egg",
+  "nest",
+  "zoo",
+  "sticker",
+  "lottie",
+  "animation",
+  "dark mode",
+  "light mode"
+ ],
+ "count": 20,
+ "variants": [
+  "dark",
+  "light"
+ ],
+ "groups": [],
+ "items": [
+  {
+   "title": "Hummingbird",
+   "description": "A ruby-throated hummingbird hovers at a trumpet flower, backs out in the air and drinks from the next one.",
+   "seconds": 3.33,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/birds/bird-hummingbird-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/birds/bird-hummingbird-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Toucan Berry Toss",
+   "description": "A toco toucan picks a berry with the tip of its bill, tosses it back into its throat and gulps.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/birds/bird-toucan-berry-toss-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/birds/bird-toucan-berry-toss-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Peacock Fan",
+   "description": "A peacock lifts its train, opens it into a great fan and rattles it, while a peahen looks on.",
+   "seconds": 5.33,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/birds/bird-peacock-fan-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/birds/bird-peacock-fan-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Owl Head Turn",
+   "description": "An eagle-owl follows a moth with its head as far round as it goes, then whips round the other way.",
+   "seconds": 5.33,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/birds/bird-owl-head-turn-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/birds/bird-owl-head-turn-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Kingfisher Dive",
+   "description": "A kingfisher watches the water, dives in, comes up with a fish and swallows it on its branch.",
+   "seconds": 5.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/birds/bird-kingfisher-dive-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/birds/bird-kingfisher-dive-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Falling Feather",
+   "description": "A jay's blue barred feather swings down through the air until a puff of wind lifts it up again.",
+   "seconds": 4.33,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/birds/bird-falling-feather-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/birds/bird-falling-feather-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Flamingo Trio",
+   "description": "Three flamingos on one leg turn their heads one after the other, then change legs.",
+   "seconds": 5.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/birds/bird-flamingo-trio-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/birds/bird-flamingo-trio-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Strutting Pigeon",
+   "description": "A pigeon struts along the pavement; its head stays still in the air and then shoots forward, step by step.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/birds/bird-strutting-pigeon-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/birds/bird-strutting-pigeon-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Stork Changeover",
+   "description": "A stork lands on the nest, both partners throw back their heads and clatter, and the other one flies off.",
+   "seconds": 6.33,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/birds/bird-stork-changeover-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/birds/bird-stork-changeover-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Soaring Eagle",
+   "description": "A bald eagle circles in rising air over the mountains without a single wing beat.",
+   "seconds": 6.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/birds/bird-soaring-eagle-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/birds/bird-soaring-eagle-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Penguin Slide",
+   "description": "An Adelie penguin toboggans over the snow on its belly and jumps a gap in the ice.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/birds/bird-penguin-slide-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/birds/bird-penguin-slide-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Upside-Down Macaw",
+   "description": "A scarlet macaw rolls over its perch, hangs upside down, swings and flaps back up.",
+   "seconds": 5.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/birds/bird-upside-down-macaw-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/birds/bird-upside-down-macaw-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Heron Strike",
+   "description": "A grey heron stands still among the reeds, strikes like lightning and swallows its fish.",
+   "seconds": 5.33,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/birds/bird-heron-strike-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/birds/bird-heron-strike-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Winter Bird Feeder",
+   "description": "A great tit and a bullfinch visit a snowy bird feeder, and it swings at every landing.",
+   "seconds": 6.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/birds/bird-winter-feeder-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/birds/bird-winter-feeder-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Pelican Pouch",
+   "description": "A pelican dips its bill, the pouch fills like a balloon, the water runs out, and down goes the catch.",
+   "seconds": 5.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/birds/bird-pelican-pouch-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/birds/bird-pelican-pouch-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Geese in a V",
+   "description": "Seven wild geese fly in a V over the fields; the leader falls back and the next one takes over.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/birds/bird-geese-in-v-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/birds/bird-geese-in-v-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Speckled Egg",
+   "description": "An egg on a ring of straw spins and changes from song thrush to kestrel to great tit.",
+   "seconds": 4.5,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/birds/bird-speckled-egg-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/birds/bird-speckled-egg-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Swallow Nest",
+   "description": "Four hungry chicks in a mud nest open wide, and a swallow feeds one after the other.",
+   "seconds": 5.33,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/birds/bird-swallow-nest-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/birds/bird-swallow-nest-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Hoopoe in the Binoculars",
+   "description": "A birdwatcher raises the binoculars and finds a hoopoe, which opens its crest like a fan.",
+   "seconds": 5.33,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/birds/bird-binocular-view-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/birds/bird-binocular-view-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Starling Swarm",
+   "description": "A cloud of starlings swells, bends and turns over the reeds at sunset.",
+   "seconds": 6.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/birds/bird-starling-swarm-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/birds/bird-starling-swarm-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "value": "20",
+   "label": "animations"
+  },
+  {
+   "value": "2",
+   "label": "versions each: dark and light"
+  },
+  {
+   "value": "3",
+   "label": "files each: JSON, dotLottie, PNG"
+  },
+  {
+   "value": "60",
+   "label": "fps, 400 × 400, transparent"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I play the files on a website?",
+   "a": "Load lottie-web or a dotLottie player and point it at the .json or .lottie file."
+  },
+  {
+   "q": "Do they work on dark and light pages?",
+   "a": "Yes. Every animation comes in a dark and a light version. Switch between them in the gallery above."
+  },
+  {
+   "q": "Can I use them in client work?",
+   "a": "Yes, in your own and your clients' projects. You may not resell or share the files themselves."
+  }
+ ],
+ "hero": "/store-media/birds/hero.mp4",
+ "heroLarge": "/store-media/birds/hero.mp4",
+ "card": "/store-media/birds/card.mp4"
+}

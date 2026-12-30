@@ -1,0 +1,639 @@
+{
+ "type": "lottie",
+ "name": "Home and Furniture: 30 Lottie Animations (Dark + Light)",
+ "summary": "30 animations about furniture and life at home, from the cat that claims the sofa and a flat-pack chair to wallpaper, a rolled-out rug and the first evening among the boxes, as Lottie JSON and dotLottie files, each in a dark and a light version, 400x400, 60 fps, transparent background.",
+ "intro": [
+  "Thirty animations about furniture, rooms and life at home. They are made for furniture shops, interior designers, home and decorating apps, moving companies and rental portals."
+ ],
+ "notes": [
+  "Furniture",
+  "Rooms and decorating",
+  "Wallpapering: a patterned strip is unrolled down the wall and smoothed with a brush",
+  "Painting a Wall: seen from behind, a painter runs the roller up and down, and lane by lane the wall gets its new colour",
+  "Colour Swatches: a fan of colour cards opens, and the wall behind the armchair tries the colours on",
+  "Hanging a Picture Straight: two hands turn the frame until the bubble of the level rests in the middle",
+  "Rolling Out the Rug: a patterned rug rolls out over the floorboards",
+  "Venetian Blinds: the slats tilt, and the stripes of sunlight on the floor and on a sleeping cat grow thin and wide",
+  "Armchair with a New Cover: new cloth falls over the chair, is drawn tight, and buttons pop into the back",
+  "Hand Plane: a carpenter pushes the plane along the board, and a long shaving curls up",
+  "Kitchen Fitting: units, worktop, wall cupboards and hood slide into place, and the lights go on",
+  "Moments at home",
+  "Sofa Through the Door: seen from above, two movers steer a sofa round the corner and through a narrow door",
+  "First Evening in the New Home: two people among the boxes touch mugs and share a pizza, and a box is the table",
+  "Key Board: a hand hangs the keys on a house-shaped board, and later takes them again",
+  "Nursery Mobile: cloud, moon, whale, star and balloon turn over the cot, and the baby reaches up",
+  "Running a Bath: foam and rubber duck go up with the water, then the plug is pulled",
+  "Feet by the Fire: woollen socks are warmed at the open fire",
+  "House Through the Day: a house cut open like a dolls' house, from morning to night, with lamps that follow the people",
+  "Lamp Changing Colour: a finger goes round the colour ring on a phone, and the lamp and the wall follow",
+  "Try It in Your Room: the phone shows the empty room with an armchair, a shelf or a floor lamp, and a finger shifts it to the right spot",
+  "There are no words in the pictures, so the pack works in any language. No furniture maker and no known designer piece is shown.",
+  "Use the dark versions on dark pages and the light versions on light pages."
+ ],
+ "inside": [
+  "The Cat's Sofa: a cat pushes the last cushion off the sofa and stretches out, until a hand puts it back",
+  "Recliner: somebody pulls the lever, the back goes down, the footrest comes up, and the book ends on the chest",
+  "Flat-Pack Chair: posts, slats, legs and seat slide together, and a hex key tightens two bolts",
+  "Wardrobe: both doors swing open, the light comes on over the clothes, and a moth flutters out",
+  "Odd Socks: a single sock looks out of the top drawer, and its partner jumps up from the bottom one",
+  "Extending Table: the halves are drawn apart, a leaf drops into the gap, and two more places are laid",
+  "Sofa Bed: the seat flips over into a bed; pillow, quilt and teddy follow, and the moon comes up",
+  "Hanging Chair: somebody reads in a canvas seat that swings gently to and fro",
+  "Standing Desk: the desk drives up, the man gets up with it, and the cat on top goes along",
+  "Bean Bag: a child falls backwards into a big bean bag and listens to music",
+  "Bookshelf: books, globe and vase fill the shelves; one row tips over like dominoes, and a hand sets it straight",
+  "Coat Stand: hat, coat, scarf and cap fly on to the stand, and it wobbles under each of them"
+ ],
+ "formats": [
+  "<code>.json</code>: Lottie, for lottie-web, iOS/Android Lottie libraries, site builders and design tools that import Lottie",
+  "<code>.lottie</code>: dotLottie, smaller, for dotLottie players",
+  "<code>.png</code>: poster frame"
+ ],
+ "specs": [
+  "400x400, 60 fps, seamless loops of 4 to 8 seconds, transparent background, 49-148 kB per JSON file.",
+  "Vector shapes only: no images, fonts or expressions, so colours can be changed in any Lottie editor.",
+  "The first frame of every file is a full picture and works as a still."
+ ],
+ "licence": "Personal and commercial use (websites, apps, games, videos, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.",
+ "tags": [
+  "home",
+  "furniture",
+  "interior design",
+  "home decor",
+  "living room",
+  "bedroom",
+  "kitchen",
+  "nursery",
+  "sofa",
+  "armchair",
+  "wardrobe",
+  "bookshelf",
+  "table",
+  "flat pack",
+  "wallpaper",
+  "painting",
+  "rug",
+  "blinds",
+  "moving",
+  "new home",
+  "renovation",
+  "cosy",
+  "lottie",
+  "animation",
+  "dark mode",
+  "light mode"
+ ],
+ "count": 30,
+ "variants": [
+  "dark",
+  "light"
+ ],
+ "groups": [],
+ "items": [
+  {
+   "title": "The Cat's Sofa",
+   "description": "A cat pushes the last cushion off the sofa and stretches out; a hand puts the cushion back and the cat sits up again.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/home-furniture/home-sofa-cat-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/home-furniture/home-sofa-cat-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Recliner",
+   "description": "Somebody pulls the lever, the back goes down, the footrest comes up, and the book ends on the chest.",
+   "seconds": 7.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/home-furniture/home-recliner-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/home-furniture/home-recliner-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Flat-Pack Chair",
+   "description": "Posts, slats, legs and seat slide together, a hex key tightens two bolts, and the chair stands.",
+   "seconds": 7.5,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/home-furniture/home-flat-pack-chair-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/home-furniture/home-flat-pack-chair-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Wardrobe",
+   "description": "Both doors swing open on their hinges, the light comes on over the clothes, and a moth flutters out.",
+   "seconds": 6.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/home-furniture/home-wardrobe-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/home-furniture/home-wardrobe-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Odd Socks",
+   "description": "A single sock looks out of the top drawer; its partner jumps up from the bottom one, and the pair is complete.",
+   "seconds": 7.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/home-furniture/home-sock-drawers-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/home-furniture/home-sock-drawers-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Extending Table",
+   "description": "The halves of the dining table are drawn apart, a leaf drops into the gap, and two more places are laid.",
+   "seconds": 6.67,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/home-furniture/home-extending-table-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/home-furniture/home-extending-table-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Sofa Bed",
+   "description": "The seat of a small sofa flips over into a bed; pillow, quilt and teddy follow, and the moon comes up.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/home-furniture/home-sofa-bed-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/home-furniture/home-sofa-bed-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Hanging Chair",
+   "description": "Somebody reads in a canvas seat that hangs from the beam and swings gently to and fro.",
+   "seconds": 5.67,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/home-furniture/home-hanging-chair-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/home-furniture/home-hanging-chair-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Standing Desk",
+   "description": "The desk drives up on its telescopic legs, the man gets up with it, and the cat on top goes along.",
+   "seconds": 7.33,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/home-furniture/home-standing-desk-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/home-furniture/home-standing-desk-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Bean Bag",
+   "description": "A child lets itself fall backwards into a big bean bag, listens to music, gets up again and stretches.",
+   "seconds": 6.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/home-furniture/home-bean-bag-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/home-furniture/home-bean-bag-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Bookshelf",
+   "description": "Books, globe and vase fill the shelves; one row tips over like dominoes, and a hand sets it straight.",
+   "seconds": 7.67,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/home-furniture/home-bookshelf-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/home-furniture/home-bookshelf-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Coat Stand",
+   "description": "Hat, coat, scarf and cap fly on to the coat stand one after the other, and it wobbles under each of them.",
+   "seconds": 6.67,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/home-furniture/home-coat-stand-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/home-furniture/home-coat-stand-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Wallpapering",
+   "description": "A strip of wallpaper is unrolled down the wall, a brush smooths it, and the next one is due.",
+   "seconds": 7.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/home-furniture/home-wallpaper-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/home-furniture/home-wallpaper-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Painting a Wall",
+   "description": "Seen from behind, a painter runs the roller up and down, and lane by lane the wall gets its new colour from the tray.",
+   "seconds": 8.33,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/home-furniture/home-wall-painting-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/home-furniture/home-wall-painting-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Colour Swatches",
+   "description": "A fan of colour cards opens, one card slides out, and the wall behind the armchair tries its colour on.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/home-furniture/home-colour-swatches-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/home-furniture/home-colour-swatches-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Hanging a Picture Straight",
+   "description": "The picture hangs askew; two hands turn it until the bubble of the level rests in the middle.",
+   "seconds": 6.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/home-furniture/home-picture-level-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/home-furniture/home-picture-level-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Rolling Out the Rug",
+   "description": "A patterned rug rolls out over the floorboards, and rolls up again.",
+   "seconds": 5.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/home-furniture/home-rug-roll-out-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/home-furniture/home-rug-roll-out-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Venetian Blinds",
+   "description": "The slats tilt, and the stripes of sunlight on the floor and on a sleeping cat grow thin and wide.",
+   "seconds": 6.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/home-furniture/home-venetian-blinds-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/home-furniture/home-venetian-blinds-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Armchair with a New Cover",
+   "description": "New cloth falls over the armchair, is drawn tight, and buttons pop into the back.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/home-furniture/home-armchair-reupholstered-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/home-furniture/home-armchair-reupholstered-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Hand Plane",
+   "description": "A carpenter pushes the plane along the board, and a long shaving curls up, breaks off and falls.",
+   "seconds": 4.33,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/home-furniture/home-wood-plane-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/home-furniture/home-wood-plane-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Kitchen Fitting",
+   "description": "Units, worktop, wall cupboards and hood slide into place, and the lights go on over a steaming pot.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/home-furniture/home-kitchen-fitting-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/home-furniture/home-kitchen-fitting-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Sofa Through the Door",
+   "description": "Seen from above, two movers steer a sofa round the corner and through a narrow door.",
+   "seconds": 8.33,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/home-furniture/home-sofa-through-door-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/home-furniture/home-sofa-through-door-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "First Evening in the New Home",
+   "description": "Two people sit on the floor among the boxes, a box is the table; they touch mugs and share a pizza.",
+   "seconds": 6.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/home-furniture/home-first-evening-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/home-furniture/home-first-evening-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Key Board",
+   "description": "A hand hangs the keys on a hook of the house-shaped board, they swing to rest, and later they are taken again.",
+   "seconds": 4.73,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/home-furniture/home-key-board-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/home-furniture/home-key-board-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Nursery Mobile",
+   "description": "Cloud, moon, whale, star and balloon turn over the cot, and the baby reaches up for them.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/home-furniture/home-nursery-mobile-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/home-furniture/home-nursery-mobile-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Running a Bath",
+   "description": "Water runs into the tub, foam and rubber duck go up with it, then the plug is pulled and all sinks again.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/home-furniture/home-bath-filling-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/home-furniture/home-bath-filling-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Feet by the Fire",
+   "description": "Woollen socks are warmed at the open fire, sparks rise and the toes wiggle.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/home-furniture/home-feet-by-the-fire-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/home-furniture/home-feet-by-the-fire-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "House Through the Day",
+   "description": "A house cut open like a dolls' house: two people live from morning to night, and lamps follow them.",
+   "seconds": 8.33,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/home-furniture/home-house-through-the-day-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/home-furniture/home-house-through-the-day-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Lamp Changing Colour",
+   "description": "A finger goes round the colour ring on a phone, and the table lamp and the wall follow it.",
+   "seconds": 7.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/home-furniture/home-lamp-colours-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/home-furniture/home-lamp-colours-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Try It in Your Room",
+   "description": "A tap, and the phone shows the empty room with an armchair, a shelf or a floor lamp; a finger shifts it to the right spot.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/home-furniture/home-try-in-room-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/home-furniture/home-try-in-room-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "value": "30",
+   "label": "animations"
+  },
+  {
+   "value": "2",
+   "label": "versions each: dark and light"
+  },
+  {
+   "value": "3",
+   "label": "files each: JSON, dotLottie, PNG"
+  },
+  {
+   "value": "60",
+   "label": "fps, 400 × 400, transparent"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I play the files on a website?",
+   "a": "Load lottie-web or a dotLottie player and point it at the .json or .lottie file."
+  },
+  {
+   "q": "Do they work on dark and light pages?",
+   "a": "Yes. Every animation comes in a dark and a light version. Switch between them in the gallery above."
+  },
+  {
+   "q": "Can I use them in client work?",
+   "a": "Yes, in your own and your clients' projects. You may not resell or share the files themselves."
+  }
+ ],
+ "hero": "/store-media/home-furniture/hero.mp4",
+ "heroLarge": "/store-media/home-furniture/hero.mp4",
+ "card": "/store-media/home-furniture/card.mp4"
+}

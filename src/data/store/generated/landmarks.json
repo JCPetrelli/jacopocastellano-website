@@ -1,0 +1,640 @@
+{
+ "type": "lottie",
+ "name": "Landmarks: 30 Lottie Animations (Dark + Light)",
+ "summary": "30 famous places from six continents, from the Eiffel Tower and the Taj Mahal to Machu Picchu and the Twelve Apostles, as Lottie JSON and dotLottie files, each in a dark and a light version, 400x400, 60 fps, transparent background.",
+ "intro": [
+  "Thirty animations of old monuments and natural sights. In each one something happens that belongs to the place: a bridge opens, a shadow creeps, fog rises, a geyser erupts. They are made for travel agencies, city guides, language schools, geography lessons and travel blogs."
+ ],
+ "notes": [
+  "Europe",
+  "Asia",
+  "Hagia Sophia: gulls circle in front of the dome and behind it",
+  "Petra through the Gorge: a walk through the gorge to the Treasury and into its dark door",
+  "Taj Mahal: rose, white and gold, with a trembling reflection",
+  "Angkor Wat in the Rain: rings on the lotus pond, a monk under an umbrella",
+  "Beacons on the Great Wall: tower after tower lights its fire",
+  "Gates of Fushimi Inari: an endless walk through the vermilion gates",
+  "Mount Fuji and Pagoda: cherry petals, and a hat of cloud on the mountain",
+  "Africa",
+  "Pyramids of Giza and Sphinx: a caravan of camels in the evening light",
+  "Sunrise at Abu Simbel: light runs down the stone kings and falls through the door",
+  "Table Mountain: a thin cloth of cloud spills over the edge, seen through field glasses",
+  "Oceania",
+  "Surf at the Twelve Apostles: waves break round the limestone stacks, on a postage stamp",
+  "Dolphins in Milford Sound: three leaps under Mitre Peak",
+  "The Americas and the Pacific",
+  "Statue of Liberty: the view climbs from the foot to the torch and down again",
+  "Golden Gate Bridge in Fog: fog swallows the deck and lets it go again",
+  "Niagara Falls: a boat full of blue raincoats, and a rainbow",
+  "Serpent of Light at Chichen Itza: seven triangles run down the pyramid at the equinox",
+  "Machu Picchu and Llama: morning mist lifts, a llama chews and looks round",
+  "Moai under the Stars: seven statues, stars that draw circles, and a grazing horse",
+  "Old Faithful Geyser: it splashes, shoots up and sinks into steam",
+  "Some stand directly on the page, the others have a frame of their own: an arch, a circle, a postage stamp, field glasses. There are no words, flags or borders in the pictures.",
+  "The drawings are simplified illustrations, not plans: the numbers of small windows, trees and railings are reduced. The pack has no connection with the places shown or the bodies that run them.",
+  "Use the dark versions on dark pages and the light versions on light pages."
+ ],
+ "inside": [
+  "Eiffel Tower at Dusk: the sun sinks behind the arch, night falls, a new day dawns",
+  "Colosseum: the shadow of a cloud slides over the arches, a cat swings its tail",
+  "Leaning Tower of Pisa: a visitor pushes with all her strength, the tower stays as it is",
+  "Rialto Bridge and Gondola: a gondola is rowed past, the houses tremble in the water",
+  "Court of the Lions, Alhambra: the lion fountain seen through a carved arch, swallows in the sky",
+  "Parthenon by Moonlight: the full moon passes behind the columns, an owl keeps watch",
+  "Big Ben: the bell strikes three, pigeons fly up, fog rolls in",
+  "Tower Bridge Opening: both leaves rise, a sailing ship passes, the red bus drives on",
+  "Stonehenge at Sunrise: long shadows turn and grow short over the grass",
+  "Neuschwanstein in Four Seasons: spring, summer, autumn and winter round the castle",
+  "Windmills of Kinderdijk: a skater glides past on the frozen canal"
+ ],
+ "formats": [
+  "<code>.json</code>: Lottie, for lottie-web, iOS/Android Lottie libraries, site builders and design tools that import Lottie",
+  "<code>.lottie</code>: dotLottie, smaller, for dotLottie players",
+  "<code>.png</code>: poster frame"
+ ],
+ "specs": [
+  "400x400, 60 fps, seamless loops of 4 to 8 seconds, transparent background, 56-146 kB per JSON file.",
+  "Vector shapes only: no images, fonts or expressions, so colours can be changed in any Lottie editor.",
+  "The first frame of every file is a full picture and works as a still."
+ ],
+ "licence": "Personal and commercial use (websites, apps, games, videos, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.",
+ "tags": [
+  "landmarks",
+  "travel",
+  "sightseeing",
+  "monuments",
+  "city guide",
+  "geography",
+  "tourism",
+  "Eiffel Tower",
+  "Colosseum",
+  "Big Ben",
+  "Taj Mahal",
+  "Statue of Liberty",
+  "pyramids",
+  "Machu Picchu",
+  "Mount Fuji",
+  "Great Wall",
+  "waterfall",
+  "bridge",
+  "travel agency",
+  "language school",
+  "lottie",
+  "animation",
+  "dark mode",
+  "light mode"
+ ],
+ "count": 30,
+ "variants": [
+  "dark",
+  "light"
+ ],
+ "groups": [],
+ "items": [
+  {
+   "title": "Eiffel Tower at Dusk",
+   "description": "The sun sinks behind the arch of the Eiffel Tower, night falls, and a new day dawns while two people watch from the lawn.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/landmarks/landmark-eiffel-tower-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/landmarks/landmark-eiffel-tower-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Colosseum",
+   "description": "The shadow of a cloud slides over the arches of the Colosseum; a cat on a broken column swings its tail.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/landmarks/landmark-colosseum-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/landmarks/landmark-colosseum-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Leaning Tower of Pisa",
+   "description": "A visitor pushes against the Leaning Tower with all her strength; the bells ring and the tower stays as it is.",
+   "seconds": 6.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/landmarks/landmark-leaning-tower-of-pisa-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/landmarks/landmark-leaning-tower-of-pisa-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Rialto Bridge and Gondola",
+   "description": "A gondola is rowed past the white arch of the Rialto Bridge, and the houses tremble in the water.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/landmarks/landmark-rialto-bridge-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/landmarks/landmark-rialto-bridge-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Court of the Lions, Alhambra",
+   "description": "Through a carved arch of the Alhambra the fountain with its stone lions plays, swallows pass, and the shade of the eaves slides over the wall.",
+   "seconds": 6.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/landmarks/landmark-alhambra-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/landmarks/landmark-alhambra-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Parthenon by Moonlight",
+   "description": "The full moon passes behind the columns of the Parthenon while a little owl keeps watch.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/landmarks/landmark-parthenon-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/landmarks/landmark-parthenon-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Big Ben",
+   "description": "Twenty minutes pass on the great clock, the bell strikes three, pigeons fly up, and fog rolls in.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/landmarks/landmark-big-ben-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/landmarks/landmark-big-ben-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Tower Bridge Opening",
+   "description": "The two leaves of Tower Bridge rise, a sailing ship passes through, and the red bus drives on.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/landmarks/landmark-tower-bridge-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/landmarks/landmark-tower-bridge-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Stonehenge at Sunrise",
+   "description": "The sun rises between the stones of Stonehenge, and their long shadows turn and grow short over the grass.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/landmarks/landmark-stonehenge-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/landmarks/landmark-stonehenge-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Neuschwanstein in Four Seasons",
+   "description": "Spring, summer, autumn and winter pass round Neuschwanstein Castle: leaves turn and fall, snow lies on the roofs.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/landmarks/landmark-neuschwanstein-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/landmarks/landmark-neuschwanstein-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Windmills of Kinderdijk",
+   "description": "A skater glides past the turning windmills of Kinderdijk on the frozen canal.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/landmarks/landmark-kinderdijk-windmills-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/landmarks/landmark-kinderdijk-windmills-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Hagia Sophia",
+   "description": "Gulls circle round the great dome of Hagia Sophia, in front of it and behind it, between the four minarets.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/landmarks/landmark-hagia-sophia-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/landmarks/landmark-hagia-sophia-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Petra through the Gorge",
+   "description": "The walls of the narrow gorge part, the Treasury of Petra appears, and its dark door leads back into the rock.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/landmarks/landmark-petra-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/landmarks/landmark-petra-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Taj Mahal",
+   "description": "Rose, white and gold: a day passes over the Taj Mahal, and its reflection trembles when a bird touches the water.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/landmarks/landmark-taj-mahal-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/landmarks/landmark-taj-mahal-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Angkor Wat in the Rain",
+   "description": "Rain draws rings on the lotus pond of Angkor Wat while a monk walks by under an umbrella.",
+   "seconds": 6.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/landmarks/landmark-angkor-wat-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/landmarks/landmark-angkor-wat-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Beacons on the Great Wall",
+   "description": "Tower after tower lights its fire along the Great Wall, from the far hills to the nearest one.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/landmarks/landmark-great-wall-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/landmarks/landmark-great-wall-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Gates of Fushimi Inari",
+   "description": "An endless walk through the vermilion gates of Fushimi Inari, behind somebody in a kimono with a paper umbrella.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/landmarks/landmark-fushimi-inari-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/landmarks/landmark-fushimi-inari-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Mount Fuji and Pagoda",
+   "description": "Cherry petals sail past a five-storey pagoda, and Mount Fuji puts on a hat of cloud.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/landmarks/landmark-mount-fuji-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/landmarks/landmark-mount-fuji-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Pyramids of Giza and Sphinx",
+   "description": "A caravan of camels passes the three great pyramids and the Sphinx in the evening light.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/landmarks/landmark-pyramids-of-giza-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/landmarks/landmark-pyramids-of-giza-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Sunrise at Abu Simbel",
+   "description": "The first sunlight runs down the four stone kings of Abu Simbel and falls through the door into the temple.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/landmarks/landmark-abu-simbel-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/landmarks/landmark-abu-simbel-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Table Mountain",
+   "description": "Seen through field glasses, a thin tablecloth of cloud spills over the edge of Table Mountain and melts away.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/landmarks/landmark-table-mountain-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/landmarks/landmark-table-mountain-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Surf at the Twelve Apostles",
+   "description": "On a postage stamp the surf breaks round the limestone stacks of the Twelve Apostles in the evening sun and runs up the beach.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/landmarks/landmark-twelve-apostles-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/landmarks/landmark-twelve-apostles-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Dolphins in Milford Sound",
+   "description": "Dolphins leap one after the other in Milford Sound, under Mitre Peak and a waterfall.",
+   "seconds": 6.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/landmarks/landmark-milford-sound-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/landmarks/landmark-milford-sound-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Statue of Liberty",
+   "description": "The view climbs from the foot of the Statue of Liberty up to the golden torch and glides down again.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/landmarks/landmark-statue-of-liberty-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/landmarks/landmark-statue-of-liberty-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Golden Gate Bridge in Fog",
+   "description": "Fog swallows the deck of the Golden Gate Bridge and lets it go again; only the red towers stay above it.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/landmarks/landmark-golden-gate-bridge-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/landmarks/landmark-golden-gate-bridge-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Niagara Falls",
+   "description": "A boat full of blue raincoats rocks into the spray of the Horseshoe Falls, and a rainbow comes and goes.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/landmarks/landmark-niagara-falls-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/landmarks/landmark-niagara-falls-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Serpent of Light at Chichen Itza",
+   "description": "At the equinox seven triangles of light run down the pyramid of Chichen Itza to the head of the serpent.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/landmarks/landmark-chichen-itza-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/landmarks/landmark-chichen-itza-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Machu Picchu and Llama",
+   "description": "Morning mist lifts from the terraces of Machu Picchu while a llama chews and looks round.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/landmarks/landmark-machu-picchu-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/landmarks/landmark-machu-picchu-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Moai under the Stars",
+   "description": "Seven stone moai stand still on Easter Island while the stars draw circles in the southern sky and a wild horse grazes.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/landmarks/landmark-easter-island-moai-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/landmarks/landmark-easter-island-moai-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Old Faithful Geyser",
+   "description": "Old Faithful splashes, shoots up as a tall white fountain in front of its visitors and sinks into steam.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/landmarks/landmark-old-faithful-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/landmarks/landmark-old-faithful-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "value": "30",
+   "label": "animations"
+  },
+  {
+   "value": "2",
+   "label": "versions each: dark and light"
+  },
+  {
+   "value": "3",
+   "label": "files each: JSON, dotLottie, PNG"
+  },
+  {
+   "value": "60",
+   "label": "fps, 400 × 400, transparent"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I play the files on a website?",
+   "a": "Load lottie-web or a dotLottie player and point it at the .json or .lottie file."
+  },
+  {
+   "q": "Do they work on dark and light pages?",
+   "a": "Yes. Every animation comes in a dark and a light version. Switch between them in the gallery above."
+  },
+  {
+   "q": "Can I use them in client work?",
+   "a": "Yes, in your own and your clients' projects. You may not resell or share the files themselves."
+  }
+ ],
+ "hero": "/store-media/landmarks/hero.mp4",
+ "heroLarge": "/store-media/landmarks/hero.mp4",
+ "card": "/store-media/landmarks/card.mp4"
+}

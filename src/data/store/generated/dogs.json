@@ -1,0 +1,460 @@
+{
+ "type": "lottie",
+ "name": "Dogs: 20 Lottie Animations (Dark + Light)",
+ "summary": "20 dog animations, from a dalmatian on the lead and a shepherd dog that catches a disc to a guide dog, a poodle at the groomer's and a very long dachshund, as Lottie JSON and dotLottie files, each in a dark and a light version, 400x400, 60 fps, transparent background.",
+ "intro": [
+  "Twenty animations with dogs of many builds and coats. They are made for pet shops, vets, dog schools, dog sitters, shelters, pet apps, stickers and creators."
+ ],
+ "notes": [
+  "On the move",
+  "Dogs being dogs",
+  "Garden Digger: earth, a ball, a boot, and at last the toy bone",
+  "Belly Rub: a bulldog on its back, and a hind leg that kicks by itself",
+  "Tail Chase: a spaniel from above, then stars",
+  "Howling at the Moon: a husky in a red collar, and two friends who answer",
+  "Long Dachshund: the front walks on, the rear follows later, the tape measure keeps up",
+  "Window Seat: a red setter with its ears in the wind",
+  "With people and at work",
+  "Guide Dog: they wait at the kerb, the light turns green, they cross",
+  "Sheepdog and Flock: a border collie circles seven sheep",
+  "Heartbeat at the Vet: a stethoscope, a heart, and a wet thank-you",
+  "Poodle Salon: one pompon after the other puffs up in the warm air",
+  "Tug of War: a boxer, a girl and one rope",
+  "Close-ups",
+  "Head Tilt: what was that? A terrier between a squeaky duck and a bell",
+  "Biscuit on the Nose: wait, toss, snap",
+  "Guilty Look: a basset, a torn pillow and a feather",
+  "Name Tag: a bone that turns from paw to heart",
+  "There are no words in the pictures, so they work in every language. The dogs have their natural ears and tails and wear flat collars or harnesses.",
+  "Most scenes stand in a framed picture or on a disc of their own; the corgi, the retriever, the dachshund and the name tag stand directly on the page. Use the dark versions on dark pages and the light versions on light pages."
+ ],
+ "inside": [
+  "Walk on the Lead: a dalmatian, its owner and a loose red lead in the park",
+  "Raincoat Trot: a corgi in a yellow raincoat and red boots",
+  "Disc Catch: a shepherd dog leaps and takes the disc out of the air",
+  "Agility Tunnel: a beagle runs through as a bulge in the cloth",
+  "Shake It Off: a golden retriever, from the head to the tail"
+ ],
+ "formats": [
+  "<code>.json</code>: Lottie, for lottie-web, iOS/Android Lottie libraries, site builders and design tools that import Lottie",
+  "<code>.lottie</code>: dotLottie, smaller, for dotLottie players",
+  "<code>.png</code>: poster frame"
+ ],
+ "specs": [
+  "400x400, 60 fps, seamless loops of 1.4 to 6 seconds, transparent background, 44-148 kB per JSON file.",
+  "Vector shapes only: no images, fonts or expressions, so colours can be changed in any Lottie editor.",
+  "The first frame of every file is a full picture and works as a still."
+ ],
+ "licence": "Personal and commercial use (websites, apps, games, videos, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.",
+ "tags": [
+  "dog",
+  "dogs",
+  "puppy",
+  "pet",
+  "pet shop",
+  "vet",
+  "dog school",
+  "dog walking",
+  "guide dog",
+  "sheepdog",
+  "grooming",
+  "dachshund",
+  "dalmatian",
+  "corgi",
+  "husky",
+  "terrier",
+  "poodle",
+  "bulldog",
+  "agility",
+  "paw",
+  "bone",
+  "sticker",
+  "lottie",
+  "animation",
+  "dark mode",
+  "light mode"
+ ],
+ "count": 20,
+ "variants": [
+  "dark",
+  "light"
+ ],
+ "groups": [],
+ "items": [
+  {
+   "title": "Head Tilt",
+   "description": "What was that? A terrier tilts its head to a squeaky duck, then to a bell, and its ears go up.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/dogs/dog-head-tilt-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/dogs/dog-head-tilt-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Disc Catch",
+   "description": "A shepherd dog races after a flying disc, leaps, catches it in the air and carries it off.",
+   "seconds": 2.67,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/dogs/dog-disc-catch-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/dogs/dog-disc-catch-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Belly Rub",
+   "description": "A bulldog lies on its back on the rug, a hand rubs its belly, and one hind leg kicks by itself.",
+   "seconds": 3.33,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/dogs/dog-belly-rub-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/dogs/dog-belly-rub-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Walk on the Lead",
+   "description": "A dalmatian and its owner walk through the park on a loose red lead.",
+   "seconds": 1.6,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/dogs/dog-lead-walk-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/dogs/dog-lead-walk-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Howling at the Moon",
+   "description": "A husky in a red collar howls before the full moon, first short, then long, and two friends answer from the hills.",
+   "seconds": 5.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/dogs/dog-moon-howl-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/dogs/dog-moon-howl-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Window Seat",
+   "description": "A red setter in a harness holds its nose out of the car window; ears and tongue fly in the wind.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/dogs/dog-window-seat-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/dogs/dog-window-seat-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Guide Dog",
+   "description": "A guide dog waits at the kerb with a blind man; the light turns green, and they cross the street together.",
+   "seconds": 5.83,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/dogs/dog-guide-dog-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/dogs/dog-guide-dog-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Long Dachshund",
+   "description": "A dachshund walks on in front while its hind legs stay behind, and a tape measure grows along with it.",
+   "seconds": 4.33,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/dogs/dog-long-dachshund-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/dogs/dog-long-dachshund-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Poodle Salon",
+   "description": "At the groomer's a dryer travels along a wet poodle, and one pompon after the other puffs up.",
+   "seconds": 5.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/dogs/dog-poodle-salon-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/dogs/dog-poodle-salon-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Garden Digger",
+   "description": "A terrier digs up the flower bed: out come earth, a ball, a boot, and at last the toy bone.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/dogs/dog-garden-digger-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/dogs/dog-garden-digger-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Sheepdog and Flock",
+   "description": "A border collie circles a flock, the sheep crowd together, and the shepherd looks on.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/dogs/dog-sheepdog-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/dogs/dog-sheepdog-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Biscuit on the Nose",
+   "description": "A boxer balances a biscuit on its nose, throws it up, snaps it out of the air and chews.",
+   "seconds": 4.67,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/dogs/dog-biscuit-toss-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/dogs/dog-biscuit-toss-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Raincoat Trot",
+   "description": "A corgi in a yellow raincoat and red boots trots through the rain and splashes in the puddles.",
+   "seconds": 1.4,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/dogs/dog-raincoat-trot-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/dogs/dog-raincoat-trot-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Tail Chase",
+   "description": "A spaniel seen from above whirls after its own tail, stops with stars before its eyes, and tries again.",
+   "seconds": 4.33,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/dogs/dog-tail-chase-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/dogs/dog-tail-chase-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Heartbeat at the Vet",
+   "description": "A friendly vet listens to the heart of a shaggy mongrel, and the patient says thank you with its tongue.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/dogs/dog-vet-heartbeat-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/dogs/dog-vet-heartbeat-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Agility Tunnel",
+   "description": "A beagle runs through the agility tunnel as a bulge in the cloth and shoots out at the other end.",
+   "seconds": 2.5,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/dogs/dog-agility-tunnel-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/dogs/dog-agility-tunnel-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Guilty Look",
+   "description": "Who tore the pillow? A basset looks away, peeps, and a feather lands on its nose.",
+   "seconds": 5.33,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/dogs/dog-guilty-look-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/dogs/dog-guilty-look-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Shake It Off",
+   "description": "A golden retriever shakes the water off from head to tail, until the sprinkler comes round again.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/dogs/dog-shake-off-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/dogs/dog-shake-off-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Tug of War",
+   "description": "A boxer and a girl pull at one rope, half a step this way, half a step that way.",
+   "seconds": 3.33,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/dogs/dog-tug-of-war-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/dogs/dog-tug-of-war-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Name Tag",
+   "description": "A bone-shaped tag swings from a red collar and turns over: a paw on one side, a heart on the other.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/dogs/dog-name-tag-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/dogs/dog-name-tag-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "value": "20",
+   "label": "animations"
+  },
+  {
+   "value": "2",
+   "label": "versions each: dark and light"
+  },
+  {
+   "value": "3",
+   "label": "files each: JSON, dotLottie, PNG"
+  },
+  {
+   "value": "60",
+   "label": "fps, 400 × 400, transparent"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I play the files on a website?",
+   "a": "Load lottie-web or a dotLottie player and point it at the .json or .lottie file."
+  },
+  {
+   "q": "Do they work on dark and light pages?",
+   "a": "Yes. Every animation comes in a dark and a light version. Switch between them in the gallery above."
+  },
+  {
+   "q": "Can I use them in client work?",
+   "a": "Yes, in your own and your clients' projects. You may not resell or share the files themselves."
+  }
+ ],
+ "hero": "/store-media/dogs/hero.mp4",
+ "heroLarge": "/store-media/dogs/hero.mp4",
+ "card": "/store-media/dogs/card.mp4"
+}

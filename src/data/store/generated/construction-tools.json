@@ -1,0 +1,639 @@
+{
+ "type": "lottie",
+ "name": "Construction and Tools: 30 Lottie Animations (Dark + Light)",
+ "summary": "30 construction animations, from a nail that sinks with every blow and a wall that grows brick by brick to a jackhammer, a rope hoist and a house that rises from its blueprint, as Lottie JSON and dotLottie files, each in a dark and a light version, 400x400, 60 fps, transparent background.",
+ "intro": [
+  "Thirty animations about building, repairing and working with tools. They are made for builders, craftspeople, DIY shops, tool hire, training and renovation apps."
+ ],
+ "notes": [
+  "Tools at work",
+  "Building steps",
+  "Bricklaying: mortar, brick, line, and the next course",
+  "Plastering a Wall: wider and wider arcs with the trowel",
+  "Tiling a Wall: a pattern of circles, then white grout",
+  "Pouring Screed: over the pipes of an underfloor heating, in a house cut open",
+  "Laying Roof Tiles: dealt out from the eaves up, the ridge last",
+  "Raising a Timber Frame: two carpenters, two ropes, one gable",
+  "Fitting a Window: set in, foamed, and opened for the first time",
+  "Concrete Stairs: filled step by step, then the boards come off",
+  "Tying Reinforcement: a wire, a hook and a few turns",
+  "Insulating a Wall: squeezed in, and it springs back",
+  "Repairing a Socket: fuse off, screw tight, fuse on",
+  "Cement Mixer: sand in, mix out, and the next wheelbarrow",
+  "People, plans and progress",
+  "Jackhammer: asphalt cracks, a piece bursts, one step on",
+  "Knocking Down a Wall: four blows of a sledgehammer",
+  "Putting on Work Gear: vest, helmet, goggles, ear defenders and gloves, and back to the hooks",
+  "House from the Blueprint: white lines, then storey on storey",
+  "Surveyors with Level and Staff: the number in the round picture is the one on the staff",
+  "Rope and Bucket: hand over hand up the scaffold",
+  "There are no words in the pictures, only the numbers on tape and staff, so they work in every language. Tools and materials are plain and carry no brand.",
+  "Use the dark versions on dark pages and the light versions on light pages."
+ ],
+ "inside": [
+  "Hammer and Nail: two planks cut open, four blows, and the head is flush",
+  "Cordless Drill: a spiral bit in a post cut open, chips along its flutes",
+  "Hand Saw: a log on a sawhorse, and a slice that rolls away",
+  "Circular Saw: seen from above, along the pencil line",
+  "Spanner and Bolt: a sixth of a turn, back, and grip again",
+  "Tape Measure: out to the seven, a pencil mark, and back it snaps",
+  "Wood Turning: a round blank becomes a chair leg",
+  "Angle Grinder: a steel tube in the vice and a fan of sparks",
+  "Soldering a Copper Pipe: a glowing joint and a silver ring of solder",
+  "Glue and Clamp: the gap closes, the glue comes out in beads",
+  "Tool Wall: every tool has its outline",
+  "Welding a Seam: a bright arc, then the mask goes up for a proud look"
+ ],
+ "formats": [
+  "<code>.json</code>: Lottie, for lottie-web, iOS/Android Lottie libraries, site builders and design tools that import Lottie",
+  "<code>.lottie</code>: dotLottie, smaller, for dotLottie players",
+  "<code>.png</code>: poster frame"
+ ],
+ "specs": [
+  "400x400, 60 fps, seamless loops of 4 to 8 seconds, transparent background, 70-148 kB per JSON file.",
+  "Vector shapes only: no images, fonts or expressions, so colours can be changed in any Lottie editor.",
+  "The first frame of every file is a full picture and works as a still."
+ ],
+ "licence": "Personal and commercial use (websites, apps, games, videos, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.",
+ "tags": [
+  "construction",
+  "building",
+  "tools",
+  "craft",
+  "builder",
+  "bricklaying",
+  "roofing",
+  "carpentry",
+  "drill",
+  "hammer",
+  "saw",
+  "jackhammer",
+  "tiling",
+  "plastering",
+  "electrician",
+  "plumber",
+  "surveyor",
+  "blueprint",
+  "renovation",
+  "diy",
+  "tool shop",
+  "tool hire",
+  "lottie",
+  "animation",
+  "dark mode",
+  "light mode"
+ ],
+ "count": 30,
+ "variants": [
+  "dark",
+  "light"
+ ],
+ "groups": [],
+ "items": [
+  {
+   "title": "Bricklaying",
+   "description": "Mortar goes on with the trowel, brick after brick is set along the line, and the wall grows in bond.",
+   "seconds": 7.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/construction-tools/construction-bricklaying-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/construction-tools/construction-bricklaying-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Cordless Drill",
+   "description": "In a post cut open, a spiral bit turns into the wood, and chips run out of the hole along its flutes.",
+   "seconds": 4.17,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/construction-tools/construction-cordless-drill-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/construction-tools/construction-cordless-drill-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "House from the Blueprint",
+   "description": "White lines draw a floor plan on blue paper, and a house rises out of it, storey by storey, up to the roof.",
+   "seconds": 7.17,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/construction-tools/construction-blueprint-house-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/construction-tools/construction-blueprint-house-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Jackhammer",
+   "description": "A road worker with helmet, goggles and ear defenders breaks up asphalt; cracks run out and a piece bursts.",
+   "seconds": 4.33,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/construction-tools/construction-jackhammer-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/construction-tools/construction-jackhammer-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Laying Roof Tiles",
+   "description": "A roofer deals clay tiles on to the battens, row over row from the eaves up, and closes the ridge.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/construction-tools/construction-roof-tiles-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/construction-tools/construction-roof-tiles-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Angle Grinder",
+   "description": "A cutting disc sinks into a steel tube in the vice and throws a fan of sparks until the slice drops off.",
+   "seconds": 5.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/construction-tools/construction-angle-grinder-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/construction-tools/construction-angle-grinder-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Tiling a Wall",
+   "description": "Tiles are pressed into the adhesive, the circles of the pattern close, and white grout fills the joints.",
+   "seconds": 7.5,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/construction-tools/construction-wall-tiling-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/construction-tools/construction-wall-tiling-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Cement Mixer",
+   "description": "Sand flies into the turning drum, the drum tips its mix into a wheelbarrow, and the next one rolls up.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/construction-tools/construction-cement-mixer-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/construction-tools/construction-cement-mixer-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Fitting a Window",
+   "description": "Two hands set a window into the wall, foam fills the gap and swells, and the sash opens for the first time.",
+   "seconds": 7.67,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/construction-tools/construction-window-fitting-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/construction-tools/construction-window-fitting-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Hammer and Nail",
+   "description": "Four blows drive a nail through one plank into the next, a bit deeper each time, until its head is flush.",
+   "seconds": 4.83,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/construction-tools/construction-hammer-and-nail-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/construction-tools/construction-hammer-and-nail-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Hand Saw",
+   "description": "A log on a sawhorse is sawn through: the blade sinks with every push, sawdust falls, and a slice rolls away.",
+   "seconds": 6.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/construction-tools/construction-hand-saw-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/construction-tools/construction-hand-saw-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Circular Saw",
+   "description": "Seen from above, a circular saw runs along the pencil line, the cut follows the blade, and the strip falls off.",
+   "seconds": 5.5,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/construction-tools/construction-circular-saw-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/construction-tools/construction-circular-saw-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Spanner and Bolt",
+   "description": "A spanner turns a nut clockwise, goes back, grips again, and so on until the nut is tight.",
+   "seconds": 5.5,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/construction-tools/construction-spanner-and-bolt-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/construction-tools/construction-spanner-and-bolt-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Tape Measure",
+   "description": "A tape is drawn out along a plank, a pencil makes its mark at the seven, and the tape snaps back.",
+   "seconds": 5.83,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/construction-tools/construction-tape-measure-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/construction-tools/construction-tape-measure-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Wood Turning",
+   "description": "On the lathe a gouge leaves beads and hollows on a round blank, shavings fly, and a chair leg is done.",
+   "seconds": 7.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/construction-tools/construction-wood-turning-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/construction-tools/construction-wood-turning-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Soldering a Copper Pipe",
+   "description": "A blue flame heats a pipe joint until it glows, and solder runs round it as a silver ring.",
+   "seconds": 5.33,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/construction-tools/construction-blowtorch-and-pipe-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/construction-tools/construction-blowtorch-and-pipe-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Glue and Clamp",
+   "description": "A hand turns the clamp tight, the gap between two boards closes, and the glue swells out in beads.",
+   "seconds": 4.5,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/construction-tools/construction-clamp-and-glue-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/construction-tools/construction-clamp-and-glue-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Tool Wall",
+   "description": "Hammer, saw, spanner, screwdriver and pliers find their outlines on the board and are fetched again.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/construction-tools/construction-tool-wall-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/construction-tools/construction-tool-wall-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Welding a Seam",
+   "description": "A welder draws a glowing seam between two steel plates, then lifts the mask for a proud look at it.",
+   "seconds": 6.67,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/construction-tools/construction-welding-seam-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/construction-tools/construction-welding-seam-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Plastering a Wall",
+   "description": "Wide strokes of the trowel cover the brick wall with plaster, one arc after the other.",
+   "seconds": 6.33,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/construction-tools/construction-plastering-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/construction-tools/construction-plastering-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Pouring Screed",
+   "description": "In a house cut open, floating screed covers the pipes of an underfloor heating and lies level.",
+   "seconds": 7.17,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/construction-tools/construction-floor-screed-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/construction-tools/construction-floor-screed-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Raising a Timber Frame",
+   "description": "Two carpenters pull a gable frame upright with ropes, and beams tie it to the ones behind it.",
+   "seconds": 7.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/construction-tools/construction-timber-frame-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/construction-tools/construction-timber-frame-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Concrete Stairs",
+   "description": "Concrete fills the formwork step by step, sets, and the boards come off one after the other.",
+   "seconds": 7.5,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/construction-tools/construction-concrete-stairs-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/construction-tools/construction-concrete-stairs-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Tying Reinforcement",
+   "description": "A wire is laid round two crossing steel bars, and a hook winds it tight.",
+   "seconds": 4.17,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/construction-tools/construction-rebar-tying-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/construction-tools/construction-rebar-tying-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Insulating a Wall",
+   "description": "A soft batt is squeezed in between the studs, springs back and sits tight.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/construction-tools/construction-insulation-batts-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/construction-tools/construction-insulation-batts-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Repairing a Socket",
+   "description": "Fuse off, socket out, loose wire screwed tight, fuse on: the flickering lamp shines steadily again.",
+   "seconds": 8.33,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/construction-tools/construction-socket-wiring-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/construction-tools/construction-socket-wiring-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Knocking Down a Wall",
+   "description": "With goggles and mask, a worker takes down a partition with four blows of a sledgehammer.",
+   "seconds": 7.67,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/construction-tools/construction-wall-demolition-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/construction-tools/construction-wall-demolition-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Putting on Work Gear",
+   "description": "Vest, helmet, goggles, ear defenders and gloves go on before work and back to their hooks after it.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/construction-tools/construction-safety-gear-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/construction-tools/construction-safety-gear-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Surveyors with Level and Staff",
+   "description": "One reads the level, the other walks the staff over the hill, and the round picture shows the number.",
+   "seconds": 7.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/construction-tools/construction-land-surveyor-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/construction-tools/construction-land-surveyor-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Rope and Bucket",
+   "description": "Hand over hand a bucket of mortar goes up the scaffold, is emptied at the top and comes down again.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/construction-tools/construction-rope-hoist-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/construction-tools/construction-rope-hoist-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "value": "30",
+   "label": "animations"
+  },
+  {
+   "value": "2",
+   "label": "versions each: dark and light"
+  },
+  {
+   "value": "3",
+   "label": "files each: JSON, dotLottie, PNG"
+  },
+  {
+   "value": "60",
+   "label": "fps, 400 × 400, transparent"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I play the files on a website?",
+   "a": "Load lottie-web or a dotLottie player and point it at the .json or .lottie file."
+  },
+  {
+   "q": "Do they work on dark and light pages?",
+   "a": "Yes. Every animation comes in a dark and a light version. Switch between them in the gallery above."
+  },
+  {
+   "q": "Can I use them in client work?",
+   "a": "Yes, in your own and your clients' projects. You may not resell or share the files themselves."
+  }
+ ],
+ "hero": "/store-media/construction-tools/hero.mp4",
+ "heroLarge": "/store-media/construction-tools/hero.mp4",
+ "card": "/store-media/construction-tools/card.mp4"
+}

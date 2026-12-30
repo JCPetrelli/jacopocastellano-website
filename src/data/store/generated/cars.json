@@ -1,0 +1,643 @@
+{
+ "type": "lottie",
+ "name": "Cars: 30 Lottie Animations (Dark + Light)",
+ "summary": "30 animated car scenes, from a convertible folding its roof and a roundabout seen from above to a four-cylinder engine, a crash test and a wheel change, as Lottie JSON and dotLottie files, each in a dark and a light version, 400x400, 60 fps, transparent background.",
+ "intro": [
+  "Thirty animations about cars: driving them, handling them and keeping them running. They are made for garages, car dealers, rental and sharing apps, driving schools and motoring blogs."
+ ],
+ "notes": [
+  "On the road",
+  "At the controls",
+  "Key Fob: unlock, blink, mirrors out, and lock again",
+  "Seat Belt On: over shoulder and lap, click, green",
+  "Engine Start Button: a press, a green ring and a jumping needle",
+  "Speedometer and Rev Counter: through five gears, with the revs falling at every change",
+  "Gear Lever: first to fifth and reverse",
+  "Overtaking with Indicators: the hand at the stalk, the arrows and the car from above",
+  "Windscreen Wipers: drops fall and are wiped away",
+  "Door Mirror Adjusted: four arrow keys and a tilting glass",
+  "Reversing Camera: guide lines and sensor bars from green to red",
+  "Workshop, care and safety",
+  "Wheel Change: two gloved hands, a jack, the flat wheel off and a new one on",
+  "Oil Check: two gloved hands, dipstick out, oil in, from MIN to MAX",
+  "Four-Cylinder Engine: pistons, crankshaft and valves in the firing order 1-3-4-2",
+  "Disc Brake: pedal, pads, a glowing disc and the brake lamp",
+  "Jump Start: red and black leads in the right order, on and off",
+  "Car Wash by Hand: a pressure lance against a lot of mud",
+  "Spray Painting a Car Door: lane by lane from grey to orange",
+  "Crash Test: barrier, belt and airbag in slow motion",
+  "Warning Triangle: unfolds on the hard shoulder, well behind a car with hazard lights",
+  "Refuelling at the Pump: a hand at the nozzle, litres, price and the level in the tank",
+  "New Car Unveiled: a cloth, a bow and spotlights",
+  "Cars drive on the right and have the steering wheel on the left. The words in the pictures are ENGINE START STOP on the button, STOP on the reversing camera, MIN and MAX on the dipstick, km/h and x1000 on the dials, the gear numbers, the L of the learner car and invented number plates. The cars are invented too and carry no brand. Electric cars and charging are not part of this pack.",
+  "Use the dark versions on dark pages and the light versions on light pages."
+ ],
+ "inside": [
+  "Convertible Roof Opening: the roof folds into the boot on a drive along the sea",
+  "Off-Roader over Rocks: each wheel finds its own way over them",
+  "Vintage Car with Horn: spoked wheels, a flying scarf and a rubber bulb",
+  "Sports Car at Sunset: brakes before the bends, leans in them",
+  "Car Body Types: hatchback, saloon, estate, SUV, pickup and van, one changing into the next",
+  "Parallel Parking: from above, with steering front wheels",
+  "Roundabout from Above: four cars give way, go round and signal their exit",
+  "Out of the Garage: door up, light on, out and back in",
+  "Driving Lesson: some hops, then a smooth drive and a thumbs-up",
+  "Night Drive: hands on the wheel, high beam and dipped beam"
+ ],
+ "formats": [
+  "<code>.json</code>: Lottie, for lottie-web, iOS/Android Lottie libraries, site builders and design tools that import Lottie",
+  "<code>.lottie</code>: dotLottie, smaller, for dotLottie players",
+  "<code>.png</code>: poster frame"
+ ],
+ "specs": [
+  "400x400, 60 fps, seamless loops of 3 to 8 seconds, transparent background, 45-147 kB per JSON file.",
+  "Vector shapes only: no images, fonts or expressions, so colours can be changed in any Lottie editor.",
+  "The first frame of every file is a full picture and works as a still."
+ ],
+ "licence": "Personal and commercial use (websites, apps, games, videos, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.",
+ "tags": [
+  "car",
+  "vehicle",
+  "automotive",
+  "garage",
+  "workshop",
+  "driving school",
+  "car dealer",
+  "car rental",
+  "convertible",
+  "off-road",
+  "vintage car",
+  "parking",
+  "roundabout",
+  "speedometer",
+  "gear lever",
+  "seat belt",
+  "key fob",
+  "engine",
+  "piston",
+  "brake",
+  "oil change",
+  "tyre change",
+  "car wash",
+  "petrol station",
+  "crash test",
+  "warning triangle",
+  "lottie",
+  "animation",
+  "dark mode",
+  "light mode"
+ ],
+ "count": 30,
+ "variants": [
+  "dark",
+  "light"
+ ],
+ "groups": [],
+ "items": [
+  {
+   "title": "Convertible Roof Opening",
+   "description": "A red convertible drives along the sea while its roof folds into the boot and closes again over two passengers.",
+   "seconds": 6.67,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/cars/car-convertible-roof-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/cars/car-convertible-roof-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Four-Cylinder Engine",
+   "description": "An engine cut open: four pistons on one crankshaft, valves in time and sparks in the order 1-3-4-2.",
+   "seconds": 3.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/cars/car-engine-pistons-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/cars/car-engine-pistons-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Seat Belt On",
+   "description": "A driver pulls the belt over shoulder and lap and clicks it into the buckle, and the warning lamp turns green.",
+   "seconds": 5.67,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/cars/car-seat-belt-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/cars/car-seat-belt-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Off-Roader over Rocks",
+   "description": "A blue off-roader climbs over boulders, each wheel finding its own way over them, with luggage on the roof.",
+   "seconds": 6.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/cars/car-off-roader-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/cars/car-off-roader-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Speedometer and Rev Counter",
+   "description": "Two needles run through five gears: the revs fall at every change while the speed goes on rising, then the car brakes to a stop.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/cars/car-speedometer-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/cars/car-speedometer-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Car Wash by Hand",
+   "description": "A person washes a muddy car with a pressure lance until it shines and drives off, and the next muddy car rolls in.",
+   "seconds": 7.33,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/cars/car-car-wash-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/cars/car-car-wash-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Vintage Car with Horn",
+   "description": "A driver with a cap and a flying scarf squeezes the horn of a rattling old car with spoked wheels.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/cars/car-vintage-car-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/cars/car-vintage-car-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Engine Start Button",
+   "description": "A finger presses the start button, its ring turns green and the rev needle jumps up and settles.",
+   "seconds": 5.33,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/cars/car-start-button-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/cars/car-start-button-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Roundabout from Above",
+   "description": "Four cars come from four sides, give way, go round a flower bed and leave with their indicators on.",
+   "seconds": 6.67,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/cars/car-roundabout-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/cars/car-roundabout-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Warning Triangle",
+   "description": "A folded warning triangle opens arm by arm and lights up in the headlamps, well behind a car with its hazard lights on.",
+   "seconds": 6.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/cars/car-warning-triangle-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/cars/car-warning-triangle-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Wheel Change",
+   "description": "Two gloved hands loosen the nuts, wind up the jack, swap the flat wheel for a new one and tighten the nuts, all in eight seconds.",
+   "seconds": 8.3,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/cars/car-tyre-change-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/cars/car-tyre-change-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Parallel Parking",
+   "description": "Seen from above, a car reverses into a gap between two others with its front wheels steering, and pulls out again.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/cars/car-parallel-parking-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/cars/car-parallel-parking-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Spray Painting a Car Door",
+   "description": "A gloved hand moves a spray gun along a grey car door, lane by lane, until it is orange; the next door follows on the rail.",
+   "seconds": 7.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/cars/car-paint-spray-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/cars/car-paint-spray-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Night Drive",
+   "description": "Both hands on the wheel at night: the headlamps follow the bends, a car comes the other way and its tail lamps shrink in the mirror.",
+   "seconds": 7.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/cars/car-night-drive-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/cars/car-night-drive-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Refuelling at the Pump",
+   "description": "A gloved hand puts the nozzle into the car, litres and price count up while the level rises in the tank, and it is hung up again.",
+   "seconds": 7.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/cars/car-refuelling-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/cars/car-refuelling-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Gear Lever",
+   "description": "A round red knob moves through the gate from first to fifth gear and into reverse, and each number lights up.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/cars/car-gear-lever-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/cars/car-gear-lever-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Driving Lesson",
+   "description": "A learner steers a car with an L sign through the cones, and the instructor in the next seat gives a thumbs-up.",
+   "seconds": 6.67,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/cars/car-driving-lesson-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/cars/car-driving-lesson-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Disc Brake",
+   "description": "A foot presses the pedal, two pads grip the turning disc, it slows down and glows, and the brake lamp lights up.",
+   "seconds": 6.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/cars/car-disc-brake-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/cars/car-disc-brake-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Car Body Types",
+   "description": "One car changes shape and colour: hatchback, saloon, estate, SUV, pickup and van, with a row of small silhouettes below.",
+   "seconds": 7.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/cars/car-body-types-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/cars/car-body-types-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Door Mirror Adjusted",
+   "description": "The arrow keys tilt the glass of a door mirror until the road and the orange car behind sit just right.",
+   "seconds": 6.67,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/cars/car-door-mirror-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/cars/car-door-mirror-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Crash Test",
+   "description": "In slow motion a test car meets the barrier, its front folds, the belt holds the dummy and the airbag opens; then a rope pulls the car away.",
+   "seconds": 4.73,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/cars/car-crash-test-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/cars/car-crash-test-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Key Fob",
+   "description": "A thumb presses the fob: the car blinks and folds its mirrors out, and one more press locks it again.",
+   "seconds": 4.2,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/cars/car-key-fob-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/cars/car-key-fob-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Oil Check",
+   "description": "A hand pulls the dipstick, which shows MIN; the other takes off the cap and pours oil in, and the dipstick shows MAX.",
+   "seconds": 7.33,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/cars/car-oil-check-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/cars/car-oil-check-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Windscreen Wipers",
+   "description": "Two wipers clear the raindrops from a windscreen, new drops fall, and a car drives ahead in the rain.",
+   "seconds": 5.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/cars/car-wipers-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/cars/car-wipers-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Sports Car at Sunset",
+   "description": "A red sports car follows a winding road at sunset and leans in the bends, its brake lamps lit before each one.",
+   "seconds": 6.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/cars/car-sports-car-bend-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/cars/car-sports-car-bend-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Jump Start",
+   "description": "Red and black leads go onto two batteries in the right order, the empty car shakes itself awake, and the leads come off again.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/cars/car-jump-start-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/cars/car-jump-start-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Out of the Garage",
+   "description": "A garage door rolls up, the light goes on, and a car drives out with its headlamps lit and back in.",
+   "seconds": 7.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/cars/car-garage-door-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/cars/car-garage-door-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Overtaking with Indicators",
+   "description": "A hand moves the indicator stalk down and up, the arrows blink, and a car seen from above overtakes another.",
+   "seconds": 7.2,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/cars/car-indicator-stalk-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/cars/car-indicator-stalk-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Reversing Camera",
+   "description": "The picture of a reversing camera: a yellow post comes closer behind the guide lines and the sensor bars turn red.",
+   "seconds": 6.33,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/cars/car-reversing-camera-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/cars/car-reversing-camera-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "New Car Unveiled",
+   "description": "A red cloth is drawn up from a new car with a bow on its roof while a salesperson presents it in the spotlights.",
+   "seconds": 7.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/cars/car-car-reveal-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/cars/car-car-reveal-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "value": "30",
+   "label": "animations"
+  },
+  {
+   "value": "2",
+   "label": "versions each: dark and light"
+  },
+  {
+   "value": "3",
+   "label": "files each: JSON, dotLottie, PNG"
+  },
+  {
+   "value": "60",
+   "label": "fps, 400 × 400, transparent"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I play the files on a website?",
+   "a": "Load lottie-web or a dotLottie player and point it at the .json or .lottie file."
+  },
+  {
+   "q": "Do they work on dark and light pages?",
+   "a": "Yes. Every animation comes in a dark and a light version. Switch between them in the gallery above."
+  },
+  {
+   "q": "Can I use them in client work?",
+   "a": "Yes, in your own and your clients' projects. You may not resell or share the files themselves."
+  }
+ ],
+ "hero": "/store-media/cars/hero.mp4",
+ "heroLarge": "/store-media/cars/hero.mp4",
+ "card": "/store-media/cars/card.mp4"
+}

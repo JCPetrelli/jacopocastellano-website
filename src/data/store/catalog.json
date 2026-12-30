@@ -57,6 +57,146 @@
   },
   "products": [
     {
+      "slug": "cats",
+      "title": "Cats",
+      "shelf": "icons",
+      "price": 9,
+      "gumroad": "cats-lottie",
+      "card": "A leap on a toy mouse, toast fright, kneading paws and a mug at the edge, for pet shops, vets and cat people, in dark and light versions.",
+      "image": "/images/store/cats_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "cats",
+        "preset": "lottie_compact"
+      }
+    },
+    {
+      "slug": "dogs",
+      "title": "Dogs",
+      "shelf": "icons",
+      "price": 9,
+      "gumroad": "dogs-lottie",
+      "card": "Dogs of many builds and coats, from guide dog to sheepdog, for pet shops, vets, dog schools and pet apps, in dark and light versions.",
+      "image": "/images/store/dogs_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "dogs",
+        "preset": "lottie_compact"
+      }
+    },
+    {
+      "slug": "birds",
+      "title": "Birds",
+      "shelf": "icons",
+      "price": 9,
+      "gumroad": "birds-lottie",
+      "card": "Hummingbird, owl, eagle, peacock and more, each in the movement it is known for, for nature apps and schools, in dark and light versions.",
+      "image": "/images/store/birds_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "birds",
+        "preset": "lottie_compact"
+      }
+    },
+    {
+      "slug": "insects",
+      "title": "Insects",
+      "shelf": "icons",
+      "price": 9,
+      "gumroad": "insects-lottie",
+      "card": "Bees, ladybirds, butterflies, ants and dragonflies at work outdoors, for nature apps, gardeners and schools, in dark and light versions.",
+      "image": "/images/store/insects_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "insects",
+        "preset": "lottie_compact"
+      }
+    },
+    {
+      "slug": "cars",
+      "title": "Cars",
+      "shelf": "icons",
+      "price": 14,
+      "gumroad": "cars-lottie",
+      "card": "Driving, handling and repairing cars, for garages, dealers, rental apps and driving schools, in dark and light versions.",
+      "image": "/images/store/cars_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "cars",
+        "preset": "lottie_compact"
+      }
+    },
+    {
+      "slug": "landmarks",
+      "title": "Landmarks",
+      "shelf": "icons",
+      "price": 14,
+      "gumroad": "landmarks-lottie",
+      "card": "Old monuments and natural sights where a bridge opens, fog rises and a geyser erupts, for travel and geography, in dark and light versions.",
+      "image": "/images/store/landmarks_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "landmarks",
+        "preset": "lottie_compact"
+      }
+    },
+    {
+      "slug": "home-furniture",
+      "title": "Home and Furniture",
+      "shelf": "icons",
+      "price": 14,
+      "gumroad": "home-and-furniture-lottie",
+      "card": "Sofas, armchairs, rooms and life at home, for furniture shops, interior designers and moving companies, in dark and light versions.",
+      "image": "/images/store/home_and_furniture_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "home-and-furniture",
+        "preset": "lottie_compact"
+      }
+    },
+    {
+      "slug": "smart-home",
+      "title": "Smart Home",
+      "shelf": "ui",
+      "price": 9,
+      "gumroad": "smart-home-lottie",
+      "card": "Thermostat, robot vacuum, smart lock and video doorbell, for home-automation apps and installers, in dark and light versions.",
+      "image": "/images/store/smart_home_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "smart-home",
+        "preset": "lottie_compact"
+      }
+    },
+    {
+      "slug": "construction-tools",
+      "title": "Construction and Tools",
+      "shelf": "icons",
+      "price": 14,
+      "gumroad": "construction-and-tools-lottie",
+      "card": "Bricklaying, roofing, carpentry and drilling, for builders, craftspeople, DIY shops and tool hire, in dark and light versions.",
+      "image": "/images/store/construction_and_tools_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "construction-and-tools",
+        "preset": "lottie_compact"
+      }
+    },
+    {
+      "slug": "mothers-fathers-day",
+      "title": "Mother's and Father's Day",
+      "shelf": "seasonal",
+      "price": 7,
+      "gumroad": "mothers-and-fathers-day-lottie",
+      "card": "Ten small stories about mothers, fathers and their children, for greetings, florists and gift shops, in dark and light versions.",
+      "image": "/images/store/mothers_and_fathers_day_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "mothers-and-fathers-day",
+        "preset": "lottie_compact"
+      }
+    },
+    {
       "slug": "business-office",
       "title": "Business and Office",
       "shelf": "icons",

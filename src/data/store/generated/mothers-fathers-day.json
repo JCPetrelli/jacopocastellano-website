@@ -1,0 +1,272 @@
+{
+ "type": "lottie",
+ "name": "Mother's and Father's Day: 10 Lottie Animations (Dark + Light)",
+ "summary": "10 animated scenes for Mother's Day and Father's Day, from breakfast in bed to pancakes thrown across the kitchen, as Lottie JSON and dotLottie files, each in a dark and a light version, 400x400, 60 fps, transparent background.",
+ "intro": [
+  "Ten small stories about mothers, fathers and their children, for greeting apps, florists, gift shops, restaurants, schools and social posts. Four show a mother, four a father, and two fit any parent.",
+  "There are no words and no dates in the pictures. Mother's Day and Father's Day fall on different days from country to country, and these files work for all of them.",
+  "With a mother",
+  "With a father",
+  "For any parent",
+  "The families differ in looks, age and make-up. The dance, the pedal car, the pancakes and the card stand directly on the page; the other scenes have their own rounded, round or oval background. Use the dark versions on dark pages and the light versions on light pages."
+ ],
+ "notes": [
+  "Breakfast in Bed: two children bring a tray and a tulip, mum eats her croissant and goes back to sleep",
+  "Pedal Car Repair: mum rolls out from under the car, sits up for the right spanner, and the headlamp shines",
+  "Pasta Necklace: painted dried pasta on a string, lifted over mum's head by two small hands in front of the mirror",
+  "Kitchen Dance: mother and grown-up daughter dance round each other, with a ladle for a microphone",
+  "Paper Moustaches: two dads keep a straight face in the photo booth, until they cannot any more",
+  "Dad Plaits Hair: strand over strand, a bow, one shake of the head, and he starts again",
+  "Aeroplane on Dad's Feet: the child lets go and flies, in a green park under a blue sky",
+  "Pancake Toss: two land on the plate, the third one on dad's head",
+  "Pop-Up Card: a paper heart unfolds from a home-made card, with a paper house and two paper dolls",
+  "Hand Print Flower: a big hand prints the leaves, a small hand the petals while the sheet turns"
+ ],
+ "inside": [],
+ "formats": [
+  "<code>.json</code>: Lottie, for lottie-web, iOS/Android Lottie libraries, site builders and design tools that import Lottie",
+  "<code>.lottie</code>: dotLottie, smaller, for dotLottie players",
+  "<code>.png</code>: poster frame"
+ ],
+ "specs": [
+  "400x400, 60 fps, seamless loops of 4 to 8 seconds, transparent background, 95-147 kB per JSON file.",
+  "Vector shapes only: no images, fonts or expressions, so colours can be changed in any Lottie editor.",
+  "The first frame of every file is a full picture and works as a still."
+ ],
+ "licence": "Personal and commercial use (websites, apps, games, videos, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.",
+ "tags": [
+  "mothers day",
+  "fathers day",
+  "mother",
+  "father",
+  "mum",
+  "dad",
+  "parents",
+  "family",
+  "children",
+  "greeting card",
+  "breakfast in bed",
+  "handmade gift",
+  "florist",
+  "gift shop",
+  "school",
+  "social media",
+  "lottie",
+  "animation",
+  "dark mode",
+  "light mode"
+ ],
+ "count": 10,
+ "variants": [
+  "dark",
+  "light"
+ ],
+ "groups": [],
+ "items": [
+  {
+   "title": "Breakfast in Bed",
+   "description": "Two children bring a tray and a tulip to the bed; mum wakes up, eats her croissant while they cheer, and sinks back into the pillow.",
+   "seconds": 6.67,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/mothers-fathers-day/parentsday-breakfast-in-bed-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/mothers-fathers-day/parentsday-breakfast-in-bed-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Paper Moustaches",
+   "description": "Two dads keep a straight face in the photo booth while their child holds paper moustaches in front of them; the flash goes off, and on the second go everybody laughs.",
+   "seconds": 5.67,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/mothers-fathers-day/parentsday-paper-moustaches-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/mothers-fathers-day/parentsday-paper-moustaches-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Pasta Necklace",
+   "description": "Mum waits at the mirror with closed eyes; two small hands lift a necklace of painted dried pasta over her head, she beams, and the child looks over her shoulder.",
+   "seconds": 6.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/mothers-fathers-day/parentsday-pasta-necklace-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/mothers-fathers-day/parentsday-pasta-necklace-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Aeroplane on Dad's Feet",
+   "description": "Dad lies on a blanket in the grass and lifts the child on the soles of his feet; it lets go, spreads its arms and flies.",
+   "seconds": 5.33,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/mothers-fathers-day/parentsday-aeroplane-on-feet-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/mothers-fathers-day/parentsday-aeroplane-on-feet-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Pop-Up Card",
+   "description": "A child opens a home-made card: a paper heart unfolds with the pages and springs up, beside a paper house and two paper dolls.",
+   "seconds": 5.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/mothers-fathers-day/parentsday-pop-up-card-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/mothers-fathers-day/parentsday-pop-up-card-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Pedal Car Repair",
+   "description": "Mum rolls out from under the pedal car on its two blocks and sits up, the child hands her the right spanner, she rolls back in, and the headlamp shines.",
+   "seconds": 6.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/mothers-fathers-day/parentsday-pedal-car-repair-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/mothers-fathers-day/parentsday-pedal-car-repair-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Dad Plaits Hair",
+   "description": "Two big hands plait a child's hair strand by strand and tie a bow; one shake of the head, and dad starts again.",
+   "seconds": 7.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/mothers-fathers-day/parentsday-plaiting-hair-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/mothers-fathers-day/parentsday-plaiting-hair-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Kitchen Dance",
+   "description": "Mother and grown-up daughter dance on the rug: hips together, hands up, round each other and back, with a ladle for a microphone.",
+   "seconds": 4.27,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/mothers-fathers-day/parentsday-kitchen-dance-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/mothers-fathers-day/parentsday-kitchen-dance-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Pancake Toss",
+   "description": "Dad tosses pancakes to the child's plate: one, two, and the third lands on his own head until a nod sends it after the others.",
+   "seconds": 7.67,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/mothers-fathers-day/parentsday-pancake-toss-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/mothers-fathers-day/parentsday-pancake-toss-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Hand Print Flower",
+   "description": "A big hand prints two green leaves, a small hand five bright petals while the sheet turns: a flower of hand prints, and then a new sheet.",
+   "seconds": 8.27,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/mothers-fathers-day/parentsday-hand-print-flower-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/mothers-fathers-day/parentsday-hand-print-flower-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "value": "10",
+   "label": "animations"
+  },
+  {
+   "value": "2",
+   "label": "versions each: dark and light"
+  },
+  {
+   "value": "3",
+   "label": "files each: JSON, dotLottie, PNG"
+  },
+  {
+   "value": "60",
+   "label": "fps, 400 × 400, transparent"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I play the files on a website?",
+   "a": "Load lottie-web or a dotLottie player and point it at the .json or .lottie file."
+  },
+  {
+   "q": "Do they work on dark and light pages?",
+   "a": "Yes. Every animation comes in a dark and a light version. Switch between them in the gallery above."
+  },
+  {
+   "q": "Can I use them in client work?",
+   "a": "Yes, in your own and your clients' projects. You may not resell or share the files themselves."
+  }
+ ],
+ "hero": "/store-media/mothers-fathers-day/hero.mp4",
+ "heroLarge": "/store-media/mothers-fathers-day/hero.mp4",
+ "card": "/store-media/mothers-fathers-day/card.mp4"
+}

@@ -1,0 +1,457 @@
+{
+ "type": "lottie",
+ "name": "Cats: 20 Lottie Animations (Dark + Light)",
+ "summary": "20 cat animations, from a walk along the wall and a leap on a toy mouse to a mug at the edge of the shelf, a visit to the vet and a paw full of toe beans, as Lottie JSON and dotLottie files, each in a dark and a light version, 400x400, 60 fps, transparent background.",
+ "intro": [
+  "Twenty animations for everybody who works with cats or lives with one: pet shops, vets, pet sitters, apps, stickers and creators."
+ ],
+ "notes": [
+  "Cats on the move",
+  "Cats and their people",
+  "Over the Edge: nudge by nudge, until a hand catches the mug and puts it back",
+  "Being Stroked: the back comes up behind the hand",
+  "Round the Legs: in front of one, behind the other, and back again",
+  "At the Vet: a stethoscope, a steady heart and a calm patient",
+  "Close up",
+  "Three Moods: pleased, cross, surprised",
+  "Slit and Round: a face under a lamp, what its pupils do when the lamp goes on, and a slow blink",
+  "Drinking Water: the tongue with its tip curled back, lap by lap",
+  "Toe Beans: spread, claws out, claws in, and a ripple from toe to toe",
+  "The cats differ in coat and build: tabby, tuxedo, calico, tortoiseshell, spotted, black, white, silver, ginger, blue-grey, long-haired, light with dark points, and one with no hair at all. There are no words in the pictures, so they work in every language.",
+  "Seven scenes stand in a picture of their own, the others stand directly on the page. Use the dark versions on dark pages and the light versions on light pages."
+ ],
+ "inside": [
+  "Walking Along the Wall: a grey tabby, tail up, and a butterfly",
+  "Pouncing on the Toy Mouse: wait, wiggle, leap, and the wind-up mouse gets away",
+  "Laser Dot Chase: a ginger cat from above, in a figure of eight on a round rug",
+  "Scratching Post: one paw after the other, then a long stretch",
+  "Landing on Its Feet: front half first, hind half next, four feet down, and up again after a feather",
+  "Toaster Fright: the toast jumps, and so does the cat, which then presses the lever down again",
+  "Washing Behind the Ears: three licks, three wipes, and the ear folds under the paw",
+  "Kneading: a hairless cat in a striped pullover at work on a blanket",
+  "Cat in a Box: ears, eyes, a paw through the hole, and up it pops",
+  "Dream of a Fish: a white cat asleep in its basket, and what it dreams of",
+  "Under the Rug: a bump on its travels, a tail at one end, a head at the other",
+  "Mother and Kittens: one is washed, one boxes at her tail, one sleeps on her back"
+ ],
+ "formats": [
+  "<code>.json</code>: Lottie, for lottie-web, iOS/Android Lottie libraries, site builders and design tools that import Lottie",
+  "<code>.lottie</code>: dotLottie, smaller, for dotLottie players",
+  "<code>.png</code>: poster frame"
+ ],
+ "specs": [
+  "400x400, 60 fps, seamless loops of 2 to 7 seconds, transparent background, 48-147 kB per JSON file.",
+  "Vector shapes only: no images, fonts or expressions, so colours can be changed in any Lottie editor.",
+  "The first frame of every file is a full picture and works as a still."
+ ],
+ "licence": "Personal and commercial use (websites, apps, games, videos, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.",
+ "tags": [
+  "cat",
+  "cats",
+  "kitten",
+  "pet",
+  "pet shop",
+  "vet",
+  "pet sitter",
+  "tabby",
+  "tuxedo cat",
+  "calico",
+  "black cat",
+  "cat walk cycle",
+  "cat sticker",
+  "paw",
+  "toe beans",
+  "grooming",
+  "sleeping cat",
+  "cat face",
+  "funny cat",
+  "veterinary",
+  "lottie",
+  "animation",
+  "dark mode",
+  "light mode"
+ ],
+ "count": 20,
+ "variants": [
+  "dark",
+  "light"
+ ],
+ "groups": [],
+ "items": [
+  {
+   "title": "Walking Along the Wall",
+   "description": "A grey tabby walks along a brick wall, tail up, and watches a butterfly.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/cats/cats-wall-walk-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/cats/cats-wall-walk-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Three Moods",
+   "description": "One cat's face, three moods: pleased, cross with flat ears, surprised with round pupils.",
+   "seconds": 7.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/cats/cats-cat-moods-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/cats/cats-cat-moods-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Over the Edge",
+   "description": "A round blue-grey cat pushes a mug to the edge of the shelf, nudge by nudge; a hand catches it and puts it back.",
+   "seconds": 6.67,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/cats/cats-over-the-edge-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/cats/cats-over-the-edge-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Washing Behind the Ears",
+   "description": "A calico cat licks its paw and wipes it over its ear and cheek, three times.",
+   "seconds": 5.33,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/cats/cats-ear-wash-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/cats/cats-ear-wash-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Scratching Post",
+   "description": "A spotted cat pulls its fore paws down the rope of a scratching post and ends with a long stretch.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/cats/cats-scratching-post-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/cats/cats-scratching-post-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Cat in a Box",
+   "description": "Ears and eyes over the edge of a cardboard box, a paw out of the hole taps a ball, and the whole cat pops up.",
+   "seconds": 5.67,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/cats/cats-box-peek-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/cats/cats-box-peek-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Slit and Round",
+   "description": "A blue-eyed cat close up under a lamp: round pupils in the dark, slits in the light, and a slow blink.",
+   "seconds": 6.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/cats/cats-slit-and-round-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/cats/cats-slit-and-round-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Pouncing on the Toy Mouse",
+   "description": "A tuxedo cat lies in wait, wiggles and leaps on a wind-up mouse, which rattles away again.",
+   "seconds": 3.5,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/cats/cats-mouse-pounce-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/cats/cats-mouse-pounce-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Dream of a Fish",
+   "description": "A white long-haired cat sleeps in its wicker basket, dreams of a fish and twitches with its paw.",
+   "seconds": 5.33,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/cats/cats-fish-dream-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/cats/cats-fish-dream-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Being Stroked",
+   "description": "A hand strokes a long-haired brown cat from head to tail; its back comes up behind the hand.",
+   "seconds": 3.67,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/cats/cats-being-stroked-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/cats/cats-being-stroked-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Laser Dot Chase",
+   "description": "Seen from above: a ginger cat runs after a red dot in a figure of eight on a round rug.",
+   "seconds": 3.33,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/cats/cats-laser-dot-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/cats/cats-laser-dot-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Kneading",
+   "description": "A hairless cat in a striped pullover kneads a blanket, left, right, left, right.",
+   "seconds": 2.67,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/cats/cats-kneading-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/cats/cats-kneading-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "At the Vet",
+   "description": "A vet listens to the heart of a white and orange cat, which shuts its eyes and stays calm.",
+   "seconds": 5.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/cats/cats-vet-check-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/cats/cats-vet-check-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Toe Beans",
+   "description": "A ginger paw from below spreads its toes, slides its claws out and in, and ripples toe by toe.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/cats/cats-toe-beans-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/cats/cats-toe-beans-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Toaster Fright",
+   "description": "The toast jumps out and a long-haired cat goes straight up, tail like a brush; then it presses the lever down again.",
+   "seconds": 3.93,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/cats/cats-toaster-fright-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/cats/cats-toaster-fright-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Landing on Its Feet",
+   "description": "A falling cat turns its front half first, then its hind half, lands on four feet and leaps up at a feather on a cord.",
+   "seconds": 3.93,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/cats/cats-soft-landing-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/cats/cats-soft-landing-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Under the Rug",
+   "description": "A bump travels under the rug: a tail looks out at one end, a black cat's head at the other.",
+   "seconds": 6.33,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/cats/cats-under-the-rug-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/cats/cats-under-the-rug-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Round the Legs",
+   "description": "A black cat with white toes winds round two legs, in front of one and behind the other.",
+   "seconds": 7.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/cats/cats-round-the-legs-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/cats/cats-round-the-legs-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Mother and Kittens",
+   "description": "A tortoiseshell cat washes one kitten, the second hunts her tail, the third sleeps on her back.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/cats/cats-mother-and-kittens-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/cats/cats-mother-and-kittens-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Drinking Water",
+   "description": "A tuxedo cat laps from a bowl; the tip of its tongue is curled back and pulls up a column of water.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/cats/cats-lapping-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/cats/cats-lapping-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "value": "20",
+   "label": "animations"
+  },
+  {
+   "value": "2",
+   "label": "versions each: dark and light"
+  },
+  {
+   "value": "3",
+   "label": "files each: JSON, dotLottie, PNG"
+  },
+  {
+   "value": "60",
+   "label": "fps, 400 × 400, transparent"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I play the files on a website?",
+   "a": "Load lottie-web or a dotLottie player and point it at the .json or .lottie file."
+  },
+  {
+   "q": "Do they work on dark and light pages?",
+   "a": "Yes. Every animation comes in a dark and a light version. Switch between them in the gallery above."
+  },
+  {
+   "q": "Can I use them in client work?",
+   "a": "Yes, in your own and your clients' projects. You may not resell or share the files themselves."
+  }
+ ],
+ "hero": "/store-media/cats/hero.mp4",
+ "heroLarge": "/store-media/cats/hero.mp4",
+ "card": "/store-media/cats/card.mp4"
+}

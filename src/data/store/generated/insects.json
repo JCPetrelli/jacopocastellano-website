@@ -1,0 +1,454 @@
+{
+ "type": "lottie",
+ "name": "Insects: 20 Lottie Animations (Dark + Light)",
+ "summary": "20 friendly insect animations, from a ladybird unfolding its wings to a waggle dance and an ant nest in section, as Lottie JSON and dotLottie files, each in a dark and a light version, 400x400, 60 fps, transparent background.",
+ "intro": [
+  "Twenty animations about insects and the places they live in, for nature apps, schools, gardeners, beekeepers, museums and children's media. Every species moves the way it does outdoors."
+ ],
+ "notes": [
+  "Thirteen species in their typical movement",
+  "Nests, gardens and people",
+  "Waggle Dance: a figure of eight on the comb",
+  "Ant Nest in Section: shaft, nursery, seed store and queen",
+  "Beekeeper with a Frame: bees, honey and capped cells",
+  "Bug Hotel: a mason bee closes its nest with mud",
+  "Simple icons",
+  "Honeycomb Filling, Butterfly Opening its Wings, Fly Washing its Legs",
+  "The details follow nature: six legs on the thorax, steps in alternating tripods, four wings on bees, butterflies and dragonflies and two on flies, wing cases that open before the wings. The faces are friendly, no insect comes to harm. Hours and days are told in seconds.",
+  "Eleven animations stand directly on the page; the others have their own scene with rounded corners, a round window or the shape of a comb. There are no words in the pictures, so they work in every language.",
+  "Use the dark versions on dark pages and the light versions on light pages."
+ ],
+ "inside": [
+  "Ladybird Taking Off: wing cases up, hind wings out, a round over the leaf",
+  "Bumblebee on a Clover: the flower bends down under its weight, pollen trickles out",
+  "Leafcutter Ant: a piece of leaf bigger than the ant, and a tiny passenger",
+  "Dragonfly over the Pond: it hovers, flies backwards and dips into the water",
+  "Grasshopper Jumping: over a daisy with open wings",
+  "Dung Beetle under the Milky Way: the ball rolls, the beetle walks backwards",
+  "Stag Beetle on a Trunk: it climbs, stops and spreads its jaws",
+  "Praying Mantis and Fly: a strike that misses",
+  "Stick Insect in Disguise: the twig that walks",
+  "Water Strider: rowing over the water, with dimples and round shadows",
+  "Inchworm Walking: stretch and loop along a twig",
+  "Butterfly Leaving its Chrysalis: it climbs out, pumps up its wings and shows four eyespots",
+  "Cricket Singing at Night: with its wings, to the moon"
+ ],
+ "formats": [
+  "<code>.json</code>: Lottie, for lottie-web, iOS/Android Lottie libraries, site builders and design tools that import Lottie",
+  "<code>.lottie</code>: dotLottie, smaller, for dotLottie players",
+  "<code>.png</code>: poster frame"
+ ],
+ "specs": [
+  "400x400, 60 fps, seamless loops of 2 to 8 seconds, transparent background, 39-147 kB per JSON file.",
+  "Vector shapes only: no images, fonts or expressions, so colours can be changed in any Lottie editor.",
+  "The first frame of every file is a full picture and works as a still."
+ ],
+ "licence": "Personal and commercial use (websites, apps, games, videos, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.",
+ "tags": [
+  "insects",
+  "insect",
+  "bugs",
+  "bee",
+  "honeybee",
+  "bumblebee",
+  "ladybug",
+  "butterfly",
+  "ant",
+  "dragonfly",
+  "beetle",
+  "caterpillar",
+  "grasshopper",
+  "beekeeper",
+  "honeycomb",
+  "nature",
+  "garden",
+  "education",
+  "lottie",
+  "animation",
+  "dark mode",
+  "light mode"
+ ],
+ "count": 20,
+ "variants": [
+  "dark",
+  "light"
+ ],
+ "groups": [],
+ "items": [
+  {
+   "title": "Ladybird Taking Off",
+   "description": "A ladybird opens its wing cases, unfolds the thin hind wings, flies a round over its leaf, lands and folds everything away.",
+   "seconds": 5.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/insects/insect-ladybird-takeoff-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/insects/insect-ladybird-takeoff-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Bumblebee on a Clover",
+   "description": "A bumblebee lands on a clover that bends down under its weight, drinks while pollen trickles out, and the flower springs back when it takes off.",
+   "seconds": 4.5,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/insects/insect-bumblebee-clover-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/insects/insect-bumblebee-clover-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Leafcutter Ant",
+   "description": "An ant carries a piece of leaf far bigger than itself, step by step, with a tiny worker riding on top.",
+   "seconds": 2.67,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/insects/insect-leafcutter-ant-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/insects/insect-leafcutter-ant-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Dragonfly over the Pond",
+   "description": "A dragonfly hovers over a pond, glides backwards, dips its abdomen into the water twice and darts back up.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/insects/insect-dragonfly-pond-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/insects/insect-dragonfly-pond-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Grasshopper Jumping",
+   "description": "A grasshopper crouches, kicks off, opens its wings in the air, sails over a daisy and lands in the meadow.",
+   "seconds": 3.1,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/insects/insect-grasshopper-jump-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/insects/insect-grasshopper-jump-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Dung Beetle under the Milky Way",
+   "description": "Head down and backwards, a dung beetle rolls its ball with the hind legs under the band of the Milky Way.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/insects/insect-dung-beetle-night-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/insects/insect-dung-beetle-night-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Stag Beetle on a Trunk",
+   "description": "Seen from above, a stag beetle climbs a tree trunk, stops, spreads its antler-like jaws and climbs on.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/insects/insect-stag-beetle-climb-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/insects/insect-stag-beetle-climb-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Praying Mantis and Fly",
+   "description": "A praying mantis follows a small fly with its head, shoots out its arms, and the fly is quicker.",
+   "seconds": 5.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/insects/insect-mantis-misses-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/insects/insect-mantis-misses-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Stick Insect in Disguise",
+   "description": "One twig on a branch turns out to be a stick insect: it gets up, walks on with a rocking step and freezes again.",
+   "seconds": 5.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/insects/insect-stick-insect-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/insects/insect-stick-insect-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Water Strider",
+   "description": "A water strider rows over a pond with its middle legs; every foot presses a dimple into the water and throws a round shadow.",
+   "seconds": 3.33,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/insects/insect-water-strider-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/insects/insect-water-strider-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Inchworm Walking",
+   "description": "A looper caterpillar stretches out along a twig, holds on with its front legs and pulls the rest up into a loop.",
+   "seconds": 2.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/insects/insect-inchworm-walk-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/insects/insect-inchworm-walk-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Butterfly Leaving its Chrysalis",
+   "description": "A green chrysalis turns clear and splits, a red butterfly with eyespots climbs out, pumps up its crumpled wings and flies away.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/insects/insect-chrysalis-hatching-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/insects/insect-chrysalis-hatching-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Cricket Singing at Night",
+   "description": "A field cricket raises its fore wings and rubs them together to sing to the full moon in short bursts.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/insects/insect-cricket-song-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/insects/insect-cricket-song-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Waggle Dance",
+   "description": "A honeybee dances a figure of eight on the comb and waggles on the straight run while the others watch.",
+   "seconds": 5.33,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/insects/insect-waggle-dance-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/insects/insect-waggle-dance-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Ant Nest in Section",
+   "description": "A slice through the ground shows ants carrying food down the shaft, the nursery, the seed store and the queen.",
+   "seconds": 5.5,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/insects/insect-ant-nest-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/insects/insect-ant-nest-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Beekeeper with a Frame",
+   "description": "A beekeeper in a veiled hat lifts a frame full of bees and honey out of the hive, looks at it and lets it down again.",
+   "seconds": 5.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/insects/insect-beekeeper-frame-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/insects/insect-beekeeper-frame-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Bug Hotel",
+   "description": "A mason bee closes a hole in a log with mud while a ladybird, an earwig and another bee are at home in the bug hotel.",
+   "seconds": 5.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/insects/insect-bug-hotel-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/insects/insect-bug-hotel-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Honeycomb Filling",
+   "description": "Seven cells fill with honey one after the other and are closed with caps of wax.",
+   "seconds": 4.5,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/insects/insect-honeycomb-filling-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/insects/insect-honeycomb-filling-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Butterfly Opening its Wings",
+   "description": "A blue butterfly seen from above closes its wings over its back, rests and opens them again.",
+   "seconds": 3.33,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/insects/insect-butterfly-wings-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/insects/insect-butterfly-wings-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Fly Washing its Legs",
+   "description": "A housefly seen from the front rubs its fore legs together and wipes them over its big red eyes.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/insects/insect-fly-washing-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/insects/insect-fly-washing-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "value": "20",
+   "label": "animations"
+  },
+  {
+   "value": "2",
+   "label": "versions each: dark and light"
+  },
+  {
+   "value": "3",
+   "label": "files each: JSON, dotLottie, PNG"
+  },
+  {
+   "value": "60",
+   "label": "fps, 400 × 400, transparent"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I play the files on a website?",
+   "a": "Load lottie-web or a dotLottie player and point it at the .json or .lottie file."
+  },
+  {
+   "q": "Do they work on dark and light pages?",
+   "a": "Yes. Every animation comes in a dark and a light version. Switch between them in the gallery above."
+  },
+  {
+   "q": "Can I use them in client work?",
+   "a": "Yes, in your own and your clients' projects. You may not resell or share the files themselves."
+  }
+ ],
+ "hero": "/store-media/insects/hero.mp4",
+ "heroLarge": "/store-media/insects/hero.mp4",
+ "card": "/store-media/insects/card.mp4"
+}

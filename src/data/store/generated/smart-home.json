@@ -1,0 +1,456 @@
+{
+ "type": "lottie",
+ "name": "Smart Home: 20 Lottie Animations (Dark + Light)",
+ "summary": "20 smart home animations, from a thermostat and a robot vacuum to a video doorbell, a door lock on the phone and the good night routine, as Lottie JSON and dotLottie files, each in a dark and a light version, 400x400, 60 fps, transparent background.",
+ "intro": [
+  "Twenty animations about a house that does small things by itself. They are made for home-automation apps, electronics shops, installers, and energy and security services."
+ ],
+ "notes": [
+  "Devices at work",
+  "App and control",
+  "Light Dimmer: the lamp over the table follows the slider on the phone",
+  "Door Lock on the Phone: the lock cut open, with the wheel that pulls the bolt back",
+  "Video Doorbell: grandma waves at the door and on the phone at once",
+  "Smart Plug at the Kettle: 2000 watts for three minutes make 100 watt-hours, and every number on the way is right",
+  "Energy by the Hour: 24 bars round the day and the sum in the middle",
+  "Scene Buttons: film, dinner and reading change the whole room, and the cat goes where the light is",
+  "Routines and people",
+  "Good Night Routine: one tap, and the house goes dark room by room; the bedroom lamp goes out last",
+  "Good Morning Routine: at seven the blind goes up and the coffee is ready",
+  "Garage Opens on Arrival: the door rolls up along its rails and the car drives in",
+  "Who Is at Home: a window lights up with each face that comes to the door",
+  "Baby Monitor: a star lamp and a tune, and all is quiet again",
+  "The devices are drawn for this pack and show no real product. There are no words in the pictures, only numbers, clock times and the units %, W, Wh and kWh.",
+  "Use the dark versions on dark pages and the light versions on light pages."
+ ],
+ "inside": [
+  "Thermostat Dial: turned from 18 to 22; the thermometer climbs slowly to the mark and the wall grows warm with it",
+  "Robot Vacuum: seen from above, lane by lane round sofa and table, and back to its dock",
+  "Leak Sensor and Valve: the puddle reaches the sensor, a motor turns the valve shut, the floor is wiped and a wrench tightens the joint",
+  "Corridor Lights: lamp after lamp comes on ahead of a child with a teddy and goes out behind",
+  "Pet Feeder: at 07:00 and at 18:00 a portion drops into the bowl, and the cat eats",
+  "Garden Watering: the sprinkler waters the tomatoes on the sunny day and stays down in the rain",
+  "Smoke Alarm: burnt toast, a flashing alarm, and a window that opens by itself",
+  "Window Contact and Radiator: the window opens and the radiator valve turns shut; closed again, it warms up",
+  "Smart Home Hub: lamp, lock, blind, plug, thermometer and speaker come on one after the other"
+ ],
+ "formats": [
+  "<code>.json</code>: Lottie, for lottie-web, iOS/Android Lottie libraries, site builders and design tools that import Lottie",
+  "<code>.lottie</code>: dotLottie, smaller, for dotLottie players",
+  "<code>.png</code>: poster frame"
+ ],
+ "specs": [
+  "400x400, 60 fps, seamless loops of 5 to 8 seconds, transparent background, 58-148 kB per JSON file.",
+  "Vector shapes only: no images, fonts or expressions, so colours can be changed in any Lottie editor.",
+  "The first frame of every file is a full picture and works as a still."
+ ],
+ "licence": "Personal and commercial use (websites, apps, games, videos, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.",
+ "tags": [
+  "smart home",
+  "home automation",
+  "connected home",
+  "thermostat",
+  "robot vacuum",
+  "smart lock",
+  "video doorbell",
+  "light dimmer",
+  "leak sensor",
+  "smoke alarm",
+  "smart plug",
+  "energy monitor",
+  "pet feeder",
+  "garden watering",
+  "garage door",
+  "baby monitor",
+  "hub",
+  "routine",
+  "app",
+  "lottie",
+  "animation",
+  "dark mode",
+  "light mode"
+ ],
+ "count": 20,
+ "variants": [
+  "dark",
+  "light"
+ ],
+ "groups": [],
+ "items": [
+  {
+   "title": "Thermostat Dial",
+   "description": "A finger turns the thermostat from 18 to 22; the thermometer climbs slowly to the mark and the wall grows warm with it.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/smart-home/smarthome-thermostat-dial-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/smart-home/smarthome-thermostat-dial-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Robot Vacuum",
+   "description": "Seen from above, a robot vacuum leaves its dock, goes round sofa and table lane by lane and leaves a clean floor behind it.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/smart-home/smarthome-robot-vacuum-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/smart-home/smarthome-robot-vacuum-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Leak Sensor and Valve",
+   "description": "A joint drips, the puddle reaches the sensor on the floor, and a motor turns the valve shut; then the floor is wiped and a wrench tightens the joint.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/smart-home/smarthome-leak-stop-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/smart-home/smarthome-leak-stop-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Corridor Lights",
+   "description": "At night a child with a teddy walks along the corridor, and lamp after lamp comes on ahead and goes out behind.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/smart-home/smarthome-corridor-lights-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/smart-home/smarthome-corridor-lights-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Pet Feeder",
+   "description": "At seven and at eighteen o'clock a portion drops into the bowl, and the cat bends down and eats.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/smart-home/smarthome-pet-feeder-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/smart-home/smarthome-pet-feeder-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Garden Watering",
+   "description": "The sprinkler waters the tomatoes on a sunny day and stays down on the day it rains.",
+   "seconds": 7.33,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/smart-home/smarthome-garden-watering-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/smart-home/smarthome-garden-watering-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Smoke Alarm",
+   "description": "Burnt toast smokes, the alarm on the ceiling flashes and the window opens by itself until the air is clear.",
+   "seconds": 7.33,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/smart-home/smarthome-smoke-alarm-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/smart-home/smarthome-smoke-alarm-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Window Contact and Radiator",
+   "description": "A hand opens the window, cold air streams in and the radiator valve turns shut; closed again, the radiator warms up.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/smart-home/smarthome-window-radiator-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/smart-home/smarthome-window-radiator-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Smart Home Hub",
+   "description": "A hub sends a spark to lamp, lock, blind, plug, thermometer and speaker, and they come on one after the other.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/smart-home/smarthome-smart-hub-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/smart-home/smarthome-smart-hub-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Light Dimmer",
+   "description": "A finger pulls the slider on the phone down and up, and the lamp over the table follows from bright to dim.",
+   "seconds": 5.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/smart-home/smarthome-light-dimmer-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/smart-home/smarthome-light-dimmer-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Door Lock on the Phone",
+   "description": "The slide on the phone goes over, a motor wheel pulls the bolt back and the door opens; later it bolts itself again.",
+   "seconds": 6.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/smart-home/smarthome-phone-door-lock-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/smart-home/smarthome-phone-door-lock-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Video Doorbell",
+   "description": "Grandma rings with a cake, the phone shows her from the front, and she waves in both pictures at once.",
+   "seconds": 5.87,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/smart-home/smarthome-doorbell-visitor-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/smart-home/smarthome-doorbell-visitor-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Smart Plug at the Kettle",
+   "description": "A smart plug counts while the kettle boils: 2000 watts for three minutes make 100 watt-hours.",
+   "seconds": 5.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/smart-home/smarthome-kettle-plug-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/smart-home/smarthome-kettle-plug-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Energy by the Hour",
+   "description": "The hand goes round the day, 24 bars fill up hour by hour, and the sum in the middle grows with them.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/smart-home/smarthome-energy-clock-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/smart-home/smarthome-energy-clock-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Scene Buttons",
+   "description": "Three buttons change the room: dark for the film, warm light for dinner, the lamp by the armchair for reading; the cat goes where the light is.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/smart-home/smarthome-scene-picker-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/smart-home/smarthome-scene-picker-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Good Night Routine",
+   "description": "One tap on the moon, and room after room goes dark, the door locks, and the bedroom lamp goes out last.",
+   "seconds": 7.33,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/smart-home/smarthome-good-night-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/smart-home/smarthome-good-night-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Good Morning Routine",
+   "description": "At seven the blind goes up, the coffee machine starts by itself, and somebody sleepy finds the cup full.",
+   "seconds": 7.83,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/smart-home/smarthome-good-morning-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/smart-home/smarthome-good-morning-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Garage Opens on Arrival",
+   "description": "The car comes home at dusk, the garage door rolls up along its rails and the lamp comes on; in the morning it backs out.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/smart-home/smarthome-garage-arrival-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/smart-home/smarthome-garage-arrival-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Who Is at Home",
+   "description": "One after the other the family comes to the door, and a round window lights up with each face.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/smart-home/smarthome-whos-home-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/smart-home/smarthome-whos-home-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Baby Monitor",
+   "description": "The baby stirs, the sound lights jump up, a tap starts the star lamp and a tune, and all is quiet again.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/smart-home/smarthome-baby-monitor-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/smart-home/smarthome-baby-monitor-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "value": "20",
+   "label": "animations"
+  },
+  {
+   "value": "2",
+   "label": "versions each: dark and light"
+  },
+  {
+   "value": "3",
+   "label": "files each: JSON, dotLottie, PNG"
+  },
+  {
+   "value": "60",
+   "label": "fps, 400 × 400, transparent"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I play the files on a website?",
+   "a": "Load lottie-web or a dotLottie player and point it at the .json or .lottie file."
+  },
+  {
+   "q": "Do they work on dark and light pages?",
+   "a": "Yes. Every animation comes in a dark and a light version. Switch between them in the gallery above."
+  },
+  {
+   "q": "Can I use them in client work?",
+   "a": "Yes, in your own and your clients' projects. You may not resell or share the files themselves."
+  }
+ ],
+ "hero": "/store-media/smart-home/hero.mp4",
+ "heroLarge": "/store-media/smart-home/hero.mp4",
+ "card": "/store-media/smart-home/card.mp4"
+}
