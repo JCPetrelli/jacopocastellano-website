@@ -13,6 +13,16 @@
 - [Store](https://jacopocastellano.com/store/): 3D model packs and animation packs.
 
 ## Store
+- [Spring (Lottie animation pack, €9)](https://jacopocastellano.com/store/spring/): Snowdrops, cherry blossom, puddle boots and the dance round the maypole, for seasonal greetings, garden apps and schools, in dark and light versions.
+- [Wedding (Lottie animation pack, €9)](https://jacopocastellano.com/store/wedding/): From the proposal and the invitation to the first dance and the car with the cans, for wedding sites, planners and venues, in dark and light versions.
+- [Graduation (Lottie animation pack, €7)](https://jacopocastellano.com/store/graduation/): The walk across the stage, caps in the air and a cap above the clouds, for schools, universities and invitations, in dark and light versions.
+- [Beauty (Lottie animation pack, €9)](https://jacopocastellano.com/store/beauty/): Hair cuts, braids with beads, mascara, nails and hot stones, for salons, barbers, spas and booking apps, in dark and light versions.
+- [Fashion (Lottie animation pack, €14)](https://jacopocastellano.com/store/fashion/): A catwalk, a sewing machine, a zip and a clothes rail, for clothes shops, designers, tailors and stylists, in dark and light versions.
+- [Birthday and Party (Lottie animation pack, €14)](https://jacopocastellano.com/store/birthday-and-party/): Cakes, number candles, a piñata, a rabbit in a hat and the morning after, for greeting apps, party shops and invitations, in dark and light versions.
+- [Baby Shower (Lottie animation pack, €7)](https://jacopocastellano.com/store/baby-shower/): From a stork with a bundle to a toast with lemonade, in colours that fit every baby, for invitations and gift lists, in dark and light versions.
+- [Kids and Baby (Lottie animation pack, €14)](https://jacopocastellano.com/store/kids-and-baby/): Life with babies and small children, from the swaddle to the first lost tooth, for baby shops, nurseries and parenting apps, in dark and light versions.
+- [Toys (Lottie animation pack, €9)](https://jacopocastellano.com/store/toys/): Twenty toys that play by themselves, from a spinning top to a hungry shape sorter, for toy shops, nurseries and children's apps, in dark and light versions.
+- [Wild Animals (Lottie animation pack, €14)](https://jacopocastellano.com/store/wild-animals/): Lion, elephant, fox, kangaroo and more, each doing what its kind really does, for zoos, travel and learning apps, in dark and light versions.
 - [Cats (Lottie animation pack, €9)](https://jacopocastellano.com/store/cats/): A leap on a toy mouse, toast fright, kneading paws and a mug at the edge, for pet shops, vets and cat people, in dark and light versions.
 - [Dogs (Lottie animation pack, €9)](https://jacopocastellano.com/store/dogs/): Dogs of many builds and coats, from guide dog to sheepdog, for pet shops, vets, dog schools and pet apps, in dark and light versions.
 - [Birds (Lottie animation pack, €9)](https://jacopocastellano.com/store/birds/): Hummingbird, owl, eagle, peacock and more, each in the movement it is known for, for nature apps and schools, in dark and light versions.
@@ -217,8 +227,8 @@
 - [Doppelganger](https://jacopocastellano.com/portfolio/doppelganger/): A selection of works from the Doppelganger project — an exploration of doubled forms, mirrored gestures, and the uncanny space between original and reflection.
 - [Gonzalo Galguera](https://jacopocastellano.com/portfolio/gonzalo-galguera/): Trailer for choreographer Gonzalo Galguera's 2015 work — a portrait of movement captured through the lens of video design.
 - [Armentum](https://jacopocastellano.com/portfolio/armentum/): Video design and projections for Armentum, a contemporary dance piece performed by Incolbalet in Cali, Colombia.
-- [Diva](https://jacopocastellano.com/portfolio/diva/): Excerpts from Diva — video design for a ballet production by choreographer Gonzalo Galguera with Magdeburg Ballet.
 - [Dornröschen](https://jacopocastellano.com/portfolio/dornroschen/): Teaser for Dornröschen (Sleeping Beauty) — video design and projections breathing new light into the classic fairy tale on stage.
+- [Diva](https://jacopocastellano.com/portfolio/diva/): Excerpts from Diva — video design for a ballet production by choreographer Gonzalo Galguera with Magdeburg Ballet.
 - [Backup Scripts](https://jacopocastellano.com/portfolio/backup-scripts/): Collection of bash scripts for performing various types of backups, including incremental and full system backups.
 - [Pi Games](https://jacopocastellano.com/portfolio/pi-games/): Simple Python script for mental revision exercises of the first 2000 digits of pi.
 - [Steam Powered Stream Snatcher](https://jacopocastellano.com/portfolio/youtube-downloader/): Command-line tool for downloading YouTube videos with elegance and efficiency.
