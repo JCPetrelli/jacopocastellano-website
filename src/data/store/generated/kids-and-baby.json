@@ -1,0 +1,635 @@
+{
+ "type": "lottie",
+ "name": "Kids and Baby: 30 Lottie Animations (Dark + Light)",
+ "summary": "30 animated scenes of life with babies and small children, from the swaddle to the first lost tooth, as Lottie JSON and dotLottie files, each in a dark and a light version, 400x400, 60 fps, transparent background.",
+ "intro": [
+  "Thirty small stories about babies, children, parents and grandparents, for baby shops, nurseries, parenting apps and paediatricians. There are no words in the pictures, so they work in every language.",
+  "Night",
+  "Milk and teeth",
+  "Care",
+  "On the move",
+  "Play and nursery",
+  "The families differ in looks and age. The baby monitor and the swaddle stand directly on the page; the other scenes have their own rounded or round background. Use the dark versions on dark pages and the light versions on light pages."
+ ],
+ "notes": [
+  "Teddy Stays Out: a small arm offers a teddy at the cot, a big hand sits it on the stool instead",
+  "Baby Monitor: the sound lights climb, a hand strokes the baby's tummy, the lights go down again",
+  "Night Light Animals: a rabbit, an elephant and a whale of light wander along the wall",
+  "Wide Awake at Three: dad nods off, the baby does not",
+  "Swaddle: three corners of a cloth fold over a baby, then it stretches and everything opens",
+  "Moon Music Box: a hand pulls the star, and the moon rocks to its tune",
+  "Drops on the Wrist: milk from the bottle is tried on the inside of the wrist",
+  "Over the Shoulder: a few gentle bounces and one enormous burp",
+  "Spoon Drop: down goes the spoon, up it comes, ready for the next go",
+  "First Tooth: a teething ring, a laugh, and one small tooth",
+  "Wobbly Tooth: it wobbles, it comes out, and the grin has a gap",
+  "Foam Beard: a foam hat, a long white beard, and a deep breath to blow it away",
+  "Happy Feet: a baby pedals on the changing mat",
+  "Teddy Goes First: the teddy tries the potty before anybody else",
+  "Two Minutes: dad and child brush their teeth while the sand runs",
+  "On the Scale: the baby kicks, the needle trembles",
+  "Crawling Race: baby against cat, down the hall",
+  "First Shoes: a foot slips in, a strap closes, the shoe stamps",
+  "Close Enough to Kiss: a walk in the park, the baby's cheek on dad's chest",
+  "One-Hand Buggy: folded with one hand, standing on its own wheels",
+  "Backwards in the Car: a baby in a rear-facing seat, harness on, falls asleep on the way",
+  "Tiny Washing Line: small clothes in the wind, and a bird on the line",
+  "Bucket Swing: dad pushes with both hands, and the laughing baby comes closer",
+  "One More Slide: up, down, a high five with grandma, and again",
+  "Seesaw: grandpa is too heavy, until the dog hops on and his hat flies off",
+  "Head with Legs: a child's fist draws a first person with wax crayons",
+  "Nursery Hooks: four coats under four pictures, and one that needs a lift",
+  "Twins, One Dummy: one twin takes it, the other one takes it back",
+  "Grandpa's Glasses: the baby tries them on",
+  "Face to Face: the baby lifts its head, and there is dad",
+  "The scenes are illustrations, not medical or safety advice."
+ ],
+ "inside": [],
+ "formats": [
+  "<code>.json</code>: Lottie, for lottie-web, iOS/Android Lottie libraries, site builders and design tools that import Lottie",
+  "<code>.lottie</code>: dotLottie, smaller, for dotLottie players",
+  "<code>.png</code>: poster frame"
+ ],
+ "specs": [
+  "400x400, 60 fps, seamless loops of 5 to 8 seconds, transparent background, 49-147 kB per JSON file.",
+  "Vector shapes only: no images, fonts or expressions, so colours can be changed in any Lottie editor.",
+  "The first frame of every file is a full picture and works as a still."
+ ],
+ "licence": "Personal and commercial use (websites, apps, games, videos, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.",
+ "tags": [
+  "baby",
+  "kids",
+  "children",
+  "parenting",
+  "family",
+  "nursery",
+  "kindergarten",
+  "childcare",
+  "baby shop",
+  "paediatrician",
+  "newborn",
+  "toddler",
+  "teething",
+  "bath time",
+  "potty training",
+  "playground",
+  "grandparents",
+  "lottie",
+  "animation",
+  "dark mode",
+  "light mode"
+ ],
+ "count": 30,
+ "variants": [
+  "dark",
+  "light"
+ ],
+ "groups": [],
+ "items": [
+  {
+   "title": "Teddy Stays Out",
+   "description": "From above: a baby sleeps on its back in an empty cot. A small arm offers a teddy at the rail, a big hand takes it and sits it on the stool.",
+   "seconds": 6.67,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/kids-and-baby/kids-teddy-stays-out-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/kids-and-baby/kids-teddy-stays-out-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Baby Monitor",
+   "description": "The baby on the screen stirs and the sound lights climb; a hand strokes its tummy, and the lights go down again.",
+   "seconds": 6.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/kids-and-baby/kids-baby-monitor-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/kids-and-baby/kids-baby-monitor-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Night Light Animals",
+   "description": "A turning lamp sends a rabbit, an elephant, a whale and a moon of light along the wall until the child in bed falls asleep.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/kids-and-baby/kids-night-light-animals-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/kids-and-baby/kids-night-light-animals-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Wide Awake at Three",
+   "description": "Three in the morning: dad nods off beside the cot while the baby bounces at the rail and pats him on the head.",
+   "seconds": 6.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/kids-and-baby/kids-wide-awake-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/kids-and-baby/kids-wide-awake-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Swaddle",
+   "description": "Three corners of a cloth fold over a baby lying on its back, below the chin and wide at the hips; then it stretches and everything opens.",
+   "seconds": 7.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/kids-and-baby/kids-swaddle-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/kids-and-baby/kids-swaddle-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Moon Music Box",
+   "description": "A hand pulls the star on its cord; while the cord winds back in, the sleeping moon rocks and plays its tune.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/kids-and-baby/kids-moon-music-box-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/kids-and-baby/kids-moon-music-box-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Drops on the Wrist",
+   "description": "Three drops of milk fall from the bottle on the inside of a wrist while the baby follows each one with its eyes.",
+   "seconds": 5.67,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/kids-and-baby/kids-drops-on-the-wrist-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/kids-and-baby/kids-drops-on-the-wrist-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Over the Shoulder",
+   "description": "The baby looks over mum's shoulder on a muslin cloth: a few gentle bounces, one enormous burp, and a big smile.",
+   "seconds": 5.33,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/kids-and-baby/kids-over-the-shoulder-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/kids-and-baby/kids-over-the-shoulder-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Spoon Drop",
+   "description": "The baby in the high chair pushes the spoon off the tray and laughs; a hand picks it up and puts it back, ready for the next go.",
+   "seconds": 5.67,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/kids-and-baby/kids-spoon-drop-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/kids-and-baby/kids-spoon-drop-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "First Tooth",
+   "description": "A baby chews on a teething ring, then laughs, and one small lower tooth shines in its mouth.",
+   "seconds": 5.33,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/kids-and-baby/kids-first-tooth-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/kids-and-baby/kids-first-tooth-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Wobbly Tooth",
+   "description": "A child wobbles a loose lower tooth with one finger until it comes out, and holds it up beside a grin with a gap.",
+   "seconds": 6.67,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/kids-and-baby/kids-wobbly-tooth-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/kids-and-baby/kids-wobbly-tooth-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Foam Beard",
+   "description": "Bath time: the child builds a tall foam hat and a long white beard, takes a deep breath, and blows the beard away.",
+   "seconds": 6.67,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/kids-and-baby/kids-foam-beard-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/kids-and-baby/kids-foam-beard-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Happy Feet",
+   "description": "Freshly changed on the mat: the baby pedals with both legs and catches its foot while a hand rests on its tummy.",
+   "seconds": 6.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/kids-and-baby/kids-happy-feet-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/kids-and-baby/kids-happy-feet-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Teddy Goes First",
+   "description": "Potty training: the child sits its teddy on the potty, waits politely, and hugs it for a job well done.",
+   "seconds": 7.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/kids-and-baby/kids-teddy-first-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/kids-and-baby/kids-teddy-first-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Two Minutes",
+   "description": "Dad and child brush their teeth side by side in the mirror while the sand timer runs, then show two shining smiles.",
+   "seconds": 6.67,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/kids-and-baby/kids-two-minutes-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/kids-and-baby/kids-two-minutes-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "On the Scale",
+   "description": "The baby sits on the scale and kicks; the needle trembles and calms down, and a hand stays close by.",
+   "seconds": 5.67,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/kids-and-baby/kids-on-the-scale-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/kids-and-baby/kids-on-the-scale-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Crawling Race",
+   "description": "A baby on hands and knees races the cat down the hall, falls behind, squeals and catches up.",
+   "seconds": 5.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/kids-and-baby/kids-crawling-race-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/kids-and-baby/kids-crawling-race-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "First Shoes",
+   "description": "A small foot in a striped sock slips into its first shoe, a hand closes the strap, and the shoe stamps three times.",
+   "seconds": 6.67,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/kids-and-baby/kids-first-shoes-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/kids-and-baby/kids-first-shoes-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Close Enough to Kiss",
+   "description": "Dad walks through the park with the baby in the carrier, its cheek on his chest, and bends his head for a kiss.",
+   "seconds": 6.67,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/kids-and-baby/kids-close-enough-to-kiss-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/kids-and-baby/kids-close-enough-to-kiss-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "One-Hand Buggy",
+   "description": "A buggy folds with one hand: the hood closes like a fan, the tubes swing together, and it stands on its own wheels.",
+   "seconds": 5.67,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/kids-and-baby/kids-one-hand-buggy-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/kids-and-baby/kids-one-hand-buggy-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Backwards in the Car",
+   "description": "A look into the car: the baby sits in a shell that faces backwards, two harness straps over its shoulders; mum drives, trees and houses go by, and soon it is asleep.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/kids-and-baby/kids-backwards-in-the-car-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/kids-and-baby/kids-backwards-in-the-car-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Tiny Washing Line",
+   "description": "A bib, a bodysuit, two socks, dungarees and a hat dry in the wind; a bird lands on the line, and everything bounces.",
+   "seconds": 7.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/kids-and-baby/kids-tiny-washing-line-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/kids-and-baby/kids-tiny-washing-line-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Bucket Swing",
+   "description": "The baby swing seen from the front: dad pushes with both hands, the laughing baby comes closer and sinks back to him.",
+   "seconds": 5.33,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/kids-and-baby/kids-bucket-swing-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/kids-and-baby/kids-bucket-swing-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "One More Slide",
+   "description": "Up the steps, down the slide, a double high five with grandma, and round the back to go again.",
+   "seconds": 7.33,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/kids-and-baby/kids-one-more-slide-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/kids-and-baby/kids-one-more-slide-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Seesaw",
+   "description": "Grandpa is too heavy and the child hangs in the air, until the dog hops on: up goes grandpa, and his hat flies even higher.",
+   "seconds": 7.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/kids-and-baby/kids-seesaw-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/kids-and-baby/kids-seesaw-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Head with Legs",
+   "description": "A child's fist draws a first person with wax crayons: a round head, a smile, legs that grow straight out of it, and wild red hair.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/kids-and-baby/kids-head-with-legs-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/kids-and-baby/kids-head-with-legs-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Nursery Hooks",
+   "description": "Coats hang under picture signs in the nursery; the yellow one misses its hook twice, until a grown-up hand gives it a lift.",
+   "seconds": 7.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/kids-and-baby/kids-nursery-hooks-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/kids-and-baby/kids-nursery-hooks-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Twins, One Dummy",
+   "description": "One twin plucks the dummy out of the other one's mouth, and a moment later it is taken back.",
+   "seconds": 5.67,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/kids-and-baby/kids-twins-one-dummy-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/kids-and-baby/kids-twins-one-dummy-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Grandpa's Glasses",
+   "description": "The baby pulls the glasses off grandpa's nose and tries them on; he screws up his eyes, and then laughs.",
+   "seconds": 6.33,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/kids-and-baby/kids-grandpas-glasses-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/kids-and-baby/kids-grandpas-glasses-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Face to Face",
+   "description": "Tummy time: the baby pushes up on its forearms and lifts its head, and there is dad, flat on the floor in front of it.",
+   "seconds": 5.67,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/kids-and-baby/kids-face-to-face-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/kids-and-baby/kids-face-to-face-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "value": "30",
+   "label": "animations"
+  },
+  {
+   "value": "2",
+   "label": "versions each: dark and light"
+  },
+  {
+   "value": "3",
+   "label": "files each: JSON, dotLottie, PNG"
+  },
+  {
+   "value": "60",
+   "label": "fps, 400 × 400, transparent"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I play the files on a website?",
+   "a": "Load lottie-web or a dotLottie player and point it at the .json or .lottie file."
+  },
+  {
+   "q": "Do they work on dark and light pages?",
+   "a": "Yes. Every animation comes in a dark and a light version. Switch between them in the gallery above."
+  },
+  {
+   "q": "Can I use them in client work?",
+   "a": "Yes, in your own and your clients' projects. You may not resell or share the files themselves."
+  }
+ ],
+ "hero": "/store-media/kids-and-baby/hero.mp4",
+ "heroLarge": "/store-media/kids-and-baby/hero.mp4",
+ "card": "/store-media/kids-and-baby/card.mp4"
+}

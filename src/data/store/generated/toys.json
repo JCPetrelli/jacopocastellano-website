@@ -1,0 +1,461 @@
+{
+ "type": "lottie",
+ "name": "Toys: 20 Lottie Animations (Dark + Light)",
+ "summary": "20 animated toys with small stories of their own, from a spinning top to a hungry shape sorter, as Lottie JSON and dotLottie files, each in a dark and a light version, 400x400, 60 fps, transparent background.",
+ "intro": [
+  "Twenty toys that play by themselves, for toy shops, nurseries, children's apps and games, family blogs and birthday posts. There are no words in the pictures, so they work in every language.",
+  "Things that turn",
+  "Things that run",
+  "Toys with company",
+  "Things to build, open and fit",
+  "Most toys stand directly on the page; the book tunnel, the stairs, the puppet stage and the shelf at night have their own rounded or round picture. Use the dark versions on dark pages and the light versions on light pages."
+ ],
+ "notes": [
+  "Spinning Top: it stands still while it is fast, wobbles as it slows down, tips over, and the hand is back",
+  "Walk the Dog: a yo-yo rolls along the floor up to a wooden dog and climbs home, and the dog hops for more",
+  "Wind-Up Chick: a hand winds the key; the tin chick hops slower and slower while the key runs back",
+  "Jack-in-the-Box: the crank turns, the lid trembles, Jack shoots out, and a tin mouse gets a fright",
+  "Music Box: a dancer turns above the drum, whose pins pluck a steel comb",
+  "Book Tunnel: a wooden train goes into a tunnel of books and comes out with a mouse on board",
+  "Marble Run: three marbles, four gutters, a bell and a lift",
+  "Loop the Loop: a toy car goes down the ramp, through the loop and all the way back",
+  "Growing Dominoes: a tiny push, and each domino is bigger than the last",
+  "Spring on the Stairs: a rainbow spring walks down the stairs, past a duck and a bear",
+  "Patched Bear: a heart-shaped patch is sewn on, and the bear throws up its arms",
+  "Marionette: a heap of wood stands up on its strings, dances and bows for two roses",
+  "Pretend Tea: the bear pours stars for the rabbit and the duck",
+  "Skipping Rabbit: two peg dolls turn the rope for a rag rabbit",
+  "Midnight Shelf: the toys dance until the door opens, and then nobody moves",
+  "Block Castle: block after block up to the flag, and then the wooden ball rolls in",
+  "Nesting Dolls: five dolls come out of each other and climb back in",
+  "Doll's House: room after room lights up, and last of all the mouse's candle in the attic",
+  "Last Piece: the jigsaw is complete and comes alive, until a whale blows the piece out again",
+  "Shape Sorter: a star knocks at the wrong hole; after three bites everything comes out at the top"
+ ],
+ "inside": [],
+ "formats": [
+  "<code>.json</code>: Lottie, for lottie-web, iOS/Android Lottie libraries, site builders and design tools that import Lottie",
+  "<code>.lottie</code>: dotLottie, smaller, for dotLottie players",
+  "<code>.png</code>: poster frame"
+ ],
+ "specs": [
+  "400x400, 60 fps, seamless loops of 5.2 to 8 seconds, transparent background, 47-145 kB per JSON file.",
+  "Vector shapes only: no images, fonts or expressions, so colours can be changed in any Lottie editor.",
+  "The first frame of every file is a full picture and works as a still."
+ ],
+ "licence": "Personal and commercial use (websites, apps, games, videos, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.",
+ "tags": [
+  "toys",
+  "toy",
+  "kids",
+  "play",
+  "toy shop",
+  "nursery",
+  "spinning top",
+  "yo-yo",
+  "wind-up toy",
+  "jack in the box",
+  "music box",
+  "wooden train",
+  "marble run",
+  "toy car",
+  "dominoes",
+  "coil spring",
+  "teddy bear",
+  "marionette",
+  "tea party",
+  "skipping rope",
+  "building blocks",
+  "nesting dolls",
+  "dollhouse",
+  "jigsaw",
+  "shape sorter",
+  "lottie",
+  "animation",
+  "dark mode",
+  "light mode"
+ ],
+ "count": 20,
+ "variants": [
+  "dark",
+  "light"
+ ],
+ "groups": [],
+ "items": [
+  {
+   "title": "Spinning Top",
+   "description": "A twist of the knob and the top stands still while it spins. It slows down, wobbles, tips on its side, and the hand is back.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/toys/toys-spinning-top-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/toys/toys-spinning-top-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Walk the Dog",
+   "description": "A yo-yo runs down its string, rolls along the floor up to a wooden dog that jumps with surprise, and climbs back into the hand; the dog hops for more.",
+   "seconds": 6.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/toys/toys-walk-the-dog-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/toys/toys-walk-the-dog-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Wind-Up Chick",
+   "description": "A hand winds the key; the tin chick hops and pecks, slower and slower, while the key runs back.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/toys/toys-wind-up-chick-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/toys/toys-wind-up-chick-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Jack-in-the-Box",
+   "description": "The crank turns, the lid trembles, and Jack shoots out on his spring; a tin mouse falls over backwards.",
+   "seconds": 7.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/toys/toys-jack-in-the-box-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/toys/toys-jack-in-the-box-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Music Box",
+   "description": "The lid goes up and a dancer rises and turns, while the pins of the drum pluck the steel comb below her.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/toys/toys-music-box-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/toys/toys-music-box-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Book Tunnel",
+   "description": "A wooden train goes into a tunnel of books and comes out with a mouse on board, who has found something to read.",
+   "seconds": 6.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/toys/toys-book-tunnel-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/toys/toys-book-tunnel-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Marble Run",
+   "description": "Three marbles roll down the wooden gutters, ring the bell and ride back up in the cups of the lift.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/toys/toys-marble-run-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/toys/toys-marble-run-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Loop the Loop",
+   "description": "A toy car rolls down the ramp, through the loop, up the other side and all the way back; two peg dolls jump for joy.",
+   "seconds": 6.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/toys/toys-loop-the-loop-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/toys/toys-loop-the-loop-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Growing Dominoes",
+   "description": "A small peg doll pushes a tiny domino; each one is bigger than the last, and the biggest makes the doll jump. One stamp, and they all stand again.",
+   "seconds": 5.2,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/toys/toys-growing-dominoes-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/toys/toys-growing-dominoes-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Spring on the Stairs",
+   "description": "A rainbow spring walks down the stairs end over end, past a duck and a bear.",
+   "seconds": 5.33,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/toys/toys-spring-on-the-stairs-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/toys/toys-spring-on-the-stairs-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Patched Bear",
+   "description": "Stuffing peeps out of the teddy's tummy; a heart-shaped patch is sewn on, and the bear throws up its arms.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/toys/toys-patched-bear-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/toys/toys-patched-bear-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Marionette",
+   "description": "A heap of wood on a little stage stands up on its strings, dances, bows for two roses and sinks down again.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/toys/toys-marionette-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/toys/toys-marionette-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Pretend Tea",
+   "description": "The bear pours stars from the teapot for the rabbit and the duck; cups up, eyes shut, delicious.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/toys/toys-pretend-tea-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/toys/toys-pretend-tea-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Skipping Rabbit",
+   "description": "Two peg dolls turn the rope and a rag rabbit jumps with flying ears; once it turns right round in the air.",
+   "seconds": 6.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/toys/toys-skipping-rabbit-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/toys/toys-skipping-rabbit-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Midnight Shelf",
+   "description": "At night bear, robot and duck dance on their shelf. The door opens, light falls in, and nobody moves.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/toys/toys-midnight-shelf-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/toys/toys-midnight-shelf-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Block Castle",
+   "description": "Block after block drops into place until the flag is on top, and then the wooden ball rolls in.",
+   "seconds": 7.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/toys/toys-block-castle-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/toys/toys-block-castle-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Nesting Dolls",
+   "description": "The big doll lifts her top and the next one hops out, down to the smallest; then they all climb back in.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/toys/toys-nesting-dolls-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/toys/toys-nesting-dolls-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Doll's House",
+   "description": "Evening in the doll's house: room after room lights up, and last of all the mouse's candle in the attic.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/toys/toys-dolls-house-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/toys/toys-dolls-house-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Last Piece",
+   "description": "The last piece of the jigsaw goes in and the picture comes alive, until a whale blows the piece out again.",
+   "seconds": 7.4,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/toys/toys-last-piece-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/toys/toys-last-piece-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Shape Sorter",
+   "description": "The star knocks at the wrong hole, finds the right one, and after three bites the box spits everything out at the top.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/toys/toys-shape-sorter-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/toys/toys-shape-sorter-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "value": "20",
+   "label": "animations"
+  },
+  {
+   "value": "2",
+   "label": "versions each: dark and light"
+  },
+  {
+   "value": "3",
+   "label": "files each: JSON, dotLottie, PNG"
+  },
+  {
+   "value": "60",
+   "label": "fps, 400 × 400, transparent"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I play the files on a website?",
+   "a": "Load lottie-web or a dotLottie player and point it at the .json or .lottie file."
+  },
+  {
+   "q": "Do they work on dark and light pages?",
+   "a": "Yes. Every animation comes in a dark and a light version. Switch between them in the gallery above."
+  },
+  {
+   "q": "Can I use them in client work?",
+   "a": "Yes, in your own and your clients' projects. You may not resell or share the files themselves."
+  }
+ ],
+ "hero": "/store-media/toys/hero.mp4",
+ "heroLarge": "/store-media/toys/hero.mp4",
+ "card": "/store-media/toys/card.mp4"
+}

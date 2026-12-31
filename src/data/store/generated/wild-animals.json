@@ -1,0 +1,639 @@
+{
+ "type": "lottie",
+ "name": "Wild Animals: 30 Lottie Animations (Dark + Light)",
+ "summary": "30 wild animal animations, from a roaring lion and an elephant under its own shower to a fox that dives into the snow and a joey head down in the pouch, as Lottie JSON and dotLottie files, each in a dark and a light version, 400x400, 60 fps, transparent background.",
+ "intro": [
+  "Thirty mammals and reptiles, and each one does something its kind really does. For zoos and nature parks, travel, learning apps, children's books, games and stickers."
+ ],
+ "notes": [
+  "Savanna",
+  "Jungle, bamboo and eucalyptus",
+  "Tiger in the Grass: two eyes, a face between the blades, and gone",
+  "Gorilla Beats Its Chest: with cupped hands, left, right, left, right",
+  "Orangutan with a Leaf Umbrella: rain on the leaf until it tips",
+  "Sloth on Its Way: overtaken by a butterfly",
+  "Flying Fox Wakes Up: wings wrapped, wings wide, wings wrapped",
+  "Chameleon Colours: green, blue, orange, two eyes that turn one by one and a very long tongue",
+  "Panda and Bamboo: bite by bite",
+  "Koala Nods Off: leans back, too far, wakes with a start",
+  "Forest, river and snow",
+  "Bear Scratches Its Back: until a pine cone drops on its head",
+  "Wolves in Single File: two of them, the second in the prints of the first",
+  "Fox Dives into the Snow: listens, leaps, dives, and the vole looks on",
+  "Stag at Dawn: a bellow and its breath in the cold air",
+  "Hedgehog Family: by moonlight, and the last one has to catch up",
+  "Flying Squirrel: a leap, a glide from trunk to trunk, and up the next tree",
+  "Beaver Fells a Birch: chips, an hourglass, and down it comes",
+  "Juggling Otter: on its back, with two pebbles",
+  "Polar Bears at the Den: one cub behind her ears, one down the slope",
+  "Desert, outback and river bank",
+  "Camel in a Sandstorm: nostrils shut, lashes down, then back to chewing",
+  "Crocodile with Her Young: a walk along the bank with hatchlings between her teeth",
+  "Rattlesnake Warning: a rattle, a forked tongue, and calm again",
+  "Armadillo Rolls Up: a leaf falls, and there is only a ball",
+  "Giant Tortoise and Cactus Fruit: head in, forelegs in front, out again, and eat what fell",
+  "Joey in the Pouch: in head first, feet in the air, and round it goes",
+  "No cages, no hunt that ends badly, and no words in the pictures, so they work in every language and for every age. Sixteen scenes stand in a picture of their own, the others stand directly on the page. Use the dark versions on dark pages and the light versions on light pages."
+ ],
+ "inside": [
+  "Lion's Roar: a deep breath, eyes shut, and the roar runs outwards through the mane",
+  "Elephant Shower: water up the trunk, over the head and down the back",
+  "Giraffe at the Acacia: a long dark tongue round a twig",
+  "Zebras Head to Tail: each keeps the flies off the other one's face",
+  "Rhino Puts On the Brakes: a charge, a cloud of dust and a snort",
+  "Hippo Opens Wide: a huge mouth, then only eyes, ears and nostrils above the water",
+  "Meerkats on the Lookout: three pop up, look round and dive in again"
+ ],
+ "formats": [
+  "<code>.json</code>: Lottie, for lottie-web, iOS/Android Lottie libraries, site builders and design tools that import Lottie",
+  "<code>.lottie</code>: dotLottie, smaller, for dotLottie players",
+  "<code>.png</code>: poster frame"
+ ],
+ "specs": [
+  "400x400, 60 fps, seamless loops of 1 to 7 seconds, transparent background, 70-144 kB per JSON file.",
+  "Vector shapes only: no images, fonts or expressions, so colours can be changed in any Lottie editor.",
+  "The first frame of every file is a full picture and works as a still."
+ ],
+ "licence": "Personal and commercial use (websites, apps, games, videos, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.",
+ "tags": [
+  "wild animals",
+  "wildlife",
+  "zoo",
+  "safari",
+  "savanna",
+  "jungle",
+  "lion",
+  "elephant",
+  "giraffe",
+  "zebra",
+  "tiger",
+  "panda",
+  "koala",
+  "kangaroo",
+  "bear",
+  "wolf",
+  "fox",
+  "deer",
+  "crocodile",
+  "snake",
+  "polar bear",
+  "sloth",
+  "lottie",
+  "animation",
+  "dark mode",
+  "light mode"
+ ],
+ "count": 30,
+ "variants": [
+  "dark",
+  "light"
+ ],
+ "groups": [],
+ "items": [
+  {
+   "title": "Lion's Roar",
+   "description": "A lion breathes in, shuts its eyes and roars, and the roar runs outwards through its mane.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/wild-animals/wild-lion-roar-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/wild-animals/wild-lion-roar-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Elephant Shower",
+   "description": "An African elephant draws water up its trunk, swings it over its head and showers its back.",
+   "seconds": 5.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/wild-animals/wild-elephant-shower-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/wild-animals/wild-elephant-shower-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Panda and Bamboo",
+   "description": "A giant panda eats a bamboo stalk bite by bite, chews and takes the next one from the heap.",
+   "seconds": 6.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/wild-animals/wild-panda-bamboo-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/wild-animals/wild-panda-bamboo-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Tiger in the Grass",
+   "description": "Two eyes in tall yellow grass; the blades part, a tiger looks out, licks its nose and is gone again.",
+   "seconds": 5.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/wild-animals/wild-tiger-in-the-grass-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/wild-animals/wild-tiger-in-the-grass-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Fox Dives into the Snow",
+   "description": "A red fox listens, leaps and dives head first into the snow; the vole looks on from a hole of its own.",
+   "seconds": 5.67,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/wild-animals/wild-fox-snow-dive-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/wild-animals/wild-fox-snow-dive-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Giraffe at the Acacia",
+   "description": "A giraffe curls its long dark tongue round a twig, strips off the leaves and chews.",
+   "seconds": 5.33,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/wild-animals/wild-giraffe-tongue-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/wild-animals/wild-giraffe-tongue-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Chameleon Colours",
+   "description": "A chameleon turns its eyes one by one, changes colour and shoots out its tongue for a drop of water.",
+   "seconds": 5.33,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/wild-animals/wild-chameleon-colours-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/wild-animals/wild-chameleon-colours-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Joey in the Pouch",
+   "description": "A joey looks out of the pouch, dives back in head first, kicks its feet in the air and turns round.",
+   "seconds": 5.33,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/wild-animals/wild-joey-dive-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/wild-animals/wild-joey-dive-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Polar Bears at the Den",
+   "description": "A polar bear looks out of her snow den; one cub climbs up behind her ears, the other slides down the slope.",
+   "seconds": 6.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/wild-animals/wild-polar-bear-den-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/wild-animals/wild-polar-bear-den-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Gorilla Beats Its Chest",
+   "description": "A silverback stands up and drums on its chest with cupped hands, then drops back on its knuckles.",
+   "seconds": 4.33,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/wild-animals/wild-gorilla-chest-beat-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/wild-animals/wild-gorilla-chest-beat-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Zebras Head to Tail",
+   "description": "Two zebras stand head to tail and swish the flies off each other's faces.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/wild-animals/wild-zebra-pair-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/wild-animals/wild-zebra-pair-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Hippo Opens Wide",
+   "description": "A hippo comes up in the river, opens its huge mouth and sinks back to eyes, ears and nostrils.",
+   "seconds": 5.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/wild-animals/wild-hippo-yawn-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/wild-animals/wild-hippo-yawn-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Wolves in Single File",
+   "description": "Two wolves walk through the snow one behind the other, the second in the prints of the first.",
+   "seconds": 1.33,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/wild-animals/wild-wolves-single-file-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/wild-animals/wild-wolves-single-file-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Koala Nods Off",
+   "description": "A koala asleep in a eucalyptus leans back too far, wakes with a start and hugs the trunk again.",
+   "seconds": 5.67,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/wild-animals/wild-koala-nap-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/wild-animals/wild-koala-nap-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Bear Scratches Its Back",
+   "description": "A brown bear rubs its back on a pine until a cone drops on its head.",
+   "seconds": 5.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/wild-animals/wild-bear-back-scratch-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/wild-animals/wild-bear-back-scratch-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Meerkats on the Lookout",
+   "description": "Three meerkats pop up out of their burrow, look round together and dive in when a shadow passes.",
+   "seconds": 5.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/wild-animals/wild-meerkat-lookout-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/wild-animals/wild-meerkat-lookout-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Crocodile with Her Young",
+   "description": "A Nile crocodile carries her hatchlings in her mouth; one of them snaps at a dragonfly and misses.",
+   "seconds": 4.8,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/wild-animals/wild-crocodile-nursery-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/wild-animals/wild-crocodile-nursery-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Stag at Dawn",
+   "description": "On a misty morning a red deer stag lays back its antlers and bellows, and its breath hangs in the air.",
+   "seconds": 5.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/wild-animals/wild-stag-bellow-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/wild-animals/wild-stag-bellow-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Orangutan with a Leaf Umbrella",
+   "description": "It pours in the rainforest and an orangutan holds a big leaf over its head until the water tips it.",
+   "seconds": 4.67,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/wild-animals/wild-orangutan-umbrella-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/wild-animals/wild-orangutan-umbrella-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Sloth on Its Way",
+   "description": "A three-toed sloth creeps along a branch upside down, and a butterfly overtakes it.",
+   "seconds": 6.67,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/wild-animals/wild-sloth-highway-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/wild-animals/wild-sloth-highway-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Beaver Fells a Birch",
+   "description": "A beaver gnaws a birch to an hourglass, the tree falls, and it waddles on to the next one.",
+   "seconds": 7.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/wild-animals/wild-beaver-gnaw-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/wild-animals/wild-beaver-gnaw-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Juggling Otter",
+   "description": "An otter lies on its back on a stone and juggles two pebbles from paw to paw.",
+   "seconds": 3.2,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/wild-animals/wild-otter-pebbles-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/wild-animals/wild-otter-pebbles-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Hedgehog Family",
+   "description": "A hedgehog and her young walk in a row by moonlight; the last one stops at a snail and has to catch up.",
+   "seconds": 5.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/wild-animals/wild-hedgehog-family-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/wild-animals/wild-hedgehog-family-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Flying Squirrel",
+   "description": "A flying squirrel leaps off a trunk, spreads its skin, glides across, lands on the next tree and runs up.",
+   "seconds": 4.07,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/wild-animals/wild-flying-squirrel-glide-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/wild-animals/wild-flying-squirrel-glide-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Flying Fox Wakes Up",
+   "description": "A flying fox hangs wrapped in its wings, opens them wide, yawns, fans itself and wraps up again.",
+   "seconds": 5.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/wild-animals/wild-flying-fox-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/wild-animals/wild-flying-fox-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Camel in a Sandstorm",
+   "description": "A sandstorm comes up; the camel shuts its nostrils and lowers its long lashes, then goes on chewing.",
+   "seconds": 5.33,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/wild-animals/wild-camel-sandstorm-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/wild-animals/wild-camel-sandstorm-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Rhino Puts On the Brakes",
+   "description": "A white rhino charges, brakes in a cloud of dust, snorts and runs on.",
+   "seconds": 5.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/wild-animals/wild-rhino-stops-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/wild-animals/wild-rhino-stops-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Giant Tortoise and Cactus Fruit",
+   "description": "A cactus fruit drops on a giant tortoise; it pulls in its head, folds its forelegs in front, looks out again and eats the fruit.",
+   "seconds": 6.67,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/wild-animals/wild-tortoise-shuts-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/wild-animals/wild-tortoise-shuts-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Rattlesnake Warning",
+   "description": "A coiled rattlesnake shakes its rattle, tests the air with its forked tongue and calms down.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/wild-animals/wild-rattlesnake-warning-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/wild-animals/wild-rattlesnake-warning-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Armadillo Rolls Up",
+   "description": "A three-banded armadillo takes fright at a falling leaf, shuts itself into a ball and opens again.",
+   "seconds": 5.33,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/wild-animals/wild-armadillo-ball-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/wild-animals/wild-armadillo-ball-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "value": "30",
+   "label": "animations"
+  },
+  {
+   "value": "2",
+   "label": "versions each: dark and light"
+  },
+  {
+   "value": "3",
+   "label": "files each: JSON, dotLottie, PNG"
+  },
+  {
+   "value": "60",
+   "label": "fps, 400 × 400, transparent"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I play the files on a website?",
+   "a": "Load lottie-web or a dotLottie player and point it at the .json or .lottie file."
+  },
+  {
+   "q": "Do they work on dark and light pages?",
+   "a": "Yes. Every animation comes in a dark and a light version. Switch between them in the gallery above."
+  },
+  {
+   "q": "Can I use them in client work?",
+   "a": "Yes, in your own and your clients' projects. You may not resell or share the files themselves."
+  }
+ ],
+ "hero": "/store-media/wild-animals/hero.mp4",
+ "heroLarge": "/store-media/wild-animals/hero.mp4",
+ "card": "/store-media/wild-animals/card.mp4"
+}

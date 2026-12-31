@@ -1,0 +1,641 @@
+{
+ "type": "lottie",
+ "name": "Birthday and Party: 30 Lottie Animations (Dark + Light)",
+ "summary": "30 birthday and party animations, from a candle that will not go out and number candles for six ages to a piñata, a rabbit in a hat and the morning after, as Lottie JSON and dotLottie files, each in a dark and a light version, 400x400, 60 fps, transparent background.",
+ "intro": [
+  "Thirty small stories from one long party, each with a turn at the end. For greeting apps and e-cards, party shops, event pages, invitations, bakeries, family apps and birthday rewards in loyalty programmes."
+ ],
+ "notes": [
+  "Cake and candles",
+  "Presents",
+  "Surprise in the Box: a rattle, two eyes, and a girl with the lid above her head",
+  "Gift Wrapping: folded, tucked in, ribbon round it and a bow on top",
+  "Guess What: a parcel in the shape of a bicycle, and three guesses",
+  "Pass the Parcel: five children, music, and a layer less at each stop",
+  "Goodie Bags: a lollipop, a ball, a whistle and a little car to take home",
+  "Birthday Post: cards through the letter slot, then a parcel that is too fat",
+  "Balloons and games",
+  "Out of Air: three big breaths, and the balloon slips away",
+  "Balloon Arch: it grows with every stroke of the pump, then it all flies off",
+  "Balloon and Biscuit: how grandmother sends an escaped balloon back down",
+  "Piñata: a miss, a hit, another hit, and sweets rain down",
+  "Musical Statues: frozen on one leg, until one of them wobbles",
+  "Pin the Tail on the Donkey: first on the nose, then just right",
+  "Bouncy Castle: three children out of step, and one somersault",
+  "Pool Party: one jump, one wave, and dad's hat has a new owner",
+  "The party, and after",
+  "Lights On, Surprise: three pairs of eyes behind the sofa",
+  "Magic Hat: a rabbit, with a hat of its own and a bird under it",
+  "Tiger Face: painted stripe by stripe, and then a roar",
+  "Two Party Horns: she wakes grandfather up, and his is bigger",
+  "Conga Line: five guests, and the line never ends",
+  "Dog in a Party Hat: over one ear, onto the nose, and back on top",
+  "DJ Booth: records turn, and all the hands go up",
+  "Paper People: cut out once, and five of them dance",
+  "The Morning After: he sleeps, and a cleaning robot eats the confetti",
+  "The guests are from one to eighty. The drinks are fruit punch and orange juice, there is no alcohol. Apart from the number candles there are no ages, names, dates or words in the pictures, so they fit every birthday and every language. Most scenes stand in a picture of their own, four stand directly on the page. Use the dark versions on dark pages and the light versions on light pages."
+ ],
+ "inside": [
+  "Trick Candle: five candles blown out, and the middle one lights again and again",
+  "Cake, Layer by Layer: sponge, cream, pink icing, strawberries and a candle on top",
+  "The Slice Goes Round: somebody steals the strawberry on the way",
+  "Number Candles: 1, 5, 18, 30, 50 and 80, one after the other",
+  "Very Many Candles: so bright that grandmother needs her sunglasses",
+  "The First Cake: two small hands, and cream up to the ears",
+  "Fruit Punch: a ladle, orange slices and a full glass"
+ ],
+ "formats": [
+  "<code>.json</code>: Lottie, for lottie-web, iOS/Android Lottie libraries, site builders and design tools that import Lottie",
+  "<code>.lottie</code>: dotLottie, smaller, for dotLottie players",
+  "<code>.png</code>: poster frame"
+ ],
+ "specs": [
+  "400x400, 60 fps, seamless loops of 4 to 8.3 seconds, transparent background, 45-140 kB per JSON file.",
+  "Vector shapes only: no images, fonts or expressions, so colours can be changed in any Lottie editor.",
+  "The first frame of every file is a full picture and works as a still."
+ ],
+ "licence": "Personal and commercial use (websites, apps, games, videos, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.",
+ "tags": [
+  "birthday",
+  "birthday party",
+  "party",
+  "celebration",
+  "birthday cake",
+  "candles",
+  "number candles",
+  "first birthday",
+  "gift",
+  "present",
+  "surprise",
+  "balloons",
+  "balloon arch",
+  "piñata",
+  "party games",
+  "bouncy castle",
+  "pool party",
+  "goodie bag",
+  "magician",
+  "face painting",
+  "party hat",
+  "dj",
+  "greeting card",
+  "invitation",
+  "lottie",
+  "animation",
+  "dark mode",
+  "light mode"
+ ],
+ "count": 30,
+ "variants": [
+  "dark",
+  "light"
+ ],
+ "groups": [],
+ "items": [
+  {
+   "title": "Trick Candle",
+   "description": "A boy blows out five candles, but the middle one lights again and again; he has to laugh, and its flame hops back to the other four.",
+   "seconds": 6.67,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/birthday-and-party/birthday-trick-candle-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/birthday-and-party/birthday-trick-candle-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Cake, Layer by Layer",
+   "description": "Sponge, cream, sponge: every layer lands with a wobble, pink icing runs down, strawberries and a candle jump on top.",
+   "seconds": 6.5,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/birthday-and-party/birthday-layer-by-layer-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/birthday-and-party/birthday-layer-by-layer-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "The Slice Goes Round",
+   "description": "A slice of cake is passed along the table. One guest steals the strawberry on the way; grandmother notices, and eats the rest.",
+   "seconds": 7.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/birthday-and-party/birthday-slice-goes-round-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/birthday-and-party/birthday-slice-goes-round-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Number Candles",
+   "description": "1, 5, 18, 30, 50, 80: each number candle melts into the icing while the next one comes up and lights.",
+   "seconds": 7.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/birthday-and-party/birthday-number-candles-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/birthday-and-party/birthday-number-candles-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Very Many Candles",
+   "description": "The cake has so many candles that grandmother needs her sunglasses. One long breath, and all of them are out.",
+   "seconds": 6.67,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/birthday-and-party/birthday-hundred-candles-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/birthday-and-party/birthday-hundred-candles-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "The First Cake",
+   "description": "A baby looks at its first birthday cake, pats it with both hands and has cream up to the ears; a cloth wipes the face for the next one.",
+   "seconds": 6.33,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/birthday-and-party/birthday-first-cake-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/birthday-and-party/birthday-first-cake-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Fruit Punch",
+   "description": "A ladle dips between the orange slices and fills a glass of fruit punch, a hand takes it, and the next glass slides up.",
+   "seconds": 5.67,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/birthday-and-party/birthday-punch-bowl-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/birthday-and-party/birthday-punch-bowl-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Surprise in the Box",
+   "description": "A big gift box rattles, two eyes look out, and a girl shoots up with the lid and its bow above her head.",
+   "seconds": 6.33,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/birthday-and-party/birthday-surprise-in-the-box-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/birthday-and-party/birthday-surprise-in-the-box-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Gift Wrapping",
+   "description": "Seen from above: two hands fold the paper over the box, the ends are tucked in, ribbon goes round, and the bow is put on top.",
+   "seconds": 7.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/birthday-and-party/birthday-gift-wrapping-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/birthday-and-party/birthday-gift-wrapping-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Guess What",
+   "description": "The parcel has the shape of a bicycle. Giant glasses? An owl? Then the bell rings through the paper, and the boy knows.",
+   "seconds": 7.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/birthday-and-party/birthday-guess-what-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/birthday-and-party/birthday-guess-what-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Pass the Parcel",
+   "description": "Five children in a circle hand a parcel on while the music plays; at each stop a layer comes off, and at the end there is a yo-yo.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/birthday-and-party/birthday-pass-the-parcel-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/birthday-and-party/birthday-pass-the-parcel-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Goodie Bags",
+   "description": "A girl tosses a lollipop, a ball, a whistle and a little car into a striped bag; a star seals it, a guest takes it home and she waves.",
+   "seconds": 6.33,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/birthday-and-party/birthday-goodie-bags-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/birthday-and-party/birthday-goodie-bags-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Birthday Post",
+   "description": "Cards sail through the letter slot onto the mat, then a parcel that is too fat: it sticks, wriggles and plops down on top.",
+   "seconds": 7.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/birthday-and-party/birthday-birthday-post-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/birthday-and-party/birthday-birthday-post-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Out of Air",
+   "description": "Three big breaths and the balloon is huge. It slips away, races round the room and lands limp on his head.",
+   "seconds": 7.33,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/birthday-and-party/birthday-out-of-air-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/birthday-and-party/birthday-out-of-air-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Balloon Arch",
+   "description": "With every stroke of the pump the balloon arch grows from both ends to the top; the girl throws up her arms, and it all flies away.",
+   "seconds": 7.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/birthday-and-party/birthday-balloon-arch-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/birthday-and-party/birthday-balloon-arch-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Balloon and Biscuit",
+   "description": "A balloon escapes to the balcony; grandmother ties a biscuit to the string, and it floats back down to the boy, who eats the biscuit.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/birthday-and-party/birthday-balloon-and-biscuit-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/birthday-and-party/birthday-balloon-and-biscuit-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Piñata",
+   "description": "A star with seven points hangs from a branch. The blindfolded child misses, hits, hits again, and sweets rain down.",
+   "seconds": 7.33,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/birthday-and-party/birthday-pinata-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/birthday-and-party/birthday-pinata-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Musical Statues",
+   "description": "Three children dance until the music stops and freeze on one leg; one wobbles, and they all tip over like dominoes.",
+   "seconds": 8.33,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/birthday-and-party/birthday-musical-statues-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/birthday-and-party/birthday-musical-statues-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Pin the Tail on the Donkey",
+   "description": "Blindfolded, tail in hand: first the donkey gets it on the nose, the second time it sits just right.",
+   "seconds": 8.33,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/birthday-and-party/birthday-pin-the-tail-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/birthday-and-party/birthday-pin-the-tail-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Bouncy Castle",
+   "description": "Three children bounce out of step, the floor gives under each of them, the towers sway, and one turns a somersault.",
+   "seconds": 4.27,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/birthday-and-party/birthday-bouncy-castle-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/birthday-and-party/birthday-bouncy-castle-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Pool Party",
+   "description": "Dad drifts in his ring until his daughter jumps in: the wave throws him up, and she comes up again with his hat on.",
+   "seconds": 7.67,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/birthday-and-party/birthday-pool-party-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/birthday-and-party/birthday-pool-party-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Lights On, Surprise",
+   "description": "Three pairs of eyes in the dark behind the sofa. She finds the switch, everybody jumps up, and then she puts the light out for another go.",
+   "seconds": 7.67,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/birthday-and-party/birthday-lights-on-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/birthday-and-party/birthday-lights-on-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Magic Hat",
+   "description": "Three taps with the wand and a rabbit comes out of the hat; it lifts a little top hat of its own, and there sits a bird.",
+   "seconds": 7.33,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/birthday-and-party/birthday-magic-hat-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/birthday-and-party/birthday-magic-hat-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Tiger Face",
+   "description": "Stripe by stripe a brush paints a tiger on a child's face, whiskers last, and then comes a big roar.",
+   "seconds": 8.33,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/birthday-and-party/birthday-tiger-face-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/birthday-and-party/birthday-tiger-face-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Two Party Horns",
+   "description": "The girl's party horn unrolls a little further each time and tickles sleeping grandfather's nose. He has a bigger one.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/birthday-and-party/birthday-party-horns-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/birthday-and-party/birthday-party-horns-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Conga Line",
+   "description": "Grandmother, a boy, an uncle, a girl and a friend dance through the picture in party hats, and the line never ends.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/birthday-and-party/birthday-conga-line-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/birthday-and-party/birthday-conga-line-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Dog in a Party Hat",
+   "description": "The hat slips over one ear and then onto the nose; the dog throws it up with a snort, and it lands right on top.",
+   "seconds": 7.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/birthday-and-party/birthday-dog-in-a-party-hat-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/birthday-and-party/birthday-dog-in-a-party-hat-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "DJ Booth",
+   "description": "The records turn, one hand scratches, and when the DJ points to the ceiling all the hands in front go up.",
+   "seconds": 4.27,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/birthday-and-party/birthday-dj-booth-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/birthday-and-party/birthday-dj-booth-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Paper People",
+   "description": "Scissors go once round a folded strip of paper; the rest falls away, it opens, and five paper people dance hand in hand.",
+   "seconds": 7.33,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/birthday-and-party/birthday-paper-people-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/birthday-and-party/birthday-paper-people-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "The Morning After",
+   "description": "He sleeps on the sofa in his party hat while a cleaning robot eats up the confetti; then the party popper in his hand goes off.",
+   "seconds": 8.33,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/birthday-and-party/birthday-morning-after-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/birthday-and-party/birthday-morning-after-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "value": "30",
+   "label": "animations"
+  },
+  {
+   "value": "2",
+   "label": "versions each: dark and light"
+  },
+  {
+   "value": "3",
+   "label": "files each: JSON, dotLottie, PNG"
+  },
+  {
+   "value": "60",
+   "label": "fps, 400 × 400, transparent"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I play the files on a website?",
+   "a": "Load lottie-web or a dotLottie player and point it at the .json or .lottie file."
+  },
+  {
+   "q": "Do they work on dark and light pages?",
+   "a": "Yes. Every animation comes in a dark and a light version. Switch between them in the gallery above."
+  },
+  {
+   "q": "Can I use them in client work?",
+   "a": "Yes, in your own and your clients' projects. You may not resell or share the files themselves."
+  }
+ ],
+ "hero": "/store-media/birthday-and-party/hero.mp4",
+ "heroLarge": "/store-media/birthday-and-party/hero.mp4",
+ "card": "/store-media/birthday-and-party/card.mp4"
+}

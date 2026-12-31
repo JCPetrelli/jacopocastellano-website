@@ -57,6 +57,146 @@
   },
   "products": [
     {
+      "slug": "spring",
+      "title": "Spring",
+      "shelf": "icons",
+      "price": 9,
+      "gumroad": "spring-lottie",
+      "card": "Snowdrops, cherry blossom, puddle boots and the dance round the maypole, for seasonal greetings, garden apps and schools, in dark and light versions.",
+      "image": "/images/store/spring_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "spring",
+        "preset": "lottie_compact"
+      }
+    },
+    {
+      "slug": "wedding",
+      "title": "Wedding",
+      "shelf": "icons",
+      "price": 9,
+      "gumroad": "wedding-lottie",
+      "card": "From the proposal and the invitation to the first dance and the car with the cans, for wedding sites, planners and venues, in dark and light versions.",
+      "image": "/images/store/wedding_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "wedding",
+        "preset": "lottie_compact"
+      }
+    },
+    {
+      "slug": "graduation",
+      "title": "Graduation",
+      "shelf": "icons",
+      "price": 7,
+      "gumroad": "graduation-lottie",
+      "card": "The walk across the stage, caps in the air and a cap above the clouds, for schools, universities and invitations, in dark and light versions.",
+      "image": "/images/store/graduation_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "graduation",
+        "preset": "lottie_compact"
+      }
+    },
+    {
+      "slug": "beauty",
+      "title": "Beauty",
+      "shelf": "icons",
+      "price": 9,
+      "gumroad": "beauty-lottie",
+      "card": "Hair cuts, braids with beads, mascara, nails and hot stones, for salons, barbers, spas and booking apps, in dark and light versions.",
+      "image": "/images/store/beauty_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "beauty",
+        "preset": "lottie_compact"
+      }
+    },
+    {
+      "slug": "fashion",
+      "title": "Fashion",
+      "shelf": "icons",
+      "price": 14,
+      "gumroad": "fashion-lottie",
+      "card": "A catwalk, a sewing machine, a zip and a clothes rail, for clothes shops, designers, tailors and stylists, in dark and light versions.",
+      "image": "/images/store/fashion_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "fashion",
+        "preset": "lottie_compact"
+      }
+    },
+    {
+      "slug": "birthday-and-party",
+      "title": "Birthday and Party",
+      "shelf": "icons",
+      "price": 14,
+      "gumroad": "birthday-and-party-lottie",
+      "card": "Cakes, number candles, a piñata, a rabbit in a hat and the morning after, for greeting apps, party shops and invitations, in dark and light versions.",
+      "image": "/images/store/birthday_and_party_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "birthday-and-party",
+        "preset": "lottie_compact"
+      }
+    },
+    {
+      "slug": "baby-shower",
+      "title": "Baby Shower",
+      "shelf": "icons",
+      "price": 7,
+      "gumroad": "baby-shower-lottie",
+      "card": "From a stork with a bundle to a toast with lemonade, in colours that fit every baby, for invitations and gift lists, in dark and light versions.",
+      "image": "/images/store/baby_shower_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "baby-shower",
+        "preset": "lottie_compact"
+      }
+    },
+    {
+      "slug": "kids-and-baby",
+      "title": "Kids and Baby",
+      "shelf": "icons",
+      "price": 14,
+      "gumroad": "kids-and-baby-lottie",
+      "card": "Life with babies and small children, from the swaddle to the first lost tooth, for baby shops, nurseries and parenting apps, in dark and light versions.",
+      "image": "/images/store/kids_and_baby_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "kids-and-baby",
+        "preset": "lottie_compact"
+      }
+    },
+    {
+      "slug": "toys",
+      "title": "Toys",
+      "shelf": "icons",
+      "price": 9,
+      "gumroad": "toys-lottie",
+      "card": "Twenty toys that play by themselves, from a spinning top to a hungry shape sorter, for toy shops, nurseries and children's apps, in dark and light versions.",
+      "image": "/images/store/toys_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "toys",
+        "preset": "lottie_compact"
+      }
+    },
+    {
+      "slug": "wild-animals",
+      "title": "Wild Animals",
+      "shelf": "icons",
+      "price": 14,
+      "gumroad": "wild-animals-lottie",
+      "card": "Lion, elephant, fox, kangaroo and more, each doing what its kind really does, for zoos, travel and learning apps, in dark and light versions.",
+      "image": "/images/store/wild_animals_lottie.jpg",
+      "source": {
+        "type": "lottie",
+        "pack": "wild-animals",
+        "preset": "lottie_compact"
+      }
+    },
+    {
       "slug": "cats",
       "title": "Cats",
       "shelf": "icons",

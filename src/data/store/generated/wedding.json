@@ -1,0 +1,453 @@
+{
+ "type": "lottie",
+ "name": "Wedding: 20 Lottie Animations (Dark + Light)",
+ "summary": "20 animated wedding scenes, from the proposal and the invitation to the first dance and the car with the cans, as Lottie JSON and dotLottie files, each in a dark and a light version, 400x400, 60 fps, transparent background.",
+ "intro": [
+  "Twenty small stories from a wedding, for invitations, wedding websites and apps, planners, venues, florists and videos.",
+  "The question and the paper",
+  "Getting ready",
+  "The ceremony",
+  "The party",
+  "The couples are women, men, and a woman and a man, with different skin tones. The couple of the first dance are older. The only word is \"RSVP\", on the reply; the invitation has no names, and the calendar shows the number 20. The countdown and the invitation stand directly on the page; the other scenes have a background of their own. Use the dark versions on dark pages and the light versions on light pages."
+ ],
+ "notes": [
+  "Proposal in the Ferris Wheel: one woman kneels with a little box, the other nods and nods",
+  "Invitation: an envelope with a wax seal, a card with two doors, two rings, no words",
+  "Save the Date: the calendar turns to summer, a hand draws a heart round one day",
+  "RSVP: yes, two guests, the vegetarian plate, send",
+  "Wedding Countdown: three, two, one, heart, on top of the cake",
+  "Seating Plan: a finger moves a guest to another chair, and everybody smiles",
+  "Dress Fitting: three outfits behind one curtain",
+  "Bow Tie: tied at the mirror, and undone again",
+  "Flower Arch on the Beach: flowers open along a wooden arch until the wind takes them",
+  "Exchange of Rings: two hands, two rings, seen from close by",
+  "Garland Exchange: a Hindu couple lay garlands round each other's necks",
+  "Tea Ceremony: a Chinese couple offer tea to grandmother and receive a red envelope",
+  "Jumping the Broom: an African American couple leap over the broom hand in hand",
+  "Veil in the Wind: a bride above the sea at sunset",
+  "Confetti Exit: two brides come out of the door",
+  "Bouquet Toss: thrown, caught, thrown back",
+  "Cutting the Cake: two grooms, one knife, cream on a nose",
+  "First Dance: an older couple, a turn and a dip under strings of lights",
+  "Dance Floor: the bride between grandfather and a flower girl",
+  "Just Married Car: two grooms drive off, tin cans behind them"
+ ],
+ "inside": [],
+ "formats": [
+  "<code>.json</code>: Lottie, for lottie-web, iOS/Android Lottie libraries, site builders and design tools that import Lottie",
+  "<code>.lottie</code>: dotLottie, smaller, for dotLottie players",
+  "<code>.png</code>: poster frame"
+ ],
+ "specs": [
+  "400x400, 60 fps, seamless loops of 4 to 8 seconds, transparent background, 64-148 kB per JSON file.",
+  "Vector shapes only: no images, fonts or expressions, so colours can be changed in any Lottie editor.",
+  "The first frame of every file is a full picture and works as a still."
+ ],
+ "licence": "Personal and commercial use (websites, apps, games, videos, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.",
+ "tags": [
+  "wedding",
+  "marriage",
+  "proposal",
+  "engagement",
+  "invitation",
+  "save the date",
+  "rsvp",
+  "bride",
+  "groom",
+  "two brides",
+  "two grooms",
+  "rings",
+  "hindu wedding",
+  "chinese wedding",
+  "wedding cake",
+  "first dance",
+  "wedding planner",
+  "lottie",
+  "animation",
+  "dark mode",
+  "light mode"
+ ],
+ "count": 20,
+ "variants": [
+  "dark",
+  "light"
+ ],
+ "groups": [],
+ "items": [
+  {
+   "title": "Proposal in the Ferris Wheel",
+   "description": "At the top of the Ferris wheel a woman goes down on one knee and opens a little box; the other nods and nods, they hug, and the wheel carries them on.",
+   "seconds": 7.17,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/wedding/wedding-proposal-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/wedding/wedding-proposal-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Invitation",
+   "description": "An envelope with a wax seal opens, a card comes up and opens its two doors: two rings under a garland of flowers.",
+   "seconds": 7.17,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/wedding/wedding-invitation-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/wedding/wedding-invitation-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Save the Date",
+   "description": "The pages of a wall calendar turn from winter to spring to summer, and a hand draws a red heart round one day.",
+   "seconds": 6.73,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/wedding/wedding-save-the-date-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/wedding/wedding-save-the-date-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "RSVP",
+   "description": "A finger answers on the phone: yes, two guests, the vegetarian plate, send; a big heart with a check mark says thank you.",
+   "seconds": 7.17,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/wedding/wedding-rsvp-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/wedding/wedding-rsvp-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Wedding Countdown",
+   "description": "Three, two, one, heart: with every number the two figures on the cake hop one step closer, until they hold hands.",
+   "seconds": 7.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/wedding/wedding-countdown-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/wedding/wedding-countdown-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Seating Plan",
+   "description": "Two neighbours at the round table are cross with each other; a finger moves one of them to another chair, and everybody smiles.",
+   "seconds": 7.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/wedding/wedding-seating-plan-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/wedding/wedding-seating-plan-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Dress Fitting",
+   "description": "The curtain opens three times: a pink gown far too big, a trouser suit with a cape, and the right dress; the friend in front throws up her arms.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/wedding/wedding-dress-fitting-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/wedding/wedding-dress-fitting-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Bow Tie",
+   "description": "A groom ties his bow tie at the mirror: the ends cross, fold and are pulled tight, he smiles, and it comes undone again.",
+   "seconds": 7.33,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/wedding/wedding-bow-tie-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/wedding/wedding-bow-tie-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Flower Arch on the Beach",
+   "description": "Leaves and flowers open one by one along a six-sided wooden arch by the sea, until a gust of wind carries the petals away.",
+   "seconds": 7.33,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/wedding/wedding-flower-arch-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/wedding/wedding-flower-arch-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Exchange of Rings",
+   "description": "Close to the hands: a ring is slid over a finger, then the second one, and both rings shine side by side.",
+   "seconds": 7.33,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/wedding/wedding-ring-exchange-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/wedding/wedding-ring-exchange-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Garland Exchange",
+   "description": "At a Hindu wedding bride and groom lay flower garlands round each other's necks, greet each other with joined palms and walk off together.",
+   "seconds": 7.43,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/wedding/wedding-garland-exchange-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/wedding/wedding-garland-exchange-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Tea Ceremony",
+   "description": "At a Chinese wedding the couple kneel on red cushions and offer tea with both hands; grandmother drinks and gives them a red envelope.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/wedding/wedding-tea-ceremony-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/wedding/wedding-tea-ceremony-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Jumping the Broom",
+   "description": "The end of an African American wedding: hand in hand the couple leap over a broom with a bow and flowers.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/wedding/wedding-jumping-the-broom-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/wedding/wedding-jumping-the-broom-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Veil in the Wind",
+   "description": "A bride with her bouquet stands above the sea at sunset while the long veil streams behind her in the wind.",
+   "seconds": 5.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/wedding/wedding-veil-in-the-wind-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/wedding/wedding-veil-in-the-wind-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Confetti Exit",
+   "description": "The door opens, two brides come out hand in hand and guests throw confetti from both sides.",
+   "seconds": 6.27,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/wedding/wedding-confetti-exit-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/wedding/wedding-confetti-exit-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Bouquet Toss",
+   "description": "The bride throws her bouquet backwards over her head, the bearded guest catches it, and throws it back.",
+   "seconds": 6.53,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/wedding/wedding-bouquet-toss-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/wedding/wedding-bouquet-toss-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Cutting the Cake",
+   "description": "Two grooms cut the cake with one knife, each of them has a bite, and one gets cream on his nose.",
+   "seconds": 7.5,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/wedding/wedding-cake-cutting-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/wedding/wedding-cake-cutting-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "First Dance",
+   "description": "Under strings of lights an older groom and bride sway, she turns under his arm, and he dips her.",
+   "seconds": 5.87,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/wedding/wedding-first-dance-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/wedding/wedding-first-dance-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Dance Floor",
+   "description": "The bride in sunglasses dances between grandfather and a flower girl; the floor lights up in time and the mirror ball turns.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/wedding/wedding-dance-floor-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/wedding/wedding-dance-floor-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Just Married Car",
+   "description": "Two grooms drive off in an open car, a hat waves in the air and tin cans hop over the road on their strings.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/wedding/wedding-just-married-car-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/wedding/wedding-just-married-car-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "value": "20",
+   "label": "animations"
+  },
+  {
+   "value": "2",
+   "label": "versions each: dark and light"
+  },
+  {
+   "value": "3",
+   "label": "files each: JSON, dotLottie, PNG"
+  },
+  {
+   "value": "60",
+   "label": "fps, 400 × 400, transparent"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I play the files on a website?",
+   "a": "Load lottie-web or a dotLottie player and point it at the .json or .lottie file."
+  },
+  {
+   "q": "Do they work on dark and light pages?",
+   "a": "Yes. Every animation comes in a dark and a light version. Switch between them in the gallery above."
+  },
+  {
+   "q": "Can I use them in client work?",
+   "a": "Yes, in your own and your clients' projects. You may not resell or share the files themselves."
+  }
+ ],
+ "hero": "/store-media/wedding/hero.mp4",
+ "heroLarge": "/store-media/wedding/hero.mp4",
+ "card": "/store-media/wedding/card.mp4"
+}

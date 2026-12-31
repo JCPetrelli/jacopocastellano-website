@@ -1,0 +1,276 @@
+{
+ "type": "lottie",
+ "name": "Graduation: 10 Lottie Animations (Dark + Light)",
+ "summary": "10 animated graduation scenes, from the walk across the stage to a cap that flies over the clouds, as Lottie JSON and dotLottie files, each in a dark and a light version, 400x400, 60 fps, transparent background.",
+ "intro": [
+  "Ten small stories about graduation day, for schools, universities, course providers, photographers, party shops, invitations and social posts.",
+  "There is no name, crest or motto of any school in the pictures, so they fit yours.",
+  "On the day",
+  "Before and around it",
+  "Things",
+  "Good to know: no animation shows a year, so the pack does not date. Grad Balloons has the English words GRAD and CONGRATS; the other nine have no words. Moving the tassel from right to left is a custom of many schools in the USA and a few elsewhere; other places have their own rule or none.",
+  "The balloons, the diploma and the laptop stand directly on the page; the other scenes have their own rounded or round background. Use the dark versions on dark pages and the light versions on light pages."
+ ],
+ "notes": [
+  "Walk Across the Stage: a handshake with the dean, the diploma in the other hand, and off with it held high",
+  "Turning the Tassel: along a row of graduates, from the right side of the cap to the left",
+  "Jump for the Group Photo: one jumps too early, then all three together, and the picture stands still",
+  "Flight of a Cap: up along the clock tower and over the clouds, and back down with a pigeon on board",
+  "Gown Fitting: one tug on the cord and the gown is much too short, the next and it is much too long, then just right",
+  "Graduation by Video Call: from the dean's window through grandma's to the graduate, who holds the diploma up",
+  "Cap for Granddad: he wears it for a moment, strokes his beard like a professor, and gives it back",
+  "Diploma Unrolls: the ribbon slips off, the paper opens, a gold seal is pressed on it",
+  "Decorated Cap: a rainbow, two clouds and five stars on a plain cap, seen from above",
+  "Grad Balloons: foil balloons that spell GRAD are blown up one by one, hop in a wave and float away"
+ ],
+ "inside": [],
+ "formats": [
+  "<code>.json</code>: Lottie, for lottie-web, iOS/Android Lottie libraries, site builders and design tools that import Lottie",
+  "<code>.lottie</code>: dotLottie, smaller, for dotLottie players",
+  "<code>.png</code>: poster frame"
+ ],
+ "specs": [
+  "400x400, 60 fps, seamless loops of 4 to 8.2 seconds, transparent background, 57-148 kB per JSON file.",
+  "Vector shapes only: no images, fonts or expressions, so colours can be changed in any Lottie editor.",
+  "The first frame of every file is a full picture and works as a still."
+ ],
+ "licence": "Personal and commercial use (websites, apps, games, videos, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.",
+ "tags": [
+  "graduation",
+  "graduate",
+  "grad",
+  "congrats",
+  "cap and gown",
+  "diploma",
+  "tassel",
+  "mortarboard",
+  "university",
+  "college",
+  "school",
+  "ceremony",
+  "commencement",
+  "handshake",
+  "video call",
+  "granddad",
+  "balloons",
+  "invitation",
+  "social media",
+  "lottie",
+  "animation",
+  "dark mode",
+  "light mode"
+ ],
+ "count": 10,
+ "variants": [
+  "dark",
+  "light"
+ ],
+ "groups": [],
+ "items": [
+  {
+   "title": "Walk Across the Stage",
+   "description": "A graduate crosses the stage, shakes the dean's hand, takes the diploma with the other hand and walks off with it held high while the audience claps.",
+   "seconds": 4.07,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/graduation/graduation-stage-walk-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/graduation/graduation-stage-walk-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Jump for the Group Photo",
+   "description": "Three graduates in the viewfinder: one jumps too early, then all jump together, the flash fires, and for a moment the picture stands still.",
+   "seconds": 5.33,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/graduation/graduation-group-jump-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/graduation/graduation-group-jump-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Turning the Tassel",
+   "description": "Along a row of graduates, one after the other lifts the tassel over the cap from the right side to the left and beams.",
+   "seconds": 6.5,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/graduation/graduation-tassel-turn-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/graduation/graduation-tassel-turn-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Flight of a Cap",
+   "description": "The camera flies with a thrown cap, up along the clock tower and over the clouds; a pigeon sits down on it and rides back to the owner's head.",
+   "seconds": 7.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/graduation/graduation-cap-flight-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/graduation/graduation-cap-flight-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Diploma Unrolls",
+   "description": "The ribbon slips off a rolled diploma, it opens to both sides, a gold seal is pressed on it and shines; then it rolls up and is tied again.",
+   "seconds": 6.27,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/graduation/graduation-diploma-unrolls-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/graduation/graduation-diploma-unrolls-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Gown Fitting",
+   "description": "A graduate tugs a cord and the gown snaps up over the knees, the next tug drops it to the floor, and the third time it is just right.",
+   "seconds": 6.5,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/graduation/graduation-gown-fitting-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/graduation/graduation-gown-fitting-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Grad Balloons",
+   "description": "Foil balloons in the shape of G, R, A and D are blown up out of a big cap under a row of pennants that say CONGRATS, hop in a wave and float away one by one.",
+   "seconds": 6.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/graduation/graduation-grad-balloons-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/graduation/graduation-grad-balloons-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Cap for Granddad",
+   "description": "A graduate sets her cap on granddad's head, he strokes his beard like a professor, puts it back on her, and they hold hands.",
+   "seconds": 7.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/graduation/graduation-cap-for-granddad-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/graduation/graduation-cap-for-granddad-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Decorated Cap",
+   "description": "Seen from above, a brush paints a rainbow on a plain cap, a hand adds two clouds, stars drop on, and the next plain cap is put on the table.",
+   "seconds": 8.2,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/graduation/graduation-decorated-cap-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/graduation/graduation-decorated-cap-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Graduation by Video Call",
+   "description": "The dean hands the diploma down into grandma's window, she passes it on to the graduate in the big one, who holds it up while the others clap.",
+   "seconds": 5.67,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/graduation/graduation-video-call-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/graduation/graduation-video-call-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "value": "10",
+   "label": "animations"
+  },
+  {
+   "value": "2",
+   "label": "versions each: dark and light"
+  },
+  {
+   "value": "3",
+   "label": "files each: JSON, dotLottie, PNG"
+  },
+  {
+   "value": "60",
+   "label": "fps, 400 × 400, transparent"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I play the files on a website?",
+   "a": "Load lottie-web or a dotLottie player and point it at the .json or .lottie file."
+  },
+  {
+   "q": "Do they work on dark and light pages?",
+   "a": "Yes. Every animation comes in a dark and a light version. Switch between them in the gallery above."
+  },
+  {
+   "q": "Can I use them in client work?",
+   "a": "Yes, in your own and your clients' projects. You may not resell or share the files themselves."
+  }
+ ],
+ "hero": "/store-media/graduation/hero.mp4",
+ "heroLarge": "/store-media/graduation/hero.mp4",
+ "card": "/store-media/graduation/card.mp4"
+}

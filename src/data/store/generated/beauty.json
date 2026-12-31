@@ -1,0 +1,462 @@
+{
+ "type": "lottie",
+ "name": "Beauty: 20 Lottie Animations (Dark + Light)",
+ "summary": "20 beauty animations, from a hair cut and cornrows with beads to mascara, hot stones and a salon booking on the phone, as Lottie JSON and dotLottie files, each in a dark and a light version, 400x400, 60 fps, transparent background.",
+ "intro": [
+  "Twenty animations about hair, make-up, nails and an hour at the spa. They are made for hair salons, barbers, nail studios, spas, cosmetics shops and booking apps."
+ ],
+ "notes": [
+  "Hair and barber",
+  "Make-up",
+  "Mirror with Lights: the bulbs light up one after the other while a woman with an afro puts on lipstick",
+  "Mascara: a wand zigzags up through the lashes, which bend and spring back",
+  "Eyeshadow Palette: a brush dips into the pans and colours a paper face chart",
+  "Foundation for Every Skin: five people, five shades, and the fitting bottle hops up",
+  "Lipstick Heart: a red heart is drawn on a mirror and wiped off again",
+  "Nails and spa",
+  "Nail Colour Wheel: one sample tip after the other is painted in three strokes",
+  "Manicure: a file strokes four nails in turn, always in one direction",
+  "Cucumber Mask: one slice is quietly eaten, and a new one drops into place",
+  "Hot Stone Massage: two hands lay six warm stones in pairs beside the spine and take them off again",
+  "Bottles, soap and booking",
+  "Perfume Spray: a hand squeezes the bulb, and blossoms fly out with the mist",
+  "Serum Dropper: a pipette fills, travels over an open hand and lets three drops fall",
+  "Slippery Soap: a bar of soap leaps from hand to hand",
+  "Salon Booking: stylist, haircut, two o'clock, book; the appointment card jumps out of the phone with confetti",
+  "The people have different ages, skins and kinds of hair. The only words in the pictures are the hours in the booking. No brand or product is shown, and the files make no promises about what a treatment does.",
+  "Use the dark versions on dark pages and the light versions on light pages."
+ ],
+ "inside": [
+  "Hair Cut: long hair is combed down and cut straight, snip by snip; then the next client rolls up to the mirror",
+  "Blow-Dry: long ginger hair streams in the warm air of the dryer",
+  "Hair Wash at the Basin: two hands work up a cloud of foam, and the shower rinses it away",
+  "Hair Colour in Foil: copper colour is brushed on to a strand, the foil folded up, a clock, and the foil opens again",
+  "Cornrows with Beads: afro hair braided row by row from the hairline to the nape, then coloured beads on all the ends, seen from the side",
+  "Curls with an Iron: a strand winds up, steams, and drops out as a bouncing curl",
+  "Beard Trim and Hot Towel: a trimmer runs along the jaw, then a steaming towel is laid round the beard"
+ ],
+ "formats": [
+  "<code>.json</code>: Lottie, for lottie-web, iOS/Android Lottie libraries, site builders and design tools that import Lottie",
+  "<code>.lottie</code>: dotLottie, smaller, for dotLottie players",
+  "<code>.png</code>: poster frame"
+ ],
+ "specs": [
+  "400x400, 60 fps, seamless loops of 4 to 8 seconds, transparent background, 61-147 kB per JSON file.",
+  "Vector shapes only: no images, fonts or expressions, so colours can be changed in any Lottie editor.",
+  "The first frame of every file is a full picture and works as a still."
+ ],
+ "licence": "Personal and commercial use (websites, apps, games, videos, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.",
+ "tags": [
+  "beauty",
+  "hair salon",
+  "hairdresser",
+  "barber",
+  "haircut",
+  "hair dryer",
+  "curls",
+  "cornrows",
+  "afro hair",
+  "hair colour",
+  "make-up",
+  "mascara",
+  "lipstick",
+  "eyeshadow",
+  "foundation",
+  "nail polish",
+  "manicure",
+  "spa",
+  "massage",
+  "face mask",
+  "perfume",
+  "skincare",
+  "soap",
+  "salon booking",
+  "lottie",
+  "animation",
+  "dark mode",
+  "light mode"
+ ],
+ "count": 20,
+ "variants": [
+  "dark",
+  "light"
+ ],
+ "groups": [],
+ "items": [
+  {
+   "title": "Hair Cut",
+   "description": "Long hair is combed down and cut straight, snip by snip, seen from behind; then the next client rolls up to the mirror.",
+   "seconds": 7.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/beauty/beauty-hair-cut-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/beauty/beauty-hair-cut-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Mirror with Lights",
+   "description": "The bulbs round a dressing-table mirror light up one after the other while a woman with an afro puts on lipstick.",
+   "seconds": 6.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/beauty/beauty-vanity-mirror-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/beauty/beauty-vanity-mirror-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Blow-Dry",
+   "description": "Long ginger hair streams in the warm air of a hair dryer that travels up and down.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/beauty/beauty-blow-dry-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/beauty/beauty-blow-dry-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Beard Trim and Hot Towel",
+   "description": "A trimmer runs along the jaw, tufts fall, and a steaming towel is laid round the beard; the barber's pole turns.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/beauty/beauty-beard-and-hot-towel-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/beauty/beauty-beard-and-hot-towel-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Mascara",
+   "description": "A wand zigzags up through the lashes, which bend and spring back; at the end a cotton pad wipes the closed eye.",
+   "seconds": 6.5,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/beauty/beauty-mascara-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/beauty/beauty-mascara-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Nail Colour Wheel",
+   "description": "A brush dips into the polish and paints one tip of the sample wheel after the other in three strokes, and the wheel turns on.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/beauty/beauty-nail-colour-wheel-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/beauty/beauty-nail-colour-wheel-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Cucumber Mask",
+   "description": "Under a green face mask with cucumber on the eyes, one slice is quietly eaten, and a new one drops into place.",
+   "seconds": 5.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/beauty/beauty-cucumber-mask-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/beauty/beauty-cucumber-mask-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Hair Colour in Foil",
+   "description": "Copper colour is brushed on to a strand, the foil is folded up, a clock runs, and it opens again.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/beauty/beauty-colour-foils-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/beauty/beauty-colour-foils-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Perfume Spray",
+   "description": "A hand squeezes the bulb of a round perfume bottle, and blossoms fly out with the mist.",
+   "seconds": 6.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/beauty/beauty-perfume-spray-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/beauty/beauty-perfume-spray-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Cornrows with Beads",
+   "description": "Seen from the side: two hands braid a girl's afro hair row by row from the hairline to the nape, faster and faster, and then put coloured beads on all the ends.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/beauty/beauty-cornrows-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/beauty/beauty-cornrows-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Foundation for Every Skin",
+   "description": "Five people pass through a round window, and the bottle in the tone of each skin hops up with a tick.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/beauty/beauty-foundation-shades-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/beauty/beauty-foundation-shades-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Hair Wash at the Basin",
+   "description": "Two hands work up a cloud of foam at the salon basin, then the shower rinses it away.",
+   "seconds": 7.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/beauty/beauty-hair-wash-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/beauty/beauty-hair-wash-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Lipstick Heart",
+   "description": "A red lipstick draws a heart on a round mirror, and a cloth wipes the glass clean for the next one.",
+   "seconds": 5.5,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/beauty/beauty-lipstick-heart-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/beauty/beauty-lipstick-heart-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Curls with an Iron",
+   "description": "A strand winds up on the curling iron, steams, and drops out as a bouncing curl.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/beauty/beauty-curling-iron-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/beauty/beauty-curling-iron-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Manicure",
+   "description": "A file strokes four pink nails in turn, always in one direction, beside a bowl of water with petals.",
+   "seconds": 6.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/beauty/beauty-manicure-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/beauty/beauty-manicure-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Hot Stone Massage",
+   "description": "Two hands lay six warm stones in pairs beside the spine of a man who dozes on a pillow; the stones steam a little and are taken off again.",
+   "seconds": 6.33,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/beauty/beauty-hot-stones-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/beauty/beauty-hot-stones-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Eyeshadow Palette",
+   "description": "A brush dips into the pans of a palette and colours lids and cheeks on a paper face chart.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/beauty/beauty-eyeshadow-palette-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/beauty/beauty-eyeshadow-palette-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Serum Dropper",
+   "description": "A pipette fills in a brown bottle, travels over an open hand and lets three golden drops fall.",
+   "seconds": 6.5,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/beauty/beauty-serum-dropper-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/beauty/beauty-serum-dropper-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Slippery Soap",
+   "description": "A bar of soap slips out of one hand, turns in the air and lands in the other, again and again.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/beauty/beauty-slippery-soap-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/beauty/beauty-slippery-soap-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Salon Booking",
+   "description": "Four taps on the phone: stylist, haircut, two o'clock, book; the appointment card jumps out with a tick, snipping scissors and confetti.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/beauty/beauty-salon-booking-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/beauty/beauty-salon-booking-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "value": "20",
+   "label": "animations"
+  },
+  {
+   "value": "2",
+   "label": "versions each: dark and light"
+  },
+  {
+   "value": "3",
+   "label": "files each: JSON, dotLottie, PNG"
+  },
+  {
+   "value": "60",
+   "label": "fps, 400 × 400, transparent"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I play the files on a website?",
+   "a": "Load lottie-web or a dotLottie player and point it at the .json or .lottie file."
+  },
+  {
+   "q": "Do they work on dark and light pages?",
+   "a": "Yes. Every animation comes in a dark and a light version. Switch between them in the gallery above."
+  },
+  {
+   "q": "Can I use them in client work?",
+   "a": "Yes, in your own and your clients' projects. You may not resell or share the files themselves."
+  }
+ ],
+ "hero": "/store-media/beauty/hero.mp4",
+ "heroLarge": "/store-media/beauty/hero.mp4",
+ "card": "/store-media/beauty/card.mp4"
+}

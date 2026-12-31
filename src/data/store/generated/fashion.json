@@ -1,0 +1,651 @@
+{
+ "type": "lottie",
+ "name": "Fashion: 30 Lottie Animations (Dark + Light)",
+ "summary": "30 fashion animations, from a catwalk, a sewing machine and a zip that meshes tooth by tooth to a hat stand, a clothes rail and the right size on the phone, as Lottie JSON and dotLottie files, each in a dark and a light version, 400x400, 60 fps, transparent background.",
+ "intro": [
+  "Thirty animations about clothes: wearing them, making them, looking after them and choosing them. They are made for clothes shops, shopping apps, designers, tailors, stylists and repair cafés."
+ ],
+ "notes": [
+  "People who wear it",
+  "The sewing room",
+  "Sewing Machine: two hands guide dotted cloth under the needle",
+  "Stitch Close-Up: what happens under the plate, with a pink thread, a yellow bobbin and the hook between them",
+  "Cutting the Cloth: tape measure, chalk line, scissors, and the next cloth is pulled over the table",
+  "Fabric Rolls: four patterned cloths run down from a rack and are wound up again",
+  "Shirt Pattern: paper pieces slide together and have become a blue shirt with buttons",
+  "Dress Form: skirt, wrapped bodice, sash, flower; then the next one rolls in",
+  "Sketch to Dress: a drawn and coloured dress lifts off the page as a real one",
+  "Made and mended by hand",
+  "Knitting: stitch by stitch from needle to needle, and the striped fabric grows",
+  "Sock Mending: a hole is darned in colour, over and under",
+  "T-Shirt Print: the squeegee pulls the ink, the screen lifts, a sun over waves is there",
+  "To put on and to carry",
+  "Zip Up: a big zip closes tooth by tooth and opens again on a heart",
+  "Steaming a Dress: the creases vanish from top to bottom",
+  "Heels in a Box: a pair of red heels taps a little dance on the tissue paper",
+  "Sneaker Laces: criss-cross, bow, and out again",
+  "Packing a Handbag: phone, keys, lipstick, sunglasses and a notebook hop in",
+  "Hat Stand: five hats catch their hooks, until the stand whirls round",
+  "Tying a Tie: the knot step by step",
+  "The Lost Earring: its partner was in the drawer",
+  "Shopping",
+  "Clothes Rail: a dress and a coat are taken out, looked at and hung back",
+  "The Right Size: L is far too big, S far too small, M fits",
+  "Shoes on the Phone: a foot in a sock tries a sneaker, a boot and a loafer on the screen",
+  "Care Label: three little pictures come alive: tub, line, iron",
+  "Capsule Wardrobe: three tops and three bottoms make nine outfits",
+  "Shop Window: the blind goes down on summer and up on winter",
+  "The people have different ages, skins and builds, and one uses a wheelchair. The only letters in the pictures are S, M and L. No brand or known design is shown. The care label has its own pictures; they are not the official care symbols.",
+  "Use the dark versions on dark pages and the light versions on light pages."
+ ],
+ "inside": [
+  "Catwalk: a long coat, a suit in a wheelchair and a dress pass by, while phones in the front row flash softly",
+  "Day to Evening: one twirl turns blazer and tote into a golden gown and a clutch, and the sun outside into the moon",
+  "Scarf: the end of a long striped scarf is thrown over the shoulder in falling snow",
+  "Sunglasses: one pair after the other, until the right one makes the face light up",
+  "Clothes Swap: a denim jacket and a dress fly from friend to friend",
+  "Puddle Jump: raincoat, rubber boots, an umbrella and a puddle"
+ ],
+ "formats": [
+  "<code>.json</code>: Lottie, for lottie-web, iOS/Android Lottie libraries, site builders and design tools that import Lottie",
+  "<code>.lottie</code>: dotLottie, smaller, for dotLottie players",
+  "<code>.png</code>: poster frame"
+ ],
+ "specs": [
+  "400x400, 60 fps, seamless loops of 4 to 8 seconds, transparent background, 45-145 kB per JSON file.",
+  "Vector shapes only: no images, fonts or expressions, so colours can be changed in any Lottie editor.",
+  "The first frame of every file is a full picture and works as a still."
+ ],
+ "licence": "Personal and commercial use (websites, apps, games, videos, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.",
+ "tags": [
+  "fashion",
+  "clothes",
+  "clothing store",
+  "boutique",
+  "catwalk",
+  "outfit",
+  "wardrobe",
+  "capsule wardrobe",
+  "sewing",
+  "sewing machine",
+  "tailor",
+  "fabric",
+  "dress",
+  "dress form",
+  "shirt pattern",
+  "fashion design",
+  "knitting",
+  "mending",
+  "screen printing",
+  "zip",
+  "high heels",
+  "sneaker",
+  "handbag",
+  "hat",
+  "tie",
+  "earrings",
+  "sunglasses",
+  "scarf",
+  "size guide",
+  "virtual try-on",
+  "care label",
+  "shop window",
+  "lottie",
+  "animation",
+  "dark mode",
+  "light mode"
+ ],
+ "count": 30,
+ "variants": [
+  "dark",
+  "light"
+ ],
+ "groups": [],
+ "items": [
+  {
+   "title": "Catwalk",
+   "description": "Three people show clothes on a catwalk, a long coat, a suit in a wheelchair and a dress, while phones in the front row flash softly.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/fashion/fashion-catwalk-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/fashion/fashion-catwalk-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Day to Evening",
+   "description": "She twirls, and blazer and tote become a golden gown and a clutch, while the sun sets in the window and the moon comes up.",
+   "seconds": 7.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/fashion/fashion-day-to-evening-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/fashion/fashion-day-to-evening-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Scarf",
+   "description": "In falling snow someone throws the end of a long striped scarf over the shoulder, and later takes it back.",
+   "seconds": 6.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/fashion/fashion-scarf-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/fashion/fashion-scarf-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Sunglasses",
+   "description": "One pair of sunglasses after the other is tried on, until the right one makes the face light up.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/fashion/fashion-sunglasses-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/fashion/fashion-sunglasses-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Clothes Swap",
+   "description": "Two friends throw a denim jacket and a dress over to each other, hold them up and pack them.",
+   "seconds": 6.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/fashion/fashion-clothes-swap-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/fashion/fashion-clothes-swap-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Puddle Jump",
+   "description": "A child in raincoat and rubber boots jumps into a puddle, umbrella in hand.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/fashion/fashion-puddle-jump-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/fashion/fashion-puddle-jump-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Sewing Machine",
+   "description": "Two hands guide dotted cloth under the needle, and it leaves the foot with a row of stitches.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/fashion/fashion-sewing-machine-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/fashion/fashion-sewing-machine-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Stitch Close-Up",
+   "description": "Inside a sewing machine: the needle takes the pink thread down, the hook leads it round the yellow bobbin, and a stitch is pulled tight.",
+   "seconds": 4.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/fashion/fashion-stitch-close-up-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/fashion/fashion-stitch-close-up-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Cutting the Cloth",
+   "description": "A tape measure rolls out, chalk draws a curve, and scissors cut along it until the two pieces part.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/fashion/fashion-cutting-cloth-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/fashion/fashion-cutting-cloth-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Fabric Rolls",
+   "description": "Four rolls of patterned cloth on a rack run down, bounce and are wound up again in turn.",
+   "seconds": 7.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/fashion/fashion-fabric-rolls-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/fashion/fashion-fabric-rolls-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Shirt Pattern",
+   "description": "Paper pattern pieces slide together on the cutting mat, are stitched, and have become a blue shirt with buttons.",
+   "seconds": 7.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/fashion/fashion-shirt-pattern-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/fashion/fashion-shirt-pattern-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Dress Form",
+   "description": "A dress form gets a skirt, a wrapped bodice, a sash and a flower, then rolls away for the next one.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/fashion/fashion-dress-form-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/fashion/fashion-dress-form-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Sketch to Dress",
+   "description": "A pencil draws a dress, a marker colours it, and it lifts off the page as a real one.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/fashion/fashion-sketch-to-dress-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/fashion/fashion-sketch-to-dress-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Knitting",
+   "description": "Stitch by stitch the work wanders from one needle to the other, the striped fabric grows, and the ball of wool rolls.",
+   "seconds": 6.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/fashion/fashion-knitting-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/fashion/fashion-knitting-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Sock Mending",
+   "description": "A hole in a woolly sock is darned in colour, first one way, then over and under across it.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/fashion/fashion-sock-mending-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/fashion/fashion-sock-mending-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "T-Shirt Print",
+   "description": "The screen comes down on a T-shirt, a squeegee pulls the ink across, and a sun over waves is printed.",
+   "seconds": 7.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/fashion/fashion-shirt-print-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/fashion/fashion-shirt-print-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Zip Up",
+   "description": "The slider runs up and the teeth of a big zip mesh one by one; then it opens again and shows a heart.",
+   "seconds": 5.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/fashion/fashion-zip-up-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/fashion/fashion-zip-up-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Steaming a Dress",
+   "description": "A steamer runs down a crumpled dress, and the creases vanish until it falls straight.",
+   "seconds": 7.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/fashion/fashion-steam-dress-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/fashion/fashion-steam-dress-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Heels in a Box",
+   "description": "The lid hops off a shoe box, the tissue opens, and a pair of red heels taps a little dance.",
+   "seconds": 6.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/fashion/fashion-heels-box-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/fashion/fashion-heels-box-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Sneaker Laces",
+   "description": "Both ends of a white lace cross from eyelet to eyelet, tie a bow, and are pulled out again.",
+   "seconds": 7.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/fashion/fashion-sneaker-laces-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/fashion/fashion-sneaker-laces-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Packing a Handbag",
+   "description": "Phone, keys, lipstick, sunglasses and a notebook hop into a handbag; the flap shuts and it is carried off.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/fashion/fashion-handbag-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/fashion/fashion-handbag-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Hat Stand",
+   "description": "Five hats fly in and catch their hooks, until the stand whirls round and throws them all off.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/fashion/fashion-hat-stand-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/fashion/fashion-hat-stand-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Tying a Tie",
+   "description": "A striped tie is knotted step by step: across, behind, across, up through the collar and down through the knot.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/fashion/fashion-tie-knot-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/fashion/fashion-tie-knot-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "The Lost Earring",
+   "description": "An earring hangs alone in a jewellery box, until its partner peeps out of the drawer and hops up beside it.",
+   "seconds": 7.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/fashion/fashion-lost-earring-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/fashion/fashion-lost-earring-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Clothes Rail",
+   "description": "A full rail glides by, and a hand takes out a flowered dress, then a green coat, and hangs them back.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/fashion/fashion-clothes-rail-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/fashion/fashion-clothes-rail-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "The Right Size",
+   "description": "On a phone a jumper is far too big, then far too small, and with M it fits.",
+   "seconds": 7.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/fashion/fashion-right-size-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/fashion/fashion-right-size-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Shoes on the Phone",
+   "description": "A phone held over a foot in a sock shows it in a sneaker, a boot and a loafer.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/fashion/fashion-ar-shoes-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/fashion/fashion-ar-shoes-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Care Label",
+   "description": "The pictures on a label come alive: a lukewarm tub, a line in the sun, a steaming iron.",
+   "seconds": 7.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/fashion/fashion-care-label-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/fashion/fashion-care-label-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Capsule Wardrobe",
+   "description": "Three tops and three bottoms change like reels and make nine outfits, counted on nine lamps.",
+   "seconds": 8.1,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/fashion/fashion-capsule-wardrobe-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/fashion/fashion-capsule-wardrobe-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Shop Window",
+   "description": "The blind goes down on a summer window and up on a winter one, while a child outside hops for joy.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/fashion/fashion-shop-window-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/fashion/fashion-shop-window-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "value": "30",
+   "label": "animations"
+  },
+  {
+   "value": "2",
+   "label": "versions each: dark and light"
+  },
+  {
+   "value": "3",
+   "label": "files each: JSON, dotLottie, PNG"
+  },
+  {
+   "value": "60",
+   "label": "fps, 400 × 400, transparent"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I play the files on a website?",
+   "a": "Load lottie-web or a dotLottie player and point it at the .json or .lottie file."
+  },
+  {
+   "q": "Do they work on dark and light pages?",
+   "a": "Yes. Every animation comes in a dark and a light version. Switch between them in the gallery above."
+  },
+  {
+   "q": "Can I use them in client work?",
+   "a": "Yes, in your own and your clients' projects. You may not resell or share the files themselves."
+  }
+ ],
+ "hero": "/store-media/fashion/hero.mp4",
+ "heroLarge": "/store-media/fashion/hero.mp4",
+ "card": "/store-media/fashion/card.mp4"
+}

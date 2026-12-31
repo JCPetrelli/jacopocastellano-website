@@ -1,0 +1,457 @@
+{
+ "type": "lottie",
+ "name": "Spring: 20 Lottie Animations (Dark + Light)",
+ "summary": "20 animated spring scenes, from snowdrops in the last snow to the dance round the maypole, as Lottie JSON and dotLottie files, each in a dark and a light version, 400x400, 60 fps, transparent background.",
+ "intro": [
+  "Twenty small stories from the last snow to May, for seasonal greetings, garden and outdoor apps, schools, town and tourism pages and social posts. There are no words in the pictures; the only signs are the numerals of one clock face.",
+  "Flowers and plants",
+  "Weather and time",
+  "People outdoors",
+  "Animals",
+  "Most scenes sit in their own rounded, round or oval picture with a day sky; the weather house, the umbrella and the clock stand directly on the page. Use the dark versions on dark pages and the light versions on light pages."
+ ],
+ "notes": [
+  "Snowdrops: a cloud brings snow and they bow; the sun comes out and they stand up again",
+  "Cherry Branch: a gust takes the petals, new buds swell and open",
+  "Tulip Field: tulips close in the shadow of a cloud and open in the sun, in front of a windmill",
+  "Seed Tray on the Sill: seedlings bend to the light, and back again when a hand turns the tray",
+  "April Weather House: one figure for the sun, one for the rain, and a rainbow",
+  "Puddle Boots: a small jump, a big jump, and a paper boat on the waves",
+  "Ice on the Brook: dripping icicles, drifting floes, a pair of ducks and a wagtail",
+  "Umbrella Spin: seen from above, throwing off the rain in spirals",
+  "Clocks Forward: from two to three, and the hour in between flies away",
+  "First Bike Ride: dad lets go of the saddle, and the child rides on alone",
+  "Open Window: the curtains fill with wind and petals blow in",
+  "Ants at the Picnic: five ants carry off the biscuit",
+  "Kite Flying: climbing and diving with a tail of bows",
+  "Balcony Ready for Spring: dust sheet off, parasol up, tulips on the table",
+  "Dandelion Wish: eyes shut, deep breath, and the seeds fly past us",
+  "Pollen Sneeze: golden dust, a tickle, a sneeze",
+  "Maypole Dance: six dancers wind the ribbons down the pole and unwind them again",
+  "Frog Concert: one croaks in front, a small one answers from the back, and a fly comes too near",
+  "Tadpole to Frog: egg, tadpole, hind legs, front legs, frog",
+  "Boxing Hares: two hares in the March meadow, and the fur flies",
+  "The clock goes one hour forward, from two to three, as in Central Europe and most of North America."
+ ],
+ "inside": [],
+ "formats": [
+  "<code>.json</code>: Lottie, for lottie-web, iOS/Android Lottie libraries, site builders and design tools that import Lottie",
+  "<code>.lottie</code>: dotLottie, smaller, for dotLottie players",
+  "<code>.png</code>: poster frame"
+ ],
+ "specs": [
+  "400x400, 60 fps, seamless loops of 4.7 to 8.3 seconds, transparent background, 79-148 kB per JSON file.",
+  "Vector shapes only: no images, fonts or expressions, so colours can be changed in any Lottie editor.",
+  "The first frame of every file is a full picture and works as a still."
+ ],
+ "licence": "Personal and commercial use (websites, apps, games, videos, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.",
+ "tags": [
+  "spring",
+  "springtime",
+  "season",
+  "snowdrops",
+  "cherry blossom",
+  "tulips",
+  "rainbow",
+  "rain",
+  "umbrella",
+  "clock change",
+  "bicycle",
+  "picnic",
+  "kite",
+  "balcony",
+  "dandelion",
+  "pollen",
+  "maypole",
+  "frog",
+  "tadpole",
+  "hare",
+  "lottie",
+  "animation",
+  "dark mode",
+  "light mode"
+ ],
+ "count": 20,
+ "variants": [
+  "dark",
+  "light"
+ ],
+ "groups": [],
+ "items": [
+  {
+   "title": "Snowdrops",
+   "description": "A cloud brings snow, and three snowdrops bow under it; the sun comes out, the snow melts and they stand up again.",
+   "seconds": 5.5,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/spring/spring-snowdrops-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/spring/spring-snowdrops-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Cherry Branch",
+   "description": "A gust takes the petals off a cherry branch and carries them away; new buds swell and open.",
+   "seconds": 6.17,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/spring/spring-cherry-branch-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/spring/spring-cherry-branch-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Tulip Field",
+   "description": "Tulips in front of striped fields and a windmill close in the shadow of a cloud and open again in the sun.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/spring/spring-tulip-field-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/spring/spring-tulip-field-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Seed Tray on the Sill",
+   "description": "Seedlings bend towards the window; a hand turns the tray round, and they bend back to the light.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/spring/spring-seed-tray-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/spring/spring-seed-tray-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "April Weather House",
+   "description": "In the wooden weather house one figure comes out for the sun, the other with an umbrella for the rain, and a rainbow follows.",
+   "seconds": 6.33,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/spring/spring-weather-house-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/spring/spring-weather-house-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Puddle Boots",
+   "description": "Yellow rubber boots jump into a puddle, once small, once big, and the paper boat rides the waves.",
+   "seconds": 5.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/spring/spring-puddle-boots-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/spring/spring-puddle-boots-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Ice on the Brook",
+   "description": "Icicles drip, ice floes drift down the brook: a duck hops on beside her drake, and a wagtail rides past on a floe of its own.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/spring/spring-ice-on-the-brook-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/spring/spring-ice-on-the-brook-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Umbrella Spin",
+   "description": "Seen from above: an umbrella turns in the rain and throws the drops off in spirals.",
+   "seconds": 5.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/spring/spring-umbrella-spin-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/spring/spring-umbrella-spin-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Clocks Forward",
+   "description": "The hour between two and three wakes up, grows wings and flies out of the dial, and the hands jump from two to three; spring flowers sit on the rim.",
+   "seconds": 6.67,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/spring/spring-clocks-forward-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/spring/spring-clocks-forward-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "First Bike Ride",
+   "description": "Dad runs along holding the saddle, lets go, and the child rides on alone while he cheers.",
+   "seconds": 6.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/spring/spring-first-bike-ride-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/spring/spring-first-bike-ride-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Open Window",
+   "description": "A woman throws the window open; the curtains fill with wind and cherry petals blow in.",
+   "seconds": 7.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/spring/spring-open-window-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/spring/spring-open-window-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Ants at the Picnic",
+   "description": "Five ants march over the picnic blanket, lift the biscuit off the plate and carry it away; a hand pats the empty plate and brings another.",
+   "seconds": 7.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/spring/spring-ants-at-the-picnic-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/spring/spring-ants-at-the-picnic-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Kite Flying",
+   "description": "A boy holds a kite on its line while it climbs and dives with its tail of bows behind it.",
+   "seconds": 6.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/spring/spring-kite-flying-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/spring/spring-kite-flying-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Balcony Ready for Spring",
+   "description": "The dust sheet comes off table and chairs, the parasol goes up over a vase of tulips; then a cloud comes, and the sheet goes back on.",
+   "seconds": 6.83,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/spring/spring-balcony-ready-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/spring/spring-balcony-ready-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Dandelion Wish",
+   "description": "A child shuts its eyes for a wish, takes a breath and blows the seeds of a dandelion past us, then picks the next one.",
+   "seconds": 5.83,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/spring/spring-dandelion-wish-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/spring/spring-dandelion-wish-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Pollen Sneeze",
+   "description": "Golden pollen drifts from the birch catkins to a boy's nose; he sneezes, and the gust shakes the next cloud loose.",
+   "seconds": 6.33,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/spring/spring-pollen-sneeze-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/spring/spring-pollen-sneeze-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Maypole Dance",
+   "description": "Six dancers skip round the maypole and wind their ribbons down the pole, then turn about and unwind them.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/spring/spring-maypole-dance-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/spring/spring-maypole-dance-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Frog Concert",
+   "description": "A frog on a lily pad blows up its two sacs and croaks, rings run over the pond, a small one answers from the back, and a fly comes too near.",
+   "seconds": 5.33,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/spring/spring-frog-concert-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/spring/spring-frog-concert-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Tadpole to Frog",
+   "description": "Seen from above: an egg becomes a tadpole, the hind legs come, then the front legs, the tail goes, and the frog leaps away.",
+   "seconds": 8.33,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/spring/spring-tadpole-to-frog-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/spring/spring-tadpole-to-frog-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Boxing Hares",
+   "description": "Two hares meet in the March meadow, rear up and box until the fur flies; one is thrown back and tries again.",
+   "seconds": 4.67,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/spring/spring-boxing-hares-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/spring/spring-boxing-hares-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "value": "20",
+   "label": "animations"
+  },
+  {
+   "value": "2",
+   "label": "versions each: dark and light"
+  },
+  {
+   "value": "3",
+   "label": "files each: JSON, dotLottie, PNG"
+  },
+  {
+   "value": "60",
+   "label": "fps, 400 × 400, transparent"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I play the files on a website?",
+   "a": "Load lottie-web or a dotLottie player and point it at the .json or .lottie file."
+  },
+  {
+   "q": "Do they work on dark and light pages?",
+   "a": "Yes. Every animation comes in a dark and a light version. Switch between them in the gallery above."
+  },
+  {
+   "q": "Can I use them in client work?",
+   "a": "Yes, in your own and your clients' projects. You may not resell or share the files themselves."
+  }
+ ],
+ "hero": "/store-media/spring/hero.mp4",
+ "heroLarge": "/store-media/spring/hero.mp4",
+ "card": "/store-media/spring/card.mp4"
+}

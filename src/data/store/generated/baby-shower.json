@@ -1,0 +1,280 @@
+{
+ "type": "lottie",
+ "name": "Baby Shower: 10 Lottie Animations (Dark + Light)",
+ "summary": "10 animated baby shower scenes, from a stork with a bundle to a toast with lemonade and a baby bottle, as Lottie JSON and dotLottie files, each in a dark and a light version, 400x400, 60 fps, transparent background.",
+ "intro": [
+  "Ten small stories about the party before the baby comes, for invitations, greeting apps, party shops, gift lists, event pages and social posts.",
+  "Mint, yellow, peach, lilac and blue side by side: the pack fits every baby and gives nothing away. There are no names in the pictures.",
+  "Invite and announce",
+  "At the party",
+  "Presents",
+  "Good to know: Teddy Post has the English words BABY SHOWER on its card; the other nine have no words. No alcohol is shown. A nappy cake is called a diaper cake in the USA.",
+  "The envelope stands directly on the page; the other scenes have their own rounded or round background. Use the dark versions on dark pages and the light versions on light pages."
+ ],
+ "notes": [
+  "Stork Delivery: over the hills with a cloth bundle, and a baby that looks out and waves",
+  "Teddy Post: an envelope rattles, a teddy looks out, ducks, and comes up with the card",
+  "First Picture: the partner admires the ultrasound picture upside down, until grandma turns it the right way round",
+  "Guess the Bump: every guest has cut a ribbon; one is too short, one goes down to the floor, and the girl's fits and becomes a bow",
+  "Little Kick: the baby turns round under four hands; a tiny foot kicks, and they all jump",
+  "Tiny Romper: grandma finds it in the gift box, and the mum-to-be lays it on the bump",
+  "Lemonade Toast: four glasses of lemonade and one baby bottle",
+  "Nappy Cake: rolled nappies in three tiers, ribbons round them, and a rubber duck on top",
+  "Gift List: every tick sends a present into the pram, and the full pram rolls off",
+  "Grandpa Knits: two bootees that walk over the table and jump into a box"
+ ],
+ "inside": [],
+ "formats": [
+  "<code>.json</code>: Lottie, for lottie-web, iOS/Android Lottie libraries, site builders and design tools that import Lottie",
+  "<code>.lottie</code>: dotLottie, smaller, for dotLottie players",
+  "<code>.png</code>: poster frame"
+ ],
+ "specs": [
+  "400x400, 60 fps, seamless loops of 3.3 to 8 seconds, transparent background, 67-147 kB per JSON file.",
+  "Vector shapes only: no images, fonts or expressions, so colours can be changed in any Lottie editor.",
+  "The first frame of every file is a full picture and works as a still."
+ ],
+ "licence": "Personal and commercial use (websites, apps, games, videos, client work). No resale or redistribution of the files. The full text is in LICENSE.txt inside the zip.",
+ "tags": [
+  "baby shower",
+  "baby",
+  "newborn",
+  "expecting",
+  "pregnancy",
+  "mum-to-be",
+  "stork",
+  "invitation",
+  "gift list",
+  "baby registry",
+  "diaper cake",
+  "nappy cake",
+  "pram",
+  "teddy bear",
+  "bootees",
+  "knitting",
+  "ultrasound",
+  "partner",
+  "grandparents",
+  "party",
+  "lemonade",
+  "gender neutral",
+  "greeting card",
+  "lottie",
+  "animation",
+  "dark mode",
+  "light mode"
+ ],
+ "count": 10,
+ "variants": [
+  "dark",
+  "light"
+ ],
+ "groups": [],
+ "items": [
+  {
+   "title": "Stork Delivery",
+   "description": "A stork flies over the hills with a cloth bundle in its bill; a baby looks out, enjoys the ride, waves and slips back in.",
+   "seconds": 5.6,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/baby-shower/baby-shower-stork-delivery-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/baby-shower/baby-shower-stork-delivery-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Teddy Post",
+   "description": "An envelope rattles, its heart seal pops off, a teddy looks out left and right, ducks, and comes up with a card that says BABY SHOWER.",
+   "seconds": 6.67,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/baby-shower/baby-shower-teddy-post-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/baby-shower/baby-shower-teddy-post-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Nappy Cake",
+   "description": "Rolled nappies drop onto a plate in three tiers, ribbons go round them, and a rubber duck lands on the top and quacks.",
+   "seconds": 7.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/baby-shower/baby-shower-nappy-cake-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/baby-shower/baby-shower-nappy-cake-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Tiny Romper",
+   "description": "Grandma rummages in a gift box, lifts out a tiny romper and hands it to a mum-to-be, who holds it up and lays it on the bump while grandma claps.",
+   "seconds": 6.33,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/baby-shower/baby-shower-tiny-romper-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/baby-shower/baby-shower-tiny-romper-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Guess the Bump",
+   "description": "Three guests have cut ribbons to guess how big the bump is: one is too short, one goes down to the floor, and the girl's fits and becomes a bow.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/baby-shower/baby-shower-ribbon-guess-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/baby-shower/baby-shower-ribbon-guess-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Little Kick",
+   "description": "Four hands lie on the bump while the baby turns round under them; then a tiny foot kicks, and all the hands jump.",
+   "seconds": 4.4,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/baby-shower/baby-shower-little-kick-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/baby-shower/baby-shower-little-kick-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "First Picture",
+   "description": "The ultrasound picture goes along the sofa: the partner admires it upside down, grandma turns it the right way round, and all three beam.",
+   "seconds": 7.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/baby-shower/baby-shower-first-picture-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/baby-shower/baby-shower-first-picture-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Gift List",
+   "description": "A pencil ticks a bottle, a teddy, a rattle and a bootee on a list, and each one jumps into the pram, which rolls off when it is full.",
+   "seconds": 7.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/baby-shower/baby-shower-gift-list-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/baby-shower/baby-shower-gift-list-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Grandpa Knits",
+   "description": "Grandpa knits one bootee and then another, lets the pair walk over the table, and they jump into a gift box.",
+   "seconds": 8.0,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/baby-shower/baby-shower-grandpa-knits-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/baby-shower/baby-shower-grandpa-knits-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  },
+  {
+   "title": "Lemonade Toast",
+   "description": "Four glasses of lemonade and one baby bottle clink in the middle, drops and stars fly.",
+   "seconds": 3.33,
+   "oneShot": false,
+   "group": "",
+   "media": {
+    "dark": {
+     "src": "/store-media/baby-shower/baby-shower-lemonade-toast-dark.mp4",
+     "bg": "#151a26"
+    },
+    "light": {
+     "src": "/store-media/baby-shower/baby-shower-lemonade-toast-light.mp4",
+     "bg": "#ffffff"
+    }
+   }
+  }
+ ],
+ "facts": [
+  {
+   "value": "10",
+   "label": "animations"
+  },
+  {
+   "value": "2",
+   "label": "versions each: dark and light"
+  },
+  {
+   "value": "3",
+   "label": "files each: JSON, dotLottie, PNG"
+  },
+  {
+   "value": "60",
+   "label": "fps, 400 × 400, transparent"
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I play the files on a website?",
+   "a": "Load lottie-web or a dotLottie player and point it at the .json or .lottie file."
+  },
+  {
+   "q": "Do they work on dark and light pages?",
+   "a": "Yes. Every animation comes in a dark and a light version. Switch between them in the gallery above."
+  },
+  {
+   "q": "Can I use them in client work?",
+   "a": "Yes, in your own and your clients' projects. You may not resell or share the files themselves."
+  }
+ ],
+ "hero": "/store-media/baby-shower/hero.mp4",
+ "heroLarge": "/store-media/baby-shower/hero.mp4",
+ "card": "/store-media/baby-shower/card.mp4"
+}
