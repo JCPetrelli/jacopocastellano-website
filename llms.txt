@@ -196,6 +196,7 @@
 - [Automate Your Backups with Bash Scripts](https://jacopocastellano.com/blog/automate-your-backups-with-bash-scripts/): Say goodbye to manual backups! This collection of scripts makes it easy to automate your backups and protect your valuable data. For free.
 
 ## Portfolio
+- [Alberto Mistretta](https://jacopocastellano.com/portfolio/alberto-mistretta/): Website and logo for a geometra in Trapani, Sicily, with a drawn land registry map and six situations explained by drawings.
 - [Toruń Illustrations](https://jacopocastellano.com/portfolio/torun-illustrations/): Vector illustrations of the old town of Toruń: a panorama of its monuments in three styles and a vertical poster in twelve colour versions.
 - [Toruń Polonia](https://jacopocastellano.com/portfolio/torunpolonia/): An Italian guide to the Polish city of Toruń, with vector illustrations of its real buildings that change from day to night with the sun.
 - [Da Metronome](https://jacopocastellano.com/portfolio/da-metronome/): A free metronome for musicians in the browser: 20 sounds, 20 styles from a wooden pyramid to a turntable, accents, subdivisions, tap tempo and a tempo trainer, on phone or desktop.
